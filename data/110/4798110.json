@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1792112053,
+  "_lastChecked": 1795896069,
   "_history": [
+    {
+      "buildId": "26992257",
+      "branch": "public",
+      "timeUpdated": 1795888294,
+      "firstSeen": 1795896069,
+      "manifests": {
+        "4798111": {
+          "gid": "4573393986726017559",
+          "size": 2710213916,
+          "download": 1240358624
+        },
+        "4798112": {
+          "gid": "861999131741154039",
+          "size": 2740270770,
+          "download": 1261117504
+        }
+      }
+    },
     {
       "buildId": "25967560",
       "branch": "public",
@@ -72,30 +90,12 @@
           "download": 1073313680
         }
       }
-    },
-    {
-      "buildId": "25334824",
-      "branch": "public",
-      "timeUpdated": 1789518513,
-      "firstSeen": 1789523290,
-      "manifests": {
-        "4798111": {
-          "gid": "8887912576006476989",
-          "size": 2179668646,
-          "download": 1056035328
-        },
-        "4798112": {
-          "gid": "4610636698147681290",
-          "size": 2205315301,
-          "download": 1076675744
-        }
-      }
     }
   ],
-  "_change_number": 39874300,
+  "_change_number": 41601956,
   "_missing_token": false,
-  "_sha": "5c4ea0bd783e0c3f82af42590344aa6443e3de70",
-  "_size": 6554,
+  "_sha": "222781c166bec3d7e2b21cd6c9fa07390d80c1b8",
+  "_size": 8142,
   "appid": "4798110",
   "common": {
     "aicontenttype": "1",
@@ -168,15 +168,15 @@
       },
       "library_hero": {
         "image": {
-          "english": "e5f506dcd71b2bc6a905f1042235df893650b741/library_hero.jpg"
+          "english": "d71c58aa9b6202185642d2e48b3bdb5095cedcef/library_hero.jpg"
         },
         "image2x": {
-          "english": "e5f506dcd71b2bc6a905f1042235df893650b741/library_hero_2x.jpg"
+          "english": "d71c58aa9b6202185642d2e48b3bdb5095cedcef/library_hero_2x.jpg"
         }
       },
       "library_hero_blur": {
         "image": {
-          "english": "e5f506dcd71b2bc6a905f1042235df893650b741/library_hero_blur.jpg"
+          "english": "d71c58aa9b6202185642d2e48b3bdb5095cedcef/library_hero_blur.jpg"
         }
       },
       "library_logo": {
@@ -199,34 +199,54 @@
     "oslist": "windows,linux",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "67",
+    "review_percentage": "68",
     "review_score": "5",
     "small_capsule": {
       "english": "c609d896973cd1b63332e621c631a3050c9760f9/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "1",
+      "category": "2",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
         "non_deck_display_glyphs": "1",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-stable",
+        "recommended_runtime": "proton-11.0-3RC",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
-        "requires_manual_keyboard_invoke": "0",
+        "requires_manual_keyboard_invoke": "1",
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "0",
+        "small_text": "1",
         "supported_input": "other"
       },
-      "steam_machine_compatibility": "1",
+      "steam_machine_compatibility": "2",
       "steam_machine_tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamMachine_TestResult_UnsupportedGraphicsPerformance"
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "5": {
+          "display": "1",
+          "token": "#SteamMachine_TestResult_CrossPlatformCloudSavesNotSupported"
         }
       },
       "steamos_compatibility": "2",
@@ -237,20 +257,52 @@
         },
         "1": {
           "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "1",
           "token": "#SteamOS_TestResult_CrossPlatformCloudSavesNotSupported"
         }
       },
-      "test_timestamp": "1787932456",
-      "tested_build_id": "24983077",
+      "test_timestamp": "1794335850",
+      "tested_build_id": "26472065",
       "tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "4": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsNotPerformant"
+        },
+        "5": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "6": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_CrossPlatformCloudSavesNotSupported"
         }
       }
     },
     "steam_release_date": "1792080549",
-    "store_asset_mtime": "1792039069",
+    "store_asset_mtime": "1795858307",
     "store_tags": {
       "0": "91114",
       "1": "6276",
@@ -346,9 +398,9 @@
       },
       "manifests": {
         "public": {
-          "download": "1062581152",
-          "gid": "3984931265237220134",
-          "size": "2200209711"
+          "download": "1240358624",
+          "gid": "4573393986726017559",
+          "size": "2710213916"
         }
       }
     },
@@ -358,17 +410,17 @@
       },
       "manifests": {
         "public": {
-          "download": "1082659616",
-          "gid": "5582551251794971298",
-          "size": "2229135939"
+          "download": "1261117504",
+          "gid": "861999131741154039",
+          "size": "2740270770"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "25967560",
-        "timebuildupdated": "1792088475",
-        "timeupdated": "1792088643"
+        "buildid": "26992257",
+        "timebuildupdated": "1795860065",
+        "timeupdated": "1795888294"
       }
     }
   },

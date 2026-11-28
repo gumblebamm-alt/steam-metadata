@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1794467367,
-  "_history": [],
-  "_change_number": 40853289,
-  "_missing_token": true,
-  "_sha": "bbf59eea0272ee7c267ecdae245db8a0c6733ff4",
-  "_size": 2959,
+  "_lastChecked": 1795896064,
+  "_history": [
+    {
+      "buildId": "26601221",
+      "branch": "public",
+      "timeUpdated": 1794429822,
+      "firstSeen": 1795896064,
+      "manifests": {
+        "4444881": {
+          "gid": "488188423988373675",
+          "size": 1233530423,
+          "download": 852888864
+        }
+      }
+    },
+    {
+      "buildId": "22049121",
+      "branch": "test",
+      "timeUpdated": 1771820457,
+      "firstSeen": 1795896064,
+      "manifests": {
+        "4444881": {
+          "gid": "4398498773375207999",
+          "size": 731040868,
+          "download": 457248000
+        }
+      }
+    }
+  ],
+  "_change_number": 41600229,
+  "_missing_token": false,
+  "_sha": "72f966dda7db00520e6d3729e71240fe015e9f32",
+  "_size": 4022,
   "appid": "4444880",
   "common": {
     "associations": {
@@ -27,7 +54,6 @@
     "clienticon": "e3bc72afdf329251f67cb464ca95a8d0c79cccc3",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4444880",
     "genres": {
       "0": "1",
@@ -101,7 +127,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e833389da211916acdff4168e5bbbb3dfa9903fe/capsule_231x87.jpg"
     },
@@ -133,5 +159,66 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Ascend",
+    "launch": {
+      "0": {
+        "executable": "Horror.exe"
+      },
+      "1": {
+        "config": {
+          "betakey": "test"
+        },
+        "executable": "LobbyTest.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4444881": {
+      "manifests": {
+        "public": {
+          "download": "852888864",
+          "gid": "488188423988373675",
+          "size": "1233530423"
+        },
+        "test": {
+          "download": "457248000",
+          "gid": "4398498773375207999",
+          "size": "731040868"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26601221",
+        "timebuildupdated": "1794429778",
+        "timeupdated": "1794429822"
+      },
+      "test": {
+        "buildid": "22049121",
+        "description": "testing lobby",
+        "timebuildupdated": "1771820419",
+        "timeupdated": "1771820457"
+      }
+    }
+  },
+  "extended": {
+    "developer": "D Games",
+    "isfreeapp": "1",
+    "publisher": "D Games"
+  }
 }

@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1795680951,
+  "_lastChecked": 1795896077,
   "_history": [
+    {
+      "buildId": "26997577",
+      "branch": "public",
+      "timeUpdated": 1795886917,
+      "firstSeen": 1795896077,
+      "manifests": {
+        "5331161": {
+          "gid": "4031324237066196508",
+          "size": 2368152753,
+          "download": 1239069520
+        },
+        "5331162": {
+          "gid": "537140375392975624",
+          "size": 2333163641,
+          "download": 1227431232
+        }
+      }
+    },
     {
       "buildId": "26929090",
       "branch": "public",
@@ -50,19 +68,6 @@
           "gid": "7350561441563113745",
           "size": 2323846864,
           "download": 1209103552
-        }
-      }
-    },
-    {
-      "buildId": "26653045",
-      "branch": "public",
-      "timeUpdated": 1794597421,
-      "firstSeen": 1794637277,
-      "manifests": {
-        "5331161": {
-          "gid": "3320096014999746462",
-          "size": 2320779776,
-          "download": 1208376656
         }
       }
     },
@@ -119,10 +124,10 @@
       }
     }
   ],
-  "_change_number": 41490069,
+  "_change_number": 41603348,
   "_missing_token": false,
-  "_sha": "d9f6fca367eb8e6dac83385ee0c4e664a49fd4fc",
-  "_size": 5650,
+  "_sha": "92bc9c195de3994217b9a79193998a4a8ffc0cb0",
+  "_size": 6495,
   "appid": "5331160",
   "common": {
     "aicontenttype": "1",
@@ -138,6 +143,8 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
       "category_62": "1",
       "category_68": "1",
       "category_69": "1",
@@ -225,7 +232,7 @@
     "oslist": "windows",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "88",
+    "review_percentage": "89",
     "review_score": "7",
     "small_capsule": {
       "english": "943815fb16a644f9bcd92444cfdd9ba23cd8b1af/capsule_231x87.jpg"
@@ -304,16 +311,27 @@
         },
         "executable": "Television Dynasty Manager.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Television Dynasty Manager.x86_64",
+        "type": "default"
       }
     }
   },
   "depots": {
     "5331161": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "1231595344",
-          "gid": "6311439038998730610",
-          "size": "2360636609"
+          "download": "1239069520",
+          "gid": "4031324237066196508",
+          "size": "2368152753"
         },
         "version-0-1-4": {
           "download": "1136067584",
@@ -337,12 +355,24 @@
         }
       }
     },
-    "baselanguages": "brazilian,english,french,german,italian,japanese,russian,schinese,spanish",
+    "5331162": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1227431232",
+          "gid": "537140375392975624",
+          "size": "2333163641"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,latam,polish,russian,schinese,spanish,turkish",
     "branches": {
       "public": {
-        "buildid": "26929090",
-        "timebuildupdated": "1795633497",
-        "timeupdated": "1795633578"
+        "buildid": "26997577",
+        "timebuildupdated": "1795886851",
+        "timeupdated": "1795886917"
       },
       "version-0-1-4": {
         "buildid": "26382243",
@@ -374,5 +404,25 @@
   "extended": {
     "developer": "One Tiny Empire",
     "publisher": "One Tiny Empire"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Television Dynasty Manager",
+        "pattern": "spielstand_*",
+        "root": "WinAppDataRoaming"
+      }
+    }
   }
 }

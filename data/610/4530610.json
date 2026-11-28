@@ -1,6 +1,19 @@
 {
-  "_lastChecked": 1794598871,
+  "_lastChecked": 1795896065,
   "_history": [
+    {
+      "buildId": "26991278",
+      "branch": "public",
+      "timeUpdated": 1795854520,
+      "firstSeen": 1795896065,
+      "manifests": {
+        "4530611": {
+          "gid": "2259328516832258189",
+          "size": 755300245,
+          "download": 471199632
+        }
+      }
+    },
     {
       "buildId": "26601231",
       "branch": "public",
@@ -52,25 +65,12 @@
           "download": 380918976
         }
       }
-    },
-    {
-      "buildId": "25282554",
-      "branch": "public",
-      "timeUpdated": 1789301994,
-      "firstSeen": 1789302243,
-      "manifests": {
-        "4530611": {
-          "gid": "5989437711980161510",
-          "size": 525959825,
-          "download": 324333712
-        }
-      }
     }
   ],
-  "_change_number": 40906895,
+  "_change_number": 41591392,
   "_missing_token": false,
-  "_sha": "f7017f45908ee6727947db4f55575a87ddfb8692",
-  "_size": 4437,
+  "_sha": "590be24a79e04595e0a6e1c9750cee46961f494c",
+  "_size": 5029,
   "appid": "4530610",
   "common": {
     "aicontenttype": "1",
@@ -175,7 +175,7 @@
       "english": "28f746fdaf2511e67a8820b34ffd1370e00037fb/capsule_231x87.jpg"
     },
     "steam_release_date": "1779892052",
-    "store_asset_mtime": "1793356699",
+    "store_asset_mtime": "1795810618",
     "store_tags": {
       "0": "599",
       "1": "1774",
@@ -227,7 +227,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "clutchlegend",
@@ -246,17 +247,17 @@
     "4530611": {
       "manifests": {
         "public": {
-          "download": "416168416",
-          "gid": "1589199624526144199",
-          "size": "627796124"
+          "download": "471199632",
+          "gid": "2259328516832258189",
+          "size": "755300245"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26601231",
-        "timebuildupdated": "1794429817",
-        "timeupdated": "1794429903"
+        "buildid": "26991278",
+        "timebuildupdated": "1795854411",
+        "timeupdated": "1795854520"
       }
     },
     "privatebranches": "1",
@@ -277,6 +278,31 @@
         "platforms": {
           "1": "Windows"
         },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "clutchlegend/saves-2.0",
+        "pattern": "*.sav",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "clutchlegend/saves-2.0",
+        "pattern": "*.sav.bak",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "clutchlegend/saves-2.0",
+        "pattern": "*.sav.sig",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "clutchlegend/saves-2.0",
+        "pattern": "*.sav.bak.sig",
+        "root": "WinAppDataRoaming"
+      },
+      "5": {
+        "path": "seal-ledger.json",
+        "pattern": "seal-ledger.json",
         "root": "WinAppDataRoaming"
       }
     }

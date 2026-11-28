@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794513271,
+  "_lastChecked": 1795896058,
   "_history": [
     {
       "buildId": "26616028",
@@ -13,12 +13,30 @@
           "download": 677710336
         }
       }
+    },
+    {
+      "buildId": "26992808",
+      "branch": "public",
+      "timeUpdated": 1795866862,
+      "firstSeen": 1795896058,
+      "manifests": {
+        "3645171": {
+          "gid": "1678723112701597976",
+          "size": 881957488,
+          "download": 681342304
+        },
+        "3645172": {
+          "gid": "8258919362879966110",
+          "size": 1048982318,
+          "download": 731829264
+        }
+      }
     }
   ],
-  "_change_number": 40883577,
+  "_change_number": 41594692,
   "_missing_token": false,
-  "_sha": "a46965db821f5850a33c3a1009987e866f853e36",
-  "_size": 3986,
+  "_sha": "32e4685e57a869246a1b1945c8685dd7505938e9",
+  "_size": 4552,
   "appid": "3645170",
   "common": {
     "associations": {
@@ -111,10 +129,12 @@
     "name": "Blood Sword",
     "osarch": "64",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos",
     "primary_genre": "3",
     "releasestate": "released",
+    "review_percentage": "94",
+    "review_score": "7",
     "small_capsule": {
       "english": "73fcc3d40c751f57a64c77157f0260434bfa54bd/capsule_231x87.jpg"
     },
@@ -159,6 +179,12 @@
           "oslist": "windows"
         },
         "executable": "Blood Sword.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Blood Sword.app"
       }
     }
   },
@@ -169,17 +195,29 @@
       },
       "manifests": {
         "public": {
-          "download": "677710336",
-          "gid": "8956803005016905167",
-          "size": "878275808"
+          "download": "681342304",
+          "gid": "1678723112701597976",
+          "size": "881957488"
+        }
+      }
+    },
+    "3645172": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "731829264",
+          "gid": "8258919362879966110",
+          "size": "1048982318"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26616028",
-        "timebuildupdated": "1794483298",
-        "timeupdated": "1794483408"
+        "buildid": "26992808",
+        "timebuildupdated": "1795863390",
+        "timeupdated": "1795866862"
       }
     },
     "nocommonredists": "1",
@@ -193,6 +231,15 @@
   "ufs": {
     "maxnumfiles": "50",
     "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "PrimeGames/Blood Sword",
