@@ -1,6 +1,19 @@
 {
-  "_lastChecked": 1794768693,
+  "_lastChecked": 1795984235,
   "_history": [
+    {
+      "buildId": "27012402",
+      "branch": "public",
+      "timeUpdated": 1795970209,
+      "firstSeen": 1795984235,
+      "manifests": {
+        "4610081": {
+          "gid": "1598169151287509506",
+          "size": 1595035288,
+          "download": 635406096
+        }
+      }
+    },
     {
       "buildId": "26682161",
       "branch": "public",
@@ -53,26 +66,12 @@
         }
       },
       "_source": "hubcap"
-    },
-    {
-      "buildId": "25792328",
-      "branch": "public",
-      "timeUpdated": 1791421402,
-      "firstSeen": 1791463137,
-      "manifests": {
-        "4610081": {
-          "gid": "824385036998628030",
-          "size": null,
-          "download": null
-        }
-      },
-      "_source": "hubcap"
     }
   ],
-  "_change_number": 40974795,
+  "_change_number": 41625889,
   "_missing_token": false,
-  "_sha": "1b6ea1d009c8e9075abb4707c5ab0cf7cb97a811",
-  "_size": 4182,
+  "_sha": "815e0a6b255cd209f7def21c5ad8db1b011b9376",
+  "_size": 6364,
   "appid": "4610080",
   "common": {
     "associations": {
@@ -106,11 +105,16 @@
     },
     "icon": "7d9950e48d6f8e7abfa935dc329371aa447086fa",
     "languages": {
+      "brazilian": "1",
       "english": "1",
+      "french": "1",
       "german": "1",
       "japanese": "1",
+      "koreana": "1",
+      "latam": "1",
       "russian": "1",
-      "schinese": "1"
+      "schinese": "1",
+      "spanish": "1"
     },
     "library_assets": {
       "library_capsule": "en",
@@ -203,7 +207,13 @@
       "9": "4695"
     },
     "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
       "english": {
+        "supported": "true"
+      },
+      "french": {
         "supported": "true"
       },
       "german": {
@@ -212,10 +222,19 @@
       "japanese": {
         "supported": "true"
       },
+      "koreana": {
+        "supported": "true"
+      },
+      "latam": {
+        "supported": "true"
+      },
       "russian": {
         "supported": "true"
       },
       "schinese": {
+        "supported": "true"
+      },
+      "spanish": {
         "supported": "true"
       }
     },
@@ -245,18 +264,18 @@
     "4610081": {
       "manifests": {
         "public": {
-          "download": "628480848",
-          "gid": "5071688418047989591",
-          "size": "1579073784"
+          "download": "635406096",
+          "gid": "1598169151287509506",
+          "size": "1595035288"
         }
       }
     },
-    "baselanguages": "english,german,japanese,russian,schinese",
+    "baselanguages": "brazilian,english,french,german,japanese,koreana,latam,russian,schinese,spanish",
     "branches": {
       "public": {
-        "buildid": "26682161",
-        "timebuildupdated": "1794748195",
-        "timeupdated": "1794749006"
+        "buildid": "27012402",
+        "timebuildupdated": "1795967064",
+        "timeupdated": "1795970209"
       }
     },
     "workshopdepot": "4610080"
@@ -266,7 +285,87 @@
     "publisher": "Antimuon Studios"
   },
   "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
     "maxnumfiles": "1000",
-    "quota": "1000000000"
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxXdgDataHome"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Bering Tonnage/saves",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "Bering Tonnage/saves",
+        "pattern": "*.png",
+        "root": "WinAppDataLocal"
+      },
+      "10": {
+        "path": "Bering Tonnage/custom_assets/flags",
+        "pattern": "*.png",
+        "root": "WinAppDataLocal"
+      },
+      "11": {
+        "path": "Bering Tonnage/profile",
+        "pattern": "starting_regions.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Bering Tonnage/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      },
+      "3": {
+        "path": "Bering Tonnage/custom_assets/game_profiles",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      },
+      "4": {
+        "path": "Bering Tonnage/custom_assets/port",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      },
+      "5": {
+        "path": "Bering Tonnage/custom_assets/country",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      },
+      "6": {
+        "path": "Bering Tonnage/custom_assets/license",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      },
+      "7": {
+        "path": "Bering Tonnage/custom_assets/starting_region",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      },
+      "8": {
+        "path": "Bering Tonnage/custom_assets/brand_profile",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      },
+      "9": {
+        "path": "Bering Tonnage/custom_assets/competitor",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      }
+    }
   }
 }

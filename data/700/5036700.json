@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793656032,
+  "_lastChecked": 1795984243,
   "_history": [
     {
       "buildId": "26161647",
@@ -41,12 +41,30 @@
           "download": 117231680
         }
       }
+    },
+    {
+      "buildId": "27011721",
+      "branch": "public",
+      "timeUpdated": 1795963636,
+      "firstSeen": 1795984243,
+      "manifests": {
+        "5036701": {
+          "gid": "8189026264692748227",
+          "size": 436312300,
+          "download": 118249600
+        },
+        "5036702": {
+          "gid": "1408394084349270755",
+          "size": 432420108,
+          "download": 114931984
+        }
+      }
     }
   ],
-  "_change_number": 40518721,
+  "_change_number": 41624949,
   "_missing_token": false,
-  "_sha": "db197aba7dca78d81c566e749d967ba517f5a7e7",
-  "_size": 8764,
+  "_sha": "6e01b987f9a85478a63a2f4ad5028550d9c3d78b",
+  "_size": 9238,
   "appid": "5036700",
   "common": {
     "associations": {
@@ -151,15 +169,18 @@
     },
     "name": "Pixel Coloring World",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "4",
     "releasestate": "released",
+    "review_percentage": "90",
+    "review_score": "7",
     "small_capsule": {
       "english": "b684ed9541683bf20a969c2fa32a5e15477aaa9d/capsule_231x87.jpg"
     },
     "steam_release_date": "1793203009",
-    "store_asset_mtime": "1789632010",
+    "store_asset_mtime": "1795694054",
     "store_tags": {
       "0": "3964",
       "1": "1654",
@@ -494,25 +515,49 @@
     "installdir": "Pixel Coloring World",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Pixel Coloring World.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "lin-pix-steam.x86_64"
       }
     }
   },
   "depots": {
     "5036701": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "117231680",
-          "gid": "2022698242365508362",
-          "size": "430517196"
+          "download": "118249600",
+          "gid": "8189026264692748227",
+          "size": "436312300"
+        }
+      }
+    },
+    "5036702": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "114931984",
+          "gid": "1408394084349270755",
+          "size": "432420108"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26365973",
-        "timebuildupdated": "1793564924",
-        "timeupdated": "1793565070"
+        "buildid": "27011721",
+        "timebuildupdated": "1795963636",
+        "timeupdated": "1795963636"
       }
     },
     "hasdepotsindlc": "1",
