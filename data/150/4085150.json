@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795896061,
+  "_lastChecked": 1795937073,
   "_history": [
     {
       "buildId": "22034104",
@@ -54,12 +54,30 @@
           "download": 281093520
         }
       }
+    },
+    {
+      "buildId": "27006280",
+      "branch": "public",
+      "timeUpdated": 1795935326,
+      "firstSeen": 1795937073,
+      "manifests": {
+        "4085151": {
+          "gid": "5883409531182733592",
+          "size": 693346777,
+          "download": 376414144
+        },
+        "4085152": {
+          "gid": "7668881091313332264",
+          "size": 722881299,
+          "download": 391567488
+        }
+      }
     }
   ],
-  "_change_number": 41603652,
+  "_change_number": 41615815,
   "_missing_token": false,
-  "_sha": "9d70c4e00d3b57806f134a025d7feb66de5d757d",
-  "_size": 6318,
+  "_sha": "ad8bb5e44e723df673b187a0b3c9cf44e451dfc9",
+  "_size": 7188,
   "appid": "4085150",
   "common": {
     "aicontenttype": "1",
@@ -75,6 +93,9 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_25": "1",
       "category_28": "1",
       "category_55": "1",
       "category_56": "1",
@@ -92,6 +113,7 @@
     },
     "clienticon": "1bb7db9f596a07aa1feee56ec326b6eeea16b484",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
     "gameid": "4085150",
@@ -104,6 +126,24 @@
       "english": "09a3890288418e0f18b619f72773a2b2aac8db68/header.jpg"
     },
     "icon": "efec334cda7343f76e1da5cef2da0ea94b9f60fe",
+    "languages": {
+      "brazilian": "1",
+      "english": "1",
+      "french": "1",
+      "german": "1",
+      "japanese": "1",
+      "koreana": "1",
+      "latam": "1",
+      "norwegian": "1",
+      "romanian": "1",
+      "russian": "1",
+      "schinese": "1",
+      "spanish": "1",
+      "swedish": "1",
+      "tchinese": "1",
+      "thai": "1",
+      "ukrainian": "1"
+    },
     "library_assets": {
       "library_capsule": "en",
       "library_header": "en",
@@ -281,7 +321,7 @@
         "description_loc": {
           "english": "macOS -- Pathways & Poltergeists"
         },
-        "executable": "ghostybridge.app/Contents/MacOS/Pathways _ Poltergeists"
+        "executable": "ghostybridge.app"
       }
     }
   },
@@ -297,9 +337,9 @@
           "size": "558329195"
         },
         "public": {
-          "download": "265901024",
-          "gid": "3461343010165730154",
-          "size": "573248462"
+          "download": "376414144",
+          "gid": "5883409531182733592",
+          "size": "693346777"
         }
       }
     },
@@ -314,9 +354,9 @@
           "size": "532993071"
         },
         "public": {
-          "download": "281093520",
-          "gid": "7159205195057900625",
-          "size": "602832725"
+          "download": "391567488",
+          "gid": "7668881091313332264",
+          "size": "722881299"
         }
       }
     },
@@ -334,9 +374,9 @@
         "timeupdated": "1771686414"
       },
       "public": {
-        "buildid": "26983177",
-        "timebuildupdated": "1795813859",
-        "timeupdated": "1795828991"
+        "buildid": "27006280",
+        "timebuildupdated": "1795932704",
+        "timeupdated": "1795935326"
       }
     },
     "privatebranches": "1"
@@ -347,7 +387,28 @@
     "publisher": "Wise Goose Games"
   },
   "ufs": {
-    "maxnumfiles": "100",
-    "quota": "1000000"
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Wise Goose Games/Pathways & Poltergeists",
+            "replace": "com.Unity-Technologies.com.unity.template.urp-blank"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Wise Goose Games/Pathways & Poltergeists",
+        "pattern": "userData.cloud.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

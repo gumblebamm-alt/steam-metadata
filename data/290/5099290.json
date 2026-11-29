@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1791940085,
+  "_lastChecked": 1795937081,
   "_history": [
     {
       "buildId": "25518108",
@@ -13,12 +13,30 @@
           "download": 197185968
         }
       }
+    },
+    {
+      "buildId": "27006269",
+      "branch": "public",
+      "timeUpdated": 1795932583,
+      "firstSeen": 1795937081,
+      "manifests": {
+        "5099291": {
+          "gid": "5775111073816197872",
+          "size": 561596548,
+          "download": 205764016
+        },
+        "5099292": {
+          "gid": "2494203439711627462",
+          "size": 782589105,
+          "download": 295442928
+        }
+      }
     }
   ],
-  "_change_number": 39778174,
+  "_change_number": 41614721,
   "_missing_token": false,
-  "_sha": "046d2dea329e283f3455821ea48b367c2ee026b4",
-  "_size": 5620,
+  "_sha": "fc9e2c9cd673ccb5fe304cd16bf16dae325e2a0a",
+  "_size": 7057,
   "appid": "5099290",
   "common": {
     "aicontenttype": "1",
@@ -131,10 +149,13 @@
     "linuxclienticon": "95bb5203a3071c62684a1539ecce5f200e6728f4",
     "name": "Dub Night Live",
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "4",
     "releasestate": "released",
+    "review_percentage": "95",
+    "review_score": "8",
     "small_capsule": {
       "english": "56b5680b71a30d8255389ee13316daee9844b44e/capsule_231x87.jpg"
     },
@@ -265,26 +286,55 @@
           "oslist": "windows"
         },
         "executable": "Dub Night Live.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Dub Night Live.app"
       }
     }
   },
   "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
     "5099291": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "197185968",
-          "gid": "7586278475284737097",
-          "size": "545864073"
+          "download": "205764016",
+          "gid": "5775111073816197872",
+          "size": "561596548"
+        }
+      }
+    },
+    "5099292": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "295442928",
+          "gid": "2494203439711627462",
+          "size": "782589105"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "25518108",
-        "timebuildupdated": "1790297226",
-        "timeupdated": "1790297241"
+        "buildid": "27006269",
+        "timebuildupdated": "1795932583",
+        "timeupdated": "1795932583"
       }
     },
+    "privatebranches": "1",
     "workshopdepot": "5099290"
   },
   "extended": {
@@ -293,7 +343,48 @@
     "publisher": "Dubster Games"
   },
   "ufs": {
-    "maxnumfiles": "1000",
-    "quota": "104857600"
+    "maxnumfiles": "64",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "dub-night-live",
+        "pattern": "career.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "dub-night-live",
+        "pattern": "playlists.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "dub-night-live",
+        "pattern": "achievements.json",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "dub-night-live",
+        "pattern": "save-prefs.json",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "dub-night-live",
+        "pattern": "party-rules.json",
+        "root": "WinAppDataRoaming"
+      },
+      "5": {
+        "path": "dub-night-live/locales",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
   }
 }

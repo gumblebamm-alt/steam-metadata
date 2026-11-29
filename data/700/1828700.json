@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795896051,
+  "_lastChecked": 1795937068,
   "_history": [
     {
       "buildId": "12475693",
@@ -36,12 +36,30 @@
           "download": 138673744
         }
       }
+    },
+    {
+      "buildId": "26999985",
+      "branch": "public",
+      "timeUpdated": 1795897762,
+      "firstSeen": 1795937068,
+      "manifests": {
+        "1828701": {
+          "gid": "6405504395226835288",
+          "size": 413204416,
+          "download": 151520736
+        },
+        "1828702": {
+          "gid": "4966948711257377817",
+          "size": 502719881,
+          "download": 175327408
+        }
+      }
     }
   ],
-  "_change_number": 41603980,
+  "_change_number": 41605568,
   "_missing_token": false,
-  "_sha": "beef9ba944039e71b788e6ef6851a275bce3e98c",
-  "_size": 5478,
+  "_sha": "0465beb3b2dbd552f8352a608353a7bde4145b10",
+  "_size": 6386,
   "appid": "1828700",
   "common": {
     "associations": {
@@ -156,7 +174,8 @@
       "schinese": "天体计划"
     },
     "osarch": "64",
-    "osextended": "macos64,macosapplesilicon",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "2",
     "releasestate": "released",
@@ -167,6 +186,7 @@
       "sc_schinese": "capsule_231x87_sc_schinese.jpg",
       "schinese": "capsule_231x87_schinese.jpg"
     },
+    "steam_deck_blog_url": "https://steamcommunity.com/app/1828700/eventcomments/565926583457647632/",
     "steam_release_date": "1655870357",
     "store_asset_mtime": "1697294993",
     "store_tags": {
@@ -246,20 +266,21 @@
       },
       "manifests": {
         "public": {
-          "download": "138673744",
-          "gid": "1164396952940411205",
-          "size": "227503697"
+          "download": "175327408",
+          "gid": "4966948711257377817",
+          "size": "502719881"
         }
       }
     },
     "baselanguages": "english,schinese",
     "branches": {
       "public": {
-        "buildid": "26998839",
-        "timebuildupdated": "1795892644",
-        "timeupdated": "1795892644"
+        "buildid": "26999985",
+        "timebuildupdated": "1795897762",
+        "timeupdated": "1795897762"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "KumaPaw",
@@ -281,12 +302,49 @@
         },
         "root": "gameinstall",
         "useinstead": "WinAppDataLocalLow"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "com.kumapaw.celestial/SavesDir"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
       }
     },
     "savefiles": {
       "0": {
         "path": "SavesDir",
         "pattern": "*.json",
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "SavesDir",
+        "pattern": "save.json.bak",
+        "root": "gameinstall"
+      },
+      "2": {
+        "path": "SavesDir",
+        "pattern": "globalSave.json.bak",
+        "root": "gameinstall"
+      },
+      "3": {
+        "path": "SavesDir",
+        "pattern": "achievements.json.bak",
+        "root": "gameinstall"
+      },
+      "4": {
+        "path": "SavesDir",
+        "pattern": ".legacy-import-v1",
+        "root": "gameinstall"
+      },
+      "5": {
+        "path": "SavesDir",
+        "pattern": "save.json.deleted",
         "root": "gameinstall"
       }
     }
