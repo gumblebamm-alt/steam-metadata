@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795768083,
-  "_history": [],
-  "_change_number": 41547182,
-  "_missing_token": true,
-  "_sha": "f9e39b1f69e9b61585b73530e455bf816005baa1",
-  "_size": 3204,
+  "_lastChecked": 1796026681,
+  "_history": [
+    {
+      "buildId": "27007940",
+      "branch": "public",
+      "timeUpdated": 1795944287,
+      "firstSeen": 1796026681,
+      "manifests": {
+        "2144411": {
+          "gid": "8612995966139795016",
+          "size": 663680221,
+          "download": 496570384
+        }
+      }
+    }
+  ],
+  "_change_number": 41638084,
+  "_missing_token": false,
+  "_sha": "7c759fb59275f078352d3e540fb3e0452bf91235",
+  "_size": 4292,
   "appid": "2144410",
   "common": {
     "aicontenttype": "1",
@@ -32,7 +46,6 @@
     "clienttga": "43586188c696b1b51c8400c94e7e9a9ded5ab6e3",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2144410",
     "genres": {
       "0": "4",
@@ -107,7 +120,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "18",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1e9897593f1e44ce50155c01ebff4b1e0252efc3/capsule_231x87.jpg"
     },
@@ -142,5 +155,69 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SimFootball",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SimFootball.exe"
+      }
+    }
+  },
+  "depots": {
+    "2144411": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "496570384",
+          "gid": "8612995966139795016",
+          "size": "663680221"
+        }
+      }
+    },
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "baselanguages": "english,schinese,tchinese",
+    "branches": {
+      "public": {
+        "buildid": "27007940",
+        "timebuildupdated": "1795944286",
+        "timeupdated": "1795944287"
+      }
+    }
+  },
+  "extended": {
+    "developer": "ChuGao",
+    "publisher": "ChuGao"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "SimFootball\\Saved\\SaveGames",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1795984228,
-  "_history": [],
-  "_change_number": 41630559,
-  "_missing_token": true,
-  "_sha": "3b5dbc85cd79922d1957fc706488d7657e967e04",
-  "_size": 3754,
+  "_lastChecked": 1796026688,
+  "_history": [
+    {
+      "buildId": "27024288",
+      "branch": "not_my_fault",
+      "timeUpdated": 1796019330,
+      "firstSeen": 1796026688,
+      "manifests": {
+        "4059091": {
+          "gid": "4782125905209912956",
+          "size": 24138117668,
+          "download": 8925937872
+        }
+      }
+    },
+    {
+      "buildId": "27024288",
+      "branch": "public",
+      "timeUpdated": 1796019353,
+      "firstSeen": 1796026688,
+      "manifests": {
+        "4059091": {
+          "gid": "4782125905209912956",
+          "size": 24138117668,
+          "download": 8925937872
+        }
+      }
+    }
+  ],
+  "_change_number": 41642505,
+  "_missing_token": false,
+  "_sha": "94c4afa1ec4db4dd4f61a30186fa15195dfe6764",
+  "_size": 5152,
   "appid": "4059090",
   "common": {
     "associations": {
@@ -32,6 +59,7 @@
     },
     "clienticon": "6e7c29833cd7a2ba7502bb600cdf1e80329bb971",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
     "eulas": {
@@ -42,7 +70,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "4059090",
     "genres": {
       "0": "25",
@@ -113,11 +140,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3abefb3471864025838705aedcd180c3f541f87b/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/app/4059090/discussions/0/565926583457750889/",
+    "steam_release_date": "1796019662",
     "store_asset_mtime": "1794703141",
     "store_tags": {
       "0": "21",
@@ -169,5 +197,75 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Vita",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "VITA.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "3",
+    "steamdecktouchscreen": "5"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4059091": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "not_my_fault": {
+          "download": "8925937872",
+          "gid": "4782125905209912956",
+          "size": "24138117668"
+        },
+        "public": {
+          "download": "8925937872",
+          "gid": "4782125905209912956",
+          "size": "24138117668"
+        }
+      }
+    },
+    "branches": {
+      "not_my_fault": {
+        "buildid": "27024288",
+        "description": "Experimental",
+        "timebuildupdated": "1796019293",
+        "timeupdated": "1796019330"
+      },
+      "public": {
+        "buildid": "27024288",
+        "timebuildupdated": "1796019293",
+        "timeupdated": "1796019353"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "absolutemousecoordinates": "0",
+    "developer": "Collaboration Games",
+    "publisher": "Collaboration Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "400000000",
+    "savefiles": {
+      "0": {
+        "path": "SavesDir",
+        "pattern": "*.sav",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

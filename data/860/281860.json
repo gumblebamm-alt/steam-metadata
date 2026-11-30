@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1792327741,
+  "_lastChecked": 1796026679,
   "_history": [
     {
       "buildId": "9072502",
@@ -36,12 +36,66 @@
           "download": 191977296
         }
       }
+    },
+    {
+      "buildId": "27022884",
+      "branch": "beta",
+      "timeUpdated": 1796012359,
+      "firstSeen": 1796026679,
+      "manifests": {
+        "281861": {
+          "gid": "3275190764323719799",
+          "size": 193031084,
+          "download": 190825072
+        },
+        "281862": {
+          "gid": "4985310803299074851",
+          "size": 193100086,
+          "download": 192915024
+        }
+      }
+    },
+    {
+      "buildId": "9072502",
+      "branch": "classic",
+      "timeUpdated": 1657159997,
+      "firstSeen": 1796026679,
+      "manifests": {
+        "281861": {
+          "gid": "7963277392905471970",
+          "size": 191135553,
+          "download": 189890112
+        },
+        "281862": {
+          "gid": "2299553189329649050",
+          "size": 191204555,
+          "download": 191977296
+        }
+      }
+    },
+    {
+      "buildId": "27022884",
+      "branch": "public",
+      "timeUpdated": 1796013673,
+      "firstSeen": 1796026679,
+      "manifests": {
+        "281861": {
+          "gid": "3275190764323719799",
+          "size": 193031084,
+          "download": 190825072
+        },
+        "281862": {
+          "gid": "4985310803299074851",
+          "size": 193100086,
+          "download": 192915024
+        }
+      }
     }
   ],
-  "_change_number": 37432709,
+  "_change_number": 41641231,
   "_missing_token": false,
-  "_sha": "b99be8fbde142b31e7fd25582a41358fc3276bd5",
-  "_size": 5851,
+  "_sha": "fc8c3d2013f0c04dae7047ee37c1b363d7bcf31e",
+  "_size": 5771,
   "appid": "281860",
   "common": {
     "associations": {
@@ -61,6 +115,7 @@
     "category": {
       "category_18": "1",
       "category_2": "1",
+      "category_23": "1",
       "category_29": "1",
       "category_62": "1"
     },
@@ -119,7 +174,7 @@
     "oslist": "windows",
     "primary_genre": "1",
     "releasestate": "released",
-    "review_percentage": "89",
+    "review_percentage": "93",
     "review_score": "8",
     "small_capsule": {
       "english": "capsule_231x87.jpg"
@@ -198,68 +253,30 @@
     "installdir": "RefleX",
     "launch": {
       "0": {
-        "executable": "RefleX.exe",
+        "executable": "RefleXLauncher.exe",
         "type": "default"
       },
       "1": {
         "executable": "RefleXConfig.exe",
         "type": "config"
+      },
+      "2": {
+        "config": {
+          "betakey": "classic"
+        },
+        "description": "Launch Classic Version",
+        "description_loc": {
+          "english": "Launch Classic Version"
+        },
+        "executable": "RefleX.exe",
+        "type": "default"
       }
     },
     "steamcontrollertemplateindex": "4",
     "steamdecktouchscreen": "1"
   },
   "depots": {
-    "228981": {
-      "config": {
-        "oslist": "windows"
-      },
-      "depotfromapp": "228980",
-      "sharedinstall": "1"
-    },
-    "228982": {
-      "config": {
-        "oslist": "windows"
-      },
-      "depotfromapp": "228980",
-      "sharedinstall": "1"
-    },
-    "228983": {
-      "config": {
-        "oslist": "windows"
-      },
-      "depotfromapp": "228980",
-      "sharedinstall": "1"
-    },
-    "228984": {
-      "config": {
-        "oslist": "windows"
-      },
-      "depotfromapp": "228980",
-      "sharedinstall": "1"
-    },
-    "228985": {
-      "config": {
-        "oslist": "windows"
-      },
-      "depotfromapp": "228980",
-      "sharedinstall": "1"
-    },
-    "228989": {
-      "config": {
-        "oslist": "windows"
-      },
-      "depotfromapp": "228980",
-      "sharedinstall": "1"
-    },
     "228990": {
-      "config": {
-        "oslist": "windows"
-      },
-      "depotfromapp": "228980",
-      "sharedinstall": "1"
-    },
-    "229000": {
       "config": {
         "oslist": "windows"
       },
@@ -269,14 +286,19 @@
     "281861": {
       "manifests": {
         "beta": {
+          "download": "190825072",
+          "gid": "3275190764323719799",
+          "size": "193031084"
+        },
+        "classic": {
           "download": "189890112",
           "gid": "7963277392905471970",
           "size": "191135553"
         },
         "public": {
-          "download": "189890112",
-          "gid": "7963277392905471970",
-          "size": "191135553"
+          "download": "190825072",
+          "gid": "3275190764323719799",
+          "size": "193031084"
         }
       },
       "systemdefined": "1"
@@ -287,29 +309,40 @@
       },
       "manifests": {
         "beta": {
+          "download": "192915024",
+          "gid": "4985310803299074851",
+          "size": "193100086"
+        },
+        "classic": {
           "download": "191977296",
           "gid": "2299553189329649050",
           "size": "191204555"
         },
         "public": {
-          "download": "191977296",
-          "gid": "2299553189329649050",
-          "size": "191204555"
+          "download": "192915024",
+          "gid": "4985310803299074851",
+          "size": "193100086"
         }
       }
     },
     "baselanguages": "english,japanese",
     "branches": {
       "beta": {
-        "buildid": "9072502",
+        "buildid": "27022884",
         "description": "Open Beta Version",
-        "timebuildupdated": "1657124727",
-        "timeupdated": "1657124727"
+        "timebuildupdated": "1796012359",
+        "timeupdated": "1796012359"
       },
-      "public": {
+      "classic": {
         "buildid": "9072502",
+        "description": "Classic Version",
         "timebuildupdated": "1657124727",
         "timeupdated": "1657159997"
+      },
+      "public": {
+        "buildid": "27022884",
+        "timebuildupdated": "1796012359",
+        "timeupdated": "1796013673"
       }
     },
     "overridescddb": "1"
@@ -320,9 +353,14 @@
     "publisher": "Henteko Doujin"
   },
   "ufs": {
-    "hidecloudui": "1",
-    "ignoreexternalfiles": "1",
     "maxnumfiles": "1000",
-    "quota": "1000000000"
+    "quota": "1000000000",
+    "savefiles": {
+      "0": {
+        "path": "SITER SKAIN\\RefleX\\",
+        "pattern": "RefleX.sav",
+        "root": "WinAppDataRoaming"
+      }
+    }
   }
 }

@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1795768091,
-  "_history": [],
-  "_change_number": 41546876,
-  "_missing_token": true,
-  "_sha": "ec11bd26ae3aff72ab1929019ea68ae60a0702b4",
-  "_size": 3770,
+  "_lastChecked": 1796026687,
+  "_history": [
+    {
+      "buildId": "27024447",
+      "branch": "public",
+      "timeUpdated": 1796020133,
+      "firstSeen": 1796026687,
+      "manifests": {
+        "3985282": {
+          "gid": "172354633458106156",
+          "size": 12295146700,
+          "download": 11907584592
+        }
+      }
+    },
+    {
+      "buildId": "27024447",
+      "branch": "testing",
+      "timeUpdated": 1796020133,
+      "firstSeen": 1796026687,
+      "manifests": {
+        "3985282": {
+          "gid": "172354633458106156",
+          "size": 12295146700,
+          "download": 11907584592
+        }
+      }
+    }
+  ],
+  "_change_number": 41643126,
+  "_missing_token": false,
+  "_sha": "4866dcf4158607ea3b210d37e1812f42a5a9d214",
+  "_size": 5311,
   "appid": "3985280",
   "common": {
     "associations": {
@@ -27,7 +54,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3985280",
     "genres": {
       "0": "25",
@@ -98,10 +124,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9b6febed09eb51c690871c6fe7998a7095e3c008/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796021356",
     "store_asset_mtime": "1795767116",
     "store_tags": {
       "0": "5537",
@@ -178,5 +205,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Song of Kings",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SongofKings.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3985281": {
+      "config": {
+        "oslist": "windows"
+      }
+    },
+    "3985282": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "11907584592",
+          "gid": "172354633458106156",
+          "size": "12295146700"
+        },
+        "testing": {
+          "download": "11907584592",
+          "gid": "172354633458106156",
+          "size": "12295146700"
+        }
+      }
+    },
+    "3985283": {
+      "config": {
+        "oslist": "windows"
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27024447",
+        "timebuildupdated": "1796020108",
+        "timeupdated": "1796020133"
+      },
+      "testing": {
+        "buildid": "27024447",
+        "description": "Internal Testing Branch",
+        "timebuildupdated": "1796020108",
+        "timeupdated": "1796020133"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Mogo Games",
+    "homepage": "http://songofkings.com/",
+    "publisher": "Mogo Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "50000000",
+    "savefiles": {
+      "0": {
+        "path": "SongofKings/Saved/SaveGames",
+        "pattern": "PlayerSave.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

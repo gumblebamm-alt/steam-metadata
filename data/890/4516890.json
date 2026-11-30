@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795514001,
+  "_lastChecked": 1796026692,
   "_history": [
     {
       "buildId": "23190381",
@@ -39,12 +39,30 @@
           "download": 66101360
         }
       }
+    },
+    {
+      "buildId": "27021413",
+      "branch": "public",
+      "timeUpdated": 1796006429,
+      "firstSeen": 1796026692,
+      "manifests": {
+        "4516891": {
+          "gid": "6897047272932165306",
+          "size": 74415478,
+          "download": 65964688
+        },
+        "4516892": {
+          "gid": "1069706960275111439",
+          "size": 66447945,
+          "download": 65857968
+        }
+      }
     }
   ],
-  "_change_number": 41412555,
+  "_change_number": 41638118,
   "_missing_token": false,
-  "_sha": "7f1dab90e312e4fd082ef390d2a917cddc8272b2",
-  "_size": 4232,
+  "_sha": "571d4c556d250643d90c8b5b164e120169320336",
+  "_size": 4862,
   "appid": "4516890",
   "common": {
     "associations": {
@@ -134,8 +152,9 @@
     },
     "name": "Eclectic Deck",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "2",
     "releasestate": "released",
     "small_capsule": {
@@ -168,6 +187,12 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "Eclectic Deck",
     "launch": {
       "0": {
@@ -180,6 +205,18 @@
           "english": "Play Eclectic Deck"
         },
         "executable": "EclecticDeck.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Play Eclectic Deck",
+        "description_loc": {
+          "english": "Play Eclectic Deck"
+        },
+        "executable": "EclecticDeck.AppImage",
         "type": "default"
       }
     },
@@ -198,9 +235,23 @@
           "size": "31442786"
         },
         "public": {
-          "download": "66101360",
-          "gid": "4982313126980527968",
-          "size": "74657102"
+          "download": "65964688",
+          "gid": "6897047272932165306",
+          "size": "74415478"
+        }
+      }
+    },
+    "4516892": {
+      "config": {
+        "language": "english",
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "65857968",
+          "gid": "1069706960275111439",
+          "size": "66447945"
         }
       }
     },
@@ -212,9 +263,9 @@
         "timeupdated": "1778554009"
       },
       "public": {
-        "buildid": "26885417",
-        "timebuildupdated": "1795496733",
-        "timeupdated": "1795497141"
+        "buildid": "27021413",
+        "timebuildupdated": "1796006429",
+        "timeupdated": "1796006429"
       }
     }
   },
