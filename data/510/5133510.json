@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795728660,
-  "_history": [],
-  "_change_number": 41522766,
-  "_missing_token": true,
-  "_sha": "b9f89c1e251b9642a2219d74e50dddac910626a5",
-  "_size": 3696,
+  "_lastChecked": 1796090435,
+  "_history": [
+    {
+      "buildId": "27039809",
+      "branch": "public",
+      "timeUpdated": 1796068876,
+      "firstSeen": 1796090435,
+      "manifests": {
+        "5133511": {
+          "gid": "5862803519936843777",
+          "size": 645201699,
+          "download": 164059024
+        },
+        "5133512": {
+          "gid": "5482794251706604723",
+          "size": 672803253,
+          "download": 175903856
+        }
+      }
+    }
+  ],
+  "_change_number": 41669740,
+  "_missing_token": false,
+  "_sha": "2dcf463f90e42e403c978b307c06156c69d2c8e1",
+  "_size": 5272,
   "appid": "5133510",
   "common": {
     "associations": {
@@ -31,8 +50,8 @@
     },
     "clienticon": "dbda1a57f3d61fa14cf855b7830273a3b88713da",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5133510",
     "genres": {
       "0": "25",
@@ -117,11 +136,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "5a7433a585c8f1f34143301b31ebc0ff5765ee84/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1791622876",
+    "store_asset_mtime": "1796069964",
     "store_tags": {
       "0": "21",
       "1": "5395",
@@ -176,5 +195,85 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Fire Up Together",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Fire Up Together.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Fire Up Together.app"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "2",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5133511": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "164059024",
+          "gid": "5862803519936843777",
+          "size": "645201699"
+        }
+      }
+    },
+    "5133512": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "175903856",
+          "gid": "5482794251706604723",
+          "size": "672803253"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,polish,russian,schinese,spanish,turkish",
+    "branches": {
+      "public": {
+        "buildid": "27039809",
+        "timebuildupdated": "1796065331",
+        "timeupdated": "1796068876"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Eloy Games",
+    "publisher": "Eloy Games"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Eloy Games/Fire Up Together",
+        "pattern": "save.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

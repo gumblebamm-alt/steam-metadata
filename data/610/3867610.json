@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795559137,
+  "_lastChecked": 1796090398,
   "_history": [
     {
       "buildId": "22988944",
@@ -26,12 +26,30 @@
           "download": 8165201264
         }
       }
+    },
+    {
+      "buildId": "26918964",
+      "branch": "public",
+      "timeUpdated": 1796031115,
+      "firstSeen": 1796090398,
+      "manifests": {
+        "3867611": {
+          "gid": "8643367536165831573",
+          "size": 8823039320,
+          "download": 8189684624
+        },
+        "3867612": {
+          "gid": "5046579571143162146",
+          "size": 3832476986,
+          "download": 3659259472
+        }
+      }
     }
   ],
-  "_change_number": 38952088,
+  "_change_number": 41647482,
   "_missing_token": false,
-  "_sha": "9df24ddbada40b801c056d2e3d3f28dbc1372521",
-  "_size": 5264,
+  "_sha": "5bf255770f0c6c058b8573b766165f69ef1e0649",
+  "_size": 5767,
   "appid": "3867610",
   "common": {
     "associations": {
@@ -132,12 +150,14 @@
     "name": "The Amusement",
     "onlyvrsupport": "1",
     "openvrsupport": "1",
+    "openxrsupport": "1",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,android",
     "primary_genre": "25",
     "releasestate": "released",
-    "review_percentage": "82",
+    "review_percentage": "80",
     "review_score": "7",
     "small_capsule": {
       "english": "1fae9bd96457910b5c01abc89eb6e152c182b21b/capsule_231x87.jpg"
@@ -228,6 +248,13 @@
         },
         "executable": "TheAmusement.exe",
         "type": "vr"
+      },
+      "1": {
+        "config": {
+          "oslist": "android"
+        },
+        "executable": "TheAmusement.apk",
+        "type": "openxr"
       }
     }
   },
@@ -235,17 +262,29 @@
     "3867611": {
       "manifests": {
         "public": {
-          "download": "8165201264",
-          "gid": "6660701927289074833",
-          "size": "8793978474"
+          "download": "8189684624",
+          "gid": "8643367536165831573",
+          "size": "8823039320"
+        }
+      }
+    },
+    "3867612": {
+      "config": {
+        "oslist": "android"
+      },
+      "manifests": {
+        "public": {
+          "download": "3659259472",
+          "gid": "5046579571143162146",
+          "size": "3832476986"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "25229994",
-        "timebuildupdated": "1789040849",
-        "timeupdated": "1789041000"
+        "buildid": "26918964",
+        "timebuildupdated": "1795606469",
+        "timeupdated": "1796031115"
       }
     },
     "privatebranches": "1"
@@ -263,6 +302,11 @@
         "path": "CurvatureGames/TheAmusement/SaveSlots",
         "pattern": "*.save",
         "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "CurvatureGames/TheAmusement/SaveSlots",
+        "pattern": "*.save",
+        "root": "AndroidExternalData"
       }
     }
   }

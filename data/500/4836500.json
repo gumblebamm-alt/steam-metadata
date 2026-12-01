@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1794948918,
-  "_history": [],
-  "_change_number": 40767602,
-  "_missing_token": true,
-  "_sha": "f2c8b01d9371aeb47eddff34f96b54b533f05f5e",
-  "_size": 4021,
+  "_lastChecked": 1796090423,
+  "_history": [
+    {
+      "buildId": "26548302",
+      "branch": "public",
+      "timeUpdated": 1794253347,
+      "firstSeen": 1796090423,
+      "manifests": {
+        "4836501": {
+          "gid": "10924782656669641",
+          "size": 940619253,
+          "download": 385800352
+        }
+      }
+    }
+  ],
+  "_change_number": 41660246,
+  "_missing_token": false,
+  "_sha": "51b47de27232ca4bc63f3c99569e7dc1b23d0d92",
+  "_size": 5483,
   "appid": "4836500",
   "common": {
     "associations": {
@@ -27,9 +41,9 @@
     },
     "clienticon": "6fa0f5717645ff80b82cb4e131cb7a01f33b48e3",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4836500",
     "genres": {
       "0": "28"
@@ -115,11 +129,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "46f103ec97eb121929a35261bd1ae11080d1fdf7/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1790979501",
+    "steam_release_date": "1796054170",
+    "store_asset_mtime": "1794947018",
     "store_tags": {
       "0": "560542",
       "1": "15564",
@@ -190,5 +205,75 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "HypnoFish Inc",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "HypnoFish Inc.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4836501": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "385800352",
+          "gid": "10924782656669641",
+          "size": "940619253"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,polish,russian,schinese,spanish",
+    "branches": {
+      "public": {
+        "buildid": "26548302",
+        "timebuildupdated": "1794253315",
+        "timeupdated": "1794253347"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Soy Boy Games",
+    "publisher": "Soy Boy Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "400000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Soy Boy Games/HypnoFish Inc/",
+            "replace": "com.Unity-Technologies.com.unity.template.urp-blank/HypnoFish Inc/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Soy Boy Games/HypnoFish Inc/",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

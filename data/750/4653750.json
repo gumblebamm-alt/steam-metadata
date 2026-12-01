@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795851986,
-  "_history": [],
-  "_change_number": 41588058,
-  "_missing_token": true,
-  "_sha": "169395ed9c6f9979a4b3b3cd01ea68f465f658ca",
-  "_size": 3308,
+  "_lastChecked": 1796090417,
+  "_history": [
+    {
+      "buildId": "27044272",
+      "branch": "public",
+      "timeUpdated": 1796077866,
+      "firstSeen": 1796090417,
+      "manifests": {
+        "4653751": {
+          "gid": "4410607295383107883",
+          "size": 16191313853,
+          "download": 11785089264
+        }
+      }
+    }
+  ],
+  "_change_number": 41676136,
+  "_missing_token": false,
+  "_sha": "4240d7a136ca38179dc3ddbe35a39f35f89b7f97",
+  "_size": 4707,
   "appid": "4653750",
   "common": {
     "associations": {
@@ -41,7 +55,14 @@
     "clienticon": "3b9244818028679667e8fb438b74b25c5eadc871",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
+    "eulas": {
+      "0": {
+        "id": "4653750_eula_0",
+        "name": "The Brave Few EULA",
+        "url": "https://store.steampowered.com/eula/4653750_eula_0",
+        "version": "1"
+      }
+    },
     "gameid": "4653750",
     "genres": {
       "0": "1",
@@ -116,15 +137,18 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "45",
+    "review_score": "5",
     "small_capsule": {
       "english": "72b42292950471ceefa23c218b0744dd87f81128/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796051816",
     "store_asset_mtime": "1795303643",
     "store_tags": {
       "0": "19",
       "1": "597",
-      "10": "4150",
+      "10": "4175",
       "11": "10816",
       "12": "3987",
       "13": "4166",
@@ -141,7 +165,7 @@
       "6": "1663",
       "7": "9204",
       "8": "4191",
-      "9": "4175"
+      "9": "4150"
     },
     "supported_languages": {
       "english": {
@@ -151,5 +175,67 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Brave Few",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "the_brave_few/Binaries/Win64/the_brave_few-Win64-Shipping.exe",
+        "type": "default"
+      }
+    },
+    "uselaunchcommandline": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4653751": {
+      "manifests": {
+        "public": {
+          "download": "11785089264",
+          "gid": "4410607295383107883",
+          "size": "16191313853"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27044272",
+        "timebuildupdated": "1796077591",
+        "timeupdated": "1796077866"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Indub",
+    "homepage": "https://www.indub-games.com/",
+    "publisher": "Indub"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "400000000",
+    "savefiles": {
+      "1": {
+        "path": "the_brave_few/Saved/SaveGames",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

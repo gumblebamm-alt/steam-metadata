@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795814162,
-  "_history": [],
-  "_change_number": 41553254,
-  "_missing_token": true,
-  "_sha": "19af0557a8831e9dafead5303d8f8d6b85b470d7",
-  "_size": 7683,
+  "_lastChecked": 1796090392,
+  "_history": [
+    {
+      "buildId": "26865160",
+      "branch": "public",
+      "timeUpdated": 1795429788,
+      "firstSeen": 1796090392,
+      "manifests": {
+        "3509381": {
+          "gid": "4267928893792169388",
+          "size": 602589433,
+          "download": 460372096
+        },
+        "3509383": {
+          "gid": "8325500769246135881",
+          "size": 941957472,
+          "download": 529318576
+        }
+      }
+    }
+  ],
+  "_change_number": 41676124,
+  "_missing_token": false,
+  "_sha": "c655fd822476bec8d980ed817bcfbe7acaead26d",
+  "_size": 10120,
   "appid": "3509380",
   "common": {
     "associations": {
@@ -36,9 +55,9 @@
     "clienticon": "ef16b2bca252d7f59b2d5621a84f1d2ecbfaa1ca",
     "clienttga": "8c344389d994724dce18f408acef33a9da568f4f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3509380",
     "genres": {
       "0": "25",
@@ -147,7 +166,9 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "75",
+    "review_score": "6",
     "small_capsule": {
       "english": "e0c13cc46fd5e84859faf8e8b2b21c063cf36c23/capsule_231x87.jpg",
       "schinese": "80bcde10866e8d9cd754da306f1f117af4a12e61/capsule_231x87_schinese.jpg",
@@ -214,7 +235,8 @@
         }
       }
     },
-    "store_asset_mtime": "1795776236",
+    "steam_release_date": "1796046801",
+    "store_asset_mtime": "1796051885",
     "store_tags": {
       "0": "1091588",
       "1": "3959",
@@ -291,5 +313,114 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "GrimKeep",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "GrimKeep.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "GrimKeep.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollerconfigdetails": {
+      "3769023782": {
+        "controller_type": "controller_neptune",
+        "enabled_branches": "default,external,haptics-test,internallatest,internalstable,playtest,releaselatest,verticalslice",
+        "use_action_block": "false"
+      }
+    },
+    "steamcontrollertemplateindex": "1",
+    "steamcontrollertouchtemplateindex": "8",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "3509381": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "460372096",
+          "gid": "4267928893792169388",
+          "size": "602589433"
+        }
+      }
+    },
+    "3509383": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "529318576",
+          "gid": "8325500769246135881",
+          "size": "941957472"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "26865160",
+        "timebuildupdated": "1795429788",
+        "timeupdated": "1795429788"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Resolution Games",
+    "homepage": "https://grimkeepgame.com/",
+    "publisher": "Resolution Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Resolution Games/GrimKeep/GrimKeepSaves",
+        "pattern": "profiles.json*",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Resolution Games/GrimKeep/GrimKeepSaves/Profile1",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Resolution Games/GrimKeep/GrimKeepSaves/Profile2",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "Resolution Games/GrimKeep/GrimKeepSaves/Profile3",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

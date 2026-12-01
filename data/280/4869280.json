@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796026695,
-  "_history": [],
-  "_change_number": 41645003,
-  "_missing_token": true,
-  "_sha": "beae1c70afe63802e739c0cc6841f8af826608ba",
-  "_size": 5060,
+  "_lastChecked": 1796090425,
+  "_history": [
+    {
+      "buildId": "27036349",
+      "branch": "public",
+      "timeUpdated": 1796056485,
+      "firstSeen": 1796090425,
+      "manifests": {
+        "4869281": {
+          "gid": "5398394647932684467",
+          "size": 399358667,
+          "download": 222962864
+        },
+        "4869282": {
+          "gid": "7363018157997320747",
+          "size": 379921491,
+          "download": 216179680
+        }
+      }
+    }
+  ],
+  "_change_number": 41668818,
+  "_missing_token": false,
+  "_sha": "e8d2cd67ce4a860d2afa8ba15909fb9ab33a71b1",
+  "_size": 6727,
   "appid": "4869280",
   "common": {
     "associations": {
@@ -30,8 +49,8 @@
     },
     "clienticon": "11baf1ad4718aaecc880f586c9627b216ff96ad8",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4869280",
     "genres": {
       "0": "23",
@@ -128,10 +147,13 @@
     "osextended": "macos64",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "3a33ff646b6b8755c877fe020061b302169012bb/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796056577",
     "store_asset_mtime": "1795986306",
     "store_tags": {
       "0": "9",
@@ -249,5 +271,88 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Defender of Darkness",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Defender of Darkness.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Defender of Darkness.app"
+      }
+    }
+  },
+  "depots": {
+    "4869281": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "222962864",
+          "gid": "5398394647932684467",
+          "size": "399358667"
+        }
+      }
+    },
+    "4869282": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "216179680",
+          "gid": "7363018157997320747",
+          "size": "379921491"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27036349",
+        "timebuildupdated": "1796056414",
+        "timeupdated": "1796056485"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "KwaKwaGames",
+    "publisher": "KwaKwaGames"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "KwaKwaGames/Defender of Darkness/Campaign",
+            "replace": "com.kwakwagames.defenderofdarkness/Campaign"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "KwaKwaGames/Defender of Darkness/Campaign",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

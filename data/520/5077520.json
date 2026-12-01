@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1792644444,
-  "_history": [],
-  "_change_number": 40099141,
-  "_missing_token": true,
-  "_sha": "404d55096fc9bb11bdf6b94e3c5df1b4d41edf34",
-  "_size": 3379,
+  "_lastChecked": 1796090433,
+  "_history": [
+    {
+      "buildId": "26961498",
+      "branch": "native-test",
+      "timeUpdated": 1795740313,
+      "firstSeen": 1796090433,
+      "manifests": {
+        "5077521": {
+          "gid": "1983279046469170951",
+          "size": 429003542,
+          "download": 234445920
+        },
+        "5077522": {
+          "gid": "4816788207339705838",
+          "size": 363622030,
+          "download": 207209344
+        }
+      }
+    },
+    {
+      "buildId": "26961498",
+      "branch": "public",
+      "timeUpdated": 1795741240,
+      "firstSeen": 1796090433,
+      "manifests": {
+        "5077521": {
+          "gid": "1983279046469170951",
+          "size": 429003542,
+          "download": 234445920
+        },
+        "5077522": {
+          "gid": "4816788207339705838",
+          "size": 363622030,
+          "download": 207209344
+        }
+      }
+    }
+  ],
+  "_change_number": 41672493,
+  "_missing_token": false,
+  "_sha": "21efacb300bddc2988a39ec90b59bb73c322c6c8",
+  "_size": 5024,
   "appid": "5077520",
   "common": {
     "aicontenttype": "1",
@@ -37,7 +74,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5077520",
     "genres": {
       "0": "1",
@@ -108,13 +144,15 @@
     "linuxclienticon": "4409646b9d6eb9f6d7f8fec83936e60bbe3b18ce",
     "name": "The Turbo Crown",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "macosapplesilicon,macosnotarized",
-    "oslist": "windows,macos,linux",
+    "oslist": "windows,macos",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b7db7556bed6fe32bb8fb158bfa73597c6665e3f/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796025600",
     "store_asset_mtime": "1792607775",
     "store_tags": {
       "0": "11104",
@@ -151,5 +189,84 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Turbo Crown",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "The Turbo Crown.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "The Turbo Crown.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65533",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5077521": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "native-test": {
+          "download": "234445920",
+          "gid": "1983279046469170951",
+          "size": "429003542"
+        },
+        "public": {
+          "download": "234445920",
+          "gid": "1983279046469170951",
+          "size": "429003542"
+        }
+      }
+    },
+    "5077522": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "native-test": {
+          "download": "207209344",
+          "gid": "4816788207339705838",
+          "size": "363622030"
+        },
+        "public": {
+          "download": "207209344",
+          "gid": "4816788207339705838",
+          "size": "363622030"
+        }
+      }
+    },
+    "baselanguages": "english,latam",
+    "branches": {
+      "native-test": {
+        "buildid": "26961498",
+        "description": "Native C# Windows + macOS (Apple Silicon) testing",
+        "timebuildupdated": "1795740313",
+        "timeupdated": "1795740313"
+      },
+      "public": {
+        "buildid": "26961498",
+        "timebuildupdated": "1795740313",
+        "timeupdated": "1795741240"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Codemane",
+    "homepage": "https://theturbocrown.com",
+    "isfreeapp": "1",
+    "publisher": "Codemane"
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1792903313,
-  "_history": [],
-  "_change_number": 40206481,
-  "_missing_token": true,
-  "_sha": "3c9cef53a6af542c138e5ec21994d33f08d3c9fb",
-  "_size": 2829,
+  "_lastChecked": 1796090408,
+  "_history": [
+    {
+      "buildId": "27037225",
+      "branch": "public",
+      "timeUpdated": 1796059159,
+      "firstSeen": 1796090408,
+      "manifests": {
+        "4246561": {
+          "gid": "456604108610812015",
+          "size": 151769348,
+          "download": 76228992
+        },
+        "4246562": {
+          "gid": "2951807473721092467",
+          "size": 239261922,
+          "download": 101906400
+        }
+      }
+    }
+  ],
+  "_change_number": 41678557,
+  "_missing_token": false,
+  "_sha": "5b7ee12d1a711ee4400c19545e6cc2a851d143ed",
+  "_size": 3873,
   "appid": "4246560",
   "common": {
     "associations": {
@@ -23,8 +42,8 @@
     },
     "clienticon": "b850625f9ee1452cf836d89de06baae7c5e59a73",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4246560",
     "genres": {
       "0": "4",
@@ -93,13 +112,15 @@
     },
     "name": "PhotoLoop",
     "osarch": "",
-    "osextended": "",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f7026990802f1b54f5e72f86dc0e995f4c4bfe8e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796088610",
     "store_asset_mtime": "1773120083",
     "store_tags": {
       "0": "1664",
@@ -124,5 +145,61 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "PhotoLoop",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "PhotoLoop.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "PhotoLoop.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4246561": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "76228992",
+          "gid": "456604108610812015",
+          "size": "151769348"
+        }
+      }
+    },
+    "4246562": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "101906400",
+          "gid": "2951807473721092467",
+          "size": "239261922"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27037225",
+        "timebuildupdated": "1796058400",
+        "timeupdated": "1796059159"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Goose Machine",
+    "publisher": "Goose Machine"
+  }
 }

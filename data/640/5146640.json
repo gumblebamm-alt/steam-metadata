@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795896075,
-  "_history": [],
-  "_change_number": 41583732,
-  "_missing_token": true,
-  "_sha": "30e37b14cc738c090493d7f7eae0685e9d467f9c",
-  "_size": 3758,
+  "_lastChecked": 1796090435,
+  "_history": [
+    {
+      "buildId": "26902741",
+      "branch": "public",
+      "timeUpdated": 1795795605,
+      "firstSeen": 1796090435,
+      "manifests": {
+        "5146641": {
+          "gid": "3784431474312847133",
+          "size": 1064568150,
+          "download": 983893824
+        },
+        "5146642": {
+          "gid": "622215080478972589",
+          "size": 1054201799,
+          "download": 979680176
+        }
+      }
+    }
+  ],
+  "_change_number": 41658298,
+  "_missing_token": false,
+  "_sha": "91b5be3d3e854cc0f6683c86c68febf47c8995f9",
+  "_size": 5382,
   "appid": "5146640",
   "common": {
     "aicontenttype": "1",
@@ -34,6 +53,7 @@
     },
     "clienticon": "27604b2fe5b198bc067c5e1e5cd0d02d58f0aa71",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "3",
@@ -47,7 +67,6 @@
       "3": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5146640",
     "genres": {
       "0": "25",
@@ -118,11 +137,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
     "small_capsule": {
       "english": "4326efd7549f983142654c9ca79b08d33de5823a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796051032",
     "store_asset_mtime": "1793360107",
     "store_tags": {
       "0": "6650",
@@ -180,5 +200,94 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Farm Saga",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "FarmSaga.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "FarmSaga.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5146641": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "983893824",
+          "gid": "3784431474312847133",
+          "size": "1064568150"
+        }
+      }
+    },
+    "5146642": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "979680176",
+          "gid": "622215080478972589",
+          "size": "1054201799"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26902741",
+        "timebuildupdated": "1795549174",
+        "timeupdated": "1795795605"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "FleshForge Studio",
+    "homepage": "https://fleshforgestudio.com/",
+    "publisher": "FleshForge Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/FarmSaga",
+            "replace": ".renpy/FarmSaga"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/FarmSaga",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

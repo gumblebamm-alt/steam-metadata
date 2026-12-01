@@ -1,10 +1,57 @@
 {
-  "_lastChecked": 1791506723,
-  "_history": [],
-  "_change_number": 39637484,
-  "_missing_token": true,
-  "_sha": "623650ddef1aa196cb30b10b67260d34f5405991",
-  "_size": 3617,
+  "_lastChecked": 1796090423,
+  "_history": [
+    {
+      "buildId": "27040674",
+      "branch": "public",
+      "timeUpdated": 1796067755,
+      "firstSeen": 1796090423,
+      "manifests": {
+        "4839352": {
+          "gid": "4747338566937014768",
+          "size": 432302581,
+          "download": 180126224
+        },
+        "4839353": {
+          "gid": "374657813283413108",
+          "size": 564740314,
+          "download": 239092352
+        },
+        "4839354": {
+          "gid": "3666569185389433109",
+          "size": 384627083,
+          "download": 157028688
+        }
+      }
+    },
+    {
+      "buildId": "23953762",
+      "branch": "steam_test",
+      "timeUpdated": 1782655432,
+      "firstSeen": 1796090423,
+      "manifests": {
+        "4839352": {
+          "gid": "4409644531075457446",
+          "size": 434802775,
+          "download": 185384128
+        },
+        "4839353": {
+          "gid": "4531304757315137327",
+          "size": 565973329,
+          "download": 243704272
+        },
+        "4839354": {
+          "gid": "6960355487380824931",
+          "size": 387127277,
+          "download": 162302144
+        }
+      }
+    }
+  ],
+  "_change_number": 41668349,
+  "_missing_token": false,
+  "_sha": "d07bafa125df05c546ecddfe0da1edf2058acc14",
+  "_size": 6129,
   "appid": "4839350",
   "common": {
     "associations": {
@@ -29,6 +76,7 @@
     "clienticns": "929cab5360374f0b6373accc69a47a08913b5daf",
     "clienticon": "9359eee510d31ce6323011554ec9baec697a9feb",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -36,7 +84,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4839350",
     "genres": {
       "0": "4",
@@ -49,6 +96,7 @@
     "icon": "9359eee510d31ce6323011554ec9baec697a9feb",
     "languages": {
       "english": "1",
+      "french": "1",
       "latam": "1",
       "russian": "1",
       "schinese": "1"
@@ -115,10 +163,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f49afc0df94f53a960e9c720d48e5e695165b1f4/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796051218",
     "store_asset_mtime": "1791489220",
     "store_tags": {
       "0": "35079",
@@ -162,5 +211,134 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Yagodki",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Yagodki.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Yagodki.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "yagodki",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4839351": {},
+    "4839352": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "180126224",
+          "gid": "4747338566937014768",
+          "size": "432302581"
+        },
+        "steam_test": {
+          "download": "185384128",
+          "gid": "4409644531075457446",
+          "size": "434802775"
+        }
+      }
+    },
+    "4839353": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "239092352",
+          "gid": "374657813283413108",
+          "size": "564740314"
+        },
+        "steam_test": {
+          "download": "243704272",
+          "gid": "4531304757315137327",
+          "size": "565973329"
+        }
+      }
+    },
+    "4839354": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "157028688",
+          "gid": "3666569185389433109",
+          "size": "384627083"
+        },
+        "steam_test": {
+          "download": "162302144",
+          "gid": "6960355487380824931",
+          "size": "387127277"
+        }
+      }
+    },
+    "baselanguages": "english,russian,schinese,spanish",
+    "branches": {
+      "public": {
+        "buildid": "27040674",
+        "timebuildupdated": "1796067725",
+        "timeupdated": "1796067755"
+      },
+      "steam_test": {
+        "buildid": "23953762",
+        "description": "Private test brunch",
+        "timebuildupdated": "1782655398",
+        "timeupdated": "1782655432"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "lancelotgamestudio",
+    "publisher": "lancelotgamestudio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Yagodki/save",
+        "pattern": "wildcherries_save.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

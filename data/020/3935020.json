@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1792644420,
+  "_lastChecked": 1796090399,
   "_history": [
     {
       "buildId": "24406627",
@@ -54,12 +54,30 @@
           "download": 5038104528
         }
       }
+    },
+    {
+      "buildId": "27043005",
+      "branch": "public",
+      "timeUpdated": 1796074356,
+      "firstSeen": 1796090399,
+      "manifests": {
+        "3935021": {
+          "gid": "7753561299640183500",
+          "size": 12359468554,
+          "download": 5063168400
+        },
+        "3935022": {
+          "gid": "4016956584593854553",
+          "size": 12384857694,
+          "download": 5075408016
+        }
+      }
     }
   ],
-  "_change_number": 40113464,
+  "_change_number": 41674382,
   "_missing_token": false,
-  "_sha": "8d12f4011d475c0651dabc65497d4ab34abf705b",
-  "_size": 8399,
+  "_sha": "c6072ac16d978bc039bff1539f7e3eac5177ee16",
+  "_size": 9004,
   "appid": "3935020",
   "common": {
     "associations": {
@@ -139,10 +157,10 @@
       },
       "library_header": {
         "image": {
-          "english": "b60f0bff476207fccd73200a7be56213bdd88ec7/library_header.jpg"
+          "english": "2ba76093aa786a0f35c5dba2a3f9b1234cb805ca/library_header.jpg"
         },
         "image2x": {
-          "english": "b60f0bff476207fccd73200a7be56213bdd88ec7/library_header_2x.jpg"
+          "english": "2ba76093aa786a0f35c5dba2a3f9b1234cb805ca/library_header_2x.jpg"
         }
       },
       "library_hero": {
@@ -178,20 +196,20 @@
     "oslist": "windows,macos",
     "primary_genre": "18",
     "releasestate": "released",
-    "review_percentage": "80",
+    "review_percentage": "81",
     "review_score": "8",
     "small_capsule": {
       "english": "01f8a5179dab6b13e65032ed0b21116b2a299116/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "2",
+      "category": "3",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
         "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-stable",
-        "requires_h264": "1",
+        "recommended_runtime": "proton-11.0-3RC",
+        "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
         "requires_manual_keyboard_invoke": "0",
@@ -223,33 +241,29 @@
           "token": "#SteamOS_TestResult_GameStartupFunctional"
         }
       },
-      "test_timestamp": "1789478215",
-      "tested_build_id": "25262249",
+      "test_timestamp": "1795190171",
+      "tested_build_id": "26408839",
       "tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_NativeResolutionNotDefault"
-        },
-        "1": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "2": {
+        "1": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
         },
-        "3": {
+        "2": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
         },
-        "4": {
+        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
     "steam_release_date": "1783600406",
-    "store_asset_mtime": "1792617126",
+    "store_asset_mtime": "1796069916",
     "store_tags": {
       "0": "701",
       "1": "5727",
@@ -333,6 +347,18 @@
         },
         "executable": "Backyard Baseball.app/Contents/MacOS/Backyard Baseball",
         "type": "option1"
+      },
+      "5": {
+        "config": {
+          "betakey": "online-mp-internal-beta",
+          "oslist": "macos"
+        },
+        "description": "Native",
+        "description_loc": {
+          "english": "Native"
+        },
+        "executable": "Backyard Baseball.app",
+        "type": "option1"
       }
     },
     "steamconfigurator3rdpartynative": "5",
@@ -345,9 +371,9 @@
       },
       "manifests": {
         "public": {
-          "download": "5026102368",
-          "gid": "7178607116728987182",
-          "size": "12317854717"
+          "download": "5063168400",
+          "gid": "7753561299640183500",
+          "size": "12359468554"
         }
       }
     },
@@ -357,17 +383,17 @@
       },
       "manifests": {
         "public": {
-          "download": "5038104528",
-          "gid": "2321758192531582209",
-          "size": "12342890186"
+          "download": "5075408016",
+          "gid": "4016956584593854553",
+          "size": "12384857694"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26118235",
-        "timebuildupdated": "1792618960",
-        "timeupdated": "1792621636"
+        "buildid": "27043005",
+        "timebuildupdated": "1796074077",
+        "timeupdated": "1796074356"
       }
     },
     "privatebranches": "1"
@@ -408,6 +434,23 @@
       },
       "2": {
         "path": "Mega Cat Studios/Backyard Baseball/Saves/",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "Mega Cat Studios/Backyard Baseball/{64BitSteamID}",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "Mega Cat Studios/Backyard Baseball/{64BitSteamID}/TeamPhotos",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "5": {
+        "path": "Mega Cat Studios/Backyard Baseball/{64BitSteamID}/Saves",
         "pattern": "*",
         "recursive": "1",
         "root": "WinAppDataLocalLow"

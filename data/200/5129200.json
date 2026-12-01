@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795595460,
-  "_history": [],
-  "_change_number": 40990588,
-  "_missing_token": true,
-  "_sha": "ad4fe81d5a4303b46762f61c40cff4f667573c76",
-  "_size": 5029,
+  "_lastChecked": 1796090435,
+  "_history": [
+    {
+      "buildId": "27025691",
+      "branch": "public",
+      "timeUpdated": 1796026058,
+      "firstSeen": 1796090435,
+      "manifests": {
+        "5129201": {
+          "gid": "7326777136860501087",
+          "size": 1282809367,
+          "download": 977040832
+        },
+        "5129202": {
+          "gid": "4233031429261269733",
+          "size": 1643317312,
+          "download": 1045813152
+        }
+      }
+    }
+  ],
+  "_change_number": 41658801,
+  "_missing_token": false,
+  "_sha": "dc9f86678c777509620ab5f1d7ca019493b12c34",
+  "_size": 6879,
   "appid": "5129200",
   "common": {
     "aicontenttype": "1",
@@ -22,6 +41,7 @@
       "category_2": "1",
       "category_22": "1",
       "category_23": "1",
+      "category_30": "1",
       "category_62": "1",
       "category_64": "1",
       "category_66": "1",
@@ -33,8 +53,8 @@
     "clienticns": "f9fe162212d27d189264fd946030ac57b1c43a58",
     "clienticon": "9ec64c88de85d3d49d08b93b1db805e77190364c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5129200",
     "genres": {
       "0": "23",
@@ -139,10 +159,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "dda4c3d47ab55b87cf900780af4136b4f56257c0/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796051616",
     "store_asset_mtime": "1794735638",
     "store_tags": {
       "0": "1254546",
@@ -252,7 +273,99 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "President FC",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "President.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "President.app/Contents/MacOS/President",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5129201": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "977040832",
+          "gid": "7326777136860501087",
+          "size": "1282809367"
+        }
+      }
+    },
+    "5129202": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1045813152",
+          "gid": "4233031429261269733",
+          "size": "1643317312"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27025691",
+        "timebuildupdated": "1796025313",
+        "timeupdated": "1796026058"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1",
+    "workshopdepot": "5129200"
+  },
+  "extended": {
+    "developer": "Komochigame",
+    "homepage": "https://komochigame.com",
+    "publisher": "Komochigame"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "5368709120",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Komochigame/President/saves/cloud",
+            "replace": "Komochigame/President/saves/cloud"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Komochigame/President/saves/cloud",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Komochigame/President/saves/cloud",
+        "pattern": "*.sav.meta",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

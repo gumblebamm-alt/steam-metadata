@@ -1,10 +1,57 @@
 {
-  "_lastChecked": 1796026700,
-  "_history": [],
-  "_change_number": 41638325,
-  "_missing_token": true,
-  "_sha": "b6b60bdb24682f861a2fbe282f5ba3e4947c6a40",
-  "_size": 3231,
+  "_lastChecked": 1796090436,
+  "_history": [
+    {
+      "buildId": "27021530",
+      "branch": "public",
+      "timeUpdated": 1796006989,
+      "firstSeen": 1796090436,
+      "manifests": {
+        "5158741": {
+          "gid": "8799561840406850925",
+          "size": 209540452,
+          "download": 111924000
+        },
+        "5158742": {
+          "gid": "3720146873615509556",
+          "size": 272586107,
+          "download": 130149264
+        },
+        "5158743": {
+          "gid": "6088984912079708410",
+          "size": 174578988,
+          "download": 103449904
+        }
+      }
+    },
+    {
+      "buildId": "27021530",
+      "branch": "testing",
+      "timeUpdated": 1796006989,
+      "firstSeen": 1796090436,
+      "manifests": {
+        "5158741": {
+          "gid": "8799561840406850925",
+          "size": 209540452,
+          "download": 111924000
+        },
+        "5158742": {
+          "gid": "3720146873615509556",
+          "size": 272586107,
+          "download": 130149264
+        },
+        "5158743": {
+          "gid": "6088984912079708410",
+          "size": 174578988,
+          "download": 103449904
+        }
+      }
+    }
+  ],
+  "_change_number": 41664632,
+  "_missing_token": false,
+  "_sha": "7898477ee9910874d4617e3770fe703bf07f0a5b",
+  "_size": 5871,
   "appid": "5158740",
   "common": {
     "associations": {
@@ -35,9 +82,9 @@
     },
     "clienticon": "2c7a55b8d2f09d2ea3bb49f60248ce581fb7145f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5158740",
     "genres": {
       "0": "1",
@@ -110,10 +157,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "81f56bdc587760f1f15e3e2897972f88e062b5fc/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796061497",
     "store_asset_mtime": "1792434741",
     "store_tags": {
       "0": "3959",
@@ -144,5 +192,142 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Barn Rush",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Barn Rush.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Barn Rush.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Barn Rush.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "5158741": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "111924000",
+          "gid": "8799561840406850925",
+          "size": "209540452"
+        },
+        "testing": {
+          "download": "111924000",
+          "gid": "8799561840406850925",
+          "size": "209540452"
+        }
+      }
+    },
+    "5158742": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "130149264",
+          "gid": "3720146873615509556",
+          "size": "272586107"
+        },
+        "testing": {
+          "download": "130149264",
+          "gid": "3720146873615509556",
+          "size": "272586107"
+        }
+      }
+    },
+    "5158743": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "103449904",
+          "gid": "6088984912079708410",
+          "size": "174578988"
+        },
+        "testing": {
+          "download": "103449904",
+          "gid": "6088984912079708410",
+          "size": "174578988"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27021530",
+        "timebuildupdated": "1796006905",
+        "timeupdated": "1796006989"
+      },
+      "testing": {
+        "buildid": "27021530",
+        "description": "Test builds",
+        "timebuildupdated": "1796006905",
+        "timeupdated": "1796006989"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "gumballandmoo",
+    "homepage": "https://barnrush.com",
+    "publisher": "gumballandmoo"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Barn Rush Full",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Barn Rush Full",
+        "pattern": "*.runsave",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Barn Rush Full",
+        "pattern": "profiles.json",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Barn Rush Full",
+        "pattern": "*.tutorialsave",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

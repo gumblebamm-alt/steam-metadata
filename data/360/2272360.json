@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795728620,
-  "_history": [],
-  "_change_number": 41520508,
-  "_missing_token": true,
-  "_sha": "a160dd896e4568743cb78b8b3ce06103dfcaf065",
-  "_size": 4834,
+  "_lastChecked": 1796090379,
+  "_history": [
+    {
+      "buildId": "26978849",
+      "branch": "public",
+      "timeUpdated": 1795802907,
+      "firstSeen": 1796090379,
+      "manifests": {
+        "2272361": {
+          "gid": "72911589057006252",
+          "size": 104879748025,
+          "download": 60663764496
+        }
+      }
+    }
+  ],
+  "_change_number": 41677716,
+  "_missing_token": false,
+  "_sha": "d85ad89a20aab8691c942b7f28e69be8331ad162",
+  "_size": 9792,
   "appid": "2272360",
   "common": {
     "associations": {
@@ -24,6 +38,7 @@
     "category": {
       "category_1": "1",
       "category_2": "1",
+      "category_22": "1",
       "category_36": "1",
       "category_38": "1",
       "category_45": "1",
@@ -60,7 +75,6 @@
         "version": "2"
       }
     },
-    "exfgls": "8",
     "gameid": "2272360",
     "genres": {
       "0": "1",
@@ -146,11 +160,54 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "preloadonly",
+    "review_percentage": "85",
+    "review_score": "8",
     "small_capsule": {
       "english": "58655009cee15d3af27c68a064a7a351853fea0b/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795701173",
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "1",
+      "steam_machine_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "steamos_compatibility": "1",
+      "steamos_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "test_timestamp": "1795627755",
+      "tested_build_id": "0",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+        }
+      }
+    },
+    "store_asset_mtime": "1796054149",
     "store_tags": {
       "0": "9",
       "1": "1676",
@@ -230,5 +287,138 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "DawnOfWar4",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Release Mode",
+        "description_loc": {
+          "english": "Release Mode"
+        },
+        "executable": "DawnOfWar4/DawnOfWar4.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-debug",
+        "config": {
+          "betakey": "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone",
+          "oslist": "windows"
+        },
+        "description": "(Singleplayer Debugging)",
+        "description_loc": {
+          "english": "(Singleplayer Debugging)"
+        },
+        "executable": "DawnofWar4/DawnOfWar4.exe",
+        "type": "option1"
+      },
+      "2": {
+        "arguments": "-debug -asyncdebug",
+        "config": {
+          "betakey": "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone"
+        },
+        "description": "(Multiplayer Debugging)",
+        "description_loc": {
+          "english": "(Multiplayer Debugging)"
+        },
+        "executable": "DawnofWar4/DawnOfWar4.exe",
+        "type": "option2"
+      },
+      "3": {
+        "arguments": "-debug -asyncdebug aggressive",
+        "config": {
+          "betakey": "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone"
+        },
+        "description": "(Aggressive MP Debug)",
+        "description_loc": {
+          "english": "(Aggressive MP Debug)"
+        },
+        "executable": "DawnofWar4/DawnOfWar4.exe",
+        "type": "option3"
+      },
+      "4": {
+        "arguments": "-presentationmode",
+        "config": {
+          "betakey": "internal_nightly, internal_stable, internal_testing,internal_testing_2,internal_testing_3, internal_dev, external_qa,external_qa_2, internal_gd, external_qa_stable, external_capture, external_capture_stable, internal_staging, external_milestone"
+        },
+        "description": "Presentation Mode (Gamescom)",
+        "description_loc": {
+          "english": "Presentation Mode (Gamescom)"
+        },
+        "executable": "DawnofWar4/DawnOfWar4.exe",
+        "type": "option3"
+      }
+    }
+  },
+  "depots": {
+    "2272361": {
+      "manifests": {
+        "public": {
+          "download": "60663764496",
+          "gid": "72911589057006252",
+          "size": "104879748025"
+        }
+      }
+    },
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "branches": {
+      "public": {
+        "buildid": "26978849",
+        "timebuildupdated": "1795799428",
+        "timeupdated": "1795802907"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "privatebranches": "1",
+    "workshopdepot": "2272360"
+  },
+  "extended": {
+    "developer": "KING Art",
+    "dlcavailableonstore": "1",
+    "homepage": "https://dawnofwar4.com/",
+    "listofdlc": "4759250",
+    "publisher": "Deep Silver"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "150",
+    "quota": "1000000000",
+    "savefiles": {
+      "0": {
+        "path": "DawnOfWar4/Savegames",
+        "pattern": "*.bytes",
+        "recursive": "1",
+        "root": "WinMyDocuments"
+      },
+      "1": {
+        "path": "DawnOfWar4/Schemes",
+        "pattern": "*.scheme",
+        "root": "WinMyDocuments"
+      },
+      "2": {
+        "path": "DawnOfWar4/Schemes",
+        "pattern": "*.png",
+        "root": "WinMyDocuments"
+      },
+      "3": {
+        "path": "DawnOfWar4",
+        "pattern": "*.bytes",
+        "root": "WinMyDocuments"
+      },
+      "4": {
+        "path": "DawnOfWar4",
+        "pattern": "*.json",
+        "root": "WinMyDocuments"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795376289,
-  "_history": [],
-  "_change_number": 41362400,
-  "_missing_token": true,
-  "_sha": "c675c18b06acb36c220c29ec2dcf43bb7b9cd4ee",
-  "_size": 3468,
+  "_lastChecked": 1796090431,
+  "_history": [
+    {
+      "buildId": "27031062",
+      "branch": "public",
+      "timeUpdated": 1796042295,
+      "firstSeen": 1796090431,
+      "manifests": {
+        "5047341": {
+          "gid": "3877865003444360495",
+          "size": 149444297,
+          "download": 142190752
+        },
+        "5047342": {
+          "gid": "2811403755442021961",
+          "size": 415777727,
+          "download": 224859120
+        }
+      }
+    }
+  ],
+  "_change_number": 41654939,
+  "_missing_token": false,
+  "_sha": "1b36a20c8d6336bace7189e1d549907303b71e55",
+  "_size": 5488,
   "appid": "5047340",
   "common": {
     "aicontenttype": "1",
@@ -31,6 +50,7 @@
     },
     "clienticon": "c5c7f2f40055c552a2b13e976fea94871e9b92f5",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
     "eulas": {
       "0": {
@@ -40,7 +60,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "5047340",
     "genres": {
       "0": "28",
@@ -121,10 +140,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "8a2f9c5f9e007b05905b4171127aac7b29b7dec2/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796044689",
     "store_asset_mtime": "1794825029",
     "store_tags": {
       "0": "701",
@@ -160,5 +180,114 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Calcio 98",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "calcio98-desktop.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "AppRun"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5047341": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "142190752",
+          "gid": "3877865003444360495",
+          "size": "149444297"
+        }
+      }
+    },
+    "5047342": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "224859120",
+          "gid": "2811403755442021961",
+          "size": "415777727"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27031062",
+        "timebuildupdated": "1796042236",
+        "timeupdated": "1796042295"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Vertigo srl",
+    "homepage": "https://calcio98.com",
+    "publisher": "Vertigo srl"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "2000000000",
+    "savefiles": {
+      "0": {
+        "path": "com.calcio98.game/careers",
+        "pattern": "*.db",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "com.calcio98.game/careers",
+        "pattern": "*.save.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": ".local/share/com.calcio98.game/careers/",
+        "pattern": "*.db",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      },
+      "3": {
+        "path": ".local/share/com.calcio98.game/careers/",
+        "pattern": "*.save.json",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      }
+    }
+  }
 }

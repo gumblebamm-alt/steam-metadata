@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1793166300,
-  "_history": [],
-  "_change_number": 39233184,
-  "_missing_token": true,
-  "_sha": "e8fe7414c3383b5d143cf3fed0ffaa6bd717cf29",
-  "_size": 3053,
+  "_lastChecked": 1796090436,
+  "_history": [
+    {
+      "buildId": "25136176",
+      "branch": "local",
+      "timeUpdated": 1788576463,
+      "firstSeen": 1796090436,
+      "manifests": {
+        "5156881": {
+          "gid": "2746180648106989451",
+          "size": 182363027,
+          "download": 56213504
+        }
+      }
+    },
+    {
+      "buildId": "27044309",
+      "branch": "public",
+      "timeUpdated": 1796077802,
+      "firstSeen": 1796090436,
+      "manifests": {
+        "5156881": {
+          "gid": "5205650373824679577",
+          "size": 298095717,
+          "download": 128554624
+        },
+        "5156882": {
+          "gid": "994251180963077444",
+          "size": 292712375,
+          "download": 125310560
+        },
+        "5156883": {
+          "gid": "1347645444571541228",
+          "size": 312754768,
+          "download": 135671952
+        }
+      }
+    }
+  ],
+  "_change_number": 41673724,
+  "_missing_token": false,
+  "_sha": "de12ff45cb5ad2d760eec992678bd4882ea46bf1",
+  "_size": 4565,
   "appid": "5156880",
   "common": {
     "associations": {
@@ -30,8 +67,8 @@
     },
     "clienticon": "55aece3348b93eba80c1e20c1f87243269f3c72b",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5156880",
     "genres": {
       "0": "4",
@@ -104,7 +141,7 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6ef4e0b9e08ba0ba94d19c13fe06a85023910b15/capsule_231x87.jpg"
     },
@@ -132,5 +169,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Blay",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Blay.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Blay.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Blay.app"
+      }
+    }
+  },
+  "depots": {
+    "5156881": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "local": {
+          "download": "56213504",
+          "gid": "2746180648106989451",
+          "size": "182363027"
+        },
+        "public": {
+          "download": "128554624",
+          "gid": "5205650373824679577",
+          "size": "298095717"
+        }
+      }
+    },
+    "5156882": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "125310560",
+          "gid": "994251180963077444",
+          "size": "292712375"
+        }
+      }
+    },
+    "5156883": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "135671952",
+          "gid": "1347645444571541228",
+          "size": "312754768"
+        }
+      }
+    },
+    "branches": {
+      "local": {
+        "buildid": "25136176",
+        "description": "Local Content Server",
+        "lcsrequired": "1",
+        "timebuildupdated": "1788576278",
+        "timeupdated": "1788576463"
+      },
+      "public": {
+        "buildid": "27044309",
+        "timebuildupdated": "1796077720",
+        "timeupdated": "1796077802"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Clark Street Studios",
+    "publisher": "Clark Street Studios"
+  }
 }

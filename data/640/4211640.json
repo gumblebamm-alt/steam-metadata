@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795244694,
+  "_lastChecked": 1796090407,
   "_history": [
     {
       "buildId": "26711922",
@@ -26,12 +26,30 @@
           "download": 300327792
         }
       }
+    },
+    {
+      "buildId": "27030515",
+      "branch": "public",
+      "timeUpdated": 1796040465,
+      "firstSeen": 1796090407,
+      "manifests": {
+        "4211641": {
+          "gid": "2809239683489007589",
+          "size": 820362011,
+          "download": 318738592
+        },
+        "4211642": {
+          "gid": "542773080906625601",
+          "size": 778948803,
+          "download": 300328992
+        }
+      }
     }
   ],
-  "_change_number": 41326651,
+  "_change_number": 41652475,
   "_missing_token": false,
-  "_sha": "d5db57aa43fbba6a605d0e7ff679609eaaac0bf2",
-  "_size": 4310,
+  "_sha": "fa0c803b05b43d920f1bd92d68eb2f03adae78d1",
+  "_size": 4707,
   "appid": "4211640",
   "common": {
     "associations": {
@@ -142,8 +160,9 @@
     },
     "name": "MEAT PARADE",
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "1",
     "releasestate": "released",
     "small_capsule": {
@@ -170,8 +189,8 @@
       "5": "1774",
       "6": "5547",
       "7": "1023537",
-      "8": "492",
-      "9": "4345"
+      "8": "4345",
+      "9": "492"
     },
     "supported_languages": {
       "english": {
@@ -185,31 +204,52 @@
     "installdir": "MEAT PARADE",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "MEAT PARADE.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "MEAT PARADE.app"
       }
     },
     "steamcontrollertemplateindex": "4",
     "steamdecktouchscreen": "1"
   },
   "depots": {
+    "4211641": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "318738592",
+          "gid": "2809239683489007589",
+          "size": "820362011"
+        }
+      }
+    },
     "4211642": {
       "config": {
         "oslist": "windows"
       },
       "manifests": {
         "public": {
-          "download": "300327792",
-          "gid": "8866381241001301097",
-          "size": "778946195"
+          "download": "300328992",
+          "gid": "542773080906625601",
+          "size": "778948803"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "26828858",
-        "timebuildupdated": "1795240389",
-        "timeupdated": "1795240476"
+        "buildid": "27030515",
+        "timebuildupdated": "1796040465",
+        "timeupdated": "1796040465"
       }
     },
     "nocommonredists": "1",

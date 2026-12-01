@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1796026682,
-  "_history": [],
-  "_change_number": 41644298,
-  "_missing_token": true,
-  "_sha": "124f18440e6f0d000a965dcc551ecab5e29b8be6",
-  "_size": 3326,
+  "_lastChecked": 1796090383,
+  "_history": [
+    {
+      "buildId": "27037443",
+      "branch": "beta",
+      "timeUpdated": 1796058875,
+      "firstSeen": 1796090383,
+      "manifests": {
+        "2809971": {
+          "gid": "3788348218114165262",
+          "size": 1460575785,
+          "download": 467125136
+        }
+      }
+    },
+    {
+      "buildId": "27034538",
+      "branch": "public",
+      "timeUpdated": 1796051840,
+      "firstSeen": 1796090383,
+      "manifests": {
+        "2809971": {
+          "gid": "5333115164618230503",
+          "size": 1460759280,
+          "download": 467192944
+        }
+      }
+    }
+  ],
+  "_change_number": 41663086,
+  "_missing_token": false,
+  "_sha": "653be57e7fff9c6f22c0169451235d0a667ab852",
+  "_size": 4659,
   "appid": "2809970",
   "common": {
     "aicontenttype": "1",
@@ -19,7 +46,11 @@
       }
     },
     "category": {
+      "category_15": "1",
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_25": "1",
       "category_28": "1",
       "category_60": "1",
       "category_62": "1"
@@ -27,9 +58,9 @@
     "clienticon": "6004ff59d0ac7c5fc886c1df5309a75a81149b7a",
     "clienttga": "137b2477d310ab23038cbd8d262c42cee0140174",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2809970",
     "genres": {
       "0": "1",
@@ -100,10 +131,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "cfe61adcb8785216ef21a193180b887a3dd3d602/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796056912",
     "store_asset_mtime": "1796024328",
     "store_tags": {
       "0": "5547",
@@ -152,5 +184,65 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "XenoTechArena",
+    "launch": {
+      "0": {
+        "executable": "XenoTechArena.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2809971": {
+      "manifests": {
+        "beta": {
+          "download": "467125136",
+          "gid": "3788348218114165262",
+          "size": "1460575785"
+        },
+        "public": {
+          "download": "467192944",
+          "gid": "5333115164618230503",
+          "size": "1460759280"
+        }
+      }
+    },
+    "branches": {
+      "beta": {
+        "buildid": "27037443",
+        "description": "本番用のbeta",
+        "timebuildupdated": "1796058875",
+        "timeupdated": "1796058875"
+      },
+      "public": {
+        "buildid": "27034538",
+        "timebuildupdated": "1796051791",
+        "timeupdated": "1796051840"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "DSPSE",
+    "homepage": "https://dspsegames.wixsite.com/dspse/%E3%82%BC%E3%83%8E%E3%83%86%E3%83%83%E3%82%AF-%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A",
+    "publisher": "DSPSE"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "SavesDir",
+        "pattern": "*.sav",
+        "root": "gameinstall"
+      }
+    }
+  }
 }
