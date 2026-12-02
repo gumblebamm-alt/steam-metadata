@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796090393,
-  "_history": [],
-  "_change_number": 41671809,
-  "_missing_token": true,
-  "_sha": "417f5fc300c5560689fa534828f5e940fe38181f",
-  "_size": 5893,
+  "_lastChecked": 1796208622,
+  "_history": [
+    {
+      "buildId": "27067946",
+      "branch": "public",
+      "timeUpdated": 1796152875,
+      "firstSeen": 1796208622,
+      "manifests": {
+        "3601811": {
+          "gid": "1239721587296562257",
+          "size": 14996043701,
+          "download": 12957600784
+        }
+      }
+    }
+  ],
+  "_change_number": 41729121,
+  "_missing_token": false,
+  "_sha": "7c653451e58c4dad394cf5e9cf1e303d8df647aa",
+  "_size": 8164,
   "appid": "3601810",
   "common": {
     "associations": {
@@ -34,8 +48,8 @@
     },
     "clienticon": "502bc1e4a774e911665fb5943bbc57b937af7eef",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3601810",
     "genres": {
       "0": "4",
@@ -85,9 +99,9 @@
       "library_hero_blur": "en",
       "library_logo": "en",
       "logo_position": {
-        "height_pct": "47.34037816497966",
+        "height_pct": "100",
         "pinned_position": "BottomLeft",
-        "width_pct": "25.400457665903886"
+        "width_pct": "78.36902576834859"
       }
     },
     "library_assets_full": {
@@ -128,9 +142,9 @@
           "english": "deeb8e14e40c8cf9eb2d536d4cfb51da5943835d/logo_2x.png"
         },
         "logo_position": {
-          "height_pct": "47.34037816497966",
+          "height_pct": "100",
           "pinned_position": "BottomLeft",
-          "width_pct": "25.400457665903886"
+          "width_pct": "78.36902576834859"
         }
       }
     },
@@ -140,11 +154,14 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "71",
+    "review_score": "6",
     "small_capsule": {
       "english": "1d1cc8739e80da0ffc30954e93b3592f113c5829/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795799343",
+    "steam_release_date": "1796108398",
+    "store_asset_mtime": "1796108442",
     "store_tags": {
       "0": "597",
       "1": "599",
@@ -295,5 +312,106 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Clear the Snow",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "ClearTheSnow.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-dx12",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "using DirectX 12",
+        "description_loc": {
+          "english": "using DirectX 12"
+        },
+        "executable": "ClearTheSnow.exe",
+        "type": "option1"
+      },
+      "2": {
+        "arguments": "-dx11",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "using DirectX 11",
+        "description_loc": {
+          "english": "using DirectX 11"
+        },
+        "executable": "ClearTheSnow.exe",
+        "type": "option2"
+      },
+      "3": {
+        "arguments": "-vulkan",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "using Vulkan",
+        "description_loc": {
+          "english": "using Vulkan"
+        },
+        "executable": "ClearTheSnow.exe",
+        "type": "option3"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3601811": {
+      "manifests": {
+        "public": {
+          "download": "12957600784",
+          "gid": "1239721587296562257",
+          "size": "14996043701"
+        }
+      }
+    },
+    "baselanguages": "arabic,brazilian,bulgarian,czech,danish,dutch,english,finnish,french,german,greek,hungarian,indonesian,italian,japanese,koreana,latam,malay,norwegian,polish,portuguese,romanian,russian,schinese,spanish,swedish,tchinese,thai,turkish,ukrainian,vietnamese",
+    "branches": {
+      "public": {
+        "buildid": "27067946",
+        "timebuildupdated": "1796150954",
+        "timeupdated": "1796152875"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Garden of Dreams",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5610160",
+    "publisher": "Garden of Dreams"
+  },
+  "ufs": {
+    "maxnumfiles": "64",
+    "quota": "104857600",
+    "savefiles": {
+      "0": {
+        "path": "ClearTheSnow/Saved/SaveGames/{64BitSteamID}",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

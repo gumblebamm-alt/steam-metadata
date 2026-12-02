@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795205743,
-  "_history": [],
-  "_change_number": 41304094,
-  "_missing_token": true,
-  "_sha": "cc7ba0d7da3c90cf219cb040ccaf52d17083ef57",
-  "_size": 3948,
+  "_lastChecked": 1796208669,
+  "_history": [
+    {
+      "buildId": "27009539",
+      "branch": "public",
+      "timeUpdated": 1795958603,
+      "firstSeen": 1796208669,
+      "manifests": {
+        "5251591": {
+          "gid": "947733397215640376",
+          "size": 600242596,
+          "download": 449176592
+        },
+        "5251592": {
+          "gid": "2827171558501899924",
+          "size": 573132876,
+          "download": 443174192
+        },
+        "5251593": {
+          "gid": "3566700071312632226",
+          "size": 650349978,
+          "download": 467786128
+        }
+      }
+    }
+  ],
+  "_change_number": 41704589,
+  "_missing_token": false,
+  "_sha": "c466faa51c21262abea55df2278242bc0042ded4",
+  "_size": 6524,
   "appid": "5251590",
   "common": {
     "associations": {
@@ -31,8 +55,8 @@
     },
     "clienticon": "2c7a8291324fdd03429ce117aae2552144c5d438",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5251590",
     "genres": {
       "0": "23",
@@ -116,10 +140,11 @@
     "osextended": "",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f755ab5a7220d0de05d994a3439ecc387af1f7d8/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796140449",
     "store_asset_mtime": "1792928704",
     "store_tags": {
       "0": "599",
@@ -187,5 +212,139 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Castlefolk",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "castlefolk.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "castlefolk.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "castlefolk",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5251591": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "449176592",
+          "gid": "947733397215640376",
+          "size": "600242596"
+        }
+      }
+    },
+    "5251592": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "443174192",
+          "gid": "2827171558501899924",
+          "size": "573132876"
+        }
+      }
+    },
+    "5251593": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "467786128",
+          "gid": "3566700071312632226",
+          "size": "650349978"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27009539",
+        "timebuildupdated": "1795952866",
+        "timeupdated": "1795958603"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "5251590"
+  },
+  "extended": {
+    "developer": "Peikko Labs",
+    "homepage": "https://castlefolk.com",
+    "publisher": "Peikko Labs"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "400000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Castlefolk/saves",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Castlefolk/game",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Library/Application Support/Godot/app_userdata/Castlefolk/saves",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacHome"
+      },
+      "3": {
+        "path": "Library/Application Support/Godot/app_userdata/Castlefolk/game",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacHome"
+      },
+      "4": {
+        "path": "godot/app_userdata/Castlefolk/saves",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgDataHome"
+      },
+      "5": {
+        "path": "godot/app_userdata/Castlefolk/game",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgDataHome"
+      }
+    }
+  }
 }

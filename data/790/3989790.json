@@ -1,10 +1,57 @@
 {
-  "_lastChecked": 1796090399,
-  "_history": [],
-  "_change_number": 41677829,
-  "_missing_token": true,
-  "_sha": "6d323a99e8375d9c0e06c583c9cb50538c1eed7a",
-  "_size": 3894,
+  "_lastChecked": 1796208630,
+  "_history": [
+    {
+      "buildId": "27059076",
+      "branch": "public",
+      "timeUpdated": 1796128461,
+      "firstSeen": 1796208630,
+      "manifests": {
+        "3989791": {
+          "gid": "439442036704102148",
+          "size": 11109470649,
+          "download": 3107098208
+        },
+        "3989792": {
+          "gid": "1770875477001944346",
+          "size": 12340081896,
+          "download": 3999525920
+        },
+        "3989793": {
+          "gid": "7676840981517928900",
+          "size": 11961774668,
+          "download": 3346279424
+        }
+      }
+    },
+    {
+      "buildId": "27079553",
+      "branch": "testing",
+      "timeUpdated": 1796189583,
+      "firstSeen": 1796208630,
+      "manifests": {
+        "3989791": {
+          "gid": "2446330377664761483",
+          "size": 11110261152,
+          "download": 3107177488
+        },
+        "3989792": {
+          "gid": "5255330811480042912",
+          "size": 12368924171,
+          "download": 4015711296
+        },
+        "3989793": {
+          "gid": "3978203010388541326",
+          "size": 11962164320,
+          "download": 3346426016
+        }
+      }
+    }
+  ],
+  "_change_number": 41738170,
+  "_missing_token": false,
+  "_sha": "a27e90c0ff22e50c384f15492d4b5bb21d031f85",
+  "_size": 7113,
   "appid": "3989790",
   "common": {
     "aicontenttype": "1",
@@ -40,6 +87,7 @@
     "clienticns": "21a7ee3dfb89cdd81b25ffece2c1319d2906b57d",
     "clienticon": "d01687b8990f08901fb9178ee2e37083b9f813f8",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
     "eulas": {
@@ -50,7 +98,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "3989790",
     "genres": {
       "0": "1",
@@ -126,11 +173,14 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "18",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "93",
+    "review_score": "7",
     "small_capsule": {
       "english": "49ada625bfc88ca5abf4ae6b56af7dcda89b1516/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1792431770",
+    "steam_release_date": "1796137201",
+    "store_asset_mtime": "1796136500",
     "store_tags": {
       "0": "123332",
       "1": "19568",
@@ -181,5 +231,161 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "branch": "test",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Cranked",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Windows Launch Option",
+        "description_loc": {
+          "english": "Windows Launch Option"
+        },
+        "executable": "Cranked.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Linux Launch Option",
+        "description_loc": {
+          "english": "Linux Launch Option"
+        },
+        "executable": "Cranked.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Mac Launch Option",
+        "description_loc": {
+          "english": "Mac Launch Option"
+        },
+        "executable": "Cranked.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3989791": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "3107098208",
+          "gid": "439442036704102148",
+          "size": "11109470649"
+        },
+        "testing": {
+          "download": "3107177488",
+          "gid": "2446330377664761483",
+          "size": "11110261152"
+        }
+      }
+    },
+    "3989792": {
+      "config": {
+        "language": "english",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "3999525920",
+          "gid": "1770875477001944346",
+          "size": "12340081896"
+        },
+        "testing": {
+          "download": "4015711296",
+          "gid": "5255330811480042912",
+          "size": "12368924171"
+        }
+      }
+    },
+    "3989793": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "3346279424",
+          "gid": "7676840981517928900",
+          "size": "11961774668"
+        },
+        "testing": {
+          "download": "3346426016",
+          "gid": "3978203010388541326",
+          "size": "11962164320"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27059076",
+        "timebuildupdated": "1796128311",
+        "timeupdated": "1796128461"
+      },
+      "testing": {
+        "buildid": "27079553",
+        "description": "A branch for testing new builds waiting to be released",
+        "timebuildupdated": "1796189106",
+        "timeupdated": "1796189583"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Session Syndicate",
+    "publisher": "Session Syndicate"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Session Syndicate/Cranked",
+        "pattern": "career_save.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Session Syndicate/Cranked",
+        "pattern": "player_stats_steam_*.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

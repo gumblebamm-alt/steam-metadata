@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795595458,
+  "_lastChecked": 1796208662,
   "_history": [
     {
       "buildId": "26317133",
@@ -69,10 +69,10 @@
       }
     }
   ],
-  "_change_number": 41453364,
+  "_change_number": 41730432,
   "_missing_token": false,
-  "_sha": "3a1958e77e44a798bad0d112538ac43442beddd1",
-  "_size": 5894,
+  "_sha": "d1dc3f6d02f26a26f64e38e6cd6b358d43cbc3f6",
+  "_size": 6425,
   "appid": "5048140",
   "common": {
     "associations": {
@@ -204,7 +204,7 @@
     "oslist": "windows",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "92",
+    "review_percentage": "91",
     "review_score": "8",
     "small_capsule": {
       "english": "a18b240af5d44d9785827d96cc00edec29f457ec/capsule_231x87.jpg",
@@ -292,11 +292,25 @@
         },
         "executable": "EinStein.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "EinStein macOS",
+        "description_loc": {
+          "english": "EinStein macOS"
+        },
+        "executable": "EinStein.app",
+        "type": "default"
       }
     }
   },
   "depots": {
     "5048141": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
           "download": "74643440",
@@ -305,7 +319,12 @@
         }
       }
     },
-    "baselanguages": "english,schinese,tchinese",
+    "5048142": {
+      "config": {
+        "oslist": "macos"
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,polish,russian,schinese,spanish,tchinese,turkish",
     "branches": {
       "public": {
         "buildid": "26911973",
@@ -322,13 +341,19 @@
   "ufs": {
     "maxnumfiles": "20",
     "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "EinStein",
         "pattern": "*.save",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataRoaming"
       }
     }

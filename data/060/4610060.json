@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796090416,
-  "_history": [],
-  "_change_number": 41537185,
-  "_missing_token": true,
-  "_sha": "30c5f0968b5c480c3e586f1a847fd7d42ac20ed2",
-  "_size": 3684,
+  "_lastChecked": 1796208646,
+  "_history": [
+    {
+      "buildId": "26960739",
+      "branch": "public",
+      "timeUpdated": 1795737477,
+      "firstSeen": 1796208646,
+      "manifests": {
+        "4610061": {
+          "gid": "4020754424179919256",
+          "size": 261143160,
+          "download": 99165648
+        },
+        "4610062": {
+          "gid": "3729381959717049155",
+          "size": 31802520,
+          "download": 23921440
+        },
+        "4610063": {
+          "gid": "4424750057352602489",
+          "size": 33455026,
+          "download": 24171792
+        }
+      }
+    }
+  ],
+  "_change_number": 41737276,
+  "_missing_token": false,
+  "_sha": "149bad1c642370f558e81821d36ef8e51ce37a0b",
+  "_size": 5646,
   "appid": "4610060",
   "common": {
     "associations": {
@@ -34,9 +58,9 @@
     },
     "clienticon": "b650096787342f3b58b3d5b874f23036043e7dd8",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4610060",
     "genres": {
       "0": "23",
@@ -110,11 +134,12 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7bb656774bc196f3893dd61ad071a66bb0412a0c/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/app/4610060/discussions/0/574930338697000731/",
+    "steam_release_date": "1796205552",
     "store_asset_mtime": "1795740283",
     "store_tags": {
       "0": "3959",
@@ -165,5 +190,113 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      }
+    },
+    "installdir": "System 21",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "System21.app"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "system21.exe"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "system21"
+      }
+    }
+  },
+  "depots": {
+    "4610061": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "99165648",
+          "gid": "4020754424179919256",
+          "size": "261143160"
+        }
+      }
+    },
+    "4610062": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "23921440",
+          "gid": "3729381959717049155",
+          "size": "31802520"
+        }
+      }
+    },
+    "4610063": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "24171792",
+          "gid": "4424750057352602489",
+          "size": "33455026"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26960739",
+        "timebuildupdated": "1795737352",
+        "timeupdated": "1795737477"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "System Forge Studio",
+    "homepage": "https://systemforge-studio.com/system-21/",
+    "publisher": "System Forge Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "40000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "WinAppDataRoaming"
+      },
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "com.systemforge.system21/{64BitSteamID}",
+        "pattern": "*.save",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

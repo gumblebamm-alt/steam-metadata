@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795559131,
-  "_history": [],
-  "_change_number": 41433713,
-  "_missing_token": true,
-  "_sha": "6b22b506f7be6167b53ada5572c3e04fb6fdbc92",
-  "_size": 2699,
+  "_lastChecked": 1796208614,
+  "_history": [
+    {
+      "buildId": "27075133",
+      "branch": "public",
+      "timeUpdated": 1796173036,
+      "firstSeen": 1796208614,
+      "manifests": {
+        "3048511": {
+          "gid": "7881593919988767008",
+          "size": 3298088149,
+          "download": 198372032
+        },
+        "3048512": {
+          "gid": "2929016304314265725",
+          "size": 3301379372,
+          "download": 202370848
+        }
+      }
+    }
+  ],
+  "_change_number": 41723518,
+  "_missing_token": false,
+  "_sha": "c3c02d19e01971d50828174a052e791e1cc76fa6",
+  "_size": 4042,
   "appid": "3048510",
   "common": {
     "associations": {
@@ -19,19 +38,21 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
       "category_62": "1"
     },
     "clienticns": "52bc42106490ae4bea9e4bcfcc2231a93203a5e7",
     "clienticon": "d4b855870a14f37e9c5b918ee729bad2380ece25",
     "clienttga": "30b02c307f3187b95f8a11cff20b723ad1f20cd6",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3048510",
     "genres": {
       "0": "1",
       "1": "25",
-      "2": "4"
+      "2": "4",
+      "3": "23"
     },
     "header_image": {
       "english": "20fcaf33736c95ccae7e8b7df64669dd3833c7a6/header.jpg"
@@ -90,10 +111,10 @@
     "name": "The Drawnjuring",
     "osarch": "",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osextended": "macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b57a4a231a2481c50f294c1526c54e775c4c4824/capsule_231x87.jpg"
     },
@@ -111,13 +132,13 @@
       "17": "4166",
       "18": "21",
       "19": "4195",
-      "2": "3959",
-      "3": "4182",
+      "2": "4182",
+      "3": "3959",
       "4": "5851",
       "5": "4158",
       "6": "3993",
-      "7": "1773",
-      "8": "4106",
+      "7": "4106",
+      "8": "1773",
       "9": "1720"
     },
     "supported_languages": {
@@ -129,5 +150,69 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Drawnjuring",
+    "launch": {
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Launch normally",
+        "description_loc": {
+          "english": "Launch normally"
+        },
+        "executable": "TheDrawnjuring/The Drawnjuring.exe",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "TheDrawnjuring.app/Contents/MacOS/The Drawnjuring",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "6",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "3048511": {
+      "config": {
+        "language": "english",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "198372032",
+          "gid": "7881593919988767008",
+          "size": "3298088149"
+        }
+      }
+    },
+    "3048512": {
+      "config": {
+        "language": "english",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "202370848",
+          "gid": "2929016304314265725",
+          "size": "3301379372"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27075133",
+        "timebuildupdated": "1796173034",
+        "timeupdated": "1796173036"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "We Need Weevils Interactive",
+    "publisher": "We Need Weevils Interactive"
+  }
 }

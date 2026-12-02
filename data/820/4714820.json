@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1793339321,
-  "_history": [],
-  "_change_number": 40403677,
-  "_missing_token": true,
-  "_sha": "6650fb7a4b93acaf1054522477a6e8d0e482782d",
-  "_size": 5236,
+  "_lastChecked": 1796208649,
+  "_history": [
+    {
+      "buildId": "27082597",
+      "branch": "public",
+      "timeUpdated": 1796201270,
+      "firstSeen": 1796208649,
+      "manifests": {
+        "4714821": {
+          "gid": "4549613869167566593",
+          "size": 632702364,
+          "download": 221600000
+        },
+        "4714822": {
+          "gid": "4048856071463266972",
+          "size": 666214911,
+          "download": 234650272
+        }
+      }
+    }
+  ],
+  "_change_number": 41735010,
+  "_missing_token": false,
+  "_sha": "80a989296384c3449e89275d0205c54e3a408360",
+  "_size": 7087,
   "appid": "4714820",
   "common": {
     "associations": {
@@ -35,9 +54,9 @@
     },
     "clienticon": "6eced2e1ab30ee04fc6eb3c3c3e498b126ce2cad",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4714820",
     "genres": {
       "0": "4",
@@ -49,8 +68,22 @@
     },
     "icon": "6eced2e1ab30ee04fc6eb3c3c3e498b126ce2cad",
     "languages": {
+      "brazilian": "1",
+      "dutch": "1",
       "english": "1",
-      "schinese": "1"
+      "french": "1",
+      "german": "1",
+      "italian": "1",
+      "japanese": "1",
+      "koreana": "1",
+      "latam": "1",
+      "polish": "1",
+      "portuguese": "1",
+      "russian": "1",
+      "schinese": "1",
+      "spanish": "1",
+      "tchinese": "1",
+      "ukrainian": "1"
     },
     "library_assets": {
       "library_capsule": "en,zh-cn",
@@ -120,14 +153,16 @@
       "schinese": "超级收割"
     },
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "854d9981ab0dca1efaa42538b2db45983d9e39eb/capsule_231x87.jpg",
       "schinese": "fb0f666b00f24b1ec478c3ab0495650441280852/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796176967",
     "store_asset_mtime": "1793251201",
     "store_tags": {
       "0": "560542",
@@ -220,5 +255,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SuperReap",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SuperReap.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SuperReap.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "7",
+    "steamcontrollertemplateindex": "2",
+    "steamcontrollertouchtemplateindex": "9",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4714821": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "221600000",
+          "gid": "4549613869167566593",
+          "size": "632702364"
+        }
+      }
+    },
+    "4714822": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "234650272",
+          "gid": "4048856071463266972",
+          "size": "666214911"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,japanese,koreana,latam,schinese,tchinese",
+    "branches": {
+      "public": {
+        "buildid": "27082597",
+        "timebuildupdated": "1796201118",
+        "timeupdated": "1796201270"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "ZoomGames Studio",
+    "publisher": "ZoomGames Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "ZoomGames Studio/SuperReap",
+        "pattern": "zoomgamedata",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

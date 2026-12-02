@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795728619,
-  "_history": [],
-  "_change_number": 41525246,
-  "_missing_token": true,
-  "_sha": "25535de6c5555930275d183cd07ae52a12596dcc",
-  "_size": 2996,
+  "_lastChecked": 1796208601,
+  "_history": [
+    {
+      "buildId": "26993257",
+      "branch": "public",
+      "timeUpdated": 1795866243,
+      "firstSeen": 1796208601,
+      "manifests": {
+        "1927201": {
+          "gid": "2478954618425009921",
+          "size": 1943172994,
+          "download": 953598352
+        }
+      }
+    }
+  ],
+  "_change_number": 41710019,
+  "_missing_token": false,
+  "_sha": "a853069eb79f356b37a4d983f80a47170d280efa",
+  "_size": 4225,
   "appid": "1927200",
   "common": {
     "associations": {
@@ -35,9 +49,9 @@
     "clienticon": "063b5c6e5d32ae2ca53f2995d6189a6ccc5b4315",
     "clienttga": "6012ea81d68607ad0dfc5610e61f17101373c1fd",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1927200",
     "genres": {
       "0": "1",
@@ -103,11 +117,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "9",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0825834261773e19161fcd3655f288b513c853be/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795694077",
+    "steam_release_date": "1796143581",
+    "store_asset_mtime": "1796148522",
     "store_tags": {
       "0": "699",
       "1": "3959",
@@ -139,5 +154,67 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Near The Fear",
+    "launch": {
+      "0": {
+        "executable": "NearTheFear.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65533",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "1927201": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "953598352",
+          "gid": "2478954618425009921",
+          "size": "1943172994"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26993257",
+        "timebuildupdated": "1795866216",
+        "timeupdated": "1795866243"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "mondzi",
+    "publisher": "mondzi"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "mondzi/NearTheFear/save",
+            "replace": ".config/unity3d/mondzi/NearTheFear/save"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "mondzi/NearTheFear/save",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

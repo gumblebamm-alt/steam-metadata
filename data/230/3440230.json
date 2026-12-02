@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795728629,
-  "_history": [],
-  "_change_number": 41512345,
-  "_missing_token": true,
-  "_sha": "ad47ffd3e7a1581079d6735094abf28112300c45",
-  "_size": 3110,
+  "_lastChecked": 1796208619,
+  "_history": [
+    {
+      "buildId": "27077164",
+      "branch": "public",
+      "timeUpdated": 1796180175,
+      "firstSeen": 1796208619,
+      "manifests": {
+        "3440231": {
+          "gid": "1811003679860462774",
+          "size": 355714528,
+          "download": 165960720
+        }
+      }
+    }
+  ],
+  "_change_number": 41725865,
+  "_missing_token": false,
+  "_sha": "6659644c3511fa3f3c9055c981ff99dccb60a97d",
+  "_size": 4410,
   "appid": "3440230",
   "common": {
     "associations": {
@@ -26,8 +40,8 @@
     "clienticon": "8872a766d0c376938aadec50da2c3d6d3aace9a7",
     "clienttga": "1a2b1122e30e31dbbba08ab356901ae9a3ff6b2c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3440230",
     "genres": {
       "0": "4",
@@ -104,10 +118,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "79af59dc832baebbdbe30a53304fb6b278cb7857/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796136492",
     "store_asset_mtime": "1795550807",
     "store_tags": {
       "0": "615955",
@@ -137,5 +152,73 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "ES Clicker",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "ES Clicker",
+        "description_loc": {
+          "english": "ES Clicker",
+          "finnish": "Tervetuloa ES Clickeriin!"
+        },
+        "executable": "ES Clicker.exe",
+        "type": "default"
+      }
+    },
+    "uselaunchcommandline": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3440231": {
+      "manifests": {
+        "public": {
+          "download": "165960720",
+          "gid": "1811003679860462774",
+          "size": "355714528"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27077164",
+        "timebuildupdated": "1796180147",
+        "timeupdated": "1796180175"
+      }
+    }
+  },
+  "extended": {
+    "deckresolutionoverride": "1920x1080",
+    "developer": "Ebinstudio",
+    "publisher": "Ebinstudio"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "10000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "ES Clicker/save",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

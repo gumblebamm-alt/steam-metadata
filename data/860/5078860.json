@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795768101,
-  "_history": [],
-  "_change_number": 41539344,
-  "_missing_token": true,
-  "_sha": "61eb58b7a9fb5091f197d8238931aeaa0451297a",
-  "_size": 5372,
+  "_lastChecked": 1796208663,
+  "_history": [
+    {
+      "buildId": "27080192",
+      "branch": "public",
+      "timeUpdated": 1796191919,
+      "firstSeen": 1796208663,
+      "manifests": {
+        "5078861": {
+          "gid": "5681870994121761877",
+          "size": 29154664,
+          "download": 26868608
+        },
+        "5078862": {
+          "gid": "4940270279178294078",
+          "size": 31294987,
+          "download": 27662224
+        }
+      }
+    }
+  ],
+  "_change_number": 41738731,
+  "_missing_token": false,
+  "_sha": "e76a8675907c054c500019911ae7a0ca10f013d1",
+  "_size": 6884,
   "appid": "5078860",
   "common": {
     "aicontenttype": "1",
@@ -30,8 +49,8 @@
     },
     "clienticon": "2063d46684b87ab98aa3e9d81a033286d2596da6",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5078860",
     "genres": {
       "0": "25",
@@ -150,15 +169,17 @@
       "vietnamese": "Text Shelter"
     },
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "52e1c9eb85a19bf95ef8df5ee1930ef31bdb8a82/capsule_231x87.jpg",
       "schinese": "750534136ba541b295f40df174bb48981f8259b7/capsule_231x87_schinese.jpg",
       "tchinese": "750534136ba541b295f40df174bb48981f8259b7/capsule_231x87_tchinese.jpg"
     },
+    "steam_release_date": "1796173062",
     "store_asset_mtime": "1795746741",
     "store_tags": {
       "0": "24003",
@@ -188,5 +209,87 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "文字避难所",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "TextShelter.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "TextShelter.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5078861": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "26868608",
+          "gid": "5681870994121761877",
+          "size": "29154664"
+        }
+      }
+    },
+    "5078862": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "27662224",
+          "gid": "4940270279178294078",
+          "size": "31294987"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27080192",
+        "timebuildupdated": "1796191919",
+        "timeupdated": "1796191919"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "齿轮游戏",
+    "publisher": "齿轮游戏"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "GearGame/TextShelter/saves",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "GearGame/TextShelter/saves",
+        "pattern": "*",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      }
+    }
+  }
 }

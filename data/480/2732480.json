@@ -1,10 +1,39 @@
 {
-  "_lastChecked": 1795120516,
-  "_history": [],
-  "_change_number": 41262530,
-  "_missing_token": true,
-  "_sha": "11958d753bf24ae7c58152a9b76c66046b6ad019",
-  "_size": 3676,
+  "_lastChecked": 1796208610,
+  "_history": [
+    {
+      "buildId": "27070804",
+      "branch": "public",
+      "timeUpdated": 1796159230,
+      "firstSeen": 1796208610,
+      "manifests": {
+        "2732484": {
+          "gid": "6303586491887343499",
+          "size": 816966218,
+          "download": 644311568
+        },
+        "2732485": {
+          "gid": "7838420402687637223",
+          "size": 1340023982,
+          "download": 696221744
+        },
+        "2732486": {
+          "gid": "7795374934749328210",
+          "size": 816966218,
+          "download": 646408896
+        },
+        "2732487": {
+          "gid": "4239533455192107696",
+          "size": 1340023982,
+          "download": 696221744
+        }
+      }
+    }
+  ],
+  "_change_number": 41715969,
+  "_missing_token": false,
+  "_sha": "a9b85bdb21b4a574ae4c1711701cdb835ea4b034",
+  "_size": 5943,
   "appid": "2732480",
   "common": {
     "associations": {
@@ -42,9 +71,9 @@
     "clienticon": "b70fbed79c848dc94ee48496284960b99b8708ed",
     "clienttga": "6257f6055585ce2445dce4f54a329073e9da1939",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2732480",
     "genres": {
       "0": "1",
@@ -117,10 +146,11 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c8f21b7130088a65ea20276dc15de67b8e99a69a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796159455",
     "store_asset_mtime": "1795091820",
     "store_tags": {
       "0": "19",
@@ -162,5 +192,128 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Emery Hearts",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "emery_hearts.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "emery_hearts.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2732484": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "644311568",
+          "gid": "6303586491887343499",
+          "size": "816966218"
+        }
+      }
+    },
+    "2732485": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "696221744",
+          "gid": "7838420402687637223",
+          "size": "1340023982"
+        }
+      }
+    },
+    "2732486": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "646408896",
+          "gid": "7795374934749328210",
+          "size": "816966218"
+        }
+      }
+    },
+    "2732487": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "696221744",
+          "gid": "4239533455192107696",
+          "size": "1340023982"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27070804",
+        "timebuildupdated": "1796159192",
+        "timeupdated": "1796159230"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Haishō Interactive",
+    "publisher": "Haishō Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10048576",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "emery_hearts/Saved/SaveGames",
+            "replace": "epic/emery_hearts/Saved/SaveGames"
+          }
+        },
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "emery_hearts/Saved/SaveGames",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

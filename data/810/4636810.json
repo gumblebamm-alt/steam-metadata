@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795073017,
-  "_history": [],
-  "_change_number": 41251079,
-  "_missing_token": true,
-  "_sha": "0efd3815e399f03c8c934d368e2de1f5d5b5a77c",
-  "_size": 3372,
+  "_lastChecked": 1796208647,
+  "_history": [
+    {
+      "buildId": "27050682",
+      "branch": "public",
+      "timeUpdated": 1796099937,
+      "firstSeen": 1796208647,
+      "manifests": {
+        "4636811": {
+          "gid": "2032735871222391059",
+          "size": 604474298,
+          "download": 486716304
+        }
+      }
+    }
+  ],
+  "_change_number": 41718729,
+  "_missing_token": false,
+  "_sha": "ae7ac51a7877779f91e34542ad1038a81e261b42",
+  "_size": 4699,
   "appid": "4636810",
   "common": {
     "aicontenttype": "1",
@@ -36,6 +50,7 @@
     },
     "clienticon": "40ca0eb808b95d58e71a9b9e51c44ca0e1a3bf24",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -43,7 +58,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4636810",
     "genres": {
       "0": "25",
@@ -115,11 +129,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e0b9647adb3ead8acf4f9fb5467debd9342f2a68/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795051463",
+    "steam_release_date": "1796100380",
+    "store_asset_mtime": "1796163742",
     "store_tags": {
       "0": "21",
       "1": "1664",
@@ -156,5 +171,72 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "What Was Lost",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "WhatWasLost.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4636811": {
+      "manifests": {
+        "public": {
+          "download": "486716304",
+          "gid": "2032735871222391059",
+          "size": "604474298"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27050682",
+        "timebuildupdated": "1796099892",
+        "timeupdated": "1796099937"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Stan Hung",
+    "homepage": "https://staim.ai/whatwaslost/",
+    "publisher": "Stan Hung"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/What Was Lost",
+        "pattern": "progress*.cfg",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/What Was Lost/saves",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/What Was Lost/saves",
+        "pattern": "*.png",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

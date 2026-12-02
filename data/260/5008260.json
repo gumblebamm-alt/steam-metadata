@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1796090430,
-  "_history": [],
-  "_change_number": 41677124,
-  "_missing_token": true,
-  "_sha": "72be6cb145e681863c0fcc8acf2f9e531599b3d9",
-  "_size": 6134,
+  "_lastChecked": 1796208660,
+  "_history": [
+    {
+      "buildId": "27053790",
+      "branch": "beta",
+      "timeUpdated": 1796112538,
+      "firstSeen": 1796208660,
+      "manifests": {
+        "5008262": {
+          "gid": "7828946473120474517",
+          "size": 369398667,
+          "download": 154713408
+        },
+        "5008263": {
+          "gid": "5481433992621915315",
+          "size": 411001746,
+          "download": 163365504
+        }
+      }
+    },
+    {
+      "buildId": "27053790",
+      "branch": "public",
+      "timeUpdated": 1796112815,
+      "firstSeen": 1796208660,
+      "manifests": {
+        "5008262": {
+          "gid": "7828946473120474517",
+          "size": 369398667,
+          "download": 154713408
+        },
+        "5008263": {
+          "gid": "5481433992621915315",
+          "size": 411001746,
+          "download": 163365504
+        }
+      }
+    }
+  ],
+  "_change_number": 41709973,
+  "_missing_token": false,
+  "_sha": "920513b7616d6ca7845cb2161c1e6ffbdbd222bc",
+  "_size": 7733,
   "appid": "5008260",
   "common": {
     "aicontenttype": "1",
@@ -37,9 +74,9 @@
     "clienticns": "0a56c2bb6042980e81244cd0958e8ed5482781c3",
     "clienticon": "1cec8e567f4109248e40b6deeeced8a5d22d3d07",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5008260",
     "genres": {
       "0": "1",
@@ -150,13 +187,14 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a7297b4b494bf8abee6c78547e0e273fcf7aa59a/capsule_231x87.jpg",
       "schinese": "06255d249a66c78e313fea422f743c80fe55ad53/capsule_231x87_schinese.jpg",
       "tchinese": "06255d249a66c78e313fea422f743c80fe55ad53/capsule_231x87_tchinese.jpg"
     },
-    "store_asset_mtime": "1796066903",
+    "steam_release_date": "1796147751",
+    "store_asset_mtime": "1796148442",
     "store_tags": {
       "0": "4637",
       "1": "1755",
@@ -219,5 +257,82 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "ShootyCraft",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "ShootyCraft.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "ShootyCraft.app"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "steam_input/game_actions.vdf"
+  },
+  "depots": {
+    "5008262": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "154713408",
+          "gid": "7828946473120474517",
+          "size": "369398667"
+        },
+        "public": {
+          "download": "154713408",
+          "gid": "7828946473120474517",
+          "size": "369398667"
+        }
+      }
+    },
+    "5008263": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "beta": {
+          "download": "163365504",
+          "gid": "5481433992621915315",
+          "size": "411001746"
+        },
+        "public": {
+          "download": "163365504",
+          "gid": "5481433992621915315",
+          "size": "411001746"
+        }
+      }
+    },
+    "branches": {
+      "beta": {
+        "buildid": "27053790",
+        "description": "Builds for testing",
+        "timebuildupdated": "1796112538",
+        "timeupdated": "1796112538"
+      },
+      "public": {
+        "buildid": "27053790",
+        "timebuildupdated": "1796112538",
+        "timeupdated": "1796112815"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Main Tank Software",
+    "dlcavailableonstore": "1",
+    "isfreeapp": "1",
+    "listofdlc": "5378230",
+    "publisher": "Main Tank Software"
+  }
 }

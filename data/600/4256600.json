@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795984230,
-  "_history": [],
-  "_change_number": 41621181,
-  "_missing_token": true,
-  "_sha": "2af914cc93d561644d2124cdc0aa7b0fa2faf9df",
-  "_size": 3006,
+  "_lastChecked": 1796208637,
+  "_history": [
+    {
+      "buildId": "27058314",
+      "branch": "public",
+      "timeUpdated": 1796126233,
+      "firstSeen": 1796208637,
+      "manifests": {
+        "4256601": {
+          "gid": "8169413132359788043",
+          "size": 269289327,
+          "download": 71929296
+        }
+      }
+    }
+  ],
+  "_change_number": 41725521,
+  "_missing_token": false,
+  "_sha": "e24fff5e23339735b0a1008e2a692d811d2664c3",
+  "_size": 4099,
   "appid": "4256600",
   "common": {
     "associations": {
@@ -30,8 +44,8 @@
     "clienticns": "601c69405cae7e48f80fee5456a77551eed4a133",
     "clienticon": "01fe8e453b469726983893b5ed5eeda29d8c9a95",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4256600",
     "genres": {
       "0": "23"
@@ -102,10 +116,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "55c8220881ec75f872ea40e1ae8f275bee7103f8/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796148121",
     "store_asset_mtime": "1795956231",
     "store_tags": {
       "0": "17894",
@@ -130,5 +145,64 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "ThatsNotMyCat",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "ThatsNotMyCat!.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4256601": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "71929296",
+          "gid": "8169413132359788043",
+          "size": "269289327"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27058314",
+        "timebuildupdated": "1796125992",
+        "timeupdated": "1796126233"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Totito",
+    "publisher": "Totito"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Tito/ThatsNotMyCat!/Saved",
+        "pattern": "SaveGame.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Tito/ThatsNotMyCat!/Config ",
+        "pattern": "config.ini",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

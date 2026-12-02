@@ -1,20 +1,39 @@
 {
-  "_lastChecked": 1793556045,
-  "_history": [],
-  "_change_number": 40482393,
-  "_missing_token": true,
-  "_sha": "dc6e8a0f7a473c5ef6cd49ab36976ff054789e25",
-  "_size": 3164,
+  "_lastChecked": 1796208652,
+  "_history": [
+    {
+      "buildId": "26362471",
+      "branch": "public",
+      "timeUpdated": 1793549165,
+      "firstSeen": 1796208652,
+      "manifests": {
+        "4818951": {
+          "gid": "4746129325659157078",
+          "size": 164456527,
+          "download": 67964912
+        },
+        "4818952": {
+          "gid": "491406465735185709",
+          "size": 180407319,
+          "download": 76138480
+        }
+      }
+    }
+  ],
+  "_change_number": 41711656,
+  "_missing_token": false,
+  "_sha": "7d378831a860a00181afc4b0f9365e40f0546fdf",
+  "_size": 4587,
   "appid": "4818950",
   "common": {
     "aicontenttype": "1",
     "associations": {
       "0": {
-        "name": "CETIN CAGLAR",
+        "name": "CetCiz Games",
         "type": "developer"
       },
       "1": {
-        "name": "CETIN CAGLAR",
+        "name": "CetCiz Games",
         "type": "publisher"
       }
     },
@@ -32,8 +51,8 @@
     "clienticns": "700b04f35fa0a7ffd9211e415828be4811007af7",
     "clienticon": "cd6bdb2471a017e02a9ecd6ef9a46c225d84a298",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4818950",
     "genres": {
       "0": "4",
@@ -105,10 +124,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0e7ea3b905a8ca062f648b441a2b173d02ab9a34/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796150691",
     "store_asset_mtime": "1793544726",
     "store_tags": {
       "0": "597",
@@ -118,8 +138,8 @@
       "12": "492",
       "13": "8945",
       "14": "6426",
-      "15": "4726",
-      "16": "4252",
+      "15": "4252",
+      "16": "4726",
       "17": "4094",
       "18": "4136",
       "2": "9",
@@ -138,5 +158,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Rank Risk Guess the Order",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Rank Risk.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Rank Risk.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4818951": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "67964912",
+          "gid": "4746129325659157078",
+          "size": "164456527"
+        }
+      }
+    },
+    "4818952": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "76138480",
+          "gid": "491406465735185709",
+          "size": "180407319"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26362471",
+        "timebuildupdated": "1793548968",
+        "timeupdated": "1793549165"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "CetCiz Games",
+    "publisher": "CetCiz Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Cetciz Games/Rank Risk",
+        "pattern": "rankrisk_save.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

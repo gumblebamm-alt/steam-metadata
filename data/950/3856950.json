@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1794552223,
-  "_history": [],
-  "_change_number": 40891846,
-  "_missing_token": true,
-  "_sha": "027d72b2bbcfc5982b2b5c9e16bdcca5dcee373e",
-  "_size": 4676,
+  "_lastChecked": 1796208627,
+  "_history": [
+    {
+      "buildId": "27057450",
+      "branch": "development",
+      "timeUpdated": 1796123708,
+      "firstSeen": 1796208627,
+      "manifests": {
+        "3856952": {
+          "gid": "595373311704545207",
+          "size": 173259379,
+          "download": 87591360
+        },
+        "3856953": {
+          "gid": "5474985434933308681",
+          "size": 137599123,
+          "download": 78917760
+        }
+      }
+    },
+    {
+      "buildId": "27057450",
+      "branch": "public",
+      "timeUpdated": 1796123782,
+      "firstSeen": 1796208627,
+      "manifests": {
+        "3856952": {
+          "gid": "595373311704545207",
+          "size": 173259379,
+          "download": 87591360
+        },
+        "3856953": {
+          "gid": "5474985434933308681",
+          "size": 137599123,
+          "download": 78917760
+        }
+      }
+    }
+  ],
+  "_change_number": 41700106,
+  "_missing_token": false,
+  "_sha": "356081098a9cee99908f986b91f23f51e65877f9",
+  "_size": 6691,
   "appid": "3856950",
   "common": {
     "associations": {
@@ -38,9 +75,9 @@
     },
     "clienticon": "216a60a208343f0baa4e1d36e1cf213b786033f0",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3856950",
     "genres": {
       "0": "1",
@@ -131,10 +168,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "cefdefcf6d78d607f4f33c04fec4843e8c2db491/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796133630",
     "store_asset_mtime": "1794222998",
     "store_tags": {
       "0": "42804",
@@ -222,5 +260,104 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Bridgelands",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Bridgelands.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Bridgelands.x86_64",
+        "type": "default"
+      }
+    },
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "3856952": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "development": {
+          "download": "87591360",
+          "gid": "595373311704545207",
+          "size": "173259379"
+        },
+        "public": {
+          "download": "87591360",
+          "gid": "595373311704545207",
+          "size": "173259379"
+        }
+      }
+    },
+    "3856953": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "development": {
+          "download": "78917760",
+          "gid": "5474985434933308681",
+          "size": "137599123"
+        },
+        "public": {
+          "download": "78917760",
+          "gid": "5474985434933308681",
+          "size": "137599123"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,polish,russian,schinese,spanish,turkish",
+    "branches": {
+      "development": {
+        "buildid": "27057450",
+        "description": "Internal tests",
+        "timebuildupdated": "1796123708",
+        "timeupdated": "1796123708"
+      },
+      "public": {
+        "buildid": "27057450",
+        "timebuildupdated": "1796123708",
+        "timeupdated": "1796123782"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Pyliot Games",
+    "publisher": "Pyliot Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Bridgelands/save/data",
+        "pattern": "*.tres",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Bridgelands/save/config",
+        "pattern": "*.tres",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

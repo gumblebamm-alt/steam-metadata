@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1795288457,
+  "_lastChecked": 1796208592,
   "_history": [
+    {
+      "buildId": "27058714",
+      "branch": "public",
+      "timeUpdated": 1796127321,
+      "firstSeen": 1796208592,
+      "manifests": {
+        "621851": {
+          "gid": "5434694871387839905",
+          "size": 134366754,
+          "download": 72045040
+        },
+        "621852": {
+          "gid": "3491220964218719007",
+          "size": 149927362,
+          "download": 43252320
+        }
+      }
+    },
     {
       "buildId": "26831963",
       "branch": "public",
@@ -72,30 +90,12 @@
           "download": 43252320
         }
       }
-    },
-    {
-      "buildId": "26524906",
-      "branch": "public",
-      "timeUpdated": 1794167656,
-      "firstSeen": 1794205465,
-      "manifests": {
-        "621851": {
-          "gid": "4285301138771113958",
-          "size": 132798253,
-          "download": 70970112
-        },
-        "621852": {
-          "gid": "3491220964218719007",
-          "size": 149927362,
-          "download": 43252320
-        }
-      }
     }
   ],
-  "_change_number": 41333049,
+  "_change_number": 41725478,
   "_missing_token": false,
-  "_sha": "d2e2034db6b97882c710d80e0f1772d34e2ae472",
-  "_size": 8644,
+  "_sha": "e73b418fd5d727fdbd387bfb16a870a77860adb7",
+  "_size": 8988,
   "appid": "621850",
   "common": {
     "associations": {
@@ -228,8 +228,7 @@
     "oslist": "windows",
     "primary_genre": "1",
     "releasestate": "released",
-    "restricted_countries": "DE",
-    "review_percentage": "55",
+    "review_percentage": "66",
     "review_score": "5",
     "small_capsule": {
       "english": "7da7cb9fd534ab77853e4c29a1063668d046234b/capsule_231x87.jpg"
@@ -368,6 +367,11 @@
         "subtitles": "true",
         "supported": "true"
       },
+      "portuguese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
       "romanian": {
         "full_audio": "true",
         "subtitles": "true",
@@ -379,6 +383,11 @@
         "supported": "true"
       },
       "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
         "full_audio": "true",
         "subtitles": "true",
         "supported": "true"
@@ -448,9 +457,9 @@
       },
       "manifests": {
         "public": {
-          "download": "71993312",
-          "gid": "3751202661688805429",
-          "size": "134331541"
+          "download": "72045040",
+          "gid": "5434694871387839905",
+          "size": "134366754"
         }
       }
     },
@@ -466,12 +475,12 @@
         }
       }
     },
-    "baselanguages": "arabic,brazilian,bulgarian,czech,danish,dutch,english,finnish,french,german,greek,hungarian,indonesian,italian,japanese,koreana,latam,malay,norwegian,polish,romanian,russian,schinese,swedish,tchinese,thai,turkish,ukrainian,vietnamese",
+    "baselanguages": "arabic,brazilian,bulgarian,czech,danish,dutch,english,finnish,french,german,greek,hungarian,indonesian,italian,japanese,koreana,latam,malay,norwegian,polish,portuguese,romanian,russian,schinese,spanish,swedish,tchinese,thai,turkish,ukrainian,vietnamese",
     "branches": {
       "public": {
-        "buildid": "26831963",
-        "timebuildupdated": "1795259053",
-        "timeupdated": "1795259138"
+        "buildid": "27058714",
+        "timebuildupdated": "1796127286",
+        "timeupdated": "1796127321"
       }
     },
     "privatebranches": "1",
@@ -495,6 +504,12 @@
       "1": {
         "path": "Gamestone Studio/Maze Bandit/{64BitSteamID}/Remote",
         "pattern": "*.passagepack",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Gamestone Studio/Maze Bandit/{64BitSteamID}/Remote",
+        "pattern": "*.mbpck",
         "recursive": "1",
         "root": "WinAppDataLocalLow"
       }

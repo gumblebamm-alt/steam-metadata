@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795728632,
-  "_history": [],
-  "_change_number": 41507286,
-  "_missing_token": true,
-  "_sha": "10a1cb301b8c49b4df4e8cec39050c197fb6bd2e",
-  "_size": 4243,
+  "_lastChecked": 1796208623,
+  "_history": [
+    {
+      "buildId": "26966413",
+      "branch": "public",
+      "timeUpdated": 1795761449,
+      "firstSeen": 1796208623,
+      "manifests": {
+        "3691231": {
+          "gid": "3521606489682486817",
+          "size": 449377115,
+          "download": 236435184
+        },
+        "3691232": {
+          "gid": "5816145590841549124",
+          "size": 445168559,
+          "download": 254087552
+        }
+      }
+    }
+  ],
+  "_change_number": 41723032,
+  "_missing_token": false,
+  "_sha": "8fd57b030741cae2344488ccf6ebfe872bbc6474",
+  "_size": 6293,
   "appid": "3691230",
   "common": {
     "associations": {
@@ -33,9 +52,9 @@
     },
     "clienticon": "951313387a3a66add7bda8789eb6831424b75d62",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3691230",
     "genres": {
       "0": "1",
@@ -120,11 +139,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "2da9e29428d1a4f9d4746fddc5de00ec149ba7de/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/3691230/announcements/detail/690899407629975596",
+    "steam_release_date": "1796173320",
     "store_asset_mtime": "1795687355",
     "store_tags": {
       "0": "1667",
@@ -196,5 +216,110 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Precious Feather",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "precious_feather.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "precious_feather.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3691231": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "236435184",
+          "gid": "3521606489682486817",
+          "size": "449377115"
+        }
+      }
+    },
+    "3691232": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "254087552",
+          "gid": "5816145590841549124",
+          "size": "445168559"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26966413",
+        "timebuildupdated": "1795761359",
+        "timeupdated": "1795761449"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Clyde Smets",
+    "publisher": "Clyde Smets"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Precious feather/saves",
+        "pattern": "game-saves.dat",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Precious feather/saves",
+        "pattern": "notes-read.dat",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "godot/app_userdata/Precious feather/saves",
+        "pattern": "game-saves.dat",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgDataHome"
+      },
+      "3": {
+        "path": "godot/app_userdata/Precious feather/saves",
+        "pattern": "notes-read.dat",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgDataHome"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

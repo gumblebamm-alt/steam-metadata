@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1794339897,
-  "_history": [],
-  "_change_number": 40806140,
-  "_missing_token": true,
-  "_sha": "0eb1c4c3329e343064120175ac18b614cb87553e",
-  "_size": 4039,
+  "_lastChecked": 1796208654,
+  "_history": [
+    {
+      "buildId": "27068403",
+      "branch": "public",
+      "timeUpdated": 1796152350,
+      "firstSeen": 1796208654,
+      "manifests": {
+        "4848791": {
+          "gid": "6060212753507897777",
+          "size": 3670094307,
+          "download": 2435092688
+        },
+        "4848792": {
+          "gid": "1348066982406141419",
+          "size": 2404022917,
+          "download": 1338432496
+        }
+      }
+    }
+  ],
+  "_change_number": 41722565,
+  "_missing_token": false,
+  "_sha": "7206a2c0227c67519507d17ae2ba48d2fd6e8348",
+  "_size": 5520,
   "appid": "4848790",
   "common": {
     "aicontenttype": "1",
@@ -35,8 +54,8 @@
     "clienticns": "f2a1bfc96ae434c2f8483f0bdf10e4a944586d9f",
     "clienticon": "f2a1bfc96ae434c2f8483f0bdf10e4a944586d9f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4848790",
     "genres": {
       "0": "2"
@@ -118,10 +137,11 @@
     "osextended": "macos64",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "852b4b90a93c84d75efd025c78ead60febdf6432/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796155922",
     "store_asset_mtime": "1794336591",
     "store_tags": {
       "0": "9",
@@ -182,5 +202,82 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Bavarin",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Bavarin.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Bavarin.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4848791": {
+      "manifests": {
+        "public": {
+          "download": "2435092688",
+          "gid": "6060212753507897777",
+          "size": "3670094307"
+        }
+      }
+    },
+    "4848792": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1338432496",
+          "gid": "1348066982406141419",
+          "size": "2404022917"
+        }
+      }
+    },
+    "baselanguages": "czech,english,finnish,french,german,italian,latam,polish,portuguese",
+    "branches": {
+      "public": {
+        "buildid": "27068403",
+        "timebuildupdated": "1796152294",
+        "timeupdated": "1796152350"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Andy House",
+    "publisher": "Breakaway Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Breakaway Games/To Rule Bavarin/",
+        "pattern": "*.json*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Breakaway Games/To Rule Bavarin/",
+        "pattern": "*.json*",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795073017,
-  "_history": [],
-  "_change_number": 41244665,
-  "_missing_token": true,
-  "_sha": "dc66ead83a2de2eec4098401e281cb6e43b2b62a",
-  "_size": 4220,
+  "_lastChecked": 1796208649,
+  "_history": [
+    {
+      "buildId": "27075950",
+      "branch": "public",
+      "timeUpdated": 1796176005,
+      "firstSeen": 1796208649,
+      "manifests": {
+        "4701811": {
+          "gid": "5800864123562056661",
+          "size": 1457336165,
+          "download": 445553104
+        },
+        "4701812": {
+          "gid": "8231042179608844397",
+          "size": 1484516983,
+          "download": 459201968
+        }
+      }
+    }
+  ],
+  "_change_number": 41724208,
+  "_missing_token": false,
+  "_sha": "ec380c711e1c7cdf0f343756217029ecd4c99fb3",
+  "_size": 5557,
   "appid": "4701810",
   "common": {
     "associations": {
@@ -37,16 +56,13 @@
     },
     "clienticon": "8a831c757723a3d1a3eba8571a95c6364382b60b",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4701810",
     "genres": {
-      "0": "1",
-      "1": "25",
-      "2": "4",
-      "3": "23",
-      "4": "28"
+      "0": "4",
+      "1": "23"
     },
     "header_image": {
       "english": "05f2c4d58ffabf7330e914d224037243222ea2f1/header.jpg"
@@ -126,32 +142,33 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e44e841805faf4567a4518847b2e18fe8d65e294/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796138219",
     "store_asset_mtime": "1783697913",
     "store_tags": {
-      "0": "599",
-      "1": "17894",
-      "10": "1685",
-      "11": "3834",
-      "12": "4726",
-      "13": "5923",
-      "14": "5652",
-      "15": "5395",
-      "16": "10397",
-      "17": "4182",
-      "18": "10816",
-      "19": "7368",
-      "2": "4136",
-      "3": "3968",
-      "4": "3810",
-      "5": "1695",
-      "6": "1719",
+      "0": "3810",
+      "1": "3968",
+      "10": "3834",
+      "11": "4726",
+      "12": "5923",
+      "13": "5652",
+      "14": "5395",
+      "15": "10397",
+      "16": "4182",
+      "17": "10816",
+      "18": "7368",
+      "19": "597",
+      "2": "1695",
+      "3": "4136",
+      "4": "17894",
+      "5": "1719",
+      "6": "3841",
       "7": "21",
       "8": "5363",
-      "9": "3841"
+      "9": "1685"
     },
     "supported_languages": {
       "brazilian": {
@@ -201,5 +218,80 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Pistol Cat",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Pistol Cat.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Pistol Cat.app"
+      }
+    }
+  },
+  "depots": {
+    "4701811": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "445553104",
+          "gid": "5800864123562056661",
+          "size": "1457336165"
+        }
+      }
+    },
+    "4701812": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "459201968",
+          "gid": "8231042179608844397",
+          "size": "1484516983"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27075950",
+        "timebuildupdated": "1796175870",
+        "timeupdated": "1796176005"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "MorphLand",
+    "homepage": "https://morph.land",
+    "publisher": "MorphLand"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Morphland/Cat with a Gun Simulator",
+        "pattern": "pistol_cat_save.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795642885,
-  "_history": [],
-  "_change_number": 41481693,
-  "_missing_token": true,
-  "_sha": "d46ad553f23709766e325b286563ff7a9d958ee0",
-  "_size": 3478,
+  "_lastChecked": 1796208656,
+  "_history": [
+    {
+      "buildId": "26994974",
+      "branch": "public",
+      "timeUpdated": 1795874930,
+      "firstSeen": 1796208656,
+      "manifests": {
+        "4909661": {
+          "gid": "5576161260376362592",
+          "size": 568948374,
+          "download": 410355344
+        }
+      }
+    }
+  ],
+  "_change_number": 41707365,
+  "_missing_token": false,
+  "_sha": "19126e5da2b722fe06530a9c8e3343887f9cec53",
+  "_size": 5415,
   "appid": "4909660",
   "common": {
     "associations": {
@@ -41,6 +55,7 @@
     "clienticns": "bf6a16fa6c2873f127e48692b7736c30f0f1ed26",
     "clienticon": "18deb7740a05ec12f09e760dc35ecc7fdbabc7da",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "4",
@@ -52,7 +67,6 @@
       "2": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4909660",
     "genres": {
       "0": "4"
@@ -124,11 +138,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
     "small_capsule": {
       "english": "31fe7d160e1185b801f41a5cbadb867ad2df71ff/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796144552",
     "store_asset_mtime": "1792567276",
     "store_tags": {
       "0": "597",
@@ -150,5 +165,102 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "A Flower Gently Plucked",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "AFlowerGentlyPlucked.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "AFlowerGentlyPlucked.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "AFlowerGentlyPlucked.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4909661": {
+      "config": {
+        "osarch": "64"
+      },
+      "manifests": {
+        "public": {
+          "download": "410355344",
+          "gid": "5576161260376362592",
+          "size": "568948374"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26994974",
+        "timebuildupdated": "1795874860",
+        "timeupdated": "1795874930"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Heart of the Keyforge",
+    "publisher": "Heart of the Keyforge"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/AFlowerGentlyPlucked-1790846716",
+            "replace": "/Library/RenPy/AFlowerGentlyPlucked-1790846716"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/AFlowerGentlyPlucked-1790846716",
+            "replace": ".renpy/AFlowerGentlyPlucked-1790846716"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "game/saves",
+        "pattern": "*",
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "RenPy/AFlowerGentlyPlucked-1790846716",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

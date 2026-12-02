@@ -1,6 +1,19 @@
 {
-  "_lastChecked": 1793993028,
+  "_lastChecked": 1796208597,
   "_history": [
+    {
+      "buildId": "27033322",
+      "branch": "public",
+      "timeUpdated": 1796049170,
+      "firstSeen": 1796208597,
+      "manifests": {
+        "1401201": {
+          "gid": "3361846182435505824",
+          "size": 31954645425,
+          "download": 31059507472
+        }
+      }
+    },
     {
       "buildId": "26300500",
       "branch": "public",
@@ -52,25 +65,12 @@
           "download": 28997342000
         }
       }
-    },
-    {
-      "buildId": "25240969",
-      "branch": "public",
-      "timeUpdated": 1789122391,
-      "firstSeen": 1789124216,
-      "manifests": {
-        "1401201": {
-          "gid": "8156129395424135010",
-          "size": 29819861198,
-          "download": 28996339312
-        }
-      }
     }
   ],
-  "_change_number": 40626429,
+  "_change_number": 41719252,
   "_missing_token": false,
-  "_sha": "198292bd2de992f1b7121b64f72f5cd80d88a071",
-  "_size": 6641,
+  "_sha": "2219c0e54fb8b085faf95cbb31754ed5feb1d5c6",
+  "_size": 6881,
   "appid": "1401200",
   "common": {
     "associations": {
@@ -186,7 +186,7 @@
     "oslist": "windows",
     "primary_genre": "1",
     "releasestate": "released",
-    "review_percentage": "71",
+    "review_percentage": "70",
     "review_score": "6",
     "small_capsule": {
       "english": "88138435487287513688fedeb5fce5a708ca3bd0/capsule_231x87.jpg"
@@ -233,7 +233,7 @@
       }
     },
     "steam_release_date": "1769778008",
-    "store_asset_mtime": "1781269882",
+    "store_asset_mtime": "1796165669",
     "store_tags": {
       "0": "3814",
       "1": "1708",
@@ -277,13 +277,24 @@
         "type": "default"
       },
       "2": {
-        "arguments": "-online steam -mm_queue test -SOSFunction.VoiceToken=SOSVivoxAuth_Test -SOSFunction.ServerStatus=GetServerStatus_Test",
+        "arguments": "-online steam -mm_queue test",
         "config": {
           "betakey": "dev_testing"
         },
-        "description": "EAC dev testing",
+        "description": "Dev Testing - Live Title",
         "description_loc": {
-          "english": "EAC dev testing"
+          "english": "Dev Testing - Live Title"
+        },
+        "executable": "start_protected_game.exe"
+      },
+      "3": {
+        "arguments": "-online steam -mm_queue test -PlayFabTitleId=1DC42B",
+        "config": {
+          "betakey": "dev_testing"
+        },
+        "description": "Dev Testing - Test Title",
+        "description_loc": {
+          "english": "Dev Testing - Test Title"
         },
         "executable": "start_protected_game.exe"
       }
@@ -298,9 +309,9 @@
       },
       "manifests": {
         "public": {
-          "download": "30608718304",
-          "gid": "3139920591169827109",
-          "size": "31434957506"
+          "download": "31059507472",
+          "gid": "3361846182435505824",
+          "size": "31954645425"
         }
       }
     },
@@ -320,9 +331,9 @@
     },
     "branches": {
       "public": {
-        "buildid": "26300500",
-        "timebuildupdated": "1793286621",
-        "timeupdated": "1793286840"
+        "buildid": "27033322",
+        "timebuildupdated": "1796048671",
+        "timeupdated": "1796049170"
       }
     },
     "hasdepotsindlc": "0",

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795033869,
-  "_history": [],
-  "_change_number": 41235084,
-  "_missing_token": true,
-  "_sha": "88e6bcd467b02be6bf0de1a1be32b76210e668fd",
-  "_size": 4085,
+  "_lastChecked": 1796208660,
+  "_history": [
+    {
+      "buildId": "27079268",
+      "branch": "public",
+      "timeUpdated": 1796188062,
+      "firstSeen": 1796208660,
+      "manifests": {
+        "5000231": {
+          "gid": "394154203944144760",
+          "size": 770521574,
+          "download": 674488640
+        },
+        "5000232": {
+          "gid": "6801875529607951418",
+          "size": 832691196,
+          "download": 690783184
+        }
+      }
+    }
+  ],
+  "_change_number": 41728943,
+  "_missing_token": false,
+  "_sha": "bd1fcb8c123a666083f22f6919dd9fa1715269db",
+  "_size": 5788,
   "appid": "5000230",
   "common": {
     "aicontenttype": "1",
@@ -31,6 +50,7 @@
     },
     "clienticon": "703cbd2facc75e6854d2c8f1216969c718436a25",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -39,7 +59,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5000230",
     "genres": {
       "0": "25",
@@ -123,10 +142,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a3cefcf27073cc9ed9616467736ea4df8a800f8e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796145036",
     "store_asset_mtime": "1789511049",
     "store_tags": {
       "0": "5613",
@@ -192,5 +212,92 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Scarlet Thread",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Play The Scarlet Thread",
+        "description_loc": {
+          "english": "Play The Scarlet Thread"
+        },
+        "executable": "TheScarletThread.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Play The Scarlet Thread",
+        "description_loc": {
+          "english": "Play The Scarlet Thread"
+        },
+        "executable": "TheScarletThread.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5000231": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "674488640",
+          "gid": "394154203944144760",
+          "size": "770521574"
+        }
+      }
+    },
+    "5000232": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "690783184",
+          "gid": "6801875529607951418",
+          "size": "832691196"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27079268",
+        "timebuildupdated": "1796188062",
+        "timeupdated": "1796188062"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "ZeroTick Studio",
+    "publisher": "ZeroTick Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "10485760",
+    "savefiles": {
+      "0": {
+        "path": "ZeroTick/TheScarletThread",
+        "pattern": "save.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "ZeroTick/TheScarletThread",
+        "pattern": "settings.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

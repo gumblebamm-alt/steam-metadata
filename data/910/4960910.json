@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1793298803,
-  "_history": [],
-  "_change_number": 40269363,
-  "_missing_token": true,
-  "_sha": "29be2304f92ceaf491a23c0990ba88e018132c75",
-  "_size": 3950,
+  "_lastChecked": 1796208658,
+  "_history": [
+    {
+      "buildId": "27069297",
+      "branch": "public",
+      "timeUpdated": 1796155123,
+      "firstSeen": 1796208658,
+      "manifests": {
+        "4960911": {
+          "gid": "7018878263242600474",
+          "size": 1416042344,
+          "download": 512297904
+        },
+        "4960912": {
+          "gid": "6343975013081352627",
+          "size": 1559340509,
+          "download": 539286304
+        }
+      }
+    }
+  ],
+  "_change_number": 41714113,
+  "_missing_token": false,
+  "_sha": "4cd210c4d18390c3da37eab1fdb20efaae35a397",
+  "_size": 5447,
   "appid": "4960910",
   "common": {
     "aicontenttype": "1",
@@ -27,8 +46,8 @@
     "clienticns": "bc14d69dccd65bdd13f5c420e5c6519ca00b4dff",
     "clienticon": "ae8b734a732637dff23d7e0c6dd7d8810a86356a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4960910",
     "genres": {
       "0": "4",
@@ -116,11 +135,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7df9343595f44feb8c7f7fb1e7aff94f0568a991/capsule_231x87.jpg",
       "schinese": "4dedf65977e0ecb967176fd49918c3fba8f1bde5/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1791385784",
     "store_tags": {
       "0": "12472",
@@ -153,5 +173,85 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Pinebrook Ski Resort",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "PinebrookResort.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "PinebrookResort.app"
+      }
+    }
+  },
+  "depots": {
+    "4960911": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "512297904",
+          "gid": "7018878263242600474",
+          "size": "1416042344"
+        }
+      }
+    },
+    "4960912": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "539286304",
+          "gid": "6343975013081352627",
+          "size": "1559340509"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27069297",
+        "timebuildupdated": "1796154997",
+        "timeupdated": "1796155123"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "4960910"
+  },
+  "extended": {
+    "developer": "LB_Game",
+    "publisher": "LB_Game"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "8000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "LB_Game/PinebrookResort/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "LB_Game/PinebrookResort",
+        "pattern": "campaign_progress.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

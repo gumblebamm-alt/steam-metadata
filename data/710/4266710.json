@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1793252961,
-  "_history": [],
-  "_change_number": 39994846,
-  "_missing_token": true,
-  "_sha": "5cb32df2e0bada147ea0964b7f56609714630bfb",
-  "_size": 3495,
+  "_lastChecked": 1796208637,
+  "_history": [
+    {
+      "buildId": "27054340",
+      "branch": "public",
+      "timeUpdated": 1796114586,
+      "firstSeen": 1796208637,
+      "manifests": {
+        "4266711": {
+          "gid": "2701753733781515041",
+          "size": 612200563,
+          "download": 176627648
+        },
+        "4266712": {
+          "gid": "6111255864499991354",
+          "size": 636192122,
+          "download": 185561632
+        },
+        "4266713": {
+          "gid": "574545302213904127",
+          "size": 615495647,
+          "download": 176590080
+        }
+      }
+    }
+  ],
+  "_change_number": 41713216,
+  "_missing_token": false,
+  "_sha": "cb9ae77868159bf51cf780b3a8689f1c18d44d59",
+  "_size": 5464,
   "appid": "4266710",
   "common": {
     "associations": {
@@ -35,9 +59,9 @@
     "clienticns": "5e63e23b46bfd30e74ce312282256de5f8317c89",
     "clienticon": "fcfe79c87012f38c6ed3ef56665b3c8dc84a7884",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4266710",
     "genres": {
       "0": "25",
@@ -115,11 +139,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "aab17391a6581495ad4686824f19b6903f136cf2/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1792387648",
+    "steam_release_date": "1796148013",
+    "store_asset_mtime": "1793332429",
     "store_tags": {
       "0": "15564",
       "1": "97376",
@@ -152,5 +177,113 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "IcePond",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "IcePond.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "IcePond.app/Contents/MacOS/IcePond",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "IcePond.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4266711": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "176627648",
+          "gid": "2701753733781515041",
+          "size": "612200563"
+        }
+      }
+    },
+    "4266712": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "185561632",
+          "gid": "6111255864499991354",
+          "size": "636192122"
+        }
+      }
+    },
+    "4266713": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "176590080",
+          "gid": "574545302213904127",
+          "size": "615495647"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27054340",
+        "timebuildupdated": "1796114535",
+        "timeupdated": "1796114586"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Snails Arcade",
+    "publisher": "Snails Arcade"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "50000000",
+    "savefiles": {
+      "0": {
+        "path": "Snails Arcade/IcePond",
+        "pattern": "*.bytes",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "unity3d/Snails Arcade/IcePond",
+        "pattern": "*.bytes",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgConfigHome"
+      },
+      "2": {
+        "path": "Snails Arcade/IcePond",
+        "pattern": "*.bytes",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      }
+    }
+  }
 }

@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1791549458,
-  "_history": [],
-  "_change_number": 38899271,
-  "_missing_token": true,
-  "_sha": "488f869399e0e5905cc9a563f6fff9b030f7374e",
-  "_size": 3265,
+  "_lastChecked": 1796208667,
+  "_history": [
+    {
+      "buildId": "27060127",
+      "branch": "public",
+      "timeUpdated": 1796131196,
+      "firstSeen": 1796208667,
+      "manifests": {
+        "5189551": {
+          "gid": "2576251944972629955",
+          "size": 473388418,
+          "download": 352327504
+        }
+      }
+    }
+  ],
+  "_change_number": 41698602,
+  "_missing_token": false,
+  "_sha": "450d6b3b6c6406b491fad6d58bbe9f121329cd1b",
+  "_size": 4361,
   "appid": "5189550",
   "common": {
     "associations": {
@@ -29,8 +43,8 @@
     },
     "clienticon": "eb5ab1a782197d034f96382c3ca5e9a7af1c8429",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5189550",
     "genres": {
       "0": "4",
@@ -111,7 +125,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "659d63810e41fc8604d67a8dbe34852180e16f2d/capsule_231x87.jpg"
     },
@@ -148,5 +162,68 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "UnlimitedMahjong",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "ZDP2.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5189551": {
+      "manifests": {
+        "public": {
+          "download": "352327504",
+          "gid": "2576251944972629955",
+          "size": "473388418"
+        }
+      }
+    },
+    "baselanguages": "english,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27060127",
+        "timebuildupdated": "1796131106",
+        "timeupdated": "1796131196"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Chen An",
+    "publisher": "Chen An"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "5000000000",
+    "savefiles": {
+      "0": {
+        "path": "ZDP2/Saved/SaveGames",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

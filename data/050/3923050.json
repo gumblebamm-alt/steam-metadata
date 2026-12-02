@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1793993044,
-  "_history": [],
-  "_change_number": 40680435,
-  "_missing_token": true,
-  "_sha": "baefd8284778514d59c1d34d3cd3f35aabad9a3e",
-  "_size": 3319,
+  "_lastChecked": 1796208628,
+  "_history": [
+    {
+      "buildId": "26996477",
+      "branch": "public",
+      "timeUpdated": 1795881845,
+      "firstSeen": 1796208628,
+      "manifests": {
+        "3923052": {
+          "gid": "5734878365062181591",
+          "size": 388274665,
+          "download": 69365424
+        }
+      }
+    }
+  ],
+  "_change_number": 41699315,
+  "_missing_token": false,
+  "_sha": "ecf767b0f608ed430c73454cabfce1fd8e7b627c",
+  "_size": 4829,
   "appid": "3923050",
   "common": {
     "associations": {
@@ -35,9 +49,9 @@
     "clienticon": "bc8e2bdff6da81cba39b0a105fc16aaeca0a5d93",
     "clienttga": "57a766a9e465999573cf877c53f8b46a65627cbb",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3923050",
     "genres": {
       "0": "4",
@@ -113,10 +127,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7ddb0d10e6e1d089eba23b236ff59352d1c93a15/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796132340",
     "store_asset_mtime": "1785595984",
     "store_tags": {
       "0": "1664",
@@ -148,5 +163,77 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Slide Soldiers",
+    "launch": {
+      "0": {
+        "executable": "Slide Soldiers.exe"
+      }
+    }
+  },
+  "depots": {
+    "3923052": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "69365424",
+          "gid": "5734878365062181591",
+          "size": "388274665"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26996477",
+        "timebuildupdated": "1795881758",
+        "timeupdated": "1795881845"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Distracted Coder",
+    "homepage": "https://distractedcoder.com/slide-soldiers/",
+    "publisher": "Distracted Coder"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Distracted Coder/Slide Soldiers",
+            "replace": ".config/unity3d/Distracted Coder/Slide Soldiers"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Distracted Coder/Slide Soldiers",
+            "replace": "unity.Distracted Coder.Slide Soldiers"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Distracted Coder/Slide Soldiers",
+        "pattern": "data.sav",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

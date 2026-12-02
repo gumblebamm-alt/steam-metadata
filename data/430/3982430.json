@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796090399,
-  "_history": [],
-  "_change_number": 41679161,
-  "_missing_token": true,
-  "_sha": "fc6fb5f995193feab4c513054b4fd75906c8c08c",
-  "_size": 4263,
+  "_lastChecked": 1796208630,
+  "_history": [
+    {
+      "buildId": "27042172",
+      "branch": "public",
+      "timeUpdated": 1796090097,
+      "firstSeen": 1796208630,
+      "manifests": {
+        "3982431": {
+          "gid": "222869945427587538",
+          "size": 1327221698,
+          "download": 314362096
+        },
+        "3982432": {
+          "gid": "5306729142889387619",
+          "size": 1313860924,
+          "download": 310927168
+        },
+        "3982433": {
+          "gid": "7608193231602375634",
+          "size": 1361513298,
+          "download": 328884864
+        }
+      }
+    }
+  ],
+  "_change_number": 41707229,
+  "_missing_token": false,
+  "_sha": "4aa5f573b6a0ef2ef57e313e54d9ad43af4da125",
+  "_size": 6499,
   "appid": "3982430",
   "common": {
     "aicontenttype": "1",
@@ -40,6 +64,7 @@
     },
     "clienticon": "ba99482af5b685cd14c755560b5776d685b35760",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -48,7 +73,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3982430",
     "genres": {
       "0": "25",
@@ -125,10 +149,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7de87ed9e5c5608085b890c0f9514df53bee3af4/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796144408",
     "store_asset_mtime": "1796053004",
     "store_tags": {
       "0": "3799",
@@ -200,5 +225,119 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Omertà Mafia Novel",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Omerta Mafia Novel.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Omerta Mafia Novel.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Omerta Mafia Novel.app"
+      }
+    }
+  },
+  "depots": {
+    "3982431": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "314362096",
+          "gid": "222869945427587538",
+          "size": "1327221698"
+        }
+      }
+    },
+    "3982432": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "310927168",
+          "gid": "5306729142889387619",
+          "size": "1313860924"
+        }
+      }
+    },
+    "3982433": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "328884864",
+          "gid": "7608193231602375634",
+          "size": "1361513298"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27042172",
+        "timebuildupdated": "1796071899",
+        "timeupdated": "1796090097"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Bizi Games",
+    "homepage": "https://bizi-games.com/",
+    "publisher": "Bizi Games"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Bizi Games/Omerta Mafia Novel/saves",
+            "replace": "unity3d/Bizi Games/Omerta Mafia Novel/saves"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Bizi Games/Omerta Mafia Novel/saves",
+            "replace": "com.Bizi-Games.Omerta-Mafia-Novel/saves"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Bizi Games/Omerta Mafia Novel/saves",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

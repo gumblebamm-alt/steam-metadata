@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796090391,
-  "_history": [],
-  "_change_number": 41662100,
-  "_missing_token": true,
-  "_sha": "cb00a5407cbac83b623cc292a0f82026948820d6",
-  "_size": 5055,
+  "_lastChecked": 1796208619,
+  "_history": [
+    {
+      "buildId": "27031654",
+      "branch": "public",
+      "timeUpdated": 1796057196,
+      "firstSeen": 1796208619,
+      "manifests": {
+        "3473441": {
+          "gid": "3757097528768441693",
+          "size": 466985037,
+          "download": 332963040
+        },
+        "3473442": {
+          "gid": "6147994616609615889",
+          "size": 628917639,
+          "download": 382431984
+        },
+        "3473443": {
+          "gid": "1105659750060133825",
+          "size": 431987743,
+          "download": 324780096
+        }
+      }
+    }
+  ],
+  "_change_number": 41715288,
+  "_missing_token": false,
+  "_sha": "7a2cef6c22a190f8ff48b827f5cc4c2e7dead337",
+  "_size": 7743,
   "appid": "3473440",
   "common": {
     "associations": {
@@ -35,8 +59,8 @@
     "clienticns": "8b0c5cecb305efa6dced4b077d9ee2035c42b790",
     "clienticon": "379e93dd19d3eb1b1111d8b0846b15e030e245c9",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3473440",
     "genres": {
       "0": "4",
@@ -132,13 +156,16 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "0f2edeef106f49b3d4a1f89bbc1d8800d2f9c971/capsule_231x87.jpg",
       "koreana": "98235443958e778ade9c969c12cd6737cfe8f4cc/capsule_231x87_koreana.jpg",
       "schinese": "d27fab1d053d4e038d41790c4a0e482587886e05/capsule_231x87_schinese.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/3473440/announcements/detail/667240179261505701?snr=2___",
+    "steam_release_date": "1796122830",
     "store_asset_mtime": "1792160420",
     "store_tags": {
       "0": "32322",
@@ -175,5 +202,139 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Sparrow Warfare",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SparrowWarfare.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SparrowWarfare.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "SparrowWarfare.x86_64"
+      },
+      "3": {
+        "arguments": "--rendering-driver d3d12",
+        "description": "with D3D12",
+        "description_loc": {
+          "english": "with D3D12"
+        },
+        "executable": "SparrowWarfare.exe",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "3473441": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "332963040",
+          "gid": "3757097528768441693",
+          "size": "466985037"
+        }
+      }
+    },
+    "3473442": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "382431984",
+          "gid": "6147994616609615889",
+          "size": "628917639"
+        }
+      }
+    },
+    "3473443": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "324780096",
+          "gid": "1105659750060133825",
+          "size": "431987743"
+        }
+      }
+    },
+    "baselanguages": "english,german",
+    "branches": {
+      "public": {
+        "buildid": "27031654",
+        "timebuildupdated": "1796044021",
+        "timeupdated": "1796057196"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "NEON AURELIUS",
+    "homepage": "https://neonaurelius.com/",
+    "publisher": "NEON AURELIUS"
+  },
+  "ufs": {
+    "maxnumfiles": "255",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "Godot/app_userdata/SparrowWarfare/saves-{64BitSteamID}"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "WinAppDataRoaming"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "Godot/app_userdata/SparrowWarfare/saves-{64BitSteamID}"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      },
+      "2": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "Godot/app_userdata/SparrowWarfare/saves-{64BitSteamID}"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SavesDir",
+        "pattern": "*",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

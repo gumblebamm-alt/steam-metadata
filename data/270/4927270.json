@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1795120547,
-  "_history": [],
-  "_change_number": 41272378,
-  "_missing_token": true,
-  "_sha": "586bc08a09c17b7182301ec9a5375fb934d0dede",
-  "_size": 2898,
+  "_lastChecked": 1796208657,
+  "_history": [
+    {
+      "buildId": "26791027",
+      "branch": "beta",
+      "timeUpdated": 1795108180,
+      "firstSeen": 1796208657,
+      "manifests": {
+        "4927271": {
+          "gid": "4106301415716523569",
+          "size": 391429444,
+          "download": 148335776
+        },
+        "4927272": {
+          "gid": "438015688706264242",
+          "size": 537792938,
+          "download": 213505152
+        }
+      }
+    },
+    {
+      "buildId": "26791027",
+      "branch": "public",
+      "timeUpdated": 1795109062,
+      "firstSeen": 1796208657,
+      "manifests": {
+        "4927271": {
+          "gid": "4106301415716523569",
+          "size": 391429444,
+          "download": 148335776
+        },
+        "4927272": {
+          "gid": "438015688706264242",
+          "size": 537792938,
+          "download": 213505152
+        }
+      }
+    }
+  ],
+  "_change_number": 41701835,
+  "_missing_token": false,
+  "_sha": "2a66dad4a808a6f6b3faa15a95c0c8dbdad34d2a",
+  "_size": 4908,
   "appid": "4927270",
   "common": {
     "aicontenttype": "1",
@@ -28,8 +65,8 @@
     },
     "clienticon": "b8504594a6b65435062d5d2f6bead7ff7eacaec6",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4927270",
     "genres": {
       "0": "4",
@@ -103,10 +140,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "258dd4f502c81f40e8c18d4a807b4d75049fc90b/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796136410",
     "store_asset_mtime": "1793027628",
     "store_tags": {
       "0": "122",
@@ -129,5 +167,111 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "DELVERS Dragon's Hoard",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "DELVERS.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "DELVERS.app"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4927271": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "148335776",
+          "gid": "4106301415716523569",
+          "size": "391429444"
+        },
+        "public": {
+          "download": "148335776",
+          "gid": "4106301415716523569",
+          "size": "391429444"
+        }
+      }
+    },
+    "4927272": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "beta": {
+          "download": "213505152",
+          "gid": "438015688706264242",
+          "size": "537792938"
+        },
+        "public": {
+          "download": "213505152",
+          "gid": "438015688706264242",
+          "size": "537792938"
+        }
+      }
+    },
+    "branches": {
+      "beta": {
+        "buildid": "26791027",
+        "description": "Private beta testing",
+        "timebuildupdated": "1795108180",
+        "timeupdated": "1795108180"
+      },
+      "public": {
+        "buildid": "26791027",
+        "timebuildupdated": "1795108180",
+        "timeupdated": "1795109062"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Ilia Reingold",
+    "publisher": "Ilia Reingold"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "DELVERS/saves",
+        "pattern": "delvers_save_v*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "DELVERS/saves",
+        "pattern": "delvers_full_save_v6.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

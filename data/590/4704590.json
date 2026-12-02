@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795768097,
-  "_history": [],
-  "_change_number": 41539114,
-  "_missing_token": true,
-  "_sha": "7349eec3c41c2c4a68ce6182984804fdeddcef26",
-  "_size": 4379,
+  "_lastChecked": 1796208649,
+  "_history": [
+    {
+      "buildId": "27074996",
+      "branch": "public",
+      "timeUpdated": 1796172481,
+      "firstSeen": 1796208649,
+      "manifests": {
+        "4704591": {
+          "gid": "1261701438674954110",
+          "size": 2422135070,
+          "download": 656648432
+        }
+      }
+    }
+  ],
+  "_change_number": 41723526,
+  "_missing_token": false,
+  "_sha": "44a9c39e5182c46e07fbc6dd8dc3e4fe1094b9eb",
+  "_size": 5968,
   "appid": "4704590",
   "common": {
     "associations": {
@@ -38,9 +52,9 @@
     },
     "clienticon": "3430093765bc81a86b6ceba9e99e685c61c9b70a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4704590",
     "genres": {
       "0": "4",
@@ -120,10 +134,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9c25a69b13b02dd5846b339c69289a8dafb2b66a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1795745824",
     "store_tags": {
       "0": "3834",
@@ -200,5 +215,74 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Veiled Moon - Tengu",
+    "launch": {
+      "0": {
+        "executable": "The Veiled Moon - Tengu.exe"
+      }
+    }
+  },
+  "depots": {
+    "4704591": {
+      "manifests": {
+        "public": {
+          "download": "656648432",
+          "gid": "1261701438674954110",
+          "size": "2422135070"
+        }
+      }
+    },
+    "baselanguages": "arabic,english,french,german,japanese,koreana,portuguese,russian,schinese,spanish,tchinese",
+    "branches": {
+      "public": {
+        "buildid": "27074996",
+        "timebuildupdated": "1796172480",
+        "timeupdated": "1796172481"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "BulsarGames",
+    "homepage": "https://www.bulsargames.com/the-veiled-moon-tengu/",
+    "publisher": "CellXU Co., Ltd."
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "BulsarGames/The Veiled Moon - Tengu",
+            "replace": "unity3d/BulsarGames/The Veiled Moon - Tengu"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "BulsarGames/The Veiled Moon - Tengu",
+            "replace": "BulsarGames/The Veiled Moon - Tengu"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "BulsarGames/The Veiled Moon - Tengu",
+        "pattern": "save.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795984219,
-  "_history": [],
-  "_change_number": 41625318,
-  "_missing_token": true,
-  "_sha": "a847865149941546996ee179017647db24b2dd87",
-  "_size": 2898,
+  "_lastChecked": 1796208605,
+  "_history": [
+    {
+      "buildId": "27064800",
+      "branch": "public",
+      "timeUpdated": 1796142417,
+      "firstSeen": 1796208605,
+      "manifests": {
+        "2371451": {
+          "gid": "102171039996139736",
+          "size": 212688997,
+          "download": 101217488
+        },
+        "2371452": {
+          "gid": "269913574638971369",
+          "size": 213196109,
+          "download": 94405456
+        }
+      }
+    }
+  ],
+  "_change_number": 41707174,
+  "_missing_token": false,
+  "_sha": "c0233bf66da397539efe92fc9140e6719193e54c",
+  "_size": 4520,
   "appid": "2371450",
   "common": {
     "aicontenttype": "1",
@@ -32,9 +51,9 @@
     "clienticon": "711598574142e70d6b2d84702be1bf2012d3936f",
     "clienttga": "7462b03364e84666c3838447cc411f2d12f94557",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2371450",
     "genres": {
       "0": "25",
@@ -104,10 +123,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9c144e0124f07bcf2650637ba64a6bddd2461b64/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796144305",
     "store_asset_mtime": "1795966679",
     "store_tags": {
       "0": "3834",
@@ -141,5 +161,92 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "oceanexplorer",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "OceanExplorer.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "OceanExplorer.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "OceanExplorer.exe"
+      }
+    }
+  },
+  "depots": {
+    "2371451": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "101217488",
+          "gid": "102171039996139736",
+          "size": "212688997"
+        }
+      }
+    },
+    "2371452": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "94405456",
+          "gid": "269913574638971369",
+          "size": "213196109"
+        }
+      }
+    },
+    "baselanguages": "english,japanese",
+    "branches": {
+      "public": {
+        "buildid": "27064800",
+        "timebuildupdated": "1796142406",
+        "timeupdated": "1796142417"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Finger tip",
+    "publisher": "Finger tip"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "finger-tip/ocean/2371450",
+            "replace": "net.smartphone.games.ocean/2371450"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "finger-tip/ocean/2371450",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

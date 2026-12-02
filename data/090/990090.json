@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795851976,
+  "_lastChecked": 1796208594,
   "_history": [
     {
       "buildId": "3858942",
@@ -13,30 +13,72 @@
           "download": 91955712
         }
       }
+    },
+    {
+      "buildId": "3858942",
+      "branch": "legacy",
+      "timeUpdated": 1558845542,
+      "firstSeen": 1796208594,
+      "manifests": {
+        "990091": {
+          "gid": "6120745463521934575",
+          "size": 99808834,
+          "download": 91955712
+        }
+      }
+    },
+    {
+      "buildId": "27075948",
+      "branch": "public",
+      "timeUpdated": 1796175863,
+      "firstSeen": 1796208594,
+      "manifests": {
+        "990091": {
+          "gid": "6120745463521934575",
+          "size": 99808834,
+          "download": 91955712
+        },
+        "990092": {
+          "gid": "7260416574757794646",
+          "size": 266986570,
+          "download": 195974592
+        },
+        "990093": {
+          "gid": "1714095446867820296",
+          "size": 299765863,
+          "download": 207975984
+        },
+        "990094": {
+          "gid": "6224436527983090205",
+          "size": 276789944,
+          "download": 200067248
+        }
+      }
     }
   ],
-  "_change_number": 41587733,
+  "_change_number": 41724548,
   "_missing_token": false,
-  "_sha": "31f8a907aee8ac475654b5a40742ee6b474723d0",
-  "_size": 3950,
+  "_sha": "96f8fa55d04b02256248fd0b9974933c303c8fac",
+  "_size": 5713,
   "appid": "990090",
   "common": {
     "associations": {
       "0": {
-        "name": "Outis Media",
+        "name": "Happy Harpy Inc",
         "type": "developer"
       },
       "1": {
-        "name": "Outis Media",
+        "name": "Happy Harpy Inc",
         "type": "publisher"
       },
       "2": {
-        "name": "Outis Media",
+        "name": "Happy Harpy Inc",
         "type": "franchise"
       }
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
       "category_62": "1"
     },
     "clienticon": "4685123a7284a153c8d5df13491f326550fdce5a",
@@ -45,9 +87,10 @@
     "community_visible_stats": "1",
     "gameid": "990090",
     "genres": {
-      "0": "23",
-      "1": "28",
-      "2": "37"
+      "0": "4",
+      "1": "23",
+      "2": "28",
+      "3": "37"
     },
     "header_image": {
       "english": "8b0048fb836fdf8b5b4dfbf4f03d50be8f7e33ee/header.jpg"
@@ -115,7 +158,9 @@
     "name": "The Dandelion Girl: Don't You Remember Me?",
     "original_release_date": "1562914800",
     "osarch": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows,macos,linux",
     "primary_genre": "28",
     "releasestate": "released",
     "review_percentage": "96",
@@ -139,11 +184,11 @@
       "18": "4182",
       "19": "6650",
       "2": "599",
-      "3": "3799",
-      "4": "4947",
-      "5": "3942",
-      "6": "4085",
-      "7": "597",
+      "3": "597",
+      "4": "3799",
+      "5": "4947",
+      "6": "3942",
+      "7": "4085",
       "8": "4726",
       "9": "3871"
     },
@@ -159,10 +204,40 @@
     "launch": {
       "0": {
         "config": {
+          "betakey": "public,directors_cut_test",
           "oslist": "windows"
         },
+        "description": "Launch Director's Cut",
+        "description_loc": {
+          "english": "Launch Director's Cut"
+        },
+        "executable": "TheDandelionGirlDirectorsCut.exe"
+      },
+      "1": {
+        "config": {
+          "betakey": "public,directors_cut_test",
+          "oslist": "linux"
+        },
+        "executable": "TheDandelionGirlDirectorsCut.sh"
+      },
+      "2": {
+        "config": {
+          "betakey": "public,directors_cut_test",
+          "oslist": "macos"
+        },
+        "executable": "TheDandelionGirlDirectorsCut.app"
+      },
+      "3": {
+        "config": {
+          "betakey": "legacy",
+          "oslist": "windows"
+        },
+        "description": "Launch Original 2019 Edition",
+        "description_loc": {
+          "english": "Launch Original 2019 Edition"
+        },
         "executable": "dggame.exe",
-        "type": "none"
+        "type": "default"
       }
     }
   },
@@ -172,6 +247,11 @@
         "oslist": "windows"
       },
       "manifests": {
+        "legacy": {
+          "download": "91955712",
+          "gid": "6120745463521934575",
+          "size": "99808834"
+        },
         "public": {
           "download": "91955712",
           "gid": "6120745463521934575",
@@ -179,17 +259,60 @@
         }
       }
     },
+    "990092": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "195974592",
+          "gid": "7260416574757794646",
+          "size": "266986570"
+        }
+      }
+    },
+    "990093": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "207975984",
+          "gid": "1714095446867820296",
+          "size": "299765863"
+        }
+      }
+    },
+    "990094": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "200067248",
+          "gid": "6224436527983090205",
+          "size": "276789944"
+        }
+      }
+    },
     "branches": {
-      "public": {
+      "legacy": {
         "buildid": "3858942",
+        "description": "Original 2019 Release",
         "timebuildupdated": "1558845528",
         "timeupdated": "1558845542"
+      },
+      "public": {
+        "buildid": "27075948",
+        "timebuildupdated": "1796175863",
+        "timeupdated": "1796175863"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
-    "developer": "Outis Media",
+    "developer": "Happy Harpy Inc",
     "isfreeapp": "1",
-    "publisher": "Outis Media"
+    "publisher": "Happy Harpy Inc"
   }
 }

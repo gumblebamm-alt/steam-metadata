@@ -1,10 +1,80 @@
 {
-  "_lastChecked": 1794866514,
-  "_history": [],
-  "_change_number": 41035114,
-  "_missing_token": true,
-  "_sha": "f31dff9fae8729748f08b7a59da9ca3091c46c5e",
-  "_size": 3802,
+  "_lastChecked": 1796208662,
+  "_history": [
+    {
+      "buildId": "25763520",
+      "branch": "electron",
+      "timeUpdated": 1791324475,
+      "firstSeen": 1796208662,
+      "manifests": {
+        "5056951": {
+          "gid": "5040385834942501407",
+          "size": 1979648225,
+          "download": 1367050544
+        },
+        "5056952": {
+          "gid": "7057852168537508870",
+          "size": 1873323621,
+          "download": 1292869280
+        },
+        "5056953": {
+          "gid": "4436490759027432681",
+          "size": 1877926006,
+          "download": 1233296160
+        }
+      }
+    },
+    {
+      "buildId": "27075227",
+      "branch": "native",
+      "timeUpdated": 1796173406,
+      "firstSeen": 1796208662,
+      "manifests": {
+        "5056951": {
+          "gid": "2490518982647890984",
+          "size": 15158658326,
+          "download": 8182108320
+        },
+        "5056952": {
+          "gid": "8837392281369395897",
+          "size": 15512937582,
+          "download": 8297248608
+        },
+        "5056953": {
+          "gid": "4436490759027432681",
+          "size": 1877926006,
+          "download": 1233296160
+        }
+      }
+    },
+    {
+      "buildId": "27064896",
+      "branch": "public",
+      "timeUpdated": 1796142591,
+      "firstSeen": 1796208662,
+      "manifests": {
+        "5056951": {
+          "gid": "1906597053553430416",
+          "size": 15155935343,
+          "download": 8181677920
+        },
+        "5056952": {
+          "gid": "1465560351513200337",
+          "size": 15070522047,
+          "download": 8157772432
+        },
+        "5056953": {
+          "gid": "6360434149634775323",
+          "size": 14960675530,
+          "download": 8106568480
+        }
+      }
+    }
+  ],
+  "_change_number": 41723066,
+  "_missing_token": false,
+  "_sha": "e7427d34377213d06b2bf32ec95a629b72286cdf",
+  "_size": 6771,
   "appid": "5056950",
   "common": {
     "aicontenttype": "1",
@@ -41,6 +111,7 @@
     "clienticns": "024608ee13f97b03e092889116f2eccdd5047432",
     "clienticon": "070179f4fac0f11531733d4621f8ee4025b7cae2",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
     "eulas": {
       "0": {
@@ -50,7 +121,6 @@
         "version": "3"
       }
     },
-    "exfgls": "8",
     "gameid": "5056950",
     "genres": {
       "0": "1",
@@ -135,10 +205,11 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9bd3093533b503a2440150ba5372daf75ebd4528/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796144495",
     "store_asset_mtime": "1794863246",
     "store_tags": {
       "0": "19",
@@ -169,5 +240,151 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "mythorune",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "mythorune.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "--no-sandbox",
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "mythorune",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Mythorune.app"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "4",
+    "steaminputmanifestpath": "controller_config/game_actions_5056950.vdf"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5056951": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "electron": {
+          "download": "1367050544",
+          "gid": "5040385834942501407",
+          "size": "1979648225"
+        },
+        "native": {
+          "download": "8182108320",
+          "gid": "2490518982647890984",
+          "size": "15158658326"
+        },
+        "public": {
+          "download": "8181677920",
+          "gid": "1906597053553430416",
+          "size": "15155935343"
+        }
+      }
+    },
+    "5056952": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "electron": {
+          "download": "1292869280",
+          "gid": "7057852168537508870",
+          "size": "1873323621"
+        },
+        "native": {
+          "download": "8297248608",
+          "gid": "8837392281369395897",
+          "size": "15512937582"
+        },
+        "public": {
+          "download": "8157772432",
+          "gid": "1465560351513200337",
+          "size": "15070522047"
+        }
+      }
+    },
+    "5056953": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "electron": {
+          "download": "1233296160",
+          "gid": "4436490759027432681",
+          "size": "1877926006"
+        },
+        "native": {
+          "download": "1233296160",
+          "gid": "4436490759027432681",
+          "size": "1877926006"
+        },
+        "public": {
+          "download": "8106568480",
+          "gid": "6360434149634775323",
+          "size": "14960675530"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "electron": {
+        "buildid": "25763520",
+        "description": "depricated node.js, babylon.js build",
+        "timebuildupdated": "1791324475",
+        "timeupdated": "1791324475"
+      },
+      "native": {
+        "buildid": "27075227",
+        "description": "c++ rebuild",
+        "timebuildupdated": "1796173406",
+        "timeupdated": "1796173406"
+      },
+      "public": {
+        "buildid": "27064896",
+        "timebuildupdated": "1796142590",
+        "timeupdated": "1796142591"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Team Mythorune",
+    "publisher": "Team Mythorune"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "saves",
+        "pattern": "*.json",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

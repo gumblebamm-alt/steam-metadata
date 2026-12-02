@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796090434,
-  "_history": [],
-  "_change_number": 41676564,
-  "_missing_token": true,
-  "_sha": "816f38792d79fae48b438e78e35868cdda503c2d",
-  "_size": 3821,
+  "_lastChecked": 1796208664,
+  "_history": [
+    {
+      "buildId": "27032017",
+      "branch": "public",
+      "timeUpdated": 1796045052,
+      "firstSeen": 1796208664,
+      "manifests": {
+        "5097111": {
+          "gid": "8994525631965690238",
+          "size": 2008899091,
+          "download": 1868959312
+        },
+        "5097112": {
+          "gid": "1538467790008833601",
+          "size": 1445418843,
+          "download": 1379258784
+        },
+        "5097113": {
+          "gid": "8120618465765493413",
+          "size": 1546454427,
+          "download": 1408626176
+        }
+      }
+    }
+  ],
+  "_change_number": 41728453,
+  "_missing_token": false,
+  "_sha": "7b5e882fb15bea3487f231117eedcbbda722f87e",
+  "_size": 5485,
   "appid": "5097110",
   "common": {
     "aicontenttype": "1",
@@ -34,9 +58,9 @@
     },
     "clienticon": "3bfe83529e2cec7309ad7d293a04252c74d69b02",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5097110",
     "genres": {
       "0": "1",
@@ -122,10 +146,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "63fca0e8f6eb2699a7161e7ac71880a08eb9744e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796186645",
     "store_asset_mtime": "1796062744",
     "store_tags": {
       "0": "42804",
@@ -183,5 +208,97 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SLICKWAVE",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SLICKWAVE.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "SLICKWAVE.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SLICKWAVE.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5097111": {
+      "manifests": {
+        "public": {
+          "download": "1868959312",
+          "gid": "8994525631965690238",
+          "size": "2008899091"
+        }
+      }
+    },
+    "5097112": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1379258784",
+          "gid": "1538467790008833601",
+          "size": "1445418843"
+        }
+      }
+    },
+    "5097113": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1408626176",
+          "gid": "8120618465765493413",
+          "size": "1546454427"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27032017",
+        "timebuildupdated": "1796045052",
+        "timeupdated": "1796045052"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "SLICK3R",
+    "homepage": "https://slickwave.pro/",
+    "publisher": "SLICK3R"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/SLICKWAVE",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

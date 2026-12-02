@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1795478015,
-  "_history": [],
-  "_change_number": 41394938,
-  "_missing_token": true,
-  "_sha": "257ebcad1f6bb9933914dcb192eb027074c4bc75",
-  "_size": 3794,
+  "_lastChecked": 1796208650,
+  "_history": [
+    {
+      "buildId": "26865826",
+      "branch": "beta",
+      "timeUpdated": 1795431892,
+      "firstSeen": 1796208650,
+      "manifests": {
+        "4730131": {
+          "gid": "3790930721158709379",
+          "size": 553115982,
+          "download": 204812432
+        },
+        "4730132": {
+          "gid": "3253259897275177058",
+          "size": 485335215,
+          "download": 175043216
+        }
+      }
+    },
+    {
+      "buildId": "26865826",
+      "branch": "public",
+      "timeUpdated": 1795433878,
+      "firstSeen": 1796208650,
+      "manifests": {
+        "4730131": {
+          "gid": "3790930721158709379",
+          "size": 553115982,
+          "download": 204812432
+        },
+        "4730132": {
+          "gid": "3253259897275177058",
+          "size": 485335215,
+          "download": 175043216
+        }
+      }
+    }
+  ],
+  "_change_number": 41707320,
+  "_missing_token": false,
+  "_sha": "2f74b8ac9ec902a33c14c473492ed367948cfb49",
+  "_size": 5787,
   "appid": "4730130",
   "common": {
     "aicontenttype": "1",
@@ -31,9 +68,9 @@
     },
     "clienticon": "04e642e7f4b61d4f251d5a4fa4f0667704c19b76",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4730130",
     "genres": {
       "0": "23",
@@ -104,11 +141,12 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "af23e75b491cb821316e011c364cca7697de13bb/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/app/4730130",
+    "steam_release_date": "1796144482",
     "store_asset_mtime": "1795455788",
     "store_tags": {
       "0": "9",
@@ -178,5 +216,109 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "AITA The Dark Domain",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "windows/AITA.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "AITA The Dark Domain.app"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4730131": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "204812432",
+          "gid": "3790930721158709379",
+          "size": "553115982"
+        },
+        "public": {
+          "download": "204812432",
+          "gid": "3790930721158709379",
+          "size": "553115982"
+        }
+      }
+    },
+    "4730132": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "beta": {
+          "download": "175043216",
+          "gid": "3253259897275177058",
+          "size": "485335215"
+        },
+        "public": {
+          "download": "175043216",
+          "gid": "3253259897275177058",
+          "size": "485335215"
+        }
+      }
+    },
+    "branches": {
+      "beta": {
+        "buildid": "26865826",
+        "description": "Public Beta",
+        "timebuildupdated": "1795431890",
+        "timeupdated": "1795431892"
+      },
+      "public": {
+        "buildid": "26865826",
+        "timebuildupdated": "1795431890",
+        "timeupdated": "1795433878"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Tommyruin",
+    "homepage": "https://aitatdd.com",
+    "publisher": "Hubble House Games"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "WinAppDataRoaming"
+      },
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "aita-the-dark-domain/steam-cloud/{64BitSteamID}",
+        "pattern": "*.json",
+        "root": "gameinstall"
+      }
+    }
+  }
 }
