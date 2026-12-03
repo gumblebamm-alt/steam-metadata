@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796208666,
-  "_history": [],
-  "_change_number": 41738172,
-  "_missing_token": true,
-  "_sha": "1144d3a93d0bab51a614a7de0de1224c17d944f8",
-  "_size": 3183,
+  "_lastChecked": 1796310296,
+  "_history": [
+    {
+      "buildId": "27098227",
+      "branch": "public",
+      "timeUpdated": 1796244569,
+      "firstSeen": 1796310296,
+      "manifests": {
+        "5164821": {
+          "gid": "321110535772466180",
+          "size": 1622116972,
+          "download": 1411075968
+        }
+      }
+    }
+  ],
+  "_change_number": 41760053,
+  "_missing_token": false,
+  "_sha": "d1091bbf658a9e27ed6ec8623ad1c9f19fdc4bc4",
+  "_size": 4583,
   "appid": "5164820",
   "common": {
     "associations": {
@@ -33,6 +47,7 @@
     },
     "clienticon": "b763a86c34e9ff429514c8e8a3e39ad1c5272e47",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -40,7 +55,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5164820",
     "genres": {
       "0": "25",
@@ -113,11 +127,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a2467dba7c6cc7d2a4a20ebaae6eb8f33e601c89/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796206957",
+    "steam_release_date": "1796235198",
+    "store_asset_mtime": "1796234707",
     "store_tags": {
       "0": "5537",
       "1": "1738",
@@ -144,5 +159,74 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Experiment 15",
+    "launch": {
+      "0": {
+        "arguments": "-ini:Engine:[OnlineSubsystemSteam]:SteamDevAppId=5164820 -ini:Engine:[OnlineSubsystemSteam]:bRelaunchInSteam=False",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "HorrorGame2P.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5164821": {
+      "manifests": {
+        "public": {
+          "download": "1411075968",
+          "gid": "321110535772466180",
+          "size": "1622116972"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27098227",
+        "timebuildupdated": "1796244087",
+        "timeupdated": "1796244569"
+      }
+    }
+  },
+  "extended": {
+    "developer": "HumanGen Games",
+    "publisher": "HumanGen Games"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "Epic/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "Epic/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "HorrorGame2P/Saved/SaveGames",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

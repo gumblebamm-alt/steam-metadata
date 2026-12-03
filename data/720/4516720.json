@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1794866497,
-  "_history": [],
-  "_change_number": 41011083,
-  "_missing_token": true,
-  "_sha": "696fbd62d1b7bd99306127e377e475ef5dfa155c",
-  "_size": 4867,
+  "_lastChecked": 1796310272,
+  "_history": [
+    {
+      "buildId": "27104418",
+      "branch": "public",
+      "timeUpdated": 1796264706,
+      "firstSeen": 1796310272,
+      "manifests": {
+        "4516721": {
+          "gid": "2603165720816938202",
+          "size": 433731850,
+          "download": 97521440
+        }
+      }
+    }
+  ],
+  "_change_number": 41787427,
+  "_missing_token": false,
+  "_sha": "49dfbe38a79a67eaaa8431fd6468ad9d83cf78cb",
+  "_size": 5949,
   "appid": "4516720",
   "common": {
     "associations": {
@@ -33,8 +47,8 @@
     },
     "clienticon": "0de7f0e83a6c1ff708b5ff90365c5cbfb6fb2a0a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4516720",
     "genres": {
       "0": "25",
@@ -108,10 +122,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "9d4de30ae66b2cad2584a267d35aa9cba948a434/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796230812",
     "store_asset_mtime": "1792431531",
     "store_tags": {
       "0": "122",
@@ -239,5 +256,55 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Rune Tale",
+    "launch": {
+      "0": {
+        "executable": "Rune Tale.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-force-d3d11",
+        "description": "DirectX 11 (If you are having \"Not Responding\" issue)",
+        "description_loc": {
+          "english": "DirectX 11 (If you are having \"Not Responding\" issue)"
+        },
+        "executable": "Rune Tale.exe"
+      }
+    }
+  },
+  "depots": {
+    "4516721": {
+      "manifests": {
+        "public": {
+          "download": "97521440",
+          "gid": "2603165720816938202",
+          "size": "433731850"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27104418",
+        "timebuildupdated": "1796264590",
+        "timeupdated": "1796264706"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "NotNull",
+    "publisher": "NotNull"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "NotNull/Rune Tale/Saves",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793384009,
+  "_lastChecked": 1796310257,
   "_history": [
     {
       "buildId": "24774971",
@@ -15,10 +15,10 @@
       }
     }
   ],
-  "_change_number": 39489195,
+  "_change_number": 41637136,
   "_missing_token": false,
-  "_sha": "9ccbcc01d5c8e0a12372c54ba2ab01ec7befd6d2",
-  "_size": 8649,
+  "_sha": "6ed93c7cab0d52ae1264f996e7cb899d36922b36",
+  "_size": 8964,
   "appid": "3864890",
   "common": {
     "aicontenttype": "1",
@@ -149,7 +149,7 @@
     "oslist": "windows",
     "primary_genre": "3",
     "releasestate": "released",
-    "review_percentage": "75",
+    "review_percentage": "76",
     "review_score": "6",
     "small_capsule": {
       "english": "a4db72f439802177eaacbf1094178d0b98106cc0/capsule_231x87.jpg",
@@ -262,11 +262,18 @@
           "oslist": "windows"
         },
         "executable": "Emberstorm.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Emberstorm.x86_64"
       }
     },
     "steamconfigurator3rdpartynative": "65524",
     "steamcontrollertemplateindex": "2",
-    "steamdecktouchscreen": "5"
+    "steamdecktouchscreen": "1"
   },
   "depots": {
     "228989": {
@@ -296,6 +303,13 @@
         }
       }
     },
+    "3864892": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {}
+    },
     "branches": {
       "public": {
         "buildid": "24774971",
@@ -312,22 +326,25 @@
   "ufs": {
     "maxnumfiles": "5000",
     "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "IGNICORVUS_STUDIOS/Emberstorm",
         "pattern": "*.save",
-        "platforms": {
-          "1": "Windows"
-        },
         "recursive": "1",
         "root": "WinAppDataLocalLow"
       },
       "1": {
         "path": "IGNICORVUS_STUDIOS/Emberstorm",
         "pattern": "*.save_UnEncrypt",
-        "platforms": {
-          "1": "Windows"
-        },
         "recursive": "1",
         "root": "WinAppDataLocalLow"
       }

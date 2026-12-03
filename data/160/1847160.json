@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794552215,
+  "_lastChecked": 1796310233,
   "_history": [
     {
       "buildId": "22115881",
@@ -52,12 +52,30 @@
           "download": 39717106208
         }
       }
+    },
+    {
+      "buildId": "27111446",
+      "branch": "public",
+      "timeUpdated": 1796294006,
+      "firstSeen": 1796310233,
+      "manifests": {
+        "1847161": {
+          "gid": "573520253397720035",
+          "size": 45450651525,
+          "download": 39673509424
+        },
+        "1847162": {
+          "gid": "5757544312632671811",
+          "size": 46056552111,
+          "download": 40142691760
+        }
+      }
     }
   ],
-  "_change_number": 40901643,
+  "_change_number": 41783988,
   "_missing_token": false,
-  "_sha": "b02d1053a977b931d2258e28b3a2513fe0442420",
-  "_size": 5347,
+  "_sha": "fe1efa58d90dbf502a84ad9ccf8b191c9d1bb4c5",
+  "_size": 5890,
   "appid": "1847160",
   "common": {
     "associations": {
@@ -183,8 +201,9 @@
       "tchinese": "約翰尼·男孩: 紅月之吻"
     },
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "25",
     "releasestate": "released",
     "small_capsule": {
@@ -203,8 +222,8 @@
       "15": "4345",
       "16": "4667",
       "17": "19",
-      "18": "4106",
-      "19": "6426",
+      "18": "492",
+      "19": "4106",
       "2": "1721",
       "3": "1742",
       "4": "5716",
@@ -260,29 +279,59 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "Johnny Boy Red Moons Kiss",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Johnny Boy Red Moons Kiss.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Johnny Boy Red Moons Kiss.x86_64"
       }
     }
   },
   "depots": {
     "1847161": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "39717106208",
-          "gid": "4587492719715433269",
-          "size": "45445565473"
+          "download": "39673509424",
+          "gid": "573520253397720035",
+          "size": "45450651525"
+        }
+      }
+    },
+    "1847162": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "40142691760",
+          "gid": "5757544312632671811",
+          "size": "46056552111"
         }
       }
     },
     "baselanguages": "english,german,french,italian,spanish,schinese,tchinese,russian,japanese,brazilian",
     "branches": {
       "public": {
-        "buildid": "26635414",
-        "timebuildupdated": "1794542962",
-        "timeupdated": "1794547085"
+        "buildid": "27111446",
+        "timebuildupdated": "1796290061",
+        "timeupdated": "1796294006"
       }
     }
   },

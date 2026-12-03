@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796208637,
-  "_history": [],
-  "_change_number": 41733329,
-  "_missing_token": true,
-  "_sha": "e3d290014f78eb59b2f1970d68dbfb0a13739dec",
-  "_size": 3558,
+  "_lastChecked": 1796310266,
+  "_history": [
+    {
+      "buildId": "27110884",
+      "branch": "public",
+      "timeUpdated": 1796288675,
+      "firstSeen": 1796310266,
+      "manifests": {
+        "4255191": {
+          "gid": "1791253898809084759",
+          "size": 337536334,
+          "download": 176923664
+        },
+        "4255192": {
+          "gid": "3340049912582258692",
+          "size": 455125115,
+          "download": 190006400
+        }
+      }
+    }
+  ],
+  "_change_number": 41778590,
+  "_missing_token": false,
+  "_sha": "38af696cc4bd24cc54fa064116459a8869744246",
+  "_size": 5300,
   "appid": "4255190",
   "common": {
     "aicontenttype": "1",
@@ -37,9 +56,9 @@
     },
     "clienticon": "6336d93e4840d4c4cfdbf5a0001530d06870472d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4255190",
     "genres": {
       "0": "4",
@@ -112,10 +131,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "2eb4371240888749789eacf8a01e05bc03f3c60f/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796230915",
     "store_asset_mtime": "1793087459",
     "store_tags": {
       "0": "1738",
@@ -166,5 +186,93 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Cats Around Us Yarn Ball",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Cats Around Us Yarn Ball.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Cats Around Us Yarn Ball",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4255191": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "176923664",
+          "gid": "1791253898809084759",
+          "size": "337536334"
+        }
+      }
+    },
+    "4255192": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "190006400",
+          "gid": "3340049912582258692",
+          "size": "455125115"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27110884",
+        "timebuildupdated": "1796288556",
+        "timeupdated": "1796288675"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Noobzilla",
+    "homepage": "https://noobzilla.games/",
+    "publisher": "Noobzilla"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "200000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "CatsAroundUsYarnBall/User Data/Default/IndexedDB",
+            "replace": ".config/CatsAroundUsYarnBall/Default/IndexedDB/"
+          }
+        },
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "CatsAroundUsYarnBall/User Data/Default/IndexedDB",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

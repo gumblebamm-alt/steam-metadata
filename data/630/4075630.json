@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1792731002,
-  "_history": [],
-  "_change_number": 40144685,
-  "_missing_token": true,
-  "_sha": "e69948ec04948c77cf2878b2df91992f07d12cfc",
-  "_size": 3297,
+  "_lastChecked": 1796310261,
+  "_history": [
+    {
+      "buildId": "27111901",
+      "branch": "public",
+      "timeUpdated": 1796291401,
+      "firstSeen": 1796310261,
+      "manifests": {
+        "4075632": {
+          "gid": "1393958713344009615",
+          "size": 76754164,
+          "download": 46930752
+        },
+        "4075633": {
+          "gid": "5751183468260805500",
+          "size": 113965448,
+          "download": 52216112
+        }
+      }
+    }
+  ],
+  "_change_number": 41781247,
+  "_missing_token": false,
+  "_sha": "e4f62769d25cc0d61c0e3caf66bc6ca2df51f511",
+  "_size": 4884,
   "appid": "4075630",
   "common": {
     "associations": {
@@ -31,8 +50,8 @@
     },
     "clienticon": "a164ae4d3a755e60e2365c2d85aeb6fcb35b54d1",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4075630",
     "genres": {
       "0": "4",
@@ -110,11 +129,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d54b921c0ad28d287e50096b7b1bb424f8ef37e1/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1792701891",
+    "steam_release_date": "1796252588",
+    "store_asset_mtime": "1796249681",
     "store_tags": {
       "0": "1320952",
       "1": "1084988",
@@ -153,5 +173,91 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Bloomies",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Bloomies.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Bloomies.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "4075632": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "46930752",
+          "gid": "1393958713344009615",
+          "size": "76754164"
+        }
+      }
+    },
+    "4075633": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "52216112",
+          "gid": "5751183468260805500",
+          "size": "113965448"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27111901",
+        "timebuildupdated": "1796291363",
+        "timeupdated": "1796291401"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Silvanuz",
+    "homepage": "https://linktr.ee/bloomies_game",
+    "publisher": "Silvanuz"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "100520000",
+    "savefiles": {
+      "0": {
+        "path": "Godot\\app_userdata\\Bloomies\\Saves\\",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "godot/app_userdata/Bloomies/Saves/*.*",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Linux"
+        },
+        "recursive": "1",
+        "root": "LinuxXdgDataHome"
+      }
+    }
+  }
 }

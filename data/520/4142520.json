@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1794513280,
-  "_history": [],
-  "_change_number": 40871968,
-  "_missing_token": true,
-  "_sha": "ab9d6049aab8d98fff043510d129c0239aee8808",
-  "_size": 3902,
+  "_lastChecked": 1796310263,
+  "_history": [
+    {
+      "buildId": "20664853",
+      "branch": "local",
+      "timeUpdated": 1767861632,
+      "firstSeen": 1796310263,
+      "manifests": {
+        "4142521": {
+          "gid": "2851884975440647340",
+          "size": 258637151,
+          "download": 109919040
+        }
+      }
+    },
+    {
+      "buildId": "27089051",
+      "branch": "public",
+      "timeUpdated": 1796219382,
+      "firstSeen": 1796310263,
+      "manifests": {
+        "4142521": {
+          "gid": "5410167082627216508",
+          "size": 853525291,
+          "download": 113172992
+        }
+      }
+    }
+  ],
+  "_change_number": 41778363,
+  "_missing_token": false,
+  "_sha": "48b808ade5b1c303b681d7c9411a632b3ee19ffe",
+  "_size": 6944,
   "appid": "4142520",
   "common": {
     "associations": {
@@ -27,8 +54,8 @@
     },
     "clienticon": "20e8d821cf9f6da2dae5c3f6f19b4337f92c6a46",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4142520",
     "genres": {
       "0": "4",
@@ -114,11 +141,75 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "076062838e8bd4ff0bdd33783bbff23936724eab/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1793720718",
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC",
+        "requires_h264": "1",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "3",
+      "steam_machine_tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        }
+      },
+      "test_timestamp": "1795617840",
+      "tested_build_id": "26807013",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
+    "steam_release_date": "1796229811",
+    "store_asset_mtime": "1796233191",
     "store_tags": {
       "0": "1084988",
       "1": "1716",
@@ -185,5 +276,67 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "MANIFESTO",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "MANIFESTO.exe"
+      }
+    },
+    "steamcontrollertemplateindex": "2",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4142521": {
+      "manifests": {
+        "local": {
+          "download": "109919040",
+          "gid": "2851884975440647340",
+          "size": "258637151"
+        },
+        "public": {
+          "download": "113172992",
+          "gid": "5410167082627216508",
+          "size": "853525291"
+        }
+      }
+    },
+    "branches": {
+      "local": {
+        "buildid": "20664853",
+        "description": "Local Content Server",
+        "lcsrequired": "1",
+        "timebuildupdated": "1762265634",
+        "timeupdated": "1767861632"
+      },
+      "public": {
+        "buildid": "27089051",
+        "timebuildupdated": "1796219148",
+        "timeupdated": "1796219382"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Breakpoint Games",
+    "publisher": "No More Robots"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Breakpoint Games/MANIFESTO/",
+        "pattern": "*.data",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

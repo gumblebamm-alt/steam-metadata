@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1794986782,
-  "_history": [],
-  "_change_number": 41178480,
-  "_missing_token": true,
-  "_sha": "8d9c50825c1b6117231922c758a520bec62e2860",
-  "_size": 5031,
+  "_lastChecked": 1796310272,
+  "_history": [
+    {
+      "buildId": "26878612",
+      "branch": "public",
+      "timeUpdated": 1795471098,
+      "firstSeen": 1796310272,
+      "manifests": {
+        "4519101": {
+          "gid": "5714079046721359173",
+          "size": 146775113,
+          "download": 112624752
+        },
+        "4519102": {
+          "gid": "8337724865059964383",
+          "size": 219351570,
+          "download": 126834240
+        }
+      }
+    }
+  ],
+  "_change_number": 41788753,
+  "_missing_token": false,
+  "_sha": "e7157a1d0b0584885cc5654141d94f3141a80fd8",
+  "_size": 6875,
   "appid": "4519100",
   "common": {
     "associations": {
@@ -37,9 +56,9 @@
     },
     "clienticon": "3e814cf828d6f023e3c06ac6faa1ee736a85dd60",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4519100",
     "genres": {
       "0": "23",
@@ -112,7 +131,7 @@
     "osextended": "macos64",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "63427139fc2baddda05ade2cd81bc2f613e4e44e/capsule_231x87.jpg"
     },
@@ -177,7 +196,8 @@
         }
       }
     },
-    "store_asset_mtime": "1788272118",
+    "steam_release_date": "1796306444",
+    "store_asset_mtime": "1796256548",
     "store_tags": {
       "0": "599",
       "1": "87918",
@@ -207,5 +227,97 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Hammer & Harvest",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "hammer_and_harvest_dwarven_roots/hammer_and_harvest_dwarven_roots.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "hammer_and_harvest_dwarven_roots.app"
+      }
+    }
+  },
+  "depots": {
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4519101": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "112624752",
+          "gid": "5714079046721359173",
+          "size": "146775113"
+        }
+      }
+    },
+    "4519102": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "126834240",
+          "gid": "8337724865059964383",
+          "size": "219351570"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "26878612",
+        "timebuildupdated": "1795471086",
+        "timeupdated": "1795471098"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Falcon Development LLC",
+    "homepage": "https://hammerharvest.com/",
+    "publisher": "Falcon Development LLC"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "250000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "hammer_and_harvest_dwarven_roots",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "WinAppDataLocal"
+      },
+      "1": {
+        "addpath": "com.falcondevelopment.hammerandharvestdwarvenroots",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": ".",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "gameinstall"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

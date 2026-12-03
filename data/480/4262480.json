@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795205725,
-  "_history": [],
-  "_change_number": 41310092,
-  "_missing_token": true,
-  "_sha": "86da1488acadf3af5f2d1659f3cffa4dcd279fd8",
-  "_size": 3508,
+  "_lastChecked": 1796310266,
+  "_history": [
+    {
+      "buildId": "27094681",
+      "branch": "public",
+      "timeUpdated": 1796233661,
+      "firstSeen": 1796310266,
+      "manifests": {
+        "4262481": {
+          "gid": "7537314816236743467",
+          "size": 2475305642,
+          "download": 2154674288
+        },
+        "4262482": {
+          "gid": "1123378791024667915",
+          "size": 2554165408,
+          "download": 2194614928
+        }
+      }
+    }
+  ],
+  "_change_number": 41788991,
+  "_missing_token": false,
+  "_sha": "735497ab0e500856c6fb4528e310d5285ee0e3a5",
+  "_size": 4973,
   "appid": "4262480",
   "common": {
     "aicontenttype": "1",
@@ -28,8 +47,8 @@
     "clienticns": "0c52657c9b0b5549c011cf700e1cc97a92df6b76",
     "clienticon": "be3567df149837b7f14681119ce7b75dfb3968bd",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4262480",
     "genres": {
       "0": "4",
@@ -102,11 +121,14 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "94",
+    "review_score": "7",
     "small_capsule": {
       "english": "78fd73d3104e14bffa32c92286d6982d73b5e869/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1792753763",
+    "steam_release_date": "1796233860",
+    "store_asset_mtime": "1796306212",
     "store_tags": {
       "0": "599",
       "1": "597",
@@ -116,8 +138,9 @@
       "13": "1643",
       "14": "4845",
       "15": "4191",
-      "16": "492",
-      "17": "493",
+      "16": "493",
+      "17": "492",
+      "18": "35079",
       "2": "12472",
       "3": "4202",
       "4": "3839",
@@ -164,5 +187,80 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Sneaker Store Simulator",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Sneaker Store Simulator.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Sneaker Store Simulator.app"
+      }
+    }
+  },
+  "depots": {
+    "4262481": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "2154674288",
+          "gid": "7537314816236743467",
+          "size": "2475305642"
+        }
+      }
+    },
+    "4262482": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "2194614928",
+          "gid": "1123378791024667915",
+          "size": "2554165408"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27094681",
+        "timebuildupdated": "1796233649",
+        "timeupdated": "1796233661"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Vovel Games",
+    "publisher": "Vovel Games"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Vovel Games/Sneaker Store Simulator",
+        "pattern": "SaveFile.es3",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

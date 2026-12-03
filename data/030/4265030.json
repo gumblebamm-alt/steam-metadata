@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795120532,
-  "_history": [],
-  "_change_number": 41270419,
-  "_missing_token": true,
-  "_sha": "eea141760953dce6530438642d0e870f0d0869f3",
-  "_size": 3417,
+  "_lastChecked": 1796310266,
+  "_history": [
+    {
+      "buildId": "27100365",
+      "branch": "public",
+      "timeUpdated": 1796250902,
+      "firstSeen": 1796310266,
+      "manifests": {
+        "4265031": {
+          "gid": "5310435387460636362",
+          "size": 101987794,
+          "download": 61582768
+        },
+        "4265032": {
+          "gid": "2249664446643341047",
+          "size": 89708093,
+          "download": 56386176
+        },
+        "4265033": {
+          "gid": "7725932677248273945",
+          "size": 82181966,
+          "download": 54947536
+        }
+      }
+    }
+  ],
+  "_change_number": 41763150,
+  "_missing_token": false,
+  "_sha": "9e6a599f5bde701baac7017dd51762020d5a31ef",
+  "_size": 5983,
   "appid": "4265030",
   "common": {
     "aicontenttype": "1",
@@ -40,9 +64,9 @@
     },
     "clienticon": "adf03aeb4fb6d652b5a6ec93596117115563b676",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4265030",
     "genres": {
       "0": "1",
@@ -114,10 +138,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c85a055b8c17d11c9c7981a50d32b5ca87783b68/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796215437",
     "store_asset_mtime": "1795105448",
     "store_tags": {
       "0": "3810",
@@ -150,5 +175,136 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Asteroid Rodeo",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "asteroid_rodeo.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "asteroid_rodeo",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Asteroid Rodeo.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "controller_config/game_actions_4265030.vdf"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4265031": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "61582768",
+          "gid": "5310435387460636362",
+          "size": "101987794"
+        }
+      }
+    },
+    "4265032": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "56386176",
+          "gid": "2249664446643341047",
+          "size": "89708093"
+        }
+      }
+    },
+    "4265033": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "54947536",
+          "gid": "7725932677248273945",
+          "size": "82181966"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27100365",
+        "timebuildupdated": "1796250571",
+        "timeupdated": "1796250902"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Buried Signal Studios",
+    "publisher": "Buried Signal Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "asteroidrodeo/AsteroidRodeo/data",
+            "replace": "com.asteroidrodeo.AsteroidRodeo"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "asteroidrodeo/AsteroidRodeo/data",
+            "replace": "asteroidrodeo"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "asteroidrodeo/AsteroidRodeo/data",
+        "pattern": "*.ron",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

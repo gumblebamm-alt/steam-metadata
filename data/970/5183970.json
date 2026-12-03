@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1796026701,
-  "_history": [],
-  "_change_number": 41635013,
-  "_missing_token": true,
-  "_sha": "48e95979a7583b6679cf00f00da3bf3d6c12cc44",
-  "_size": 4175,
+  "_lastChecked": 1796310297,
+  "_history": [
+    {
+      "buildId": "27113826",
+      "branch": "public",
+      "timeUpdated": 1796296872,
+      "firstSeen": 1796310297,
+      "manifests": {
+        "5183971": {
+          "gid": "3041760827550672978",
+          "size": 931904836,
+          "download": 858569456
+        },
+        "5183972": {
+          "gid": "8759030229649663567",
+          "size": 1140380293,
+          "download": 1093371792
+        }
+      }
+    },
+    {
+      "buildId": "27113826",
+      "branch": "release-candidate",
+      "timeUpdated": 1796296621,
+      "firstSeen": 1796310297,
+      "manifests": {
+        "5183971": {
+          "gid": "3041760827550672978",
+          "size": 931904836,
+          "download": 858569456
+        },
+        "5183972": {
+          "gid": "8759030229649663567",
+          "size": 1140380293,
+          "download": 1093371792
+        }
+      }
+    }
+  ],
+  "_change_number": 41783253,
+  "_missing_token": false,
+  "_sha": "aeb6484e4d288d5d0726b5c52a56c7f7ebb4f1a7",
+  "_size": 6204,
   "appid": "5183970",
   "common": {
     "aicontenttype": "1",
@@ -36,8 +73,8 @@
     },
     "clienticon": "5f454dc2b3c74a7685466a558bbbabe9f4aad82c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5183970",
     "genres": {
       "0": "4",
@@ -126,11 +163,12 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "12e1129903200e5aa1464a4867245d4261755398/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795996900",
+    "steam_release_date": "1796259749",
+    "store_asset_mtime": "1796105773",
     "store_tags": {
       "0": "599",
       "1": "1220528",
@@ -195,7 +233,106 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Plamo Kits",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Plamo kits.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Plamo kits.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5183971": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "858569456",
+          "gid": "3041760827550672978",
+          "size": "931904836"
+        },
+        "release-candidate": {
+          "download": "858569456",
+          "gid": "3041760827550672978",
+          "size": "931904836"
+        }
+      }
+    },
+    "5183972": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1093371792",
+          "gid": "8759030229649663567",
+          "size": "1140380293"
+        },
+        "release-candidate": {
+          "download": "1093371792",
+          "gid": "8759030229649663567",
+          "size": "1140380293"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,japanese,koreana,russian,schinese,spanish,tchinese",
+    "branches": {
+      "public": {
+        "buildid": "27113826",
+        "timebuildupdated": "1796296621",
+        "timeupdated": "1796296872"
+      },
+      "release-candidate": {
+        "buildid": "27113826",
+        "description": "release-candidate",
+        "timebuildupdated": "1796296621",
+        "timeupdated": "1796296621"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "5183970"
+  },
+  "extended": {
+    "developer": "KAGERO GAMES",
+    "publisher": "KAGERO GAMES"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Plamo kits/save",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796208649,
-  "_history": [],
-  "_change_number": 41733871,
-  "_missing_token": true,
-  "_sha": "642aabf053169b3b85ef1c97fe277d7b93baa15d",
-  "_size": 5184,
+  "_lastChecked": 1796310278,
+  "_history": [
+    {
+      "buildId": "27098796",
+      "branch": "public",
+      "timeUpdated": 1796245864,
+      "firstSeen": 1796310278,
+      "manifests": {
+        "4698701": {
+          "gid": "5446185806292540720",
+          "size": 271562237,
+          "download": 170044000
+        },
+        "4698702": {
+          "gid": "6212245640573934255",
+          "size": 232305929,
+          "download": 158916288
+        }
+      }
+    }
+  ],
+  "_change_number": 41760702,
+  "_missing_token": false,
+  "_sha": "b0ce70e0c4cba615150676267eca03bbde87a39f",
+  "_size": 6785,
   "appid": "4698700",
   "common": {
     "associations": {
@@ -30,8 +49,8 @@
     },
     "clienticon": "be20dd5c60bd20447387291affb7b4914b8764d0",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4698700",
     "genres": {
       "0": "4",
@@ -108,10 +127,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "8726d2ad73ac3f6903dc66e0bcb9939e5878fbfd/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796227346",
     "store_asset_mtime": "1794248378",
     "store_tags": {
       "0": "560542",
@@ -256,5 +276,87 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Deep Space Observatory",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "DeepSpaceObservatory.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "DeepSpaceObservatory.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4698701": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "170044000",
+          "gid": "5446185806292540720",
+          "size": "271562237"
+        }
+      }
+    },
+    "4698702": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "158916288",
+          "gid": "6212245640573934255",
+          "size": "232305929"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27098796",
+        "timebuildupdated": "1796245838",
+        "timeupdated": "1796245864"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "GetSky Games",
+    "publisher": "GetSky Games"
+  },
+  "ufs": {
+    "appidredirect": "5249140",
+    "maxnumfiles": "10",
+    "quota": "52428800",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "DeepSpaceObservatory/profiles/{64BitSteamID}/cloud",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "DeepSpaceObservatory/profiles/{64BitSteamID}/cloud/full_achievements",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

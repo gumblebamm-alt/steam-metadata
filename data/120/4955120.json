@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1796208658,
-  "_history": [],
-  "_change_number": 41724487,
-  "_missing_token": true,
-  "_sha": "3ad118961e73d2622624c0d934734cb1997e9764",
-  "_size": 3333,
+  "_lastChecked": 1796310287,
+  "_history": [
+    {
+      "buildId": "24324680",
+      "branch": "local",
+      "timeUpdated": 1784678901,
+      "firstSeen": 1796310287,
+      "manifests": {
+        "4955121": {
+          "gid": "8304986657536222254",
+          "size": 149547913,
+          "download": 99594576
+        }
+      }
+    },
+    {
+      "buildId": "27076157",
+      "branch": "public",
+      "timeUpdated": 1796176733,
+      "firstSeen": 1796310287,
+      "manifests": {
+        "4955121": {
+          "gid": "573351640070433926",
+          "size": 153351261,
+          "download": 101610144
+        },
+        "4955122": {
+          "gid": "7518544954597908495",
+          "size": 179157476,
+          "download": 108273360
+        },
+        "4955123": {
+          "gid": "9201853118767073420",
+          "size": 274174073,
+          "download": 134161104
+        }
+      }
+    }
+  ],
+  "_change_number": 41782506,
+  "_missing_token": false,
+  "_sha": "d816ceb360cee3bda710cf0bfc6fae8c169c1a2e",
+  "_size": 4891,
   "appid": "4955120",
   "common": {
     "associations": {
@@ -37,9 +74,9 @@
     },
     "clienticon": "14047d12de0252ece81d571cd89ef2d79a3c8331",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4955120",
     "genres": {
       "0": "1",
@@ -112,11 +149,12 @@
     "osextended": "macos64",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "72774feb7f9d398eaaef017e5bf2deea04fc75e6/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/4955120/announcements/detail/668381302732357648?snr=1_2108_9__2107",
+    "steam_release_date": "1796295609",
     "store_asset_mtime": "1785068647",
     "store_tags": {
       "0": "37376",
@@ -147,5 +185,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Hexa-Gone",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "hexagone.x86_64"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "hexagone.exe"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "hexagone.command"
+      }
+    }
+  },
+  "depots": {
+    "4955121": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "local": {
+          "download": "99594576",
+          "gid": "8304986657536222254",
+          "size": "149547913"
+        },
+        "public": {
+          "download": "101610144",
+          "gid": "573351640070433926",
+          "size": "153351261"
+        }
+      }
+    },
+    "4955122": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "108273360",
+          "gid": "7518544954597908495",
+          "size": "179157476"
+        }
+      }
+    },
+    "4955123": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "134161104",
+          "gid": "9201853118767073420",
+          "size": "274174073"
+        }
+      }
+    },
+    "branches": {
+      "local": {
+        "buildid": "24324680",
+        "description": "Local Content Server",
+        "lcsrequired": "1",
+        "timebuildupdated": "1784678900",
+        "timeupdated": "1784678901"
+      },
+      "public": {
+        "buildid": "27076157",
+        "timebuildupdated": "1796176689",
+        "timeupdated": "1796176733"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Brandon Worley",
+    "publisher": "Brandon Worley"
+  }
 }

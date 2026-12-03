@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794467368,
-  "_history": [],
-  "_change_number": 40847766,
-  "_missing_token": true,
-  "_sha": "7fa8ddde3981efdf38ba7a8e209c646e41e6d92d",
-  "_size": 4272,
+  "_lastChecked": 1796310273,
+  "_history": [
+    {
+      "buildId": "26269560",
+      "branch": "public",
+      "timeUpdated": 1793188692,
+      "firstSeen": 1796310273,
+      "manifests": {
+        "4546891": {
+          "gid": "3643721194772450166",
+          "size": 350345403,
+          "download": 145801680
+        },
+        "4546892": {
+          "gid": "8335747686400217058",
+          "size": 369234074,
+          "download": 154354576
+        },
+        "4546893": {
+          "gid": "976937818195356659",
+          "size": 347920130,
+          "download": 143321424
+        }
+      }
+    }
+  ],
+  "_change_number": 41782607,
+  "_missing_token": false,
+  "_sha": "4daac3c6217a17307bfe61c6b8933521fd42d554",
+  "_size": 6895,
   "appid": "4546890",
   "common": {
     "aicontenttype": "1",
@@ -33,9 +57,9 @@
     },
     "clienticon": "910abb24bbffcf71b70eebf040886cdd0a145855",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4546890",
     "genres": {
       "0": "23",
@@ -121,10 +145,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0031bdff6f0bbc0894580954aaed1f952890985a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796295807",
     "store_asset_mtime": "1793173693",
     "store_tags": {
       "0": "1091588",
@@ -200,5 +225,130 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Noblefold Kingdoms of Chance",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Noblefold.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "macos"
+        },
+        "executable": "Noblefold.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Noblefold.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4546891": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "145801680",
+          "gid": "3643721194772450166",
+          "size": "350345403"
+        }
+      }
+    },
+    "4546892": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "154354576",
+          "gid": "8335747686400217058",
+          "size": "369234074"
+        }
+      }
+    },
+    "4546893": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "143321424",
+          "gid": "976937818195356659",
+          "size": "347920130"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,polish,russian,schinese,spanish,tchinese,turkish",
+    "branches": {
+      "public": {
+        "buildid": "26269560",
+        "timebuildupdated": "1793188690",
+        "timeupdated": "1793188692"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Noblefold Studios",
+    "homepage": "https://x.com/NoblefoldGame",
+    "publisher": "Noblefold Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "5000",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Noblefold Games/Noblefold/Saves/{64BitSteamID}",
+            "replace": "unity3d/Noblefold Games/Noblefold/Saves/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Noblefold Games/Noblefold/Saves/{64BitSteamID}",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Noblefold Games/Noblefold/Saves/{64BitSteamID}",
+        "pattern": "*.bak",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Noblefold Games/Noblefold/Saves/{64BitSteamID}",
+        "pattern": "*.txt",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

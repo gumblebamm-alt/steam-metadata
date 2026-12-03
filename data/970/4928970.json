@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1793513182,
-  "_history": [],
-  "_change_number": 40472527,
-  "_missing_token": true,
-  "_sha": "17e92c8ad78aa643127e92fd8e9409b5fef253e9",
-  "_size": 4733,
+  "_lastChecked": 1796310286,
+  "_history": [
+    {
+      "buildId": "27007309",
+      "branch": "godotbeta",
+      "timeUpdated": 1796013839,
+      "firstSeen": 1796310286,
+      "manifests": {
+        "4928971": {
+          "gid": "1498191324351748867",
+          "size": 319362343,
+          "download": 188787792
+        }
+      }
+    },
+    {
+      "buildId": "27086406",
+      "branch": "public",
+      "timeUpdated": 1796212263,
+      "firstSeen": 1796310286,
+      "manifests": {
+        "4928971": {
+          "gid": "5746276878338066874",
+          "size": 319939808,
+          "download": 189179472
+        }
+      }
+    }
+  ],
+  "_change_number": 41775716,
+  "_missing_token": false,
+  "_sha": "7cbd8d3aad8d8df1142fed26b19349b3e3c7d16f",
+  "_size": 5920,
   "appid": "4928970",
   "common": {
     "aicontenttype": "1",
@@ -34,8 +61,8 @@
     },
     "clienticon": "e51b127a90dfac93fd99cf449ad5480f0ab13035",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4928970",
     "genres": {
       "0": "1",
@@ -119,10 +146,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "046ee5f509346b0d2e837552d4eb7cc34c7afeee/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796218793",
     "store_asset_mtime": "1793332305",
     "store_tags": {
       "0": "560542",
@@ -195,5 +223,65 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Incremental Magic",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "IncrementalMagic.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4928971": {
+      "manifests": {
+        "godotbeta": {
+          "download": "188787792",
+          "gid": "1498191324351748867",
+          "size": "319362343"
+        },
+        "public": {
+          "download": "189179472",
+          "gid": "5746276878338066874",
+          "size": "319939808"
+        }
+      }
+    },
+    "branches": {
+      "godotbeta": {
+        "buildid": "27007309",
+        "description": "Internal test",
+        "timebuildupdated": "1795940195",
+        "timeupdated": "1796013839"
+      },
+      "public": {
+        "buildid": "27086406",
+        "timebuildupdated": "1796211942",
+        "timeupdated": "1796212263"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Natural Nomad",
+    "publisher": "Natural Nomad"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Natural Nomad/IncrementalMagic",
+        "pattern": "*.dat",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

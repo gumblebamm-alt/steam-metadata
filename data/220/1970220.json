@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1796208601,
-  "_history": [],
-  "_change_number": 41721128,
-  "_missing_token": true,
-  "_sha": "4c708c342c0baa620fd7f25591a8a13c07d33197",
-  "_size": 3594,
+  "_lastChecked": 1796310234,
+  "_history": [
+    {
+      "buildId": "27112610",
+      "branch": "beta",
+      "timeUpdated": 1796293409,
+      "firstSeen": 1796310234,
+      "manifests": {
+        "1970221": {
+          "gid": "2136315340240587811",
+          "size": 207551589,
+          "download": 142904944
+        },
+        "1970222": {
+          "gid": "8182644642521518753",
+          "size": 263276295,
+          "download": 161323680
+        }
+      }
+    },
+    {
+      "buildId": "27112610",
+      "branch": "public",
+      "timeUpdated": 1796294664,
+      "firstSeen": 1796310234,
+      "manifests": {
+        "1970221": {
+          "gid": "2136315340240587811",
+          "size": 207551589,
+          "download": 142904944
+        },
+        "1970222": {
+          "gid": "8182644642521518753",
+          "size": 263276295,
+          "download": 161323680
+        }
+      }
+    }
+  ],
+  "_change_number": 41783310,
+  "_missing_token": false,
+  "_sha": "d4571d4ba99c7ed3b6b9f8c8a6905fcda1f75e90",
+  "_size": 5942,
   "appid": "1970220",
   "common": {
     "associations": {
@@ -22,18 +59,25 @@
       }
     },
     "category": {
+      "category_13": "1",
       "category_2": "1",
       "category_22": "1",
       "category_23": "1",
       "category_45": "1",
       "category_46": "1",
-      "category_62": "1"
+      "category_62": "1",
+      "category_66": "1",
+      "category_68": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_76": "1",
+      "category_80": "1"
     },
     "clienticon": "c96180ea6c55279468d653555a9ca35c85ebc74d",
     "clienttga": "bff1a35c01322f33f4dff9c04561cafdb0c0e231",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1970220",
     "genres": {
       "0": "25",
@@ -113,10 +157,13 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "96",
+    "review_score": "7",
     "small_capsule": {
       "english": "fc4aa22690b573aa4fc51019780c8704740f8db2/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796234676",
     "store_asset_mtime": "1795804956",
     "store_tags": {
       "0": "3959",
@@ -164,5 +211,115 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Walk Hero",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Walk Hero.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Walk_Hero.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "2",
+    "steamcontrollertemplateindex": "4",
+    "steamcontrollertouchtemplateindex": "9",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "1970221": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "142904944",
+          "gid": "2136315340240587811",
+          "size": "207551589"
+        },
+        "public": {
+          "download": "142904944",
+          "gid": "2136315340240587811",
+          "size": "207551589"
+        }
+      }
+    },
+    "1970222": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "beta": {
+          "download": "161323680",
+          "gid": "8182644642521518753",
+          "size": "263276295"
+        },
+        "public": {
+          "download": "161323680",
+          "gid": "8182644642521518753",
+          "size": "263276295"
+        }
+      }
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "branches": {
+      "beta": {
+        "buildid": "27112610",
+        "description": "beta",
+        "timebuildupdated": "1796293287",
+        "timeupdated": "1796293409"
+      },
+      "public": {
+        "buildid": "27112610",
+        "timebuildupdated": "1796293287",
+        "timeupdated": "1796294664"
+      }
+    }
+  },
+  "extended": {
+    "developer": "TERNOX",
+    "homepage": "https://ternoxgames.com/",
+    "publisher": "TERNOX"
+  },
+  "ufs": {
+    "maxnumfiles": "1111",
+    "quota": "11100001",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Walk_Hero/default",
+            "replace": "com.ternox.walkhero/default"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Walk_Hero/default",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795984242,
-  "_history": [],
-  "_change_number": 41624260,
-  "_missing_token": true,
-  "_sha": "0f0672bf2c9b8701dc0e3b5a0a7b19b86a0afc76",
-  "_size": 3875,
+  "_lastChecked": 1796310289,
+  "_history": [
+    {
+      "buildId": "27082712",
+      "branch": "public",
+      "timeUpdated": 1796201446,
+      "firstSeen": 1796310289,
+      "manifests": {
+        "5005751": {
+          "gid": "8320460014317178993",
+          "size": 2337084156,
+          "download": 2134038352
+        }
+      }
+    }
+  ],
+  "_change_number": 41754224,
+  "_missing_token": false,
+  "_sha": "898f3d4593245580b37d95672fb39231eb19a143",
+  "_size": 5204,
   "appid": "5005750",
   "common": {
     "aicontenttype": "1",
@@ -39,9 +53,9 @@
     },
     "clienticon": "4c2367a9aba7f483b02f5f4432d7dbaf11680294",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5005750",
     "genres": {
       "0": "4",
@@ -124,10 +138,11 @@
     "osextended": "",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "4685f8a1da4481b041195b2c3c4092ff93656f56/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796234167",
     "store_asset_mtime": "1787129283",
     "store_tags": {
       "0": "3834",
@@ -183,5 +198,76 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Attic A Mystery Puzzle Game",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Launch",
+        "description_loc": {
+          "english": "Launch"
+        },
+        "executable": "TheAttic.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Launch",
+        "description_loc": {
+          "english": "Launch"
+        },
+        "executable": "TheAttic.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Launch",
+        "description_loc": {
+          "english": "Launch"
+        },
+        "executable": "TheAttic.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5005751": {
+      "manifests": {
+        "public": {
+          "download": "2134038352",
+          "gid": "8320460014317178993",
+          "size": "2337084156"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27082712",
+        "timebuildupdated": "1796201412",
+        "timeupdated": "1796201446"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Tortita Studio",
+    "publisher": "Tortita Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "1000000000",
+    "savefiles": {
+      "0": {
+        "path": "game/saves",
+        "pattern": "*",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

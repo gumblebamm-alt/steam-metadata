@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1792689364,
+  "_lastChecked": 1796310231,
   "_history": [
     {
       "buildId": "19548161",
@@ -197,6 +197,19 @@
       }
     },
     {
+      "buildId": "26766052",
+      "branch": "public",
+      "timeUpdated": 1795041587,
+      "firstSeen": 1796310231,
+      "manifests": {
+        "1546081": {
+          "gid": "2673087286013699863",
+          "size": 15596681608,
+          "download": 6925371552
+        }
+      }
+    },
+    {
       "buildId": "26109244",
       "branch": "public",
       "timeUpdated": 1792687795,
@@ -219,6 +232,19 @@
           "gid": "4079648980041044719",
           "size": 15306740962,
           "download": 6602896512
+        }
+      }
+    },
+    {
+      "buildId": "26766052",
+      "branch": "test",
+      "timeUpdated": 1795028631,
+      "firstSeen": 1796310231,
+      "manifests": {
+        "1546081": {
+          "gid": "2673087286013699863",
+          "size": 15596681608,
+          "download": 6925371552
         }
       }
     },
@@ -247,12 +273,25 @@
           "download": 6602896512
         }
       }
+    },
+    {
+      "buildId": "26303271",
+      "branch": "1.0.0.0",
+      "timeUpdated": 1795041552,
+      "firstSeen": 1796310231,
+      "manifests": {
+        "1546081": {
+          "gid": "3516540197043264592",
+          "size": 17729702897,
+          "download": 7341686064
+        }
+      }
     }
   ],
-  "_change_number": 40137014,
+  "_change_number": 41242516,
   "_missing_token": false,
-  "_sha": "a59b8ea0bceb077b9814c6c5cc0a6ba875535b21",
-  "_size": 14723,
+  "_sha": "25af82ed1cdd3f14d759c2c5458435bc24bdc0cb",
+  "_size": 14841,
   "appid": "1546080",
   "common": {
     "associations": {
@@ -493,7 +532,7 @@
       "16": "17305",
       "17": "1673",
       "18": "4295",
-      "19": "493",
+      "19": "3959",
       "2": "1741",
       "3": "122",
       "4": "1708",
@@ -577,11 +616,6 @@
   "depots": {
     "1546081": {
       "manifests": {
-        "0.7.1.0": {
-          "download": "6509354640",
-          "gid": "1111466035219158470",
-          "size": "15219577309"
-        },
         "0.7.1.2": {
           "download": "6514088128",
           "gid": "4650375953957537657",
@@ -657,15 +691,20 @@
           "gid": "4079648980041044719",
           "size": "15306740962"
         },
+        "1.0.0.0": {
+          "download": "7341686064",
+          "gid": "3516540197043264592",
+          "size": "17729702897"
+        },
         "public": {
-          "download": "7050014032",
-          "gid": "2339380311538246225",
-          "size": "16553736673"
+          "download": "6925371552",
+          "gid": "2673087286013699863",
+          "size": "15596681608"
         },
         "test": {
-          "download": "6602896512",
-          "gid": "4079648980041044719",
-          "size": "15306740962"
+          "download": "6925371552",
+          "gid": "2673087286013699863",
+          "size": "15596681608"
         }
       }
     },
@@ -685,12 +724,6 @@
     },
     "baselanguages": "english,german,french,koreana,spanish,schinese,tchinese,russian,japanese,polish,brazilian",
     "branches": {
-      "0.7.1.0": {
-        "buildid": "19548161",
-        "description": "Update #6",
-        "timebuildupdated": "1754866015",
-        "timeupdated": "1756068311"
-      },
       "0.7.1.2": {
         "buildid": "19729703",
         "description": "0.7.1.2",
@@ -781,16 +814,22 @@
         "timebuildupdated": "1782516010",
         "timeupdated": "1782516170"
       },
+      "1.0.0.0": {
+        "buildid": "26303271",
+        "description": "1.0.0.0",
+        "timebuildupdated": "1793293864",
+        "timeupdated": "1795041552"
+      },
       "public": {
-        "buildid": "26109244",
-        "timebuildupdated": "1792593607",
-        "timeupdated": "1792687795"
+        "buildid": "26766052",
+        "timebuildupdated": "1795027643",
+        "timeupdated": "1795041587"
       },
       "test": {
-        "buildid": "23939805",
+        "buildid": "26766052",
         "description": "for testing",
-        "timebuildupdated": "1782516010",
-        "timeupdated": "1782516170"
+        "timebuildupdated": "1795027643",
+        "timeupdated": "1795028631"
       }
     },
     "privatebranches": "1"
@@ -801,12 +840,17 @@
     "publisher": "Wild Hog Games"
   },
   "ufs": {
-    "maxnumfiles": "100",
+    "maxnumfiles": "150",
     "quota": "2000000000",
     "savefiles": {
       "0": {
         "path": "Fuji/Saved/SaveGames/",
         "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "Fuji/Saved/SaveGames/",
+        "pattern": "GlobalSaveData.dat",
         "root": "WinAppDataLocal"
       }
     }

@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795478025,
-  "_history": [],
-  "_change_number": 41379921,
-  "_missing_token": true,
-  "_sha": "9f0e0ab44a6119c1a755d5ef7d0638abc7e41166",
-  "_size": 4254,
+  "_lastChecked": 1796310294,
+  "_history": [
+    {
+      "buildId": "26760219",
+      "branch": "public",
+      "timeUpdated": 1795340699,
+      "firstSeen": 1796310294,
+      "manifests": {
+        "5112121": {
+          "gid": "1284498043669735707",
+          "size": 13021389933,
+          "download": 6399991120
+        },
+        "5112122": {
+          "gid": "1861694542838689290",
+          "size": 13215153182,
+          "download": 6500603600
+        },
+        "5112123": {
+          "gid": "6336797255690515772",
+          "size": 3323984808,
+          "download": 1349759504
+        }
+      }
+    }
+  ],
+  "_change_number": 41784990,
+  "_missing_token": false,
+  "_sha": "c4632660383a1bcb6b6072f32d6afe86185dfbb3",
+  "_size": 7286,
   "appid": "5112120",
   "common": {
     "associations": {
@@ -33,6 +57,7 @@
     },
     "clienticon": "06f745b3eae3ba7b9038b4699628d6186d9ac125",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -43,7 +68,6 @@
     },
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5112120",
     "genres": {
       "0": "1",
@@ -117,11 +141,12 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0e020c829166833a7c9886d8d36688180413a60d/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1790942490",
+    "steam_release_date": "1796300097",
+    "store_asset_mtime": "1795426050",
     "store_tags": {
       "0": "1662",
       "1": "1702",
@@ -201,5 +226,141 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "28 Days Train Wreck Survivor",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "28_Days_Train_Wreck_Survivor.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "28_Days_Train_Wreck_Survivor.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "28_Days_Train_Wreck_Survivor.app"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65532",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5112121": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "6399991120",
+          "gid": "1284498043669735707",
+          "size": "13021389933"
+        }
+      }
+    },
+    "5112122": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "6500603600",
+          "gid": "1861694542838689290",
+          "size": "13215153182"
+        }
+      }
+    },
+    "5112123": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1349759504",
+          "gid": "6336797255690515772",
+          "size": "3323984808"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26760219",
+        "timebuildupdated": "1795012409",
+        "timeupdated": "1795340699"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "NOSTRA.GAMES",
+    "homepage": "https://nostra.games/",
+    "publisher": "NOSTRA.GAMES "
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "NOSTRA GAMES/28 Days Train Wreck Survivor Demo/Game",
+            "replace": ".config/unity3d/NOSTRA GAMES/28 Days Train Wreck Survivor/Game"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "NOSTRA GAMES/28 Days Train Wreck Survivor Demo/Game",
+            "replace": "unity.NOSTRA GAMES.28 Days Train Wreck Survivor.Game"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "NOSTRA GAMES/28 Days Train Wreck Survivor/Game",
+        "pattern": "Player0.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "NOSTRA GAMES/28 Days Train Wreck Survivor/Game",
+        "pattern": "Player1.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "NOSTRA GAMES/28 Days Train Wreck Survivor/Game",
+        "pattern": "Player2.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "NOSTRA GAMES/28 Days Train Wreck Survivor/Game",
+        "pattern": "Player3.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "NOSTRA GAMES/28 Days Train Wreck Survivor/Game",
+        "pattern": "Player4.ns.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

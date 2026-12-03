@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795728650,
-  "_history": [],
-  "_change_number": 41516766,
-  "_missing_token": true,
-  "_sha": "7eeb22d74a53f2dd3f046654cf3d9aed25332ed4",
-  "_size": 3784,
+  "_lastChecked": 1796310279,
+  "_history": [
+    {
+      "buildId": "25814772",
+      "branch": "public",
+      "timeUpdated": 1791495391,
+      "firstSeen": 1796310279,
+      "manifests": {
+        "4751081": {
+          "gid": "7767634530803304217",
+          "size": 20409321228,
+          "download": 19770507424
+        }
+      }
+    }
+  ],
+  "_change_number": 41785099,
+  "_missing_token": false,
+  "_sha": "92943cfe1237b26bd5b3999352bf66316f54702c",
+  "_size": 5485,
   "appid": "4751080",
   "common": {
     "aicontenttype": "1",
@@ -38,9 +52,9 @@
     },
     "clienticon": "aaae352402f1152c3a6ed84df6e607d226bda76a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4751080",
     "genres": {
       "0": "25"
@@ -110,10 +124,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "61889f09a639568a0a3eb565d68b33487652edb9/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1788768022",
     "store_tags": {
       "0": "21",
@@ -177,5 +192,93 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Reflections at Frostkorn",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Frostkorn.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4751081": {
+      "manifests": {
+        "public": {
+          "download": "19770507424",
+          "gid": "7767634530803304217",
+          "size": "20409321228"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "25814772",
+        "timebuildupdated": "1791495095",
+        "timeupdated": "1791495391"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Tonguç Bodur",
+    "homepage": "https://tongucbodur.com/frostkorn",
+    "publisher": "Tonguç Bodur"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Frostkorn\\Saved\\SaveGames",
+        "pattern": "Level.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "Frostkorn\\Saved\\SaveGames",
+        "pattern": "LevelSave.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      },
+      "2": {
+        "path": "Frostkorn\\Saved\\SaveGames",
+        "pattern": "Tales.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      },
+      "3": {
+        "path": "Frostkorn\\Saved\\SaveGames",
+        "pattern": "Finished.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796090376,
-  "_history": [],
-  "_change_number": 41667990,
-  "_missing_token": true,
-  "_sha": "b4c9515cc169abb9dacb0ef51ccf683be0c6ed22",
-  "_size": 3008,
+  "_lastChecked": 1796310233,
+  "_history": [
+    {
+      "buildId": "27083183",
+      "branch": "public",
+      "timeUpdated": 1796288438,
+      "firstSeen": 1796310233,
+      "manifests": {
+        "1752081": {
+          "gid": "5235975432747191561",
+          "size": 21047613388,
+          "download": 20297148112
+        },
+        "3555770": {
+          "gid": "709980018373226063",
+          "size": 5504637578,
+          "download": 1248266416
+        }
+      }
+    }
+  ],
+  "_change_number": 41789539,
+  "_missing_token": false,
+  "_sha": "05a760d7946f162330c19a5bf014fe7d3a625c56",
+  "_size": 4439,
   "appid": "1752080",
   "common": {
     "aicontenttype": "1",
@@ -116,10 +135,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "77",
+    "review_score": "6",
     "small_capsule": {
       "english": "capsule_231x87.jpg"
     },
+    "steam_release_date": "1796291020",
     "store_asset_mtime": "1794247511",
     "store_tags": {
       "0": "3993",
@@ -152,5 +174,75 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Hunger",
+    "launch": {
+      "0": {
+        "executable": "Hunger.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-anticheat_settings=Settings-dev.json",
+        "config": {
+          "ownsdlc": "3555770"
+        },
+        "description": "Development Build",
+        "description_loc": {
+          "english": "Development Build"
+        },
+        "executable": "Hunger.exe",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "1752081": {
+      "manifests": {
+        "public": {
+          "download": "20297148112",
+          "gid": "5235975432747191561",
+          "size": "21047613388"
+        }
+      }
+    },
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3555770": {
+      "dlcappid": "3555770",
+      "manifests": {
+        "public": {
+          "download": "1248266416",
+          "gid": "709980018373226063",
+          "size": "5504637578"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27083183",
+        "timebuildupdated": "1796202802",
+        "timeupdated": "1796288438"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "GOOD FUN CORP",
+    "dlcavailableonstore": "1",
+    "homepage": "https://playhunger.com/",
+    "listofdlc": "4421260,4421420,5430490",
+    "publisher": "GOOD FUN CORP"
+  }
 }

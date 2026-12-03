@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796208614,
-  "_history": [],
-  "_change_number": 41714006,
-  "_missing_token": true,
-  "_sha": "7db8897d5b07655ff78438c90461572073b910a2",
-  "_size": 3352,
+  "_lastChecked": 1796310245,
+  "_history": [
+    {
+      "buildId": "16383978",
+      "branch": "public",
+      "timeUpdated": 1731446583,
+      "firstSeen": 1796310245,
+      "manifests": {
+        "3083361": {
+          "gid": "2537013797458500809",
+          "size": 3281237464,
+          "download": 3120299936
+        }
+      }
+    }
+  ],
+  "_change_number": 41760656,
+  "_missing_token": false,
+  "_sha": "9509dca33e89e9f19c15c9f5cf1ed0b8a965a1fd",
+  "_size": 4598,
   "appid": "3083360",
   "common": {
     "associations": {
@@ -29,7 +43,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3083360",
     "genres": {
       "0": "1",
@@ -89,11 +102,12 @@
       }
     },
     "name": "Frog Galaxy Survivor",
-    "osarch": "",
+    "osarch": "64",
+    "oscpu": "",
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "dc210d0be3c4e860a90228a5d8afc86cce766630/capsule_231x87.jpg"
     },
@@ -164,5 +178,68 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Frog's Galaxy Escape",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "FrogGalaxySurvivor.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3083361": {
+      "manifests": {
+        "public": {
+          "download": "3120299936",
+          "gid": "2537013797458500809",
+          "size": "3281237464"
+        }
+      }
+    },
+    "baselanguages": "english,german,french,italian,koreana,spanish,schinese,russian,japanese,brazilian",
+    "branches": {
+      "public": {
+        "buildid": "16383978",
+        "timebuildupdated": "1731446548",
+        "timeupdated": "1731446583"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Whale Rock Games",
+    "homepage": "https://store.steampowered.com/app/395570/We_Are_The_Dwarves/",
+    "publisher": "Whale Rock Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "FrogGalaxySurvivor/Saved/SaveGames",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

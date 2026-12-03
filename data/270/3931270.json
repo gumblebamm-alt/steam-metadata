@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795814166,
-  "_history": [],
-  "_change_number": 41569074,
-  "_missing_token": true,
-  "_sha": "e5846744858749bc3cc98e776321526fe187332d",
-  "_size": 3425,
+  "_lastChecked": 1796310258,
+  "_history": [
+    {
+      "buildId": "27118900",
+      "branch": "public",
+      "timeUpdated": 1796309720,
+      "firstSeen": 1796310258,
+      "manifests": {
+        "3931271": {
+          "gid": "628586032654947992",
+          "size": 92115710,
+          "download": 71109472
+        },
+        "3931272": {
+          "gid": "9192300225348204101",
+          "size": 95238139,
+          "download": 72096832
+        }
+      }
+    }
+  ],
+  "_change_number": 41790782,
+  "_missing_token": false,
+  "_sha": "7685129d94b0ff7eac8d3385cafbb7aabd2b765d",
+  "_size": 5287,
   "appid": "3931270",
   "common": {
     "associations": {
@@ -35,9 +54,9 @@
     "clienticon": "ea89146defb9f0bf4f6e007ad456dbabc7e928d1",
     "clienttga": "53d18e2ef214dc4af50f29df0f1a92ae19fd8b21",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3931270",
     "genres": {
       "0": "23",
@@ -114,11 +133,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6778b5e8c171b09f26b15f26cf7ae6397d346a5e/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795794840",
+    "steam_release_date": "1796245235",
+    "store_asset_mtime": "1796228561",
     "store_tags": {
       "0": "5537",
       "1": "5379",
@@ -153,5 +173,105 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Wolf Plot",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "wolfplot.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "wolfplot"
+      }
+    }
+  },
+  "depots": {
+    "3931271": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "71109472",
+          "gid": "628586032654947992",
+          "size": "92115710"
+        }
+      }
+    },
+    "3931272": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "72096832",
+          "gid": "9192300225348204101",
+          "size": "95238139"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27118900",
+        "timebuildupdated": "1796309720",
+        "timeupdated": "1796309720"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Thronion Games LLC",
+    "homepage": "https://thronion.com/wolf-plot/",
+    "publisher": "Thronion Games LLC"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Wolf Plot/data",
+            "replace": ".local/share/wolfplot"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Wolf Plot/data",
+            "replace": "Wolf-Plot"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Wolf Plot/data",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Wolf Plot/data/save",
+        "pattern": "*.db3",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }
