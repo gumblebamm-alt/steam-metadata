@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795595457,
-  "_history": [],
-  "_change_number": 41455815,
-  "_missing_token": true,
-  "_sha": "30f809c2522ca97f6c18c401372530abfe199021",
-  "_size": 6030,
+  "_lastChecked": 1796390885,
+  "_history": [
+    {
+      "buildId": "27120462",
+      "branch": "public",
+      "timeUpdated": 1796313644,
+      "firstSeen": 1796390885,
+      "manifests": {
+        "4943001": {
+          "gid": "6230025078363002811",
+          "size": 21048726,
+          "download": 12738560
+        }
+      }
+    }
+  ],
+  "_change_number": 41793395,
+  "_missing_token": false,
+  "_sha": "f3c03c5b4dc1f1f97e74b86379c48f9adee650ca",
+  "_size": 7358,
   "appid": "4943000",
   "common": {
     "associations": {
@@ -39,8 +53,8 @@
     "clienticns": "f6ab77c97c1e4a8efdf55d914c86d9e8d3bf73f7",
     "clienticon": "532ed08598f8fcc413dd0baa2f4e8c75e306c3b0",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4943000",
     "genres": {
       "0": "4",
@@ -147,10 +161,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "70",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6ca008f07a661c1c105caf697fff6863b2883ac9/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796313739",
     "store_asset_mtime": "1792716864",
     "store_tags": {
       "0": "597",
@@ -299,5 +314,75 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "ECHIDNA",
+    "launch": {
+      "0": {
+        "executable": "Echidna.exe"
+      }
+    }
+  },
+  "depots": {
+    "4943001": {
+      "manifests": {
+        "public": {
+          "download": "12738560",
+          "gid": "6230025078363002811",
+          "size": "21048726"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27120462",
+        "timebuildupdated": "1796313615",
+        "timeupdated": "1796313644"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "4943000"
+  },
+  "extended": {
+    "developer": "Calm Hyena Interactive",
+    "publisher": "Calm Hyena Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "echidna",
+        "pattern": "echidna_full_save.lua",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "echidna",
+        "pattern": "echidna_archive_state.lua",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "echidna",
+        "pattern": "echidna_profile.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "echidna/custom",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

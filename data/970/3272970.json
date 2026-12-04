@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796310247,
+  "_lastChecked": 1796390853,
   "_history": [
     {
       "buildId": "26649638",
@@ -54,12 +54,35 @@
           "download": 208077936
         }
       }
+    },
+    {
+      "buildId": "27141626",
+      "branch": "public",
+      "timeUpdated": 1796383612,
+      "firstSeen": 1796390853,
+      "manifests": {
+        "3272971": {
+          "gid": "2970110437212285427",
+          "size": 348851069,
+          "download": 210837600
+        },
+        "3272972": {
+          "gid": "7948721822209461631",
+          "size": 375706698,
+          "download": 208077936
+        },
+        "3272973": {
+          "gid": "5405627005875221513",
+          "size": 488536812,
+          "download": 245678608
+        }
+      }
     }
   ],
-  "_change_number": 41713860,
+  "_change_number": 41826531,
   "_missing_token": false,
-  "_sha": "f4a40d7b671ddc5447d2b823586680be8d485d6d",
-  "_size": 8032,
+  "_sha": "7b927941ecad7b67c0e6138a35cfde3f3bbb3601",
+  "_size": 8423,
   "appid": "3272970",
   "common": {
     "associations": {
@@ -196,8 +219,9 @@
       "schinese": "Mars Clicker - (火星点击器)"
     },
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows,linux",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos,linux",
     "primary_genre": "4",
     "releasestate": "released",
     "small_capsule": {
@@ -339,6 +363,13 @@
         },
         "executable": "MarsClicker.x86_64",
         "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "MarsClicker.app",
+        "type": "default"
       }
     }
   },
@@ -367,12 +398,24 @@
         }
       }
     },
+    "3272973": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "245678608",
+          "gid": "5405627005875221513",
+          "size": "488536812"
+        }
+      }
+    },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "26808604",
-        "timebuildupdated": "1795170050",
-        "timeupdated": "1795170475"
+        "buildid": "27141626",
+        "timebuildupdated": "1796382563",
+        "timeupdated": "1796383612"
       }
     },
     "nocommonredists": "1",
@@ -388,16 +431,18 @@
     "quota": "10485760",
     "rootoverrides": {
       "0": {
+        "addpath": "unity3d/",
         "os": "Linux",
         "oscompare": "=",
-        "pathtransforms": {
-          "0": {
-            "find": "Andari Games/MarsClicker/Saves",
-            "replace": "unity3d/Andari Games/MarsClicker/Saves"
-          }
-        },
         "root": "WinAppDataLocalLow",
         "useinstead": "LinuxXdgConfigHome"
+      },
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
       }
     },
     "savefiles": {

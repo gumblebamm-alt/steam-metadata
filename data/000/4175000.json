@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1793211926,
-  "_history": [],
-  "_change_number": 40348856,
-  "_missing_token": true,
-  "_sha": "663262ca139bc32022202aaab80938c1da14eb63",
-  "_size": 3409,
+  "_lastChecked": 1796390867,
+  "_history": [
+    {
+      "buildId": "27121492",
+      "branch": "public",
+      "timeUpdated": 1796316012,
+      "firstSeen": 1796390867,
+      "manifests": {
+        "4175001": {
+          "gid": "2321791004343066804",
+          "size": 2124655454,
+          "download": 524851136
+        },
+        "4175002": {
+          "gid": "3578375853036992529",
+          "size": 1434809992,
+          "download": 524193616
+        },
+        "4175003": {
+          "gid": "7566053733986423444",
+          "size": 2222249993,
+          "download": 1051229872
+        }
+      }
+    }
+  ],
+  "_change_number": 41797924,
+  "_missing_token": false,
+  "_sha": "3b053466c9701a2dd2104334e89e8f3c84e14387",
+  "_size": 5773,
   "appid": "4175000",
   "common": {
     "associations": {
@@ -41,12 +65,10 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4175000",
     "genres": {
       "0": "1",
-      "1": "23",
-      "2": "70"
+      "1": "23"
     },
     "header_image": {
       "english": "39298de2bcb5865005916eaa6ead788559ce969a/header.jpg"
@@ -113,10 +135,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3633cba113990015ec736bd2207cdc6ddd3aef99/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796320841",
     "store_asset_mtime": "1792711744",
     "store_tags": {
       "0": "19",
@@ -153,5 +176,130 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Godborne Ashes of Ramessu",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Godborne_Ashes_of_Ramessu.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Gb_AoR.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Gb_AoR.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4175001": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "524851136",
+          "gid": "2321791004343066804",
+          "size": "2124655454"
+        }
+      }
+    },
+    "4175002": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "524193616",
+          "gid": "3578375853036992529",
+          "size": "1434809992"
+        }
+      }
+    },
+    "4175003": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1051229872",
+          "gid": "7566053733986423444",
+          "size": "2222249993"
+        }
+      }
+    },
+    "baselanguages": "arabic,english,latam",
+    "branches": {
+      "public": {
+        "buildid": "27121492",
+        "timebuildupdated": "1796315952",
+        "timeupdated": "1796316012"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Ridgeyboi Studios",
+    "publisher": "Ridgeyboi Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "RidgeyboiStudios.Godborne/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "Ridgeyboi Studios/Godborne_Ashes_of_Ramessu/",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "WinAppDataLocalLow"
+      },
+      "2": {
+        "addpath": "unity3d/Ridgeyboi Studios/Godborne_Ashes_of_Ramessu/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "",
+        "pattern": "Settings.rsf",
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "",
+        "pattern": "Scene.rsf",
+        "root": "gameinstall"
+      },
+      "2": {
+        "path": "",
+        "pattern": "PersistentData.rsf",
+        "root": "gameinstall"
+      },
+      "3": {
+        "path": "",
+        "pattern": "Unlockables.rsf",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

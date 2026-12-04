@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795814184,
-  "_history": [],
-  "_change_number": 41571530,
-  "_missing_token": true,
-  "_sha": "bfbd44272ea0c3b5f6e27b4965bb8fe7af91b985",
-  "_size": 5096,
+  "_lastChecked": 1796390888,
+  "_history": [
+    {
+      "buildId": "27142668",
+      "branch": "public",
+      "timeUpdated": 1796386094,
+      "firstSeen": 1796390888,
+      "manifests": {
+        "5044521": {
+          "gid": "4599106641609772149",
+          "size": 275317479,
+          "download": 62344704
+        },
+        "5044522": {
+          "gid": "7563410782131358",
+          "size": 376289661,
+          "download": 89126208
+        }
+      }
+    }
+  ],
+  "_change_number": 41830426,
+  "_missing_token": false,
+  "_sha": "94cd4bfe198645a630b34da0525138b3d20c4c6c",
+  "_size": 7969,
   "appid": "5044520",
   "common": {
     "associations": {
@@ -19,12 +38,20 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_55": "1",
+      "category_56": "1",
+      "category_57": "1",
+      "category_58": "1",
       "category_62": "1"
     },
     "clienticon": "1d30a5780919f48bd3ed96ef125441061ac6a0a1",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5044520",
     "genres": {
       "0": "4",
@@ -118,18 +145,19 @@
       "japanese": "海獣オデッセイ",
       "schinese": "海兽奇航"
     },
-    "osarch": "",
+    "osarch": "64",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "43739576460141798081e8640188c128a5d51dc4/capsule_231x87.jpg",
       "japanese": "0fc710c4719e37995883a5a4567233251c040bb4/capsule_231x87_japanese.jpg",
       "koreana": "05121721706c92954f613c17c8ef9a7b6c4fa39d/capsule_231x87_koreana.jpg",
       "schinese": "0b31ab222f37bd3c5d223eab426c398d67264b0b/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796376752",
     "store_asset_mtime": "1795798129",
     "store_tags": {
       "0": "597",
@@ -154,11 +182,150 @@
       "9": "9"
     },
     "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
       "english": {
+        "supported": "true"
+      },
+      "french": {
+        "supported": "true"
+      },
+      "german": {
+        "supported": "true"
+      },
+      "japanese": {
+        "supported": "true"
+      },
+      "koreana": {
+        "supported": "true"
+      },
+      "schinese": {
+        "supported": "true"
+      },
+      "spanish": {
         "supported": "true"
       }
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SeaBeastOdyssey",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SeaBeastOdyssey.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SeaBeastOdyssey.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "SeaBeastOdyssey.exe"
+      }
+    },
+    "steamconfigurator3rdpartynative": "15",
+    "steamcontrollertemplateindex": "4",
+    "steamcontrollertouchtemplateindex": "8",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5044521": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "62344704",
+          "gid": "4599106641609772149",
+          "size": "275317479"
+        }
+      }
+    },
+    "5044522": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "89126208",
+          "gid": "7563410782131358",
+          "size": "376289661"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27142668",
+        "timebuildupdated": "1796385755",
+        "timeupdated": "1796386094"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": " Althea Games",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5588010",
+    "publisher": " Althea Games"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "20",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "AltheaGames/Sea Beast Odyssey"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "WinAppDataLocalLow"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "AltheaGames/Sea Beast Odyssey"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      },
+      "2": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "unity3d/AltheaGames/Sea Beast Odyssey"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SavesDir",
+        "pattern": "*.json",
+        "root": "gameinstall"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1793655977,
+  "_lastChecked": 1796390847,
   "_history": [
+    {
+      "buildId": "27117268",
+      "branch": "experimental",
+      "timeUpdated": 1796305648,
+      "firstSeen": 1796390847,
+      "manifests": {
+        "2740171": {
+          "gid": "4635091739178280671",
+          "size": 897767888,
+          "download": 742797120
+        },
+        "2740172": {
+          "gid": "4786467997124924092",
+          "size": 978261205,
+          "download": 769642160
+        }
+      }
+    },
     {
       "buildId": "26362990",
       "branch": "experimental",
@@ -74,20 +92,20 @@
       }
     },
     {
-      "buildId": "25686609",
-      "branch": "experimental",
-      "timeUpdated": 1790975682,
-      "firstSeen": 1791247314,
+      "buildId": "27117268",
+      "branch": "public",
+      "timeUpdated": 1796306614,
+      "firstSeen": 1796390847,
       "manifests": {
         "2740171": {
-          "gid": "6368124484524843350",
-          "size": 778512624,
-          "download": 510464880
+          "gid": "4635091739178280671",
+          "size": 897767888,
+          "download": 742797120
         },
         "2740172": {
-          "gid": "2567269300920529349",
-          "size": 1408967492,
-          "download": 1087412368
+          "gid": "4786467997124924092",
+          "size": 978261205,
+          "download": 769642160
         }
       }
     },
@@ -164,20 +182,20 @@
       }
     },
     {
-      "buildId": "25686609",
-      "branch": "public",
-      "timeUpdated": 1790976111,
-      "firstSeen": 1791247314,
+      "buildId": "26869796",
+      "branch": "race_experimental",
+      "timeUpdated": 1795444285,
+      "firstSeen": 1796390847,
       "manifests": {
         "2740171": {
-          "gid": "6368124484524843350",
-          "size": 778512624,
-          "download": 510464880
+          "gid": "7063995134855894103",
+          "size": 871189760,
+          "download": 717112272
         },
         "2740172": {
-          "gid": "2567269300920529349",
-          "size": 1408967492,
-          "download": 1087412368
+          "gid": "5296163085049561946",
+          "size": 1707268642,
+          "download": 1499315120
         }
       }
     },
@@ -252,30 +270,12 @@
           "download": 1030805360
         }
       }
-    },
-    {
-      "buildId": "25391095",
-      "branch": "race_experimental",
-      "timeUpdated": 1789735619,
-      "firstSeen": 1789795510,
-      "manifests": {
-        "2740171": {
-          "gid": "6372916055290142032",
-          "size": 729464880,
-          "download": 468637936
-        },
-        "2740172": {
-          "gid": "800860856028934550",
-          "size": 1318123364,
-          "download": 1003722480
-        }
-      }
     }
   ],
-  "_change_number": 40508968,
+  "_change_number": 41829032,
   "_missing_token": false,
-  "_sha": "4ab265e92cfa54618a775ff8185030d708833b92",
-  "_size": 9781,
+  "_sha": "29a86242d1b83d1b32432968428ea4f7f789e135",
+  "_size": 9630,
   "appid": "2740170",
   "common": {
     "aicontenttype": "1",
@@ -314,8 +314,7 @@
       "2": "3",
       "3": "28",
       "4": "18",
-      "5": "2",
-      "6": "70"
+      "5": "2"
     },
     "header_image": {
       "english": "6dbb0fc80206b0d72a35bf74681db12376fcdb61/header.jpg"
@@ -390,38 +389,34 @@
       "english": "fbf11a52a2fcb94ff1aa47e2546af970564f9a76/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "2",
+      "category": "3",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "1",
+        "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-10.0-beta",
+        "recommended_runtime": "proton-stable",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
-        "requires_manual_keyboard_invoke": "1",
+        "requires_manual_keyboard_invoke": "0",
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "1",
+        "small_text": "0",
         "supported_input": "other"
       },
-      "steam_machine_compatibility": "2",
+      "steam_machine_compatibility": "3",
       "steam_machine_tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
-        },
-        "1": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "2": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "3": {
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
         }
@@ -431,38 +426,30 @@
         "0": {
           "display": "3",
           "token": "#SteamOS_TestResult_GameStartupFunctional"
-        },
-        "1": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         }
       },
-      "test_timestamp": "1765238400",
-      "tested_build_id": "20577603",
+      "test_timestamp": "1796323038",
+      "tested_build_id": "26712394",
       "tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
-        },
-        "1": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "2": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
-        },
-        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "4": {
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
-    "steam_release_date": "1761289225",
+    "steam_release_date": "1796388097",
     "store_asset_mtime": "1791967157",
     "store_tags": {
       "0": "6041",
@@ -593,7 +580,16 @@
         "executable": "HorseRacingManager.exe",
         "type": "option1"
       }
-    }
+    },
+    "steamcontrollerconfigdetails": {
+      "3828852393": {
+        "controller_type": "controller_neptune",
+        "enabled_branches": "default,experimental",
+        "use_action_block": "false"
+      }
+    },
+    "steamcontrollertemplateindex": "1",
+    "steamdecktouchscreen": "1"
   },
   "depots": {
     "2740171": {
@@ -603,19 +599,19 @@
       },
       "manifests": {
         "experimental": {
-          "download": "652330016",
-          "gid": "248542177891283781",
-          "size": "805805376"
+          "download": "742797120",
+          "gid": "4635091739178280671",
+          "size": "897767888"
         },
         "public": {
-          "download": "652330016",
-          "gid": "248542177891283781",
-          "size": "805805376"
+          "download": "742797120",
+          "gid": "4635091739178280671",
+          "size": "897767888"
         },
         "race_experimental": {
-          "download": "486767184",
-          "gid": "6595294521181271344",
-          "size": "778649808"
+          "download": "717112272",
+          "gid": "7063995134855894103",
+          "size": "871189760"
         }
       }
     },
@@ -626,39 +622,39 @@
       },
       "manifests": {
         "experimental": {
-          "download": "1367634240",
-          "gid": "4048288949755052077",
-          "size": "1575028333"
+          "download": "769642160",
+          "gid": "4786467997124924092",
+          "size": "978261205"
         },
         "public": {
-          "download": "1367634240",
-          "gid": "4048288949755052077",
-          "size": "1575028333"
+          "download": "769642160",
+          "gid": "4786467997124924092",
+          "size": "978261205"
         },
         "race_experimental": {
-          "download": "1040238848",
-          "gid": "6008412513772568151",
-          "size": "1385862454"
+          "download": "1499315120",
+          "gid": "5296163085049561946",
+          "size": "1707268642"
         }
       }
     },
     "branches": {
       "experimental": {
-        "buildid": "26362990",
+        "buildid": "27117268",
         "description": "An experimental branch, where users can test out more drastic changes before they are released to the main branch. Do not use with your main save.",
-        "timebuildupdated": "1793551359",
-        "timeupdated": "1793551359"
+        "timebuildupdated": "1796305648",
+        "timeupdated": "1796305648"
       },
       "public": {
-        "buildid": "26362990",
-        "timebuildupdated": "1793551359",
-        "timeupdated": "1793551781"
+        "buildid": "27117268",
+        "timebuildupdated": "1796305648",
+        "timeupdated": "1796306614"
       },
       "race_experimental": {
-        "buildid": "26221910",
+        "buildid": "26869796",
         "description": "The home of experimental race engine builds and unreleased features",
-        "timebuildupdated": "1793031697",
-        "timeupdated": "1793034128"
+        "timebuildupdated": "1795444285",
+        "timeupdated": "1795444285"
       }
     },
     "privatebranches": "1",

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796090432,
-  "_history": [],
-  "_change_number": 41678585,
-  "_missing_token": true,
-  "_sha": "a45b858fa76965b9d8ef424d38aed2e771923a00",
-  "_size": 5055,
+  "_lastChecked": 1796390889,
+  "_history": [
+    {
+      "buildId": "27117797",
+      "branch": "public",
+      "timeUpdated": 1796306989,
+      "firstSeen": 1796390889,
+      "manifests": {
+        "5069821": {
+          "gid": "3598977421595273241",
+          "size": 41913684032,
+          "download": 38593403904
+        },
+        "5069822": {
+          "gid": "4170691118596812548",
+          "size": 40249450369,
+          "download": 38136472064
+        }
+      }
+    }
+  ],
+  "_change_number": 41829846,
+  "_missing_token": false,
+  "_sha": "f2e979e26b1ce2d62fc525730ec17da5cabd9590",
+  "_size": 6520,
   "appid": "5069820",
   "common": {
     "aicontenttype": "1",
@@ -26,6 +45,7 @@
     },
     "clienticon": "7cb1857ad7a1069a26ed805db317979c495fa5b8",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -33,7 +53,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5069820",
     "genres": {
       "0": "25",
@@ -127,12 +146,15 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "DE",
+    "review_percentage": "94",
+    "review_score": "7",
     "small_capsule": {
       "english": "7292acba05a58f4c42a6545da8cf85ec26adbe02/capsule_231x87.jpg",
       "schinese": "fae163eadc9fe9e64652b4bc19d3cd9106d22bef/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796342697",
     "store_asset_mtime": "1793778591",
     "store_tags": {
       "0": "18594",
@@ -193,5 +215,82 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "京门之下",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "game.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "TheWraithTrain.app"
+      }
+    }
+  },
+  "depots": {
+    "5069821": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "38593403904",
+          "gid": "3598977421595273241",
+          "size": "41913684032"
+        }
+      }
+    },
+    "5069822": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "38136472064",
+          "gid": "4170691118596812548",
+          "size": "40249450369"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27117797",
+        "timebuildupdated": "1796306989",
+        "timeupdated": "1796306989"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "司命工作室",
+    "publisher": "司命工作室"
+  },
+  "ufs": {
+    "maxnumfiles": "5000",
+    "quota": "500000000",
+    "savefiles": {
+      "0": {
+        "path": "com.jingmen.game/cloud-save",
+        "pattern": "progress.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "com.heaven.game/cloud-save",
+        "pattern": "progress.json",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      }
+    }
+  }
 }

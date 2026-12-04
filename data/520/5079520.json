@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796026699,
-  "_history": [],
-  "_change_number": 41599734,
-  "_missing_token": true,
-  "_sha": "3631ca95ffb721b92e06a403488b754c65a84cc5",
-  "_size": 3415,
+  "_lastChecked": 1796390889,
+  "_history": [
+    {
+      "buildId": "27103726",
+      "branch": "public",
+      "timeUpdated": 1796262319,
+      "firstSeen": 1796390889,
+      "manifests": {
+        "5079521": {
+          "gid": "2879469671546533964",
+          "size": 554297890,
+          "download": 368965136
+        },
+        "5079522": {
+          "gid": "365436681106267243",
+          "size": 710030019,
+          "download": 427717552
+        }
+      }
+    }
+  ],
+  "_change_number": 41797878,
+  "_missing_token": false,
+  "_sha": "d899aba3256fe46157284fbbd79650636539bf1e",
+  "_size": 5062,
   "appid": "5079520",
   "common": {
     "aicontenttype": "1",
@@ -40,8 +59,8 @@
     },
     "clienticon": "ef96f6f87fac1166224c57df9fe9607d81dc8b5d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5079520",
     "genres": {
       "0": "23",
@@ -114,10 +133,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "79410b43b8c971f42e8af7dcb1d7d523547bfc1e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796320824",
     "store_asset_mtime": "1795881568",
     "store_tags": {
       "0": "791774",
@@ -150,5 +170,91 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Cup",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "The Cup.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "The Cup.app"
+      }
+    },
+    "steamconfigurator3rdpartynative": "15",
+    "steamcontrollertemplateindex": "6",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5079521": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "368965136",
+          "gid": "2879469671546533964",
+          "size": "554297890"
+        }
+      }
+    },
+    "5079522": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "427717552",
+          "gid": "365436681106267243",
+          "size": "710030019"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27103726",
+        "timebuildupdated": "1796262130",
+        "timeupdated": "1796262319"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Tkayy",
+    "gamemanualurl": "https://store.steampowered.com/manual/5079520/",
+    "homepage": "https://cupqualifier.app/",
+    "isfreeapp": "1",
+    "publisher": "Intergalactic Commission"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "The Cup/save/{64BitSteamID}",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

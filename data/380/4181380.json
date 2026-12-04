@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796208635,
-  "_history": [],
-  "_change_number": 41735802,
-  "_missing_token": true,
-  "_sha": "e30e481e9d855a32dedc17f48a47d71d127d8f15",
-  "_size": 4019,
+  "_lastChecked": 1796390867,
+  "_history": [
+    {
+      "buildId": "27123246",
+      "branch": "public",
+      "timeUpdated": 1796320770,
+      "firstSeen": 1796390867,
+      "manifests": {
+        "4181381": {
+          "gid": "7120306021768912546",
+          "size": 1069735165,
+          "download": 998987136
+        },
+        "4181382": {
+          "gid": "454470181525420344",
+          "size": 1137369261,
+          "download": 1022220944
+        }
+      }
+    }
+  ],
+  "_change_number": 41798035,
+  "_missing_token": false,
+  "_sha": "cb3bb5ed84651bafb3757c2775a48a9058aea398",
+  "_size": 5690,
   "appid": "4181380",
   "common": {
     "aicontenttype": "1",
@@ -32,8 +51,8 @@
     "clienticns": "f3faf7218e36ec3f199ad78e5e4887d1a6649867",
     "clienticon": "f3faf7218e36ec3f199ad78e5e4887d1a6649867",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4181380",
     "genres": {
       "0": "23",
@@ -119,11 +138,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a85a563d19cccd2c17c26c5fab0cd5cda5a84815/capsule_231x87.jpg",
       "schinese": "c1a6bd4bdb12ec4a3ad3becf32a41a97659e728e/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796320928",
     "store_asset_mtime": "1791620802",
     "store_tags": {
       "0": "791774",
@@ -157,5 +177,92 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Taiyi Saga",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Taiyi Saga.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Taiyi Saga.app",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4181381": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "998987136",
+          "gid": "7120306021768912546",
+          "size": "1069735165"
+        }
+      }
+    },
+    "4181382": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1022220944",
+          "gid": "454470181525420344",
+          "size": "1137369261"
+        }
+      }
+    },
+    "baselanguages": "english,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27123246",
+        "timebuildupdated": "1796320742",
+        "timeupdated": "1796320770"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "十三无言",
+    "publisher": "十三无言"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Taiyi Saga",
+        "pattern": "save_slot_*.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Taiyi Saga",
+        "pattern": "game_config.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

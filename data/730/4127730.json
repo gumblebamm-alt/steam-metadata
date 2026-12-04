@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794160609,
-  "_history": [],
-  "_change_number": 40730202,
-  "_missing_token": true,
-  "_sha": "a82bbb5072097562248b2b888563f8133f49b79b",
-  "_size": 3893,
+  "_lastChecked": 1796390865,
+  "_history": [
+    {
+      "buildId": "27113403",
+      "branch": "public",
+      "timeUpdated": 1796295512,
+      "firstSeen": 1796390865,
+      "manifests": {
+        "4127732": {
+          "gid": "319132713927250838",
+          "size": 726547693,
+          "download": 369865168
+        },
+        "4127733": {
+          "gid": "2695538489423225170",
+          "size": 744769768,
+          "download": 380873552
+        },
+        "4127734": {
+          "gid": "8230226050422943848",
+          "size": 723138574,
+          "download": 364058784
+        }
+      }
+    }
+  ],
+  "_change_number": 41795392,
+  "_missing_token": false,
+  "_sha": "6462eafada4af4901d2b30dbf5cef240e5b4c5a0",
+  "_size": 6180,
   "appid": "4127730",
   "common": {
     "associations": {
@@ -35,9 +59,9 @@
     },
     "clienticon": "e073c770dd93527fed5aeac2134a79a9c5f8cc37",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4127730",
     "genres": {
       "0": "1",
@@ -109,10 +133,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "974b46571fad360f906bfe448cd9dcc79bd4b35b/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796316905",
     "store_asset_mtime": "1792244233",
     "store_tags": {
       "0": "723991",
@@ -180,5 +205,125 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Micron Survivor",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "MicronSurvivor.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "MicronSurvivor.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "MicronSurvivor.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4127732": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "369865168",
+          "gid": "319132713927250838",
+          "size": "726547693"
+        }
+      }
+    },
+    "4127733": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "380873552",
+          "gid": "2695538489423225170",
+          "size": "744769768"
+        }
+      }
+    },
+    "4127734": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "364058784",
+          "gid": "8230226050422943848",
+          "size": "723138574"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27113403",
+        "timebuildupdated": "1796295490",
+        "timeupdated": "1796295512"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "CC ARTS",
+    "publisher": "CC ARTS"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "CCARTS/MicronSurvivor",
+            "replace": "CCArts/MicronSurvivor"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "CCARTS/MicronSurvivor",
+            "replace": ".config/unity3d/CCArts/MicronSurvivor"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "CCARTS/MicronSurvivor",
+        "pattern": "MicronSaveData.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "CCARTS/MicronSurvivor",
+        "pattern": "MicronFullSaveData.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

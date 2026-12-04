@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796208612,
-  "_history": [],
-  "_change_number": 41695746,
-  "_missing_token": true,
-  "_sha": "6958fb20273dc6d0bd6dbab747f4c66591be870d",
-  "_size": 3812,
+  "_lastChecked": 1796390849,
+  "_history": [
+    {
+      "buildId": "27143144",
+      "branch": "public",
+      "timeUpdated": 1796387156,
+      "firstSeen": 1796390849,
+      "manifests": {
+        "2932721": {
+          "gid": "505246001307563282",
+          "size": 1023664659,
+          "download": 431922912
+        },
+        "2932722": {
+          "gid": "6180515834569484474",
+          "size": 1127207811,
+          "download": 460466752
+        },
+        "2932723": {
+          "gid": "7700011512446312989",
+          "size": 1076814597,
+          "download": 436345648
+        }
+      }
+    }
+  ],
+  "_change_number": 41828893,
+  "_missing_token": false,
+  "_sha": "533a1ceaa33d52793d8bba0de42cf0f4f85353eb",
+  "_size": 6318,
   "appid": "2932720",
   "common": {
     "associations": {
@@ -46,9 +70,9 @@
     "clienticon": "acd708165d227d0f38b9c96178c4fb07405284ad",
     "clienttga": "1aefaeac9b9e8daa9b3b1667c09a37091caa6faf",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2932720",
     "genres": {
       "0": "25",
@@ -123,13 +147,14 @@
     "name": "Angelo and Deemon 2: Too Hell of a Quest",
     "osarch": "64",
     "oscpu": "",
-    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7f1f997a4356318cf2ef842ebb2b3c58673f6cdb/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796387839",
     "store_asset_mtime": "1786982428",
     "store_tags": {
       "0": "1698",
@@ -170,5 +195,126 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Angelo and Deemon 2 Too Hell of a Quest",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Angelo and Deemon 2.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Angelo and Deemon 2.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Angelo and Deemon 2.x86_64",
+        "type": "default"
+      }
+    },
+    "steamdecktouchscreen": "4"
+  },
+  "depots": {
+    "2932721": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "431922912",
+          "gid": "505246001307563282",
+          "size": "1023664659"
+        }
+      }
+    },
+    "2932722": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "460466752",
+          "gid": "6180515834569484474",
+          "size": "1127207811"
+        }
+      }
+    },
+    "2932723": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "436345648",
+          "gid": "7700011512446312989",
+          "size": "1076814597"
+        }
+      }
+    },
+    "baselanguages": "english,ukrainian",
+    "branches": {
+      "public": {
+        "buildid": "27143144",
+        "timebuildupdated": "1796387156",
+        "timeupdated": "1796387156"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Specialbit Studio",
+    "homepage": "https://specialbit.com/games/angelo-and-deemon-2/",
+    "publisher": "Specialbit Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "30",
+    "quota": "20000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Specialbit Studio/Angelo and Deemon 2",
+        "pattern": "Angelo_Deemon_2_Full_*.savj",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Specialbit Studio/Angelo and Deemon 2",
+        "pattern": "sbscore.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Specialbit Studio/Angelo and Deemon 2",
+        "pattern": "sbscore.json.bak",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "Specialbit Studio/Angelo and Deemon 2",
+        "pattern": "Angelo_Deemon_2_Full_*.savj.bak",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

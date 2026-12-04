@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1794467381,
-  "_history": [],
-  "_change_number": 40850005,
-  "_missing_token": true,
-  "_sha": "80bb2dca13c74cbb02c0ae8a9be6c83cb97f6b7d",
-  "_size": 4452,
+  "_lastChecked": 1796390893,
+  "_history": [
+    {
+      "buildId": "27022942",
+      "branch": "public",
+      "timeUpdated": 1796024603,
+      "firstSeen": 1796390893,
+      "manifests": {
+        "5208931": {
+          "gid": "1250916678318845630",
+          "size": 878129224,
+          "download": 335334304
+        },
+        "5208932": {
+          "gid": "921083994334863364",
+          "size": 1068138969,
+          "download": 383584928
+        }
+      }
+    }
+  ],
+  "_change_number": 41829646,
+  "_missing_token": false,
+  "_sha": "9e897b460029b048261273bbe5add176c98aba0b",
+  "_size": 6592,
   "appid": "5208930",
   "common": {
     "aicontenttype": "1",
@@ -30,8 +49,8 @@
     },
     "clienticon": "0179f295b449dda7102a060fcfa482732767217e",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5208930",
     "genres": {
       "0": "4",
@@ -42,6 +61,38 @@
       "english": "29ff9785393b30e9a8a0e288719e18479346960e/header.jpg"
     },
     "icon": "0179f295b449dda7102a060fcfa482732767217e",
+    "languages": {
+      "brazilian": "1",
+      "bulgarian": "1",
+      "czech": "1",
+      "danish": "1",
+      "dutch": "1",
+      "english": "1",
+      "finnish": "1",
+      "french": "1",
+      "german": "1",
+      "greek": "1",
+      "hungarian": "1",
+      "indonesian": "1",
+      "italian": "1",
+      "japanese": "1",
+      "koreana": "1",
+      "latam": "1",
+      "malay": "1",
+      "norwegian": "1",
+      "polish": "1",
+      "portuguese": "1",
+      "romanian": "1",
+      "russian": "1",
+      "schinese": "1",
+      "spanish": "1",
+      "swedish": "1",
+      "tchinese": "1",
+      "thai": "1",
+      "turkish": "1",
+      "ukrainian": "1",
+      "vietnamese": "1"
+    },
     "library_assets": {
       "library_capsule": "en",
       "library_header": "en",
@@ -104,10 +155,11 @@
     "osextended": "",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3b579f7c176597d645e77f36e11859ba8029e55d/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796389226",
     "store_asset_mtime": "1794167178",
     "store_tags": {
       "0": "597",
@@ -225,5 +277,91 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Room Movers",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Room Movers.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Room Movers.app"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5208931": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "335334304",
+          "gid": "1250916678318845630",
+          "size": "878129224"
+        }
+      }
+    },
+    "5208932": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "383584928",
+          "gid": "921083994334863364",
+          "size": "1068138969"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27022942",
+        "timebuildupdated": "1796012638",
+        "timeupdated": "1796024603"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Ozy Cozy Games",
+    "publisher": "Ozy Cozy Games"
+  },
+  "ufs": {
+    "maxnumfiles": "300",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "OzyCozyGames/Room Movers",
+        "pattern": "progress.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "OzyCozyGames/Room Movers/Photos",
+        "pattern": "*.png",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

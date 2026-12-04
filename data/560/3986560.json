@@ -1,10 +1,39 @@
 {
-  "_lastChecked": 1795559139,
-  "_history": [],
-  "_change_number": 41420692,
-  "_missing_token": true,
-  "_sha": "db9dce88899bbec152b45ce094aecd13a19cbc6c",
-  "_size": 4383,
+  "_lastChecked": 1796390863,
+  "_history": [
+    {
+      "buildId": "27135053",
+      "branch": "public",
+      "timeUpdated": 1796359048,
+      "firstSeen": 1796390863,
+      "manifests": {
+        "3986561": {
+          "gid": "7074104956979617765",
+          "size": 381697778,
+          "download": 277185328
+        },
+        "3986562": {
+          "gid": "7053637693849507618",
+          "size": 377091217,
+          "download": 274300192
+        },
+        "3986563": {
+          "gid": "4082770874988976419",
+          "size": 399181589,
+          "download": 285271264
+        },
+        "5103750": {
+          "gid": "4295877013292452866",
+          "size": 982101092,
+          "download": 917059056
+        }
+      }
+    }
+  ],
+  "_change_number": 41818816,
+  "_missing_token": false,
+  "_sha": "32336a0295b1253aca17c36b72d67e4880a19fe5",
+  "_size": 6429,
   "appid": "3986560",
   "common": {
     "associations": {
@@ -34,8 +63,8 @@
     },
     "clienticon": "2611d954072b87546408ab30841fbce23700bba6",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3986560",
     "genres": {
       "0": "25",
@@ -107,10 +136,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "cde86cca932b45f9d91613849221a9b749bb0008/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796367638",
     "store_asset_mtime": "1794560617",
     "store_tags": {
       "0": "1738",
@@ -220,5 +250,112 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "FIND KITTENS 12 Cave Town",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "FIND KITTENS 12 Cave Town.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "FIND KITTENS 12 Cave Town.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "FIND KITTENS 12 Cave Town.app"
+      }
+    }
+  },
+  "depots": {
+    "3986561": {
+      "manifests": {
+        "public": {
+          "download": "277185328",
+          "gid": "7074104956979617765",
+          "size": "381697778"
+        }
+      }
+    },
+    "3986562": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "274300192",
+          "gid": "7053637693849507618",
+          "size": "377091217"
+        }
+      }
+    },
+    "3986563": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "285271264",
+          "gid": "4082770874988976419",
+          "size": "399181589"
+        }
+      }
+    },
+    "5103750": {
+      "dlcappid": "5103750",
+      "manifests": {
+        "public": {
+          "download": "917059056",
+          "gid": "4295877013292452866",
+          "size": "982101092"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27135053",
+        "timebuildupdated": "1796359048",
+        "timeupdated": "1796359048"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Very Very LITTLE Studio",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5103750",
+    "publisher": "Very Very LITTLE Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "FIND KITTENS 13 Cave Town_Data/Data_SL/",
+            "replace": "Contents/Data_SL/"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "FIND KITTENS 12 Cave Town_Data/Data_SL/",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1794866500,
-  "_history": [],
-  "_change_number": 41015271,
-  "_missing_token": true,
-  "_sha": "db84fdad86e6a54577526484ba871db7f8d1c8a8",
-  "_size": 4287,
+  "_lastChecked": 1796390877,
+  "_history": [
+    {
+      "buildId": "26826039",
+      "branch": "public",
+      "timeUpdated": 1795224990,
+      "firstSeen": 1796390877,
+      "manifests": {
+        "4641211": {
+          "gid": "3566501747625434169",
+          "size": 915261408,
+          "download": 304483440
+        },
+        "4641212": {
+          "gid": "8591169740946532085",
+          "size": 999881403,
+          "download": 328866432
+        }
+      }
+    }
+  ],
+  "_change_number": 41791795,
+  "_missing_token": false,
+  "_sha": "f2572df148f3ab295a8658797351f8e8d49902b8",
+  "_size": 6038,
   "appid": "4641210",
   "common": {
     "associations": {
@@ -43,9 +62,9 @@
     "clienticns": "6140df47fad322d72460b4fc7b43eb0d17cd4018",
     "clienticon": "6140df47fad322d72460b4fc7b43eb0d17cd4018",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4641210",
     "genres": {
       "0": "1",
@@ -128,10 +147,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6789935f46d41f6fcecda57b545ceae164eeac65/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796311295",
     "store_asset_mtime": "1792945051",
     "store_tags": {
       "0": "1720",
@@ -196,5 +216,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Get-Out-Hoomanz",
+    "launch": {
+      "0": {
+        "arguments": "connect_tube %1",
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "goh.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "Get-Out-Hoomanz.app\\Contents\\MacOS +connect_tube %1",
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Launch script (not .app)",
+        "description_loc": {
+          "english": "Launch script (not .app)"
+        },
+        "executable": "Get-Out-Hoomanz.app\\Contents\\MacOS\\Get-Out-Hoomanz",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228988": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4641211": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "304483440",
+          "gid": "3566501747625434169",
+          "size": "915261408"
+        }
+      }
+    },
+    "4641212": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "328866432",
+          "gid": "8591169740946532085",
+          "size": "999881403"
+        }
+      }
+    },
+    "baselanguages": "english,french,german,italian,japanese,latam,schinese,spanish,turkish",
+    "branches": {
+      "public": {
+        "buildid": "26826039",
+        "timebuildupdated": "1795224989",
+        "timeupdated": "1795224990"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Patate Douce Studio",
+    "homepage": "https://patatedouce-studio.fr/",
+    "publisher": "Patate Douce Studio"
+  }
 }

@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1796090405,
-  "_history": [],
-  "_change_number": 41651617,
-  "_missing_token": true,
-  "_sha": "38c648ac5559beb06acf1e16f8e9ae9b6f20938f",
-  "_size": 3495,
+  "_lastChecked": 1796390866,
+  "_history": [
+    {
+      "buildId": "27085765",
+      "branch": "dev-experimental",
+      "timeUpdated": 1796210198,
+      "firstSeen": 1796390866,
+      "manifests": {
+        "4149031": {
+          "gid": "2660081669156282832",
+          "size": 215300135,
+          "download": 102570320
+        },
+        "4149032": {
+          "gid": "545798557802822532",
+          "size": 231248891,
+          "download": 110211136
+        }
+      }
+    },
+    {
+      "buildId": "27092629",
+      "branch": "public",
+      "timeUpdated": 1796228459,
+      "firstSeen": 1796390866,
+      "manifests": {
+        "4149031": {
+          "gid": "2660081669156282832",
+          "size": 215300135,
+          "download": 102570320
+        },
+        "4149032": {
+          "gid": "545798557802822532",
+          "size": 231248891,
+          "download": 110211136
+        }
+      }
+    }
+  ],
+  "_change_number": 41813982,
+  "_missing_token": false,
+  "_sha": "d931359ea6c4c57d1fac264e79bcf598328400d6",
+  "_size": 6170,
   "appid": "4149030",
   "common": {
     "associations": {
@@ -31,8 +68,8 @@
     },
     "clienticon": "856b095218f2c380e47c2d56da4d80c909a29fe4",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4149030",
     "genres": {
       "0": "1",
@@ -111,11 +148,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1b0fa7db8463f0e851d13a6574642e4c9d11da69/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/app/4149030/eventcomments/798963496102698035?snr=1_2108_9__2107",
+    "steam_release_date": "1796353187",
     "store_asset_mtime": "1794318391",
     "store_tags": {
       "0": "1716",
@@ -155,5 +193,133 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Ad-Iterum",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Ad-Iterum.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Play Ad Iterum (Native)",
+        "description_loc": {
+          "english": "Play Ad Iterum (Native)"
+        },
+        "executable": "Ad-Iterum.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Play Ad Iterum (Compatibility mode)",
+        "description_loc": {
+          "english": "Play Ad Iterum (Compatibility mode)"
+        },
+        "executable": "Ad-Iterum.app/Contents/MacOS/Ad-Iterum"
+      }
+    }
+  },
+  "depots": {
+    "4149031": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "dev-experimental": {
+          "download": "102570320",
+          "gid": "2660081669156282832",
+          "size": "215300135"
+        },
+        "public": {
+          "download": "102570320",
+          "gid": "2660081669156282832",
+          "size": "215300135"
+        }
+      }
+    },
+    "4149032": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "dev-experimental": {
+          "download": "110211136",
+          "gid": "545798557802822532",
+          "size": "231248891"
+        },
+        "public": {
+          "download": "110211136",
+          "gid": "545798557802822532",
+          "size": "231248891"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "dev-experimental": {
+        "buildid": "27085765",
+        "description": "Latest dev - Not stable",
+        "timebuildupdated": "1796210198",
+        "timeupdated": "1796210198"
+      },
+      "public": {
+        "buildid": "27092629",
+        "timebuildupdated": "1796228459",
+        "timeupdated": "1796228459"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "4149030"
+  },
+  "extended": {
+    "developer": "Gabriel Maldonado",
+    "publisher": "Krapao"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Krapao/Ad-Iterum",
+            "replace": "Krapao/Ad-Iterum"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Krapao/Ad-Iterum",
+            "replace": ".config/unity3d/Krapao/Ad-Iterum"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Krapao/Ad-Iterum",
+        "pattern": "ad_iterum_save.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Krapao/Ad-Iterum",
+        "pattern": "ad_iterum_run.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

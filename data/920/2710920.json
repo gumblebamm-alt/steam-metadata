@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796310240,
-  "_history": [],
-  "_change_number": 41781491,
-  "_missing_token": true,
-  "_sha": "083d0d5fd6da3f0a26f62b7bf8cdb6a774d8e66b",
-  "_size": 4308,
+  "_lastChecked": 1796390846,
+  "_history": [
+    {
+      "buildId": "27142500",
+      "branch": "public",
+      "timeUpdated": 1796385922,
+      "firstSeen": 1796390846,
+      "manifests": {
+        "2710921": {
+          "gid": "1017368333744608746",
+          "size": 5019379056,
+          "download": 4517556192
+        }
+      }
+    }
+  ],
+  "_change_number": 41830045,
+  "_missing_token": false,
+  "_sha": "86e8c210f89b24a29ab87d0899bf8b812eb49df5",
+  "_size": 5993,
   "appid": "2710920",
   "common": {
     "associations": {
@@ -40,9 +54,9 @@
     "clienticon": "d12ec92f30a319c98e1e6ad6511b11cdd0eba893",
     "clienttga": "36a28da9edd6f8801f98b4b6ac589cf92b030225",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2710920",
     "genres": {
       "0": "1",
@@ -123,18 +137,24 @@
         }
       }
     },
+    "metacritic_fullurl": "https://www.metacritic.com/game/pc/aeterna-lucis?ftag=MCD-06-10aaa1f",
+    "metacritic_name": "Aeterna Lucis",
+    "metacritic_score": "80",
     "name": "Aeterna Lucis",
     "osarch": "64",
     "oscpu": "",
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "95",
+    "review_score": "8",
     "small_capsule": {
       "english": "c26d9508efe2f3851b43c1c9369499d41c6920ba/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/2710920/announcements/detail/702160202911188392",
-    "store_asset_mtime": "1796040064",
+    "steam_release_date": "1796317227",
+    "store_asset_mtime": "1796319650",
     "store_tags": {
       "0": "1628",
       "1": "3834",
@@ -205,5 +225,78 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Aeterna Lucis",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Aeterna Lucis.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "2710921": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "4517556192",
+          "gid": "1017368333744608746",
+          "size": "5019379056"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27142500",
+        "timebuildupdated": "1796385234",
+        "timeupdated": "1796385922"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Aeternum Game Studios S.L",
+    "homepage": "https://www.aeternathegame.com",
+    "publisher": "Aeternum Game Studios S.L"
+  },
+  "ufs": {
+    "maxnumfiles": "5000",
+    "quota": "83886080",
+    "savefiles": {
+      "0": {
+        "path": "Aeternum Game Studios/Aeterna Lucis",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Aeternum Game Studios/Aeterna Lucis",
+        "pattern": "*.save.bak",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Aeternum Game Studios/Aeterna Lucis",
+        "pattern": "*.save.bak2",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

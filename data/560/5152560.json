@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796310295,
-  "_history": [],
-  "_change_number": 41788277,
-  "_missing_token": true,
-  "_sha": "f1839ecaf47fb2857ffed733dcffe02f4ddcc9f9",
-  "_size": 5561,
+  "_lastChecked": 1796390891,
+  "_history": [
+    {
+      "buildId": "27120184",
+      "branch": "public",
+      "timeUpdated": 1796313313,
+      "firstSeen": 1796390891,
+      "manifests": {
+        "5152561": {
+          "gid": "4838597718596505743",
+          "size": 2119532261,
+          "download": 902837968
+        },
+        "5152564": {
+          "gid": "6506406978010560088",
+          "size": 2311529560,
+          "download": 983912480
+        }
+      }
+    }
+  ],
+  "_change_number": 41829473,
+  "_missing_token": false,
+  "_sha": "9cc0fee11e1b31574ee2640ae79019132e9c1757",
+  "_size": 8393,
   "appid": "5152560",
   "common": {
     "associations": {
@@ -37,9 +56,9 @@
     },
     "clienticon": "11f6d8dc790b8c95703f181b211fdc400271a3b9",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5152560",
     "genres": {
       "0": "4",
@@ -112,7 +131,9 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "81",
+    "review_score": "8",
     "small_capsule": {
       "english": "da088077f9673af0d03530dd13741d65fd6f4166/capsule_231x87.jpg"
     },
@@ -177,6 +198,7 @@
         }
       }
     },
+    "steam_release_date": "1796313681",
     "store_asset_mtime": "1796213968",
     "store_tags": {
       "0": "560542",
@@ -243,5 +265,129 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Quadrillion Carrots",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Quadrillion_Carrots.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Quadrillion_Carrots.x86_64"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65532",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5152561": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "902837968",
+          "gid": "4838597718596505743",
+          "size": "2119532261"
+        }
+      }
+    },
+    "5152564": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "983912480",
+          "gid": "6506406978010560088",
+          "size": "2311529560"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27120184",
+        "timebuildupdated": "1796312949",
+        "timeupdated": "1796313313"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "TryMyGames",
+    "publisher": "Own It Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "200000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "OWN IT SOLUTIONS/Quadrillion Carrots/Game/",
+            "replace": ".config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "OWN IT SOLUTIONS/Quadrillion Carrots/Game/",
+            "replace": ".config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      },
+      "2": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "OWN IT SOLUTIONS/Quadrillion Carrots/Game/",
+            "replace": ".config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "OWN IT SOLUTIONS/Quadrillion Carrots/Game/",
+        "pattern": "Global.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "OWN IT SOLUTIONS/Quadrillion Carrots/Game/",
+        "pattern": "World.bin",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "OWN IT SOLUTIONS/Quadrillion Carrots/Platform/",
+        "pattern": "Achievements.u.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "OWN IT SOLUTIONS/Quadrillion Carrots/Game/",
+        "pattern": "NewGamePlus.bin",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795937075,
-  "_history": [],
-  "_change_number": 41607733,
-  "_missing_token": true,
-  "_sha": "9ade8a0d68f8a2b8608a0ca60df9c83d9d962ac8",
-  "_size": 3223,
+  "_lastChecked": 1796390870,
+  "_history": [
+    {
+      "buildId": "27048062",
+      "branch": "public",
+      "timeUpdated": 1796090674,
+      "firstSeen": 1796390870,
+      "manifests": {
+        "4350101": {
+          "gid": "7729704782634972446",
+          "size": 141151064,
+          "download": 59964400
+        }
+      }
+    }
+  ],
+  "_change_number": 41825995,
+  "_missing_token": false,
+  "_sha": "fff340b5df69f61bef2024e503c52c46e819bb91",
+  "_size": 4601,
   "appid": "4350100",
   "common": {
     "associations": {
@@ -30,8 +44,8 @@
     },
     "clienticon": "c04c533fcc381e15a48c4f3d51ae5153ff4448d6",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4350100",
     "genres": {
       "0": "1",
@@ -43,7 +57,8 @@
     },
     "icon": "c04c533fcc381e15a48c4f3d51ae5153ff4448d6",
     "languages": {
-      "english": "1"
+      "english": "1",
+      "japanese": "1"
     },
     "library_assets": {
       "library_capsule": "en",
@@ -107,10 +122,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "90",
+    "review_score": "7",
     "small_capsule": {
       "english": "29a0b3920fc2448b5cc2e3dfff7216806e82c984/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796310683",
     "store_asset_mtime": "1795905012",
     "store_tags": {
       "0": "723991",
@@ -147,5 +165,71 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Orbrix",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "orbrix-windows.exe"
+      }
+    },
+    "steamcontrollertouchtemplateindex": "8",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4350101": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "59964400",
+          "gid": "7729704782634972446",
+          "size": "141151064"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27048062",
+        "timebuildupdated": "1796090591",
+        "timeupdated": "1796090674"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Gummy Grenade Games",
+    "publisher": "Gummy Grenade Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Orbrix/saves",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Orbrix/challenge_saves",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Orbrix",
+        "pattern": "settings.save",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }
