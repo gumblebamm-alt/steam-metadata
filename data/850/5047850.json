@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796456649,
-  "_history": [],
-  "_change_number": 41850319,
-  "_missing_token": true,
-  "_sha": "cf0a1d2e2cc2b8691816437f38307f7818aee905",
-  "_size": 3920,
+  "_lastChecked": 1796502532,
+  "_history": [
+    {
+      "buildId": "27156590",
+      "branch": "public",
+      "timeUpdated": 1796425559,
+      "firstSeen": 1796502532,
+      "manifests": {
+        "5047852": {
+          "gid": "8945895442792675281",
+          "size": 203984944,
+          "download": 117646864
+        },
+        "5047853": {
+          "gid": "4853773037871669516",
+          "size": 168886184,
+          "download": 109101264
+        }
+      }
+    }
+  ],
+  "_change_number": 41872961,
+  "_missing_token": false,
+  "_sha": "658e22ccf14d4361077c53600d18710290b3bce4",
+  "_size": 5286,
   "appid": "5047850",
   "common": {
     "aicontenttype": "1",
@@ -34,8 +53,8 @@
     },
     "clienticon": "2690200dc5d66cc606e4fa4c99d0e178e3eca486",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5047850",
     "genres": {
       "0": "4",
@@ -119,7 +138,7 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c33f12057c0b67bdb1e009982db4425876f94861/capsule_231x87.jpg"
     },
@@ -182,5 +201,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Cosmic Clicker",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "ccl.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "ccl.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "5047852": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "117646864",
+          "gid": "8945895442792675281",
+          "size": "203984944"
+        }
+      }
+    },
+    "5047853": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "109101264",
+          "gid": "4853773037871669516",
+          "size": "168886184"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27156590",
+        "timebuildupdated": "1796425543",
+        "timeupdated": "1796425559"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Gladino",
+    "publisher": "Gladino"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Cosmic Clicker",
+        "pattern": "savegame.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

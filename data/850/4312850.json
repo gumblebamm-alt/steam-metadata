@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1795158834,
+  "_lastChecked": 1796502522,
   "_history": [
+    {
+      "buildId": "27166735",
+      "branch": "public",
+      "timeUpdated": 1796476107,
+      "firstSeen": 1796502522,
+      "manifests": {
+        "4312851": {
+          "gid": "2766366765691341303",
+          "size": 2710653435,
+          "download": 1295271184
+        },
+        "4312852": {
+          "gid": "2126120592406079148",
+          "size": 2705496537,
+          "download": 1296692576
+        }
+      }
+    },
     {
       "buildId": "26801318",
       "branch": "public",
@@ -52,25 +70,12 @@
           "download": 465238720
         }
       }
-    },
-    {
-      "buildId": "25158601",
-      "branch": "public",
-      "timeUpdated": 1788740289,
-      "firstSeen": 1788745039,
-      "manifests": {
-        "4312851": {
-          "gid": "4973925104794500903",
-          "size": 2520597839,
-          "download": 465231328
-        }
-      }
     }
   ],
-  "_change_number": 41286617,
+  "_change_number": 41866831,
   "_missing_token": false,
-  "_sha": "a51a2a5dfd547b59df53c986ccc77ecb61d0d6ea",
-  "_size": 6712,
+  "_sha": "74248e8650829afedf7fc43fe6b56bc2cf191146",
+  "_size": 7123,
   "appid": "4312850",
   "common": {
     "associations": {
@@ -180,12 +185,13 @@
     "linuxclienticon": "be6ba3b6dad64333e4392c18ffb9849ec9fbe0ad",
     "name": "FISH",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "1",
     "releasestate": "released",
-    "review_percentage": "94",
-    "review_score": "8",
+    "review_percentage": "95",
+    "review_score": "9",
     "small_capsule": {
       "english": "debd684f836f828c88ac9b9997cc619a16350181/capsule_231x87.jpg"
     },
@@ -261,9 +267,9 @@
       "1": "1625",
       "10": "1721",
       "11": "15564",
-      "12": "29482",
-      "13": "1710",
-      "14": "1714",
+      "12": "1710",
+      "13": "1714",
+      "14": "29482",
       "15": "12095",
       "16": "10397",
       "2": "4136",
@@ -294,6 +300,13 @@
         },
         "executable": "FISH.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "FISH.app",
+        "type": "default"
       }
     },
     "steamcontrollertemplateindex": "4",
@@ -301,19 +314,34 @@
   },
   "depots": {
     "4312851": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "1285707312",
-          "gid": "7088650960489133869",
-          "size": "2677481598"
+          "download": "1295271184",
+          "gid": "2766366765691341303",
+          "size": "2710653435"
+        }
+      }
+    },
+    "4312852": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1296692576",
+          "gid": "2126120592406079148",
+          "size": "2705496537"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26801318",
-        "timebuildupdated": "1795142116",
-        "timeupdated": "1795142506"
+        "buildid": "27166735",
+        "timebuildupdated": "1796476004",
+        "timeupdated": "1796476107"
       }
     },
     "privatebranches": "1",
