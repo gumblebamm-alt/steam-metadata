@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796390857,
-  "_history": [],
-  "_change_number": 41751351,
-  "_missing_token": true,
-  "_sha": "b0b7f63b6164e5c78de4f0c7cb609b3ec946cc2a",
-  "_size": 5518,
+  "_lastChecked": 1796456623,
+  "_history": [
+    {
+      "buildId": "27092627",
+      "branch": "public",
+      "timeUpdated": 1796229497,
+      "firstSeen": 1796456623,
+      "manifests": {
+        "3589431": {
+          "gid": "1602091643492691130",
+          "size": 285929072,
+          "download": 198299632
+        },
+        "3589432": {
+          "gid": "4687665827476295008",
+          "size": 282845480,
+          "download": 200126624
+        },
+        "3589433": {
+          "gid": "6437820666787871492",
+          "size": 381043659,
+          "download": 226407008
+        }
+      }
+    }
+  ],
+  "_change_number": 41851661,
+  "_missing_token": false,
+  "_sha": "28a44cf7b1b07ad25ab85d7549ae1ffb0503db54",
+  "_size": 7785,
   "appid": "3589430",
   "common": {
     "associations": {
@@ -34,9 +58,9 @@
     "clienticon": "beeb5d4ef4c5a803d71f1b4bb65cf7ace6e3877e",
     "clienttga": "5e3f96b463c7c3cc1316bb8e06181a088f570d71",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3589430",
     "genres": {
       "0": "25",
@@ -134,13 +158,16 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "ec940b891752244ed336813a52ab2ce91e347155/capsule_231x87.jpg",
       "japanese": "059531bf78fd4c350d74b80a492ba69d61ffa30d/capsule_231x87_japanese.jpg",
       "schinese": "573c8a5bc4b6e1d14261bf96d7c681e460cddee4/capsule_231x87_schinese.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/3589430/announcements/detail/712289492929610565",
+    "steam_release_date": "1796396568",
     "store_asset_mtime": "1791819074",
     "store_tags": {
       "0": "1654",
@@ -196,5 +223,119 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Heidis Legacy",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Edelweiss.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Edelweiss.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Edelweiss.app",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "5"
+  },
+  "depots": {
+    "3589431": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "198299632",
+          "gid": "1602091643492691130",
+          "size": "285929072"
+        }
+      }
+    },
+    "3589432": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "200126624",
+          "gid": "4687665827476295008",
+          "size": "282845480"
+        }
+      }
+    },
+    "3589433": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "226407008",
+          "gid": "6437820666787871492",
+          "size": "381043659"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27092627",
+        "timebuildupdated": "1796228458",
+        "timeupdated": "1796229497"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Humble Reeds",
+    "homepage": "https://www.heidi.game",
+    "publisher": "Humble Reeds"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Edelweiss/SAVE",
+            "replace": "Godot/app_userdata/Edelweiss/SAVE"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Edelweiss/SAVE",
+            "replace": "godot/app_userdata/Edelweiss/SAVE"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Edelweiss/SAVE",
+        "pattern": "slot*.save",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

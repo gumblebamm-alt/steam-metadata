@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796390892,
-  "_history": [],
-  "_change_number": 41817380,
-  "_missing_token": true,
-  "_sha": "71ac280e3c8cdbf7f2d86c1f5e9336c7194823e2",
-  "_size": 4925,
+  "_lastChecked": 1796456652,
+  "_history": [
+    {
+      "buildId": "27160701",
+      "branch": "public",
+      "timeUpdated": 1796443232,
+      "firstSeen": 1796456652,
+      "manifests": {
+        "5178271": {
+          "gid": "2467839457265699232",
+          "size": 7427229024,
+          "download": 4817221056
+        }
+      }
+    }
+  ],
+  "_change_number": 41857126,
+  "_missing_token": false,
+  "_sha": "70e6fc6d8ad08cc405e4234b5c61010b9470904b",
+  "_size": 5950,
   "appid": "5178270",
   "common": {
     "aicontenttype": "1",
@@ -30,8 +44,8 @@
     },
     "clienticon": "2ab9be614dc80f9416974672a9d8ce3fbe5ab374",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5178270",
     "genres": {
       "0": "28"
@@ -135,7 +149,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "460b1f925c3a1e43316ee673d0403646ed0149a1/capsule_231x87.jpg"
     },
@@ -250,5 +264,58 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "AI Startup Simulator",
+    "launch": {
+      "0": {
+        "arguments": "-force-d3d11",
+        "executable": "AI Startup Simulator.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5178271": {
+      "manifests": {
+        "public": {
+          "download": "4817221056",
+          "gid": "2467839457265699232",
+          "size": "7427229024"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27160701",
+        "timebuildupdated": "1796442392",
+        "timeupdated": "1796443232"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Small Hours",
+    "publisher": "Small Hours"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "104857600",
+    "savefiles": {
+      "0": {
+        "path": "DefaultCompany/AI Startup Simulator/Saves",
+        "pattern": "save_*.dat",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "DefaultCompany/AI Startup Simulator/MultiplayerSaves",
+        "pattern": "*.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

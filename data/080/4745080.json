@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795937078,
-  "_history": [],
-  "_change_number": 41614666,
-  "_missing_token": true,
-  "_sha": "49401f19f11353fa483e7fc6c75ee9431446ad21",
-  "_size": 11429,
+  "_lastChecked": 1796456641,
+  "_history": [
+    {
+      "buildId": "27107584",
+      "branch": "public",
+      "timeUpdated": 1796276375,
+      "firstSeen": 1796456641,
+      "manifests": {
+        "4745081": {
+          "gid": "6762772358519662387",
+          "size": 1649192367,
+          "download": 960034384
+        }
+      }
+    }
+  ],
+  "_change_number": 41855753,
+  "_missing_token": false,
+  "_sha": "07292bab9434a4d5708e9b0c15e92acb95639fd6",
+  "_size": 12960,
   "appid": "4745080",
   "common": {
     "aicontenttype": "1",
@@ -25,7 +39,6 @@
     "clienticon": "f8149e23f3f5a9eb0cff013b391432162cd02a45",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4745080",
     "genres": {
       "0": "4",
@@ -187,7 +200,9 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "75",
+    "review_score": "6",
     "small_capsule": {
       "english": "309d840a901319cb0c6ee13a09d7f8ee4dacfc60/capsule_231x87.jpg",
       "french": "ecfb925e0b4416dbbc920115a29f2bb1c099746a/capsule_231x87_french.jpg",
@@ -199,7 +214,8 @@
       "schinese": "e287e95e3ce1b644e5bd8ef0e8e601324d1abe19/capsule_231x87_schinese.jpg",
       "spanish": "d0805280934183af7cf449fb69f0a7f87b35e307/capsule_231x87_spanish.jpg"
     },
-    "store_asset_mtime": "1791355714",
+    "steam_release_date": "1796098237",
+    "store_asset_mtime": "1796095113",
     "store_tags": {
       "0": "597",
       "1": "9",
@@ -260,5 +276,78 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Cthulhu Go Teaching",
+    "launch": {
+      "0": {
+        "executable": "CthulhuGoTeaching.exe"
+      }
+    }
+  },
+  "depots": {
+    "4745081": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "960034384",
+          "gid": "6762772358519662387",
+          "size": "1649192367"
+        }
+      }
+    },
+    "baselanguages": "english,french,german,italian,japanese,koreana,russian,schinese,spanish",
+    "branches": {
+      "public": {
+        "buildid": "27107584",
+        "timebuildupdated": "1796276312",
+        "timeupdated": "1796276375"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "BHD_Games",
+    "publisher": "BHD_Games"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "",
+            "replace": "Library/Application Support/BHD_Games/CthulhuGoTeaching/Profiles"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "",
+            "replace": "unity3d/BHD_Games/CthulhuGoTeaching/Profiles"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "BHD_Games/CthulhuGoTeaching/Profiles",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

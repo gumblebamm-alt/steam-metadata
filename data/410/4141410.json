@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796390866,
-  "_history": [],
-  "_change_number": 41809006,
-  "_missing_token": true,
-  "_sha": "0eaf9cbc4a3b4f099c522064a75374ea2f564c11",
-  "_size": 8476,
+  "_lastChecked": 1796456630,
+  "_history": [
+    {
+      "buildId": "26699770",
+      "branch": "public",
+      "timeUpdated": 1794825203,
+      "firstSeen": 1796456630,
+      "manifests": {
+        "4141411": {
+          "gid": "4490865849462383195",
+          "size": 165259163,
+          "download": 52166304
+        },
+        "4141412": {
+          "gid": "5874332636431055435",
+          "size": 158421563,
+          "download": 49542720
+        }
+      }
+    }
+  ],
+  "_change_number": 41833425,
+  "_missing_token": false,
+  "_sha": "a783a4bf818d5ee417852f6f90d0dc801e4c4d0e",
+  "_size": 9987,
   "appid": "4141410",
   "common": {
     "associations": {
@@ -32,8 +51,8 @@
     },
     "clienticon": "9df813ef9b48eec522eeddcf93ad313d11b8cc34",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4141410",
     "genres": {
       "0": "4",
@@ -139,10 +158,11 @@
     "osextended": "macos64",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "bdbe9b3e093d932c1b18f65e64126491449ffbdd/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796395426",
     "store_asset_mtime": "1796341231",
     "store_tags": {
       "0": "1320952",
@@ -479,5 +499,90 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Venture Pals",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Venture Pals.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Venture Pals.app"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4141411": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "52166304",
+          "gid": "4490865849462383195",
+          "size": "165259163"
+        }
+      }
+    },
+    "4141412": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "49542720",
+          "gid": "5874332636431055435",
+          "size": "158421563"
+        }
+      }
+    },
+    "baselanguages": "",
+    "branches": {
+      "public": {
+        "buildid": "26699770",
+        "timebuildupdated": "1794825203",
+        "timeupdated": "1794825203"
+      }
+    }
+  },
+  "extended": {
+    "developer": "yeah/nice",
+    "homepage": "https://yeahnice.io",
+    "publisher": "yeah/nice"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "yeah_nice/Venture Pals",
+        "pattern": "save.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

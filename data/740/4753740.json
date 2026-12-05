@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795478015,
+  "_lastChecked": 1796456642,
   "_history": [
     {
       "buildId": "26459846",
@@ -26,12 +26,30 @@
           "download": 488670688
         }
       }
+    },
+    {
+      "buildId": "27157429",
+      "branch": "public",
+      "timeUpdated": 1796428645,
+      "firstSeen": 1796456642,
+      "manifests": {
+        "4753741": {
+          "gid": "8706114800316053530",
+          "size": 1326900994,
+          "download": 488392576
+        },
+        "4753742": {
+          "gid": "1389258656965734478",
+          "size": 1108913034,
+          "download": 328799632
+        }
+      }
     }
   ],
-  "_change_number": 41401860,
+  "_change_number": 41851560,
   "_missing_token": false,
-  "_sha": "45010e11902b704c4c67810a1a5796d7cf481eae",
-  "_size": 4683,
+  "_sha": "7e04db02e52fbae56330f457a7f9e1918421062c",
+  "_size": 5297,
   "appid": "4753740",
   "common": {
     "aicontenttype": "1",
@@ -144,7 +162,7 @@
     "oslist": "windows",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "87",
+    "review_percentage": "85",
     "review_score": "7",
     "small_capsule": {
       "english": "a085d8e05b47bd30aa6af08d954d4f7578400135/capsule_231x87.jpg"
@@ -202,9 +220,16 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      }
+    },
     "installdir": "Worldkampf '72",
     "launch": {
       "0": {
@@ -213,8 +238,18 @@
           "oslist": "windows"
         },
         "executable": "Worldkampf.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "launch.sh",
+        "type": "default"
       }
-    }
+    },
+    "steamcontrollertemplateindex": "6",
+    "steamdecktouchscreen": "1"
   },
   "depots": {
     "228989": {
@@ -234,17 +269,30 @@
     "4753741": {
       "manifests": {
         "public": {
-          "download": "488670688",
-          "gid": "8642124204731965492",
-          "size": "1322595291"
+          "download": "488392576",
+          "gid": "8706114800316053530",
+          "size": "1326900994"
+        }
+      }
+    },
+    "4753742": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "328799632",
+          "gid": "1389258656965734478",
+          "size": "1108913034"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26872562",
-        "timebuildupdated": "1795451935",
-        "timeupdated": "1795460301"
+        "buildid": "27157429",
+        "timebuildupdated": "1796428487",
+        "timeupdated": "1796428645"
       }
     },
     "workshopdepot": "4753740"
@@ -253,5 +301,9 @@
     "developer": "Ubben Ubben Studios",
     "homepage": "https://worldkampf.com",
     "publisher": "Ubben Ubben Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "1000000000"
   }
 }

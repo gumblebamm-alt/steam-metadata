@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796390872,
-  "_history": [],
-  "_change_number": 41825531,
-  "_missing_token": true,
-  "_sha": "08076981f5c0d869547e850bbbd7f3c5093ca4af",
-  "_size": 10775,
+  "_lastChecked": 1796456635,
+  "_history": [
+    {
+      "buildId": "27125827",
+      "branch": "public",
+      "timeUpdated": 1796328145,
+      "firstSeen": 1796456635,
+      "manifests": {
+        "4456111": {
+          "gid": "2944302000307599262",
+          "size": 539234666,
+          "download": 231398032
+        },
+        "4456112": {
+          "gid": "8364273052984740021",
+          "size": 623839553,
+          "download": 252991648
+        },
+        "4456113": {
+          "gid": "4447618603318317667",
+          "size": 578901428,
+          "download": 237111264
+        }
+      }
+    }
+  ],
+  "_change_number": 41857102,
+  "_missing_token": false,
+  "_sha": "b08518216b2702d7f837a3b6a818a7011850fce9",
+  "_size": 12789,
   "appid": "4456110",
   "common": {
     "associations": {
@@ -36,8 +60,8 @@
     "clienticns": "24d40a23714bb41f590c2e4d27af0cfc951d5146",
     "clienticon": "8dd983488484897ab5bf19d12ae7a1cbacd157aa",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4456110",
     "genres": {
       "0": "4",
@@ -163,7 +187,9 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "86",
+    "review_score": "7",
     "small_capsule": {
       "english": "0b5ff6c22be3804f4fdfb7af62e888864d869f07/capsule_231x87.jpg",
       "japanese": "d0c83a7fc1926ecb3a017f38ce64ff35d7732e84/capsule_231x87_japanese.jpg",
@@ -244,6 +270,7 @@
         }
       }
     },
+    "steam_release_date": "1796406729",
     "store_asset_mtime": "1796381893",
     "store_tags": {
       "0": "560542",
@@ -336,5 +363,109 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Planet No More",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Planet No More.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Planet No More.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Planet No More.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "4456111": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "231398032",
+          "gid": "2944302000307599262",
+          "size": "539234666"
+        }
+      }
+    },
+    "4456112": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "252991648",
+          "gid": "8364273052984740021",
+          "size": "623839553"
+        }
+      }
+    },
+    "4456113": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "237111264",
+          "gid": "4447618603318317667",
+          "size": "578901428"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27125827",
+        "timebuildupdated": "1796328111",
+        "timeupdated": "1796328145"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "WiseMonkeES",
+    "homepage": "https://www.wisemonkees.com/gamepages/pnm.html",
+    "publisher": "Rogue Duck Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "WiseMonkeES/Planet No More/save",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "WiseMonkeES/Planet No More/save",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "2": {
+        "path": "unity3d/WiseMonkeES/Planet No More/save/",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgConfigHome"
+      }
+    }
+  }
 }

@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794598880,
-  "_history": [],
-  "_change_number": 40920190,
-  "_missing_token": true,
-  "_sha": "07a7afdd21a8e5fabf65e39f71b2085715854d2e",
-  "_size": 3138,
+  "_lastChecked": 1796456646,
+  "_history": [
+    {
+      "buildId": "27155216",
+      "branch": "public",
+      "timeUpdated": 1796420908,
+      "firstSeen": 1796456646,
+      "manifests": {
+        "4940352": {
+          "gid": "2940783492059136172",
+          "size": 1369185066,
+          "download": 1049174240
+        },
+        "4940353": {
+          "gid": "4568839309411643479",
+          "size": 1543783127,
+          "download": 1093398528
+        },
+        "4940354": {
+          "gid": "4153303951723905385",
+          "size": 1370517343,
+          "download": 1050937952
+        }
+      }
+    }
+  ],
+  "_change_number": 41848059,
+  "_missing_token": false,
+  "_sha": "e1c76e86ed354bcf5370166274c168bf288ad2c7",
+  "_size": 6082,
   "appid": "4940350",
   "common": {
     "aicontenttype": "1",
@@ -29,9 +53,9 @@
     },
     "clienticon": "59188d453c04f800aa35f6910e8af8494dfd791d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4940350",
     "genres": {
       "0": "4",
@@ -105,10 +129,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "30892818ebd7ffcfe1fc61a329e34a481238c4f6/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796403614",
     "store_asset_mtime": "1792179077",
     "store_tags": {
       "0": "1732",
@@ -139,5 +164,154 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Chunk DAW",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Windows",
+        "description_loc": {
+          "english": "Windows"
+        },
+        "executable": "Chunk DAW.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Mac",
+        "description_loc": {
+          "english": "Mac"
+        },
+        "executable": "Chunk DAW - 1.0.1 - Mac.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Linux",
+        "description_loc": {
+          "english": "Linux"
+        },
+        "executable": "Chunk DAW - 1.0.1 - Linux.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "4940352": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1049174240",
+          "gid": "2940783492059136172",
+          "size": "1369185066"
+        }
+      }
+    },
+    "4940353": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1093398528",
+          "gid": "4568839309411643479",
+          "size": "1543783127"
+        }
+      }
+    },
+    "4940354": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1050937952",
+          "gid": "4153303951723905385",
+          "size": "1370517343"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27155216",
+        "timebuildupdated": "1796420846",
+        "timeupdated": "1796420908"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Mackenzie Gray",
+    "publisher": "sila studios"
+  },
+  "ufs": {
+    "maxnumfiles": "5000",
+    "quota": "2000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "sila studios/Chunk DAW/Saves",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "sila studios/Chunk DAW/Maps",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "sila studios/Chunk DAW/Prefabs",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "sila studios/Chunk DAW/PixelArt",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "sila studios/Chunk DAW/BlockSkins",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "5": {
+        "path": "sila studios/Chunk DAW/CharacterSkins",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "6": {
+        "path": "sila studios/Chunk DAW/CustomSounds",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

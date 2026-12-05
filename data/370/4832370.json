@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796390882,
-  "_history": [],
-  "_change_number": 41819498,
-  "_missing_token": true,
-  "_sha": "f3255a95855abe2517093c9b3d3e56f29abb38c3",
-  "_size": 3570,
+  "_lastChecked": 1796456643,
+  "_history": [
+    {
+      "buildId": "27148005",
+      "branch": "public",
+      "timeUpdated": 1796399958,
+      "firstSeen": 1796456643,
+      "manifests": {
+        "4832371": {
+          "gid": "751454102956382563",
+          "size": 1436255687,
+          "download": 597100896
+        }
+      }
+    }
+  ],
+  "_change_number": 41848512,
+  "_missing_token": false,
+  "_sha": "4676c377fc8d3b9d3e2efad0be6307224c241c6e",
+  "_size": 5472,
   "appid": "4832370",
   "common": {
     "associations": {
@@ -33,8 +47,8 @@
     },
     "clienticon": "52c339888721054095dd80837f49c463bfa9ebc8",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4832370",
     "genres": {
       "0": "28",
@@ -114,10 +128,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "b2215fed83724b88f03884113a10d9d042a7f75a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796400223",
     "store_asset_mtime": "1795994510",
     "store_tags": {
       "0": "599",
@@ -166,5 +183,96 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Rogoz Fishing",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "RogozFishing.exe"
+      }
+    }
+  },
+  "depots": {
+    "4832371": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "597100896",
+          "gid": "751454102956382563",
+          "size": "1436255687"
+        }
+      }
+    },
+    "baselanguages": "english,russian",
+    "branches": {
+      "public": {
+        "buildid": "27148005",
+        "timebuildupdated": "1796399550",
+        "timeupdated": "1796399958"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Acipenser Games",
+    "publisher": "Acipenser Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Rogoz Fishing",
+            "replace": "godot/app_userdata/Rogoz Fishing"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Rogoz Fishing",
+        "pattern": "save_0*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Rogoz Fishing",
+        "pattern": "achievements.cfg",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Rogoz Fishing",
+        "pattern": "leaderboards.cfg",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Godot/app_userdata/Rogoz Fishing",
+        "pattern": "leaderboards_full.cfg",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

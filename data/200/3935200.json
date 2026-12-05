@@ -1,10 +1,70 @@
 {
-  "_lastChecked": 1796310258,
-  "_history": [],
-  "_change_number": 41773234,
-  "_missing_token": true,
-  "_sha": "7de1c40d1863e534b5c741c92daa585bff2ab55c",
-  "_size": 4208,
+  "_lastChecked": 1796456627,
+  "_history": [
+    {
+      "buildId": "19491619",
+      "branch": "local",
+      "timeUpdated": 1754444685,
+      "firstSeen": 1796456627,
+      "manifests": {
+        "3935201": {
+          "gid": "15772655430813872",
+          "size": 765196366,
+          "download": 619258480
+        }
+      }
+    },
+    {
+      "buildId": "27127926",
+      "branch": "public",
+      "timeUpdated": 1796335139,
+      "firstSeen": 1796456627,
+      "manifests": {
+        "3935201": {
+          "gid": "7490405295568730722",
+          "size": 7294745622,
+          "download": 6991832432
+        },
+        "3935202": {
+          "gid": "7177287098859008058",
+          "size": 788419319,
+          "download": 645027168
+        },
+        "3935203": {
+          "gid": "5745738335803445829",
+          "size": 54400792,
+          "download": 54277200
+        }
+      }
+    },
+    {
+      "buildId": "27127926",
+      "branch": "testing",
+      "timeUpdated": 1796334473,
+      "firstSeen": 1796456627,
+      "manifests": {
+        "3935201": {
+          "gid": "7490405295568730722",
+          "size": 7294745622,
+          "download": 6991832432
+        },
+        "3935202": {
+          "gid": "7177287098859008058",
+          "size": 788419319,
+          "download": 645027168
+        },
+        "3935203": {
+          "gid": "5745738335803445829",
+          "size": 54400792,
+          "download": 54277200
+        }
+      }
+    }
+  ],
+  "_change_number": 41842688,
+  "_missing_token": false,
+  "_sha": "fbdfa01719000224456a760cc1332b564af5a659",
+  "_size": 7243,
   "appid": "3935200",
   "common": {
     "associations": {
@@ -31,9 +91,9 @@
     },
     "clienticon": "90735834d73cf5dc6ed806e78ccc336167fe6d74",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3935200",
     "genres": {
       "0": "1",
@@ -120,11 +180,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "edf575eea01fce3c2b58a76058d8375fb7ba2ac8/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1791679298",
+    "steam_release_date": "1796407258",
+    "store_asset_mtime": "1796410483",
     "store_tags": {
       "0": "3859",
       "1": "1685",
@@ -203,5 +264,151 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "North Pole Workshop",
+    "launch": {
+      "0": {
+        "arguments": "\"-dx12\"",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "DirectX 12 (Default)",
+        "description_loc": {
+          "english": "DirectX 12 (Default)"
+        },
+        "executable": "BP_SantasWorkshop.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "\"-dx11\"",
+        "description": "DirectX 11",
+        "description_loc": {
+          "english": "DirectX 11"
+        },
+        "executable": "BP_SantasWorkshop.exe"
+      },
+      "2": {
+        "arguments": "\"-vulkan\"",
+        "description": "Vulkan",
+        "description_loc": {
+          "english": "Vulkan"
+        },
+        "executable": "BP_SantasWorkshop.exe"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65533",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3935201": {
+      "config": {
+        "language": "english",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "local": {
+          "download": "619258480",
+          "gid": "15772655430813872",
+          "size": "765196366"
+        },
+        "public": {
+          "download": "6991832432",
+          "gid": "7490405295568730722",
+          "size": "7294745622"
+        },
+        "testing": {
+          "download": "6991832432",
+          "gid": "7490405295568730722",
+          "size": "7294745622"
+        }
+      }
+    },
+    "3935202": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "645027168",
+          "gid": "7177287098859008058",
+          "size": "788419319"
+        },
+        "testing": {
+          "download": "645027168",
+          "gid": "7177287098859008058",
+          "size": "788419319"
+        }
+      }
+    },
+    "3935203": {
+      "dlcappid": "5793080",
+      "manifests": {
+        "public": {
+          "download": "54277200",
+          "gid": "5745738335803445829",
+          "size": "54400792"
+        },
+        "testing": {
+          "download": "54277200",
+          "gid": "5745738335803445829",
+          "size": "54400792"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "local": {
+        "buildid": "19491619",
+        "description": "Local Content Server",
+        "lcsrequired": "1",
+        "timebuildupdated": "1754443412",
+        "timeupdated": "1754444685"
+      },
+      "public": {
+        "buildid": "27127926",
+        "timebuildupdated": "1796334473",
+        "timeupdated": "1796335139"
+      },
+      "testing": {
+        "buildid": "27127926",
+        "description": "alpha testing",
+        "timebuildupdated": "1796334473",
+        "timeupdated": "1796334473"
+      }
+    },
+    "hasdepotsindlc": "1"
+  },
+  "extended": {
+    "developer": "BIGG Studios",
+    "publisher": "BUILD IMAGINE GO GO STUDIOS"
+  },
+  "ufs": {
+    "maxnumfiles": "18",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "BP_SantasWorkshop/Saved/SaveGames",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796090412,
-  "_history": [],
-  "_change_number": 41676841,
-  "_missing_token": true,
-  "_sha": "72c22511358ce30c99f4418862ba8292b638593c",
-  "_size": 4035,
+  "_lastChecked": 1796456635,
+  "_history": [
+    {
+      "buildId": "27154823",
+      "branch": "public",
+      "timeUpdated": 1796419676,
+      "firstSeen": 1796456635,
+      "manifests": {
+        "4434531": {
+          "gid": "4959874829564299398",
+          "size": 314476854,
+          "download": 229317648
+        },
+        "4434532": {
+          "gid": "738513320106269595",
+          "size": 367050845,
+          "download": 245315952
+        },
+        "4434533": {
+          "gid": "8819354087211172908",
+          "size": 301884729,
+          "download": 227595184
+        }
+      }
+    }
+  ],
+  "_change_number": 41847468,
+  "_missing_token": false,
+  "_sha": "79190ddfb6298e468659e72c10b1d7176d340ca3",
+  "_size": 5968,
   "appid": "4434530",
   "common": {
     "associations": {
@@ -30,8 +54,8 @@
     },
     "clienticon": "a6a0444ff39fb5530ec52833c620647443ae232c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4434530",
     "genres": {
       "0": "1",
@@ -107,10 +131,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d1db5fd6ac05f54fe1eef2fb5eb8c469d0217af1/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796398606",
     "store_asset_mtime": "1795217804",
     "store_tags": {
       "0": "42804",
@@ -188,5 +213,109 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "9 Layers Of Hell",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "9 Layers Of Hell.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "9 Layers Of Hell.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "9 Layers Of Hell.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "4434531": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "229317648",
+          "gid": "4959874829564299398",
+          "size": "314476854"
+        }
+      }
+    },
+    "4434532": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "245315952",
+          "gid": "738513320106269595",
+          "size": "367050845"
+        }
+      }
+    },
+    "4434533": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "227595184",
+          "gid": "8819354087211172908",
+          "size": "301884729"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27154823",
+        "timebuildupdated": "1796419647",
+        "timeupdated": "1796419676"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Voodoo Labs",
+    "homepage": "http://voodoolabs.net",
+    "publisher": "Voodoo Labs"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "9 Layers of Hell/Data/SaveData",
+        "pattern": "savegame.save",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "9 Layers of Hell/Data/SaveData",
+        "pattern": "coop_checkpoint.save",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

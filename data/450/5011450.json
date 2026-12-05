@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796390887,
-  "_history": [],
-  "_change_number": 41825388,
-  "_missing_token": true,
-  "_sha": "86a4680f577520a64048a88c2eb863ef5e81752f",
-  "_size": 10275,
+  "_lastChecked": 1796456648,
+  "_history": [
+    {
+      "buildId": "27151630",
+      "branch": "public",
+      "timeUpdated": 1796409631,
+      "firstSeen": 1796456648,
+      "manifests": {
+        "5011451": {
+          "gid": "4316607410745495102",
+          "size": 854875361,
+          "download": 181098528
+        },
+        "5011452": {
+          "gid": "9222479580652559391",
+          "size": 845410570,
+          "download": 178812832
+        },
+        "5011453": {
+          "gid": "809832153176275601",
+          "size": 867346954,
+          "download": 190475104
+        }
+      }
+    }
+  ],
+  "_change_number": 41845233,
+  "_missing_token": false,
+  "_sha": "64db8cc2762f7bad3f25a47d8af22743e8f0f3bd",
+  "_size": 12265,
   "appid": "5011450",
   "common": {
     "associations": {
@@ -41,9 +65,9 @@
     },
     "clienticon": "e7710fc1a7f91fd665849ab1d76e1efda91f6967",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5011450",
     "genres": {
       "0": "25",
@@ -170,7 +194,9 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "464cd3c626bc1ccfeaaf22d499cc33e1d9e75d46/capsule_231x87.jpg",
       "japanese": "c42f1026e5c598d97ab5f2a8fcd0e6a88cc760f7/capsule_231x87_japanese.jpg",
@@ -239,7 +265,8 @@
         }
       }
     },
-    "store_asset_mtime": "1796381594",
+    "steam_release_date": "1796405452",
+    "store_asset_mtime": "1796402848",
     "store_tags": {
       "0": "91114",
       "1": "3920",
@@ -323,5 +350,112 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Check Please",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "CheckPlease.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "CheckPlease.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "CheckPlease.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5011451": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "181098528",
+          "gid": "4316607410745495102",
+          "size": "854875361"
+        }
+      }
+    },
+    "5011452": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "178812832",
+          "gid": "9222479580652559391",
+          "size": "845410570"
+        }
+      }
+    },
+    "5011453": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "190475104",
+          "gid": "809832153176275601",
+          "size": "867346954"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27151630",
+        "timebuildupdated": "1796409594",
+        "timeupdated": "1796409631"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "dicehit",
+    "homepage": "https://dicehit.com/",
+    "publisher": "Rogue Duck Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "dicehit/CheckPlease!",
+        "pattern": "save.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

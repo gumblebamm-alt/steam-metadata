@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795033855,
-  "_history": [],
-  "_change_number": 41229005,
-  "_missing_token": true,
-  "_sha": "69d301d404ad21f0c50668aa892899b00549abfa",
-  "_size": 3325,
+  "_lastChecked": 1796456631,
+  "_history": [
+    {
+      "buildId": "27154827",
+      "branch": "public",
+      "timeUpdated": 1796420138,
+      "firstSeen": 1796456631,
+      "manifests": {
+        "4206101": {
+          "gid": "8101482904326438488",
+          "size": 212880850,
+          "download": 138095328
+        },
+        "4206102": {
+          "gid": "4885870156374239092",
+          "size": 201392426,
+          "download": 136569472
+        },
+        "4206103": {
+          "gid": "3586906451603711368",
+          "size": 256029346,
+          "download": 156002016
+        }
+      }
+    }
+  ],
+  "_change_number": 41847714,
+  "_missing_token": false,
+  "_sha": "1a8d0f3454358bec2ef085dbe7ccffaa82339e40",
+  "_size": 5137,
   "appid": "4206100",
   "common": {
     "associations": {
@@ -36,8 +60,8 @@
     "clienticns": "7723c5915a4a17b06570fe358504d142ddc4509f",
     "clienticon": "cf58f0fc7a5fc8f5691bea84d03b1b93d429fa5a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4206100",
     "genres": {
       "0": "4",
@@ -111,10 +135,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "977b4322909dd91490911a62c46bdb39342d6b4e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796405578",
     "store_asset_mtime": "1792375670",
     "store_tags": {
       "0": "599",
@@ -146,5 +171,100 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SlotsNStocks",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SlotsNStocks.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "SlotsNStocks.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SlotsNStocks.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "steam_input/steam_input_manifest.vdf"
+  },
+  "depots": {
+    "4206101": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "138095328",
+          "gid": "8101482904326438488",
+          "size": "212880850"
+        }
+      }
+    },
+    "4206102": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "136569472",
+          "gid": "4885870156374239092",
+          "size": "201392426"
+        }
+      }
+    },
+    "4206103": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "156002016",
+          "gid": "3586906451603711368",
+          "size": "256029346"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27154827",
+        "timebuildupdated": "1796419683",
+        "timeupdated": "1796420138"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Nightforge Studios",
+    "publisher": "Nightforge Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "saves",
+        "pattern": "*.json",
+        "root": "gameinstall"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

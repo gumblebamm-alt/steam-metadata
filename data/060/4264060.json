@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1793947318,
-  "_history": [],
-  "_change_number": 40655448,
-  "_missing_token": true,
-  "_sha": "4d6f00158fab2bbbe5e877083c1938dbc095b2b3",
-  "_size": 3151,
+  "_lastChecked": 1796456632,
+  "_history": [
+    {
+      "buildId": "27133930",
+      "branch": "public",
+      "timeUpdated": 1796354652,
+      "firstSeen": 1796456632,
+      "manifests": {
+        "4264061": {
+          "gid": "8292130437339579682",
+          "size": 132231896,
+          "download": 49187904
+        },
+        "4264062": {
+          "gid": "6383433859956877805",
+          "size": 148135889,
+          "download": 56816256
+        },
+        "4264063": {
+          "gid": "3779235304172887973",
+          "size": 130525173,
+          "download": 47481168
+        }
+      }
+    }
+  ],
+  "_change_number": 41858162,
+  "_missing_token": false,
+  "_sha": "d4327f56e506209ee4379c0bb5d159baf7def01c",
+  "_size": 5533,
   "appid": "4264060",
   "common": {
     "associations": {
@@ -36,8 +60,8 @@
     },
     "clienticon": "d8b84ad087a7b032457ebc74fd2a5333ea333203",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4264060",
     "genres": {
       "0": "2"
@@ -108,11 +132,14 @@
     "osextended": "macos64",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "23bf62d322d4e09ba57e1022958162491dcb7a57/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1793937238",
+    "steam_release_date": "1796424516",
+    "store_asset_mtime": "1796416700",
     "store_tags": {
       "0": "32322",
       "1": "3959",
@@ -139,5 +166,123 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Town of Tinysville Release",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Town Of Tinysville.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Contents\\MacOS\\Town Of Tinysville"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Town of Tinysville.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "4264061": {
+      "config": {
+        "language": "english",
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "49187904",
+          "gid": "8292130437339579682",
+          "size": "132231896"
+        }
+      }
+    },
+    "4264062": {
+      "config": {
+        "language": "english",
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "56816256",
+          "gid": "6383433859956877805",
+          "size": "148135889"
+        }
+      }
+    },
+    "4264063": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "47481168",
+          "gid": "3779235304172887973",
+          "size": "130525173"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27133930",
+        "timebuildupdated": "1796354610",
+        "timeupdated": "1796354652"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "7Seven Studios",
+    "dlcavailableonstore": "1",
+    "homepage": "https://7sevenstudios.github.io/",
+    "listofdlc": "5281100",
+    "publisher": "7Seven Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "",
+            "replace": "unity.7Seven Studios.Town Of Tinysville"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "7Seven Studios/Town Of Tinysville/",
+            "replace": ".config/unity3d/7Seven Studios/Town Of Tinysville"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "7Seven Studios/Town Of Tinysville/",
+        "pattern": "*.txt",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

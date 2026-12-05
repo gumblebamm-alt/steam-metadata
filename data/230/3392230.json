@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1794866477,
-  "_history": [],
-  "_change_number": 41009906,
-  "_missing_token": true,
-  "_sha": "20ff2df77a97e4ec836807390f607992ddda24a6",
-  "_size": 3349,
+  "_lastChecked": 1796456621,
+  "_history": [
+    {
+      "buildId": "27148164",
+      "branch": "macs",
+      "timeUpdated": 1796400009,
+      "firstSeen": 1796456621,
+      "manifests": {
+        "3392231": {
+          "gid": "3024590116092244707",
+          "size": 1160583943,
+          "download": 999464240
+        },
+        "3392232": {
+          "gid": "948005833537659894",
+          "size": 1186546279,
+          "download": 1011236560
+        }
+      }
+    },
+    {
+      "buildId": "27154477",
+      "branch": "public",
+      "timeUpdated": 1796418730,
+      "firstSeen": 1796456621,
+      "manifests": {
+        "3392231": {
+          "gid": "4029885927833885706",
+          "size": 1165237535,
+          "download": 1003218208
+        },
+        "3392232": {
+          "gid": "689014092984838339",
+          "size": 1189346473,
+          "download": 1013475232
+        }
+      }
+    }
+  ],
+  "_change_number": 41847495,
+  "_missing_token": false,
+  "_sha": "b6acc002e229a6d4c8e4da87c5f051c19a81b73e",
+  "_size": 4933,
   "appid": "3392230",
   "common": {
     "associations": {
@@ -19,12 +56,14 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
       "category_62": "1"
     },
     "clienticns": "9ca57f3425041b995efaa55db5db85245b76e5e7",
     "clienticon": "1d7245cc1db97a7a3046b2af348d042d9f767791",
     "clienttga": "448cab5b27d22e84a3be06d4828e984e6b568bdc",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "3",
@@ -38,7 +77,6 @@
       "3": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3392230",
     "genres": {
       "0": "4",
@@ -107,14 +145,16 @@
     "linuxclienticon": "7b998763f39ff5b97bac9ed8ce51e5a873a648db",
     "name": "Sekira",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
     "small_capsule": {
       "english": "044ec3878cb9b6c6cf864c9cd30afa3a5e5ad137/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796403935",
     "store_asset_mtime": "1785714200",
     "store_tags": {
       "0": "3799",
@@ -142,12 +182,89 @@
         "subtitles": "true",
         "supported": "true"
       },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
         "subtitles": "true",
         "supported": "true"
       }
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Sekira",
+    "launch": {
+      "0": {
+        "executable": "Sekira-Part-1-1.0.0-win/Sekira-Part-1.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Sekira-Part-1.app"
+      }
+    }
+  },
+  "depots": {
+    "3392231": {
+      "manifests": {
+        "macs": {
+          "download": "999464240",
+          "gid": "3024590116092244707",
+          "size": "1160583943"
+        },
+        "public": {
+          "download": "1003218208",
+          "gid": "4029885927833885706",
+          "size": "1165237535"
+        }
+      }
+    },
+    "3392232": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "macs": {
+          "download": "1011236560",
+          "gid": "948005833537659894",
+          "size": "1186546279"
+        },
+        "public": {
+          "download": "1013475232",
+          "gid": "689014092984838339",
+          "size": "1189346473"
+        }
+      }
+    },
+    "baselanguages": "english,french,russian,schinese,spanish",
+    "branches": {
+      "macs": {
+        "buildid": "27148164",
+        "description": "for mac",
+        "timebuildupdated": "1796400008",
+        "timeupdated": "1796400009"
+      },
+      "public": {
+        "buildid": "27154477",
+        "timebuildupdated": "1796418390",
+        "timeupdated": "1796418730"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Mensh",
+    "publisher": "Feodosiy"
+  }
 }

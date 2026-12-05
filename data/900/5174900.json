@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796390892,
-  "_history": [],
-  "_change_number": 41830575,
-  "_missing_token": true,
-  "_sha": "93fb8e870c926dea7bb5b49624b79617b3f47c0d",
-  "_size": 4645,
+  "_lastChecked": 1796456652,
+  "_history": [
+    {
+      "buildId": "27144524",
+      "branch": "public",
+      "timeUpdated": 1796390751,
+      "firstSeen": 1796456652,
+      "manifests": {
+        "5174901": {
+          "gid": "6082606866331167376",
+          "size": 130733636,
+          "download": 66550448
+        },
+        "5174902": {
+          "gid": "6369497819859561825",
+          "size": 141541968,
+          "download": 73552448
+        }
+      }
+    }
+  ],
+  "_change_number": 41830782,
+  "_missing_token": false,
+  "_sha": "48d78e69f40e217323d6380846524bb76089737a",
+  "_size": 6412,
   "appid": "5174900",
   "common": {
     "associations": {
@@ -26,8 +45,8 @@
     "clienticns": "c0ed7c160689a1bd332830c8c5096f4564e8a181",
     "clienticon": "dc40ef16dd15254897a35d72e85d50af64f92c7d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5174900",
     "genres": {
       "0": "1",
@@ -128,10 +147,11 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e16c0b0cbd02f354903f115f79d5f82007a9d35c/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796391062",
     "store_asset_mtime": "1794412711",
     "store_tags": {
       "0": "597",
@@ -235,5 +255,98 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "KittenRush",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "KittenRush.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "KittenRush.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5174901": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "66550448",
+          "gid": "6082606866331167376",
+          "size": "130733636"
+        }
+      }
+    },
+    "5174902": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "73552448",
+          "gid": "6369497819859561825",
+          "size": "141541968"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27144524",
+        "timebuildupdated": "1796390636",
+        "timeupdated": "1796390751"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "KittenLab",
+    "homepage": "https://kittenlab-dev.github.io/KittenRushDownload/",
+    "publisher": "KittenLab"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "KittenRush",
+            "replace": "KittenRush"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "KittenRush",
+        "pattern": "general.preferences_pb",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "KittenRush",
+        "pattern": "trophy.preferences_pb",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "KittenRush",
+        "pattern": "game_records.cloud.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

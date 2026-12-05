@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795768096,
-  "_history": [],
-  "_change_number": 41546218,
-  "_missing_token": true,
-  "_sha": "fa1002058dabd91b5050828ac1a0c433884ee067",
-  "_size": 3747,
+  "_lastChecked": 1796456637,
+  "_history": [
+    {
+      "buildId": "27157765",
+      "branch": "public",
+      "timeUpdated": 1796429739,
+      "firstSeen": 1796456637,
+      "manifests": {
+        "4517571": {
+          "gid": "5345531204162437951",
+          "size": 656991908,
+          "download": 494062720
+        },
+        "5695970": {
+          "gid": "5085546377175080211",
+          "size": 191430650,
+          "download": 163997216
+        }
+      }
+    }
+  ],
+  "_change_number": 41852009,
+  "_missing_token": false,
+  "_sha": "d6e61052ae0a8b72d869e5b03c75e8e971c25f9f",
+  "_size": 5335,
   "appid": "4517570",
   "common": {
     "associations": {
@@ -39,6 +58,7 @@
     "clienticns": "150af470197d70eaca07ca8d2533199e59f38365",
     "clienticon": "46b24874b05386c2b204af44c0127d3a2def4882",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "5"
@@ -56,7 +76,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "4517570",
     "genres": {
       "0": "23",
@@ -131,11 +150,12 @@
     "osextended": "macos64",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "65b06dff9090280f3ada7eacf942a39f2d54fc64/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1794225662",
+    "steam_release_date": "1796396119",
+    "store_asset_mtime": "1796377781",
     "store_tags": {
       "0": "1721",
       "1": "6426",
@@ -167,5 +187,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "STARCULT Twisted Age",
+    "launch": {
+      "0": {
+        "executable": "STARCULT.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "STARCULT.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "STARCULT.sh"
+      }
+    }
+  },
+  "depots": {
+    "4517571": {
+      "manifests": {
+        "public": {
+          "download": "494062720",
+          "gid": "5345531204162437951",
+          "size": "656991908"
+        }
+      }
+    },
+    "5695970": {
+      "dlcappid": "5695970",
+      "manifests": {
+        "public": {
+          "download": "163997216",
+          "gid": "5085546377175080211",
+          "size": "191430650"
+        }
+      }
+    },
+    "baselanguages": "english,schinese,ukrainian",
+    "branches": {
+      "public": {
+        "buildid": "27157765",
+        "timebuildupdated": "1796429739",
+        "timeupdated": "1796429739"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "NOT A CAT STUDIOS",
+    "dlcavailableonstore": "1",
+    "homepage": "https://www.notacatstudios.com/",
+    "listofdlc": "5695970",
+    "publisher": "NOT A CAT STUDIOS"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/STARCULT-1759667620",
+            "replace": ".renpy/STARCULT-1759667620"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/STARCULT-1759667620",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

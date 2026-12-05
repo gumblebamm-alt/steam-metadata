@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1790772021,
+  "_lastChecked": 1796456613,
   "_history": [
     {
       "buildId": "25082912",
@@ -39,12 +39,25 @@
           "download": 16825754672
         }
       }
+    },
+    {
+      "buildId": "27148957",
+      "branch": "public",
+      "timeUpdated": 1796406733,
+      "firstSeen": 1796456613,
+      "manifests": {
+        "2070272": {
+          "gid": "5669845891736670347",
+          "size": 17631731397,
+          "download": 16760899360
+        }
+      }
     }
   ],
-  "_change_number": 39333314,
+  "_change_number": 41840317,
   "_missing_token": false,
-  "_sha": "1b89a514e21f914c0474dc718b7f471d517aa9d7",
-  "_size": 9320,
+  "_sha": "8dc86998819fd4c2a50ce3e918726c4c27027b46",
+  "_size": 9016,
   "appid": "2070270",
   "common": {
     "associations": {
@@ -103,24 +116,24 @@
     "library_assets_full": {
       "library_capsule": {
         "image": {
-          "english": "327f237ed8884cc85a83a3fff165244c75944964/library_capsule.jpg",
+          "english": "d19143d7b8a25d578ab9376b1505924b244bc888/library_capsule.jpg",
           "japanese": "8b876537139c6549a0b70de805b934daf906aed0/library_capsule_japanese.jpg",
           "schinese": "2323f70adeaf0a2cbaee0126f21ae2f0d2594214/library_capsule_schinese.jpg"
         },
         "image2x": {
-          "english": "327f237ed8884cc85a83a3fff165244c75944964/library_capsule_2x.jpg",
+          "english": "d19143d7b8a25d578ab9376b1505924b244bc888/library_capsule_2x.jpg",
           "japanese": "8b876537139c6549a0b70de805b934daf906aed0/library_capsule_japanese_2x.jpg",
           "schinese": "2323f70adeaf0a2cbaee0126f21ae2f0d2594214/library_capsule_schinese_2x.jpg"
         }
       },
       "library_header": {
         "image": {
-          "english": "994077407e0ce9e493a7275ec19127f210a3f19f/library_header.jpg",
+          "english": "079e72448fd442be1da8271106edd1e581f1bf92/library_header.jpg",
           "japanese": "d023861745df65f25f2101a2530e6a7c690f1913/library_header_japanese.jpg",
           "schinese": "19131ac656d7b5c0e0d9ccb4fd79f42c07cd687e/library_header_schinese.jpg"
         },
         "image2x": {
-          "english": "994077407e0ce9e493a7275ec19127f210a3f19f/library_header_2x.jpg",
+          "english": "079e72448fd442be1da8271106edd1e581f1bf92/library_header_2x.jpg",
           "japanese": "d023861745df65f25f2101a2530e6a7c690f1913/library_header_japanese_2x.jpg",
           "schinese": "19131ac656d7b5c0e0d9ccb4fd79f42c07cd687e/library_header_schinese_2x.jpg"
         }
@@ -181,21 +194,34 @@
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "1",
+        "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "1",
         "recommended_runtime": "proton-stable",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
-        "requires_internet_for_singleplayer": "1",
-        "requires_manual_keyboard_invoke": "1",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
         "small_text": "1",
-        "supported_input": "gamepad"
+        "supported_input": "other"
       },
-      "steam_machine_compatibility": "0",
-      "steam_machine_tests": {},
+      "steam_machine_compatibility": "3",
+      "steam_machine_tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
       "steamos_compatibility": "2",
       "steamos_tests": {
         "0": {
@@ -204,56 +230,36 @@
         },
         "1": {
           "display": "1",
-          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
-        },
-        "2": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "3": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
-        },
-        "4": {
-          "display": "1",
           "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
         }
       },
-      "test_timestamp": "1773100800",
-      "tested_build_id": "22216254",
+      "test_timestamp": "1790188339",
+      "tested_build_id": "25217653",
       "tests": {
         "0": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
         },
         "1": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
-        },
-        "2": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "3": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
-        },
-        "4": {
-          "display": "3",
           "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsNotPerformant"
         },
-        "5": {
-          "display": "1",
-          "token": "#SteamDeckVerified_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "6": {
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "4": {
           "display": "1",
           "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
         }
       }
     },
     "steam_release_date": "1764860460",
-    "store_asset_mtime": "1790750061",
+    "store_asset_mtime": "1796403388",
     "store_tags": {
       "0": "4231",
       "1": "3843",
@@ -337,9 +343,9 @@
     "2070272": {
       "manifests": {
         "public": {
-          "download": "16825754672",
-          "gid": "781484024705897038",
-          "size": "17696241494"
+          "download": "16760899360",
+          "gid": "5669845891736670347",
+          "size": "17631731397"
         }
       }
     },
@@ -359,9 +365,9 @@
     },
     "branches": {
       "public": {
-        "buildid": "25513791",
-        "timebuildupdated": "1790279559",
-        "timeupdated": "1790701168"
+        "buildid": "27148957",
+        "timebuildupdated": "1796402333",
+        "timeupdated": "1796406733"
       }
     },
     "privatebranches": "1"

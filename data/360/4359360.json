@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796390870,
-  "_history": [],
-  "_change_number": 41822180,
-  "_missing_token": true,
-  "_sha": "1931ef8b1603c1e74cb2cb2b068b3fc2281c51b3",
-  "_size": 9704,
+  "_lastChecked": 1796456634,
+  "_history": [
+    {
+      "buildId": "27152313",
+      "branch": "public",
+      "timeUpdated": 1796412348,
+      "firstSeen": 1796456634,
+      "manifests": {
+        "4359361": {
+          "gid": "1337410781794924987",
+          "size": 631417152,
+          "download": 493943200
+        },
+        "4359362": {
+          "gid": "8505112925719943561",
+          "size": 763570623,
+          "download": 525366464
+        }
+      }
+    }
+  ],
+  "_change_number": 41845228,
+  "_missing_token": false,
+  "_sha": "b74f361c39c336bc3eba027be068c0cd6c72e050",
+  "_size": 11486,
   "appid": "4359360",
   "common": {
     "associations": {
@@ -38,8 +57,8 @@
     },
     "clienticon": "56ab2feaac8dd5259f6ce064429798b0972ee507",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4359360",
     "genres": {
       "0": "4",
@@ -167,7 +186,9 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "d3852b9a5f1f2e4c2c91036f7263ecb70ed0d77e/capsule_231x87.jpg",
       "japanese": "67e1029d356d77a7504bfeea0cac8b6d27195a1a/capsule_231x87_japanese.jpg",
@@ -236,6 +257,7 @@
         }
       }
     },
+    "steam_release_date": "1796408008",
     "store_asset_mtime": "1796299109",
     "store_tags": {
       "0": "91114",
@@ -299,5 +321,94 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Scrappy Craft",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "ScrappyCraft.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Scrappy Craft.app"
+      }
+    },
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4359361": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "493943200",
+          "gid": "1337410781794924987",
+          "size": "631417152"
+        }
+      }
+    },
+    "4359362": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "525366464",
+          "gid": "8505112925719943561",
+          "size": "763570623"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27152313",
+        "timebuildupdated": "1796411551",
+        "timeupdated": "1796412348"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Team Momoy",
+    "homepage": "https://rogueduck.net",
+    "publisher": "Rogue Duck Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Team Momoy/ScrappyCraft",
+            "replace": "com.teammomoy.scrappycraft"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Team Momoy/ScrappyCraft",
+        "pattern": "*es3",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Team Momoy/ScrappyCraft",
+        "pattern": "*.settings",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }
