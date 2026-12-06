@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796390846,
+  "_lastChecked": 1796542177,
   "_history": [
     {
       "buildId": "27139615",
@@ -13,12 +13,43 @@
           "download": 375273728
         }
       }
+    },
+    {
+      "buildId": "27178820",
+      "branch": "default_mac",
+      "timeUpdated": 1796536477,
+      "firstSeen": 1796542177,
+      "manifests": {
+        "2712391": {
+          "gid": "7909045567356839650",
+          "size": 1005358309,
+          "download": 382528944
+        },
+        "2712392": {
+          "gid": "3430808567236626040",
+          "size": 1070531502,
+          "download": 428250128
+        }
+      }
+    },
+    {
+      "buildId": "27167333",
+      "branch": "public",
+      "timeUpdated": 1796478766,
+      "firstSeen": 1796542177,
+      "manifests": {
+        "2712392": {
+          "gid": "3430808567236626040",
+          "size": 1070531502,
+          "download": 428250128
+        }
+      }
     }
   ],
-  "_change_number": 41822970,
+  "_change_number": 41885985,
   "_missing_token": false,
-  "_sha": "696e145e40549ab945b8a6f395dae189dad4c66c",
-  "_size": 4202,
+  "_sha": "9e8d7237131a5aba55c10961e771da8aec9f3149",
+  "_size": 4984,
   "appid": "2712390",
   "common": {
     "associations": {
@@ -113,8 +144,9 @@
     },
     "name": "One More Tower",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,macos",
     "primary_genre": "2",
     "releasestate": "released",
     "small_capsule": {
@@ -156,25 +188,61 @@
     "installdir": "OneMoreTower",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "One More Tower.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "OneMoreTower.app\\Contents\\MacOS\\One More Tower\"",
+        "type": "default"
       }
     }
   },
   "depots": {
-    "2712392": {
+    "2712391": {
+      "config": {
+        "oslist": "macos"
+      },
       "manifests": {
+        "default_mac": {
+          "download": "382528944",
+          "gid": "7909045567356839650",
+          "size": "1005358309"
+        }
+      }
+    },
+    "2712392": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "default_mac": {
+          "download": "428250128",
+          "gid": "3430808567236626040",
+          "size": "1070531502"
+        },
         "public": {
-          "download": "375273728",
-          "gid": "5424437618950875578",
-          "size": "986215082"
+          "download": "428250128",
+          "gid": "3430808567236626040",
+          "size": "1070531502"
         }
       }
     },
     "branches": {
+      "default_mac": {
+        "buildid": "27178820",
+        "description": "public default branch for mac",
+        "timebuildupdated": "1796536477",
+        "timeupdated": "1796536477"
+      },
       "public": {
-        "buildid": "27139615",
-        "timebuildupdated": "1796376985",
-        "timeupdated": "1796377083"
+        "buildid": "27167333",
+        "timebuildupdated": "1796478746",
+        "timeupdated": "1796478766"
       }
     },
     "nocommonredists": "1",

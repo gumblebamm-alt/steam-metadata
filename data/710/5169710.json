@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795642892,
+  "_lastChecked": 1796542194,
   "_history": [
     {
       "buildId": "26930780",
@@ -13,12 +13,30 @@
           "download": 2355167664
         }
       }
+    },
+    {
+      "buildId": "27172519",
+      "branch": "public",
+      "timeUpdated": 1796506140,
+      "firstSeen": 1796542194,
+      "manifests": {
+        "5169711": {
+          "gid": "6010389658930249752",
+          "size": 5930353707,
+          "download": 2436208720
+        },
+        "5169712": {
+          "gid": "4986491801770275647",
+          "size": 5959986599,
+          "download": 2454756240
+        }
+      }
     }
   ],
-  "_change_number": 41486134,
+  "_change_number": 41877993,
   "_missing_token": false,
-  "_sha": "eef411422e6d06f21bcf875d29a2067239275110",
-  "_size": 5268,
+  "_sha": "d77f3ef39d91658c4981346d9ee20b1c27f80253",
+  "_size": 6024,
   "appid": "5169710",
   "common": {
     "associations": {
@@ -126,10 +144,12 @@
     "name": "Witchkeeping",
     "osarch": "64",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "4",
     "releasestate": "released",
+    "review_percentage": "81",
+    "review_score": "8",
     "small_capsule": {
       "english": "108b8a446c57056a57185fd150491a745397ba55/capsule_231x87.jpg"
     },
@@ -220,6 +240,12 @@
         },
         "executable": "Witchkeeping.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Witchkeeping.app"
       }
     },
     "steamconfigurator3rdpartynative": "65533",
@@ -228,20 +254,35 @@
   },
   "depots": {
     "5169711": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "2355167664",
-          "gid": "1146062462590400349",
-          "size": "5092624108"
+          "download": "2436208720",
+          "gid": "6010389658930249752",
+          "size": "5930353707"
+        }
+      }
+    },
+    "5169712": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "2454756240",
+          "gid": "4986491801770275647",
+          "size": "5959986599"
         }
       }
     },
     "baselanguages": "brazilian,english,french,german,japanese,koreana,polish,russian,schinese,spanish,tchinese,turkish",
     "branches": {
       "public": {
-        "buildid": "26930780",
-        "timebuildupdated": "1795638570",
-        "timeupdated": "1795640035"
+        "buildid": "27172519",
+        "timebuildupdated": "1796502645",
+        "timeupdated": "1796506140"
       }
     },
     "nocommonredists": "1"
@@ -253,6 +294,20 @@
   "ufs": {
     "maxnumfiles": "16",
     "quota": "67108864",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Longtail Worlds/Witchkeeping/saves-full",
+            "replace": "com.longtailworlds.witchkeeping/saves-full"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Longtail Worlds/Witchkeeping/saves-full",
