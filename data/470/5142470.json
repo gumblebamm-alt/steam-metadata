@@ -1,10 +1,57 @@
 {
-  "_lastChecked": 1794637275,
-  "_history": [],
-  "_change_number": 40934043,
-  "_missing_token": true,
-  "_sha": "f8833e5e1e07b65879f63090e34aaf36e0b3b488",
-  "_size": 10132,
+  "_lastChecked": 1796589036,
+  "_history": [
+    {
+      "buildId": "27185611",
+      "branch": "public",
+      "timeUpdated": 1796574381,
+      "firstSeen": 1796589036,
+      "manifests": {
+        "5142471": {
+          "gid": "1069078772483259667",
+          "size": 321852483,
+          "download": 170124256
+        },
+        "5142472": {
+          "gid": "6926913196946780385",
+          "size": 526259693,
+          "download": 251828592
+        },
+        "5142473": {
+          "gid": "8739980631802573899",
+          "size": 358926502,
+          "download": 182655392
+        }
+      }
+    },
+    {
+      "buildId": "25092998",
+      "branch": "test",
+      "timeUpdated": 1788401679,
+      "firstSeen": 1796589036,
+      "manifests": {
+        "5142471": {
+          "gid": "4104358964515898978",
+          "size": 357186772,
+          "download": 189127680
+        },
+        "5142472": {
+          "gid": "6926913196946780385",
+          "size": 526259693,
+          "download": 251828592
+        },
+        "5142473": {
+          "gid": "8739980631802573899",
+          "size": 358926502,
+          "download": 182655392
+        }
+      }
+    }
+  ],
+  "_change_number": 41897442,
+  "_missing_token": false,
+  "_sha": "975439bb16702129188c246a5af4a3d8fb34f6ab",
+  "_size": 12435,
   "appid": "5142470",
   "common": {
     "associations": {
@@ -25,7 +72,6 @@
     "clienticon": "a0d26f9416b64bfd6e233eaec6bde7e2e1faafe8",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5142470",
     "genres": {
       "0": "23",
@@ -160,7 +206,7 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "70",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "brazilian": "7b929b0e788ec6a1b665e3d58e75438bdacac09d/capsule_231x87_brazilian.jpg",
       "english": "726222a4363382e32d8d83178113c07f6d71a8f2/capsule_231x87.jpg",
@@ -175,6 +221,7 @@
       "tchinese": "b975a835f6fba2197eab708c6d890e53bd093c47/capsule_231x87_tchinese.jpg",
       "turkish": "9a1b7aac04deda1713d7beb90646a986329da7cb/capsule_231x87_turkish.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1794611068",
     "store_tags": {
       "0": "9",
@@ -247,5 +294,126 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Genius Simulator",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "GeniusSimulator.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "GeniusSimulator.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "GeniusSimulator"
+      }
+    }
+  },
+  "depots": {
+    "5142471": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "170124256",
+          "gid": "1069078772483259667",
+          "size": "321852483"
+        },
+        "test": {
+          "download": "189127680",
+          "gid": "4104358964515898978",
+          "size": "357186772"
+        }
+      }
+    },
+    "5142472": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "251828592",
+          "gid": "6926913196946780385",
+          "size": "526259693"
+        },
+        "test": {
+          "download": "251828592",
+          "gid": "6926913196946780385",
+          "size": "526259693"
+        }
+      }
+    },
+    "5142473": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "182655392",
+          "gid": "8739980631802573899",
+          "size": "358926502"
+        },
+        "test": {
+          "download": "182655392",
+          "gid": "8739980631802573899",
+          "size": "358926502"
+        }
+      }
+    },
+    "baselanguages": "english,schinese,tchinese",
+    "branches": {
+      "public": {
+        "buildid": "27185611",
+        "timebuildupdated": "1796574381",
+        "timeupdated": "1796574381"
+      },
+      "test": {
+        "buildid": "25092998",
+        "description": "developer only",
+        "timebuildupdated": "1788401679",
+        "timeupdated": "1788401679"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Genius Simulator Studio",
+    "publisher": "Genius Simulator Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "genius-simulator-app/save",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794294980,
+  "_lastChecked": 1796589006,
   "_history": [
     {
       "buildId": "26372234",
@@ -69,12 +69,30 @@
           "download": 50229552
         }
       }
+    },
+    {
+      "buildId": "26807274",
+      "branch": "public",
+      "timeUpdated": 1795165979,
+      "firstSeen": 1796589006,
+      "manifests": {
+        "1858721": {
+          "gid": "3800193197977169368",
+          "size": 150464548,
+          "download": 47561984
+        },
+        "1858722": {
+          "gid": "1019415724424373601",
+          "size": 190366640,
+          "download": 65203680
+        }
+      }
     }
   ],
-  "_change_number": 40783393,
+  "_change_number": 41652449,
   "_missing_token": false,
-  "_sha": "3acba909fd124db126581bd104c7c37af5295c95",
-  "_size": 9261,
+  "_sha": "6a3000683b9d8e9359a47f66d0f3cdd6139d7d89",
+  "_size": 9593,
   "appid": "1858720",
   "common": {
     "associations": {
@@ -169,12 +187,12 @@
     },
     "osarch": "64",
     "oscpu": "",
-    "osextended": "",
+    "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "23",
     "releasestate": "released",
-    "review_percentage": "93",
-    "review_score": "8",
+    "review_percentage": "95",
+    "review_score": "9",
     "small_capsule": {
       "english": "4eb11f4fc1cd86b537e5580a8b2bb755e282c59b/capsule_231x87.jpg"
     },
@@ -183,16 +201,16 @@
     "store_tags": {
       "0": "1673",
       "1": "31275",
-      "10": "24003",
+      "10": "599",
       "11": "5794",
       "12": "597",
       "13": "3871",
-      "14": "9",
-      "15": "492",
+      "14": "492",
+      "15": "9",
       "16": "8945",
-      "17": "6702",
-      "18": "1666",
-      "19": "13070",
+      "17": "1666",
+      "18": "6702",
+      "19": "220585",
       "2": "3942",
       "3": "3854",
       "4": "4094",
@@ -200,7 +218,7 @@
       "6": "4182",
       "7": "1755",
       "8": "1664",
-      "9": "599"
+      "9": "24003"
     },
     "supported_languages": {
       "afrikaans": {
@@ -528,7 +546,7 @@
         "config": {
           "oslist": "macos"
         },
-        "executable": "mac.app"
+        "executable": "MessageFromAliens.app"
       }
     }
   },
@@ -540,9 +558,9 @@
       },
       "manifests": {
         "public": {
-          "download": "44220064",
-          "gid": "5442143838990873546",
-          "size": "136711993"
+          "download": "47561984",
+          "gid": "3800193197977169368",
+          "size": "150464548"
         }
       }
     },
@@ -553,9 +571,9 @@
       },
       "manifests": {
         "public": {
-          "download": "50229552",
-          "gid": "7505584632399242013",
-          "size": "147862167"
+          "download": "65203680",
+          "gid": "1019415724424373601",
+          "size": "190366640"
         }
       }
     },
@@ -568,9 +586,9 @@
     },
     "branches": {
       "public": {
-        "buildid": "26559253",
-        "timebuildupdated": "1794294104",
-        "timeupdated": "1794294104"
+        "buildid": "26807274",
+        "timebuildupdated": "1795165979",
+        "timeupdated": "1795165979"
       }
     }
   },
@@ -581,13 +599,24 @@
   "ufs": {
     "maxnumfiles": "1000",
     "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Artless Games/MessageFromAliens/{64BitSteamID}",
+            "replace": "com.artlessgames.alien/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
-        "path": "Artless Games/MessageFromAliens",
+        "path": "Artless Games/MessageFromAliens/{64BitSteamID}",
         "pattern": "*.sav",
-        "platforms": {
-          "1": "Windows"
-        },
         "recursive": "1",
         "root": "WinAppDataLocalLow"
       }

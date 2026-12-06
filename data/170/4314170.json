@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796390870,
-  "_history": [],
-  "_change_number": 41810229,
-  "_missing_token": true,
-  "_sha": "29e2812a342b6c1df01157cdcef920092bb84314",
-  "_size": 3065,
+  "_lastChecked": 1796589020,
+  "_history": [
+    {
+      "buildId": "27185920",
+      "branch": "public",
+      "timeUpdated": 1796575726,
+      "firstSeen": 1796589020,
+      "manifests": {
+        "4314171": {
+          "gid": "9190790381877368370",
+          "size": 5241094460,
+          "download": 1968160832
+        },
+        "4314172": {
+          "gid": "7517686209198355888",
+          "size": 5431346227,
+          "download": 1997975840
+        },
+        "4314173": {
+          "gid": "2268236544891797342",
+          "size": 5733146126,
+          "download": 2120717504
+        }
+      }
+    }
+  ],
+  "_change_number": 41902316,
+  "_missing_token": false,
+  "_sha": "f17c975231b674e576cb7daca354db6c2f907bfd",
+  "_size": 6222,
   "appid": "4314170",
   "common": {
     "associations": {
@@ -29,9 +53,9 @@
     },
     "clienticon": "c1169ebcb844329d1e76264913448e3867e2673d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4314170",
     "genres": {
       "0": "23",
@@ -104,10 +128,13 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "86",
+    "review_score": "7",
     "small_capsule": {
       "english": "ab1419c5073a050845589703f3b800471134a9b7/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796576426",
     "store_asset_mtime": "1796343717",
     "store_tags": {
       "0": "599",
@@ -134,5 +161,159 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Jibbers",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Jibbers.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Jibbers.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Jibbers.app"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4314171": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1968160832",
+          "gid": "9190790381877368370",
+          "size": "5241094460"
+        }
+      }
+    },
+    "4314172": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1997975840",
+          "gid": "7517686209198355888",
+          "size": "5431346227"
+        }
+      }
+    },
+    "4314173": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "2120717504",
+          "gid": "2268236544891797342",
+          "size": "5733146126"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27185920",
+        "timebuildupdated": "1796575726",
+        "timeupdated": "1796575726"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Off-Balance Interactive",
+    "homepage": "https://jibbers.ski",
+    "publisher": "Off-Balance Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "5000",
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": ".config",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Jibbers/Users/{64BitSteamID}",
+        "pattern": "profile.jbrconf",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Jibbers/Users/{64BitSteamID}",
+        "pattern": "servers.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Jibbers/Users/{64BitSteamID}/Poses",
+        "pattern": "*.jbrpose",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Jibbers/Users/{64BitSteamID}/MoveSets",
+        "pattern": "*.jbrset",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "Jibbers/Users/{64BitSteamID}/Tweaks",
+        "pattern": "*.jbrtweak",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "5": {
+        "path": "Jibbers/Users/{64BitSteamID}/Outfits",
+        "pattern": "*.jbrfit",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "6": {
+        "path": "Jibbers/Users/{64BitSteamID}/Characters",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "7": {
+        "path": "Jibbers/Users/{64BitSteamID}/Presets",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "8": {
+        "path": "Jibbers/Users/{64BitSteamID}/mod.io/14229",
+        "pattern": "user_user_data.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }
