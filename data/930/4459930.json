@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796390873,
+  "_lastChecked": 1796630705,
   "_history": [
     {
       "buildId": "27139050",
@@ -13,12 +13,30 @@
           "download": 789750784
         }
       }
+    },
+    {
+      "buildId": "27192186",
+      "branch": "public",
+      "timeUpdated": 1796603945,
+      "firstSeen": 1796630705,
+      "manifests": {
+        "4459931": {
+          "gid": "7778549663571652404",
+          "size": 2168505309,
+          "download": 793731344
+        },
+        "4459932": {
+          "gid": "6508042675962663698",
+          "size": 2254314750,
+          "download": 837468624
+        }
+      }
     }
   ],
-  "_change_number": 41822259,
+  "_change_number": 41907986,
   "_missing_token": false,
-  "_sha": "1f65b56798cb0e2430481ce0e1ed460e4a3478f2",
-  "_size": 5634,
+  "_sha": "08287972b0f4a124bcfdbcbbef35e2092899470a",
+  "_size": 6130,
   "appid": "4459930",
   "common": {
     "associations": {
@@ -117,10 +135,10 @@
     },
     "linuxclienticon": "e36d39879fc272ccbddb4486e7e30a60d454e94d",
     "name": "The Aether Project TD",
-    "osarch": "",
+    "osarch": "64",
     "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "2",
     "releasestate": "released",
     "small_capsule": {
@@ -251,25 +269,53 @@
     "installdir": "Project Aether",
     "launch": {
       "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
         "executable": "TheAetherProjectTD.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "TheAetherProjectTD.x86_64"
       }
     }
   },
   "depots": {
     "4459931": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "789750784",
-          "gid": "4396119835332788945",
-          "size": "2165401799"
+          "download": "793731344",
+          "gid": "7778549663571652404",
+          "size": "2168505309"
+        }
+      }
+    },
+    "4459932": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "837468624",
+          "gid": "6508042675962663698",
+          "size": "2254314750"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27139050",
-        "timebuildupdated": "1796375381",
-        "timeupdated": "1796375389"
+        "buildid": "27192186",
+        "timebuildupdated": "1796603733",
+        "timeupdated": "1796603945"
       }
     },
     "nocommonredists": "1"

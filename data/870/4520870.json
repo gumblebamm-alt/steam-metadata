@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794117577,
-  "_history": [],
-  "_change_number": 40575036,
-  "_missing_token": true,
-  "_sha": "80246c04ea1f078421a2ec2c2a1e902e3796b2ef",
-  "_size": 8293,
+  "_lastChecked": 1796630705,
+  "_history": [
+    {
+      "buildId": "26964618",
+      "branch": "public",
+      "timeUpdated": 1795753398,
+      "firstSeen": 1796630705,
+      "manifests": {
+        "4520871": {
+          "gid": "5729351767839102589",
+          "size": 128586315,
+          "download": 101250144
+        },
+        "4520872": {
+          "gid": "4610106777136664828",
+          "size": 176146293,
+          "download": 114021648
+        },
+        "4520873": {
+          "gid": "3837661039923694987",
+          "size": 144287218,
+          "download": 103634592
+        }
+      }
+    }
+  ],
+  "_change_number": 41917097,
+  "_missing_token": false,
+  "_sha": "ad20dfd39bbf802773ac86a9b11192dac1380541",
+  "_size": 10251,
   "appid": "4520870",
   "common": {
     "associations": {
@@ -47,9 +71,9 @@
     "clienticns": "8c381f5d82beebfecad4b15e64795c2d360e09b6",
     "clienticon": "6ae332b456dfbd979efa55f9e0c808e7774a2ab9",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4520870",
     "genres": {
       "0": "1",
@@ -122,17 +146,18 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "28a46793523ae1211be71d8455202f002a9d9112/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796630466",
     "store_asset_mtime": "1791254412",
     "store_tags": {
       "0": "4026",
       "1": "4726",
-      "10": "3871",
-      "11": "4004",
-      "12": "1773",
+      "10": "4791",
+      "11": "3871",
+      "12": "4004",
       "13": "19",
       "14": "21",
       "15": "8093",
@@ -140,14 +165,14 @@
       "17": "7368",
       "18": "7481",
       "19": "1714",
-      "2": "1685",
-      "3": "3964",
-      "4": "3841",
-      "5": "5652",
-      "6": "16689",
-      "7": "4195",
-      "8": "4305",
-      "9": "4791"
+      "2": "3964",
+      "3": "1664",
+      "4": "5652",
+      "5": "16689",
+      "6": "4195",
+      "7": "4305",
+      "8": "3841",
+      "9": "1685"
     },
     "supported_languages": {
       "afrikaans": {
@@ -462,5 +487,113 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Seek Shellter",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Seek Shellter.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "MacOS\\Seek_Shellter",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Seek_Shellter",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4520871": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "101250144",
+          "gid": "5729351767839102589",
+          "size": "128586315"
+        }
+      }
+    },
+    "4520872": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "114021648",
+          "gid": "4610106777136664828",
+          "size": "176146293"
+        }
+      }
+    },
+    "4520873": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "103634592",
+          "gid": "3837661039923694987",
+          "size": "144287218"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26964618",
+        "timebuildupdated": "1795753166",
+        "timeupdated": "1795753398"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Mexian Media",
+    "homepage": "https://www.mexianmedia.com/",
+    "publisher": "Mexian Media"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Seek_Shellter",
+        "pattern": "*.json",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796589018,
-  "_history": [],
-  "_change_number": 41895094,
-  "_missing_token": true,
-  "_sha": "484471256cc88c1fb454692602d682867245fea2",
-  "_size": 23389,
+  "_lastChecked": 1796630702,
+  "_history": [
+    {
+      "buildId": "27196495",
+      "branch": "public",
+      "timeUpdated": 1796623169,
+      "firstSeen": 1796630702,
+      "manifests": {
+        "4168191": {
+          "gid": "8979771388514637443",
+          "size": 9422325820,
+          "download": 7889715568
+        },
+        "4168192": {
+          "gid": "1498776648929076647",
+          "size": 8659523644,
+          "download": 8251241168
+        }
+      }
+    }
+  ],
+  "_change_number": 41917049,
+  "_missing_token": false,
+  "_sha": "6e7802a7a636b1810041cc1e17858e517dce1f05",
+  "_size": 25862,
   "appid": "4168190",
   "common": {
     "aicontenttype": "1",
@@ -30,8 +49,8 @@
     },
     "clienticon": "32ca51bdf4ae4baf8d99b99bc4a71156182a04bd",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4168190",
     "genres": {
       "0": "28",
@@ -328,7 +347,9 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "92",
+    "review_score": "8",
     "small_capsule": {
       "brazilian": "1bf878bd384159e7e7091ad2f3003a20cf73e65b/capsule_231x87_brazilian.jpg",
       "czech": "1726b5cb0f8e971463a0619b2b6403596e2b3ffa/capsule_231x87_czech.jpg",
@@ -352,7 +373,8 @@
       "ukrainian": "fefb8d86deea0ed70bfccf0c562de24c07ff4535/capsule_231x87_ukrainian.jpg",
       "vietnamese": "48b9092e05bc2886eb5fda07506e2a061f4cf019/capsule_231x87_vietnamese.jpg"
     },
-    "store_asset_mtime": "1795885858",
+    "steam_release_date": "1796608767",
+    "store_asset_mtime": "1796618391",
     "store_tags": {
       "0": "4684",
       "1": "1741",
@@ -465,5 +487,103 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Crimson Banner - War of Liberation",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "crimson-banner.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "crimson-banner.app",
+        "type": "default"
+      },
+      "2": {
+        "arguments": "--crimson-skip-startup-videos --disable-accelerated-video-decode",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Compatibility Mode (For Black or White Screens)",
+        "description_loc": {
+          "english": "Compatibility Mode (For Black or White Screens)",
+          "schinese": "兼容模式（黑屏或白屏时使用）"
+        },
+        "executable": "crimson-banner.exe",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4168191": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "7889715568",
+          "gid": "8979771388514637443",
+          "size": "9422325820"
+        }
+      }
+    },
+    "4168192": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "8251241168",
+          "gid": "1498776648929076647",
+          "size": "8659523644"
+        }
+      }
+    },
+    "baselanguages": "brazilian,czech,english,french,german,greek,hungarian,italian,japanese,koreana,latam,polish,portuguese,russian,schinese,spanish,tchinese,thai,turkish,ukrainian,vietnamese",
+    "branches": {
+      "public": {
+        "buildid": "27196495",
+        "timebuildupdated": "1796623169",
+        "timeupdated": "1796623169"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "赤旗制作组",
+    "publisher": "赤旗制作组"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "536870912",
+    "savefiles": {
+      "0": {
+        "path": "crimson-banner-war-of-liberation/CrimsonBanner/steam-cloud/v1/{64BitSteamID}",
+        "pattern": "progress.cbcloud",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "crimson-banner-war-of-liberation/CrimsonBanner/steam-cloud/v1/{64BitSteamID}",
+        "pattern": "progress-base-0.cbcloud",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "crimson-banner-war-of-liberation/CrimsonBanner/steam-cloud/v1/{64BitSteamID}",
+        "pattern": "progress-base-1.cbcloud",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }
