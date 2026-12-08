@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796696785,
-  "_history": [],
-  "_change_number": 41945442,
-  "_missing_token": true,
-  "_sha": "f171f9a99d7009b857708f0aa8dda325f5e3b439",
-  "_size": 4022,
+  "_lastChecked": 1796772786,
+  "_history": [
+    {
+      "buildId": "27213001",
+      "branch": "public",
+      "timeUpdated": 1796682269,
+      "firstSeen": 1796772786,
+      "manifests": {
+        "2716831": {
+          "gid": "1934303623510394219",
+          "size": 13881641756,
+          "download": 13165124576
+        }
+      }
+    }
+  ],
+  "_change_number": 41981539,
+  "_missing_token": false,
+  "_sha": "ca529f7f01b041b47d1e583cbd110cd9595d36b8",
+  "_size": 5501,
   "appid": "2716830",
   "common": {
     "associations": {
@@ -30,6 +44,7 @@
     "clienticon": "b343b718cc1dc5308ff6fd04996d24b1db19e576",
     "clienttga": "c768657b3d14a96c8e93fabcdf1334af8348863a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -40,7 +55,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2716830",
     "genres": {
       "0": "1",
@@ -118,11 +132,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "fcdbf22fc373fab1ffdfdfe129870db20d6bec88/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796665583",
+    "steam_release_date": "1796751075",
+    "store_asset_mtime": "1796697520",
     "store_tags": {
       "0": "1667",
       "1": "1721",
@@ -186,5 +201,81 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Don't Fret",
+    "launch": {
+      "0": {
+        "executable": "DontFret.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-d3d12",
+        "description": "DirectX 12",
+        "description_loc": {
+          "english": "DirectX 12"
+        },
+        "executable": "DontFret.exe"
+      },
+      "2": {
+        "arguments": "-d3d11",
+        "description": "DirectX 11",
+        "description_loc": {
+          "english": "DirectX 11"
+        },
+        "executable": "DontFret.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2716831": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "13165124576",
+          "gid": "1934303623510394219",
+          "size": "13881641756"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27213001",
+        "timebuildupdated": "1796673637",
+        "timeupdated": "1796682269"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Scary Kid Studios",
+    "homepage": "https://digitalpajamas.com/newsletter/dont-fret/",
+    "publisher": "Digital Pajamas"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "DontFret\\Saved\\SaveGames",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796696776,
-  "_history": [],
-  "_change_number": 41946019,
-  "_missing_token": true,
-  "_sha": "b3f4f68d0ece99a6285ca83812534a046f5a3bef",
-  "_size": 3176,
+  "_lastChecked": 1796772775,
+  "_history": [
+    {
+      "buildId": "27206058",
+      "branch": "public",
+      "timeUpdated": 1796683601,
+      "firstSeen": 1796772775,
+      "manifests": {
+        "1635501": {
+          "gid": "6256785669316347064",
+          "size": 13417175775,
+          "download": 3003886016
+        },
+        "1635503": {
+          "gid": "906681758366740968",
+          "size": 13419040131,
+          "download": 3008940208
+        },
+        "1635504": {
+          "gid": "101444922444044381",
+          "size": 13326959991,
+          "download": 2987059040
+        }
+      }
+    }
+  ],
+  "_change_number": 41985141,
+  "_missing_token": false,
+  "_sha": "4046579f37997e9b55d64a3d5521e5ba0b7e4e23",
+  "_size": 6180,
   "appid": "1635500",
   "common": {
     "associations": {
@@ -32,14 +56,19 @@
       "category_28": "1",
       "category_55": "1",
       "category_57": "1",
-      "category_62": "1"
+      "category_62": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
     },
     "clienticon": "f45c1327d9354d7cd6bf3332db0f9ede24905a9b",
     "clienttga": "bee01a181d0f8403dd2eff6576be9c5735ee7793",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1635500",
     "genres": {
       "0": "25",
@@ -112,11 +141,14 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "c3b9ef45fe153ac9fab027384ac7e709d3c06a55/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1794488967",
+    "steam_release_date": "1796747017",
+    "store_asset_mtime": "1796747630",
     "store_tags": {
       "0": "122",
       "1": "1684",
@@ -152,5 +184,141 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Elements Destiny",
+    "launch": {
+      "0": {
+        "arguments": "-steam",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Elements Destiny.exe"
+      },
+      "1": {
+        "arguments": "-steam",
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "ElementsDestiny.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "arguments": "-steam",
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Elements Destiny (Apple Silicon)",
+        "description_loc": {
+          "english": "Elements Destiny (Apple Silicon)"
+        },
+        "executable": "ElementsDestiny.app",
+        "type": "option1"
+      },
+      "3": {
+        "arguments": "-steam",
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Elements Destiny (Intel x64)",
+        "description_loc": {
+          "english": "Elements Destiny (Intel x64)"
+        },
+        "executable": "ElementsDestiny.app\\Contents\\MacOS\\Elements Destiny",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "1635501": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "3003886016",
+          "gid": "6256785669316347064",
+          "size": "13417175775"
+        }
+      }
+    },
+    "1635502": {},
+    "1635503": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "3008940208",
+          "gid": "906681758366740968",
+          "size": "13419040131"
+        }
+      }
+    },
+    "1635504": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "2987059040",
+          "gid": "101444922444044381",
+          "size": "13326959991"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27206058",
+        "timebuildupdated": "1796654926",
+        "timeupdated": "1796683601"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "ShrooMoon UG",
+    "homepage": "https://elementsdestiny.de",
+    "publisher": "Deck13"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "500000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "ShrooMoon/Elements Destiny/Savegames",
+            "replace": "ShrooMoon/Elements Destiny/Savegames"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "ShrooMoon/Elements Destiny/Savegames",
+            "replace": ".config/unity3d/ShrooMoon/Elements Destiny/Savegames"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "ShrooMoon/Elements Destiny/Savegames",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

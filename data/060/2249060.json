@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796696781,
-  "_history": [],
-  "_change_number": 41945858,
-  "_missing_token": true,
-  "_sha": "2dafd2b65a859ec8b5f8719e72911c70f28fb738",
-  "_size": 3333,
+  "_lastChecked": 1796772779,
+  "_history": [
+    {
+      "buildId": "27229247",
+      "branch": "public",
+      "timeUpdated": 1796727848,
+      "firstSeen": 1796772779,
+      "manifests": {
+        "2249061": {
+          "gid": "5212183104159307041",
+          "size": 7207702829,
+          "download": 6614596432
+        }
+      }
+    }
+  ],
+  "_change_number": 41988624,
+  "_missing_token": false,
+  "_sha": "e3ed08dce1c5f29bb56705cd8fba75216cee5447",
+  "_size": 6409,
   "appid": "2249060",
   "common": {
     "associations": {
@@ -26,14 +40,18 @@
       "category_56": "1",
       "category_57": "1",
       "category_58": "1",
-      "category_62": "1"
+      "category_62": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_74": "1",
+      "category_78": "1"
     },
     "clienticon": "e1eb2f808b58678ffd4fd394ddb3c6b5d9a668a3",
     "clienttga": "5c8eb6ba05ee250554ff4a6fdddf940ab1c2602a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2249060",
     "genres": {
       "0": "1",
@@ -101,10 +119,60 @@
     "oslist": "windows",
     "parent": "3059410",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e3caa8a2894c6921b243910ff38e7b07a0424431/capsule_231x87.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "3",
+      "steam_machine_tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        }
+      },
+      "test_timestamp": "1796659999",
+      "tested_build_id": "27199613",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+        }
+      }
+    },
+    "steam_release_date": "1796742028",
     "store_asset_mtime": "1793870704",
     "store_tags": {
       "0": "4106",
@@ -157,5 +225,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Edenfall",
+    "launch": {
+      "0": {
+        "executable": "Edenfall.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "3",
+    "steamcontrollertemplateindex": "2",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "2249061": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "6614596432",
+          "gid": "5212183104159307041",
+          "size": "7207702829"
+        }
+      }
+    },
+    "2249062": {},
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "branches": {
+      "public": {
+        "buildid": "27229247",
+        "timebuildupdated": "1796727792",
+        "timeupdated": "1796727848"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Everflux Games",
+    "homepage": "https://www.everfluxgames.com",
+    "publisher": "Everflux Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "20000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Edenfall/Saved/SaveGames/EDF/",
+            "replace": "/home/deck/.local/share/Steam/steamapps/compatdata/2249060/pfx/drive_c/users/steamuser/AppData/Local/"
+          }
+        },
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Edenfall/Saved/SaveGames/EDF/",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

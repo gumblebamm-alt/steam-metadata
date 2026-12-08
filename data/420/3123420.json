@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796589010,
-  "_history": [],
-  "_change_number": 41895593,
-  "_missing_token": true,
-  "_sha": "a599a8daf6d6e8c6458ee04638e217a4cdbb3dbd",
-  "_size": 4543,
+  "_lastChecked": 1796772792,
+  "_history": [
+    {
+      "buildId": "27236886",
+      "branch": "public",
+      "timeUpdated": 1796748539,
+      "firstSeen": 1796772792,
+      "manifests": {
+        "3123421": {
+          "gid": "1704585083296621284",
+          "size": 8279435671,
+          "download": 7948945136
+        },
+        "5654610": {
+          "gid": "1786346545117463459",
+          "size": 1827969082,
+          "download": 1538437344
+        }
+      }
+    }
+  ],
+  "_change_number": 41989577,
+  "_missing_token": false,
+  "_sha": "c7d5d4d8da302acbe849c3623dfbd542a75fb9ea",
+  "_size": 6744,
   "appid": "3123420",
   "common": {
     "aicontenttype": "1",
@@ -20,10 +39,10 @@
     },
     "category": {
       "category_1": "1",
+      "category_18": "1",
       "category_2": "1",
       "category_22": "1",
       "category_23": "1",
-      "category_28": "1",
       "category_48": "1",
       "category_62": "1",
       "category_66": "1",
@@ -40,15 +59,15 @@
     "clienticon": "140674f98aee87fe49a2f01e1bbe2c30e7927762",
     "clienttga": "bafb0dd490574a7558de46e4c7088f68ba56e42c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
     "content_descriptors_including_dlc": {
       "0": "5"
     },
-    "controller_support": "full",
+    "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3123420",
     "genres": {
       "0": "1",
@@ -59,6 +78,12 @@
       "schinese": "11d7328c4e1d22c982b731a437233958860eab2a/header_schinese.jpg"
     },
     "icon": "140674f98aee87fe49a2f01e1bbe2c30e7927762",
+    "languages": {
+      "english": "1",
+      "japanese": "1",
+      "koreana": "1",
+      "schinese": "1"
+    },
     "library_assets": {
       "library_capsule": "en,zh-cn",
       "library_header": "en,zh-cn",
@@ -127,11 +152,14 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "72",
+    "review_score": "6",
     "small_capsule": {
       "english": "8ab5fac4b6574c20221bae3c442d356ca3af4d7e/capsule_231x87.jpg",
       "schinese": "5a80cb818be4d00cbc6ae14f3168b5af9f8f09b5/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796729638",
     "store_asset_mtime": "1796569572",
     "store_tags": {
       "0": "7208",
@@ -179,5 +207,105 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Spacewander-NavigatorProject",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Normal startup",
+        "description_loc": {
+          "english": "Normal startup",
+          "schinese": "正常启动"
+        },
+        "executable": "NavigatorProject.exe"
+      },
+      "1": {
+        "arguments": "-dx11",
+        "description": "DX11 Compatible Launch",
+        "description_loc": {
+          "english": "DX11 Compatible Launch",
+          "schinese": "DX11 兼容性启动"
+        },
+        "executable": "NavigatorProject.exe"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5654610"
+        },
+        "description": "ArtBook",
+        "description_loc": {
+          "english": "ArtBook",
+          "schinese": "艺术集"
+        },
+        "executable": "win-unpacked/Navigator Artbook.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3123421": {
+      "manifests": {
+        "public": {
+          "download": "7948945136",
+          "gid": "1704585083296621284",
+          "size": "8279435671"
+        }
+      }
+    },
+    "5654610": {
+      "dlcappid": "5654610",
+      "manifests": {
+        "public": {
+          "download": "1538437344",
+          "gid": "1786346545117463459",
+          "size": "1827969082"
+        }
+      }
+    },
+    "baselanguages": "english,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27236886",
+        "timebuildupdated": "1796748539",
+        "timeupdated": "1796748539"
+      }
+    }
+  },
+  "extended": {
+    "developer": "KATOR Game Studio",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5654610",
+    "publisher": "KATOR Game Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "NavigatorProject/Saved/SaveGames",
+        "pattern": "*_Official.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

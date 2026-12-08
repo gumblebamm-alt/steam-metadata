@@ -1,10 +1,42 @@
 {
-  "_lastChecked": 1796589015,
-  "_history": [],
-  "_change_number": 41900713,
-  "_missing_token": true,
-  "_sha": "ae8ec9419be6d616c75dd4179e268295946aa470",
-  "_size": 4048,
+  "_lastChecked": 1796772806,
+  "_history": [
+    {
+      "buildId": "19321875",
+      "branch": "closedbeta",
+      "timeUpdated": 1753229652,
+      "firstSeen": 1796772806,
+      "manifests": {
+        "3820001": {
+          "gid": "380818895894457206",
+          "size": 568754851,
+          "download": 238202736
+        }
+      }
+    },
+    {
+      "buildId": "27243179",
+      "branch": "public",
+      "timeUpdated": 1796767317,
+      "firstSeen": 1796772806,
+      "manifests": {
+        "3820001": {
+          "gid": "1395853733734791130",
+          "size": 591432083,
+          "download": 164086464
+        },
+        "3820002": {
+          "gid": "6521546093504525102",
+          "size": 332408533,
+          "download": 234100848
+        }
+      }
+    }
+  ],
+  "_change_number": 41988214,
+  "_missing_token": false,
+  "_sha": "1408f8c601f82e86abd6c1b6d8fd2f24db1d741b",
+  "_size": 5825,
   "appid": "3820000",
   "common": {
     "associations": {
@@ -38,8 +70,8 @@
     "clienticon": "18e1b8bb300275c555dbf6c60509553cf7236a25",
     "clienttga": "379b9ab7ee4114edbf1222c8d7a0a222c1efb720",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3820000",
     "genres": {
       "0": "4",
@@ -126,10 +158,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "26a7df548f49c9af098ae64e11744f6e5c6ebb05/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796749233",
     "store_asset_mtime": "1796582909",
     "store_tags": {
       "0": "4184",
@@ -193,5 +226,81 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "BOT.VINNIK Chess Masters Academy",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "BOT.vinnik Chess Masters Academy.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3820001": {
+      "manifests": {
+        "closedbeta": {
+          "download": "238202736",
+          "gid": "380818895894457206",
+          "size": "568754851"
+        },
+        "public": {
+          "download": "164086464",
+          "gid": "1395853733734791130",
+          "size": "591432083"
+        }
+      }
+    },
+    "3820002": {
+      "dlcappid": "5661430",
+      "manifests": {
+        "public": {
+          "download": "234100848",
+          "gid": "6521546093504525102",
+          "size": "332408533"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,japanese,koreana,latam,polish,russian,schinese,spanish,turkish",
+    "branches": {
+      "closedbeta": {
+        "buildid": "19321875",
+        "description": "BOT.Vinnik CMA Closed Beta",
+        "timebuildupdated": "1753229484",
+        "timeupdated": "1753229652"
+      },
+      "public": {
+        "buildid": "27243179",
+        "timebuildupdated": "1796766908",
+        "timeupdated": "1796767317"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Deep Green Games",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5333830,5333840,5661430,5680690",
+    "publisher": "Deep Green Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "104857600",
+    "savefiles": {
+      "0": {
+        "path": "Deep Green Games/BOT_VINNIK Chess Masters Academy Demo v1",
+        "pattern": "save.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Deep Green Games/BOT_VINNIK Chess Masters Academy Demo v1",
+        "pattern": "save.json.bak",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,12 +1,37 @@
 {
-  "_lastChecked": 1796310273,
-  "_history": [],
-  "_change_number": 41789469,
-  "_missing_token": true,
-  "_sha": "8911aa6332e9e7981f8a60928c9aa82697726221",
-  "_size": 3027,
+  "_lastChecked": 1796772826,
+  "_history": [
+    {
+      "buildId": "27117980",
+      "branch": "public",
+      "timeUpdated": 1796307575,
+      "firstSeen": 1796772826,
+      "manifests": {
+        "4550811": {
+          "gid": "6415936945598505777",
+          "size": 145774560,
+          "download": 67762752
+        },
+        "4550813": {
+          "gid": "2532975143919084911",
+          "size": 110843824,
+          "download": 59314480
+        },
+        "4550814": {
+          "gid": "6741855757157769839",
+          "size": 210119745,
+          "download": 87390336
+        }
+      }
+    }
+  ],
+  "_change_number": 41985844,
+  "_missing_token": false,
+  "_sha": "4e25df392cb07247fbb6682bf29cc596afac563f",
+  "_size": 5096,
   "appid": "4550810",
   "common": {
+    "aicontenttype": "1",
     "associations": {
       "0": {
         "name": "Simen Sollihøgda",
@@ -30,6 +55,7 @@
     },
     "clienticon": "6e9decf7f2a57ab937777d53ccacf9476e5e6027",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -37,7 +63,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4550810",
     "genres": {
       "0": "4"
@@ -107,10 +132,11 @@
     "osextended": "macos64",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "694b405a1d0149cc142b20badff5c20a0f939e10/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796721059",
     "store_asset_mtime": "1796306928",
     "store_tags": {
       "0": "1674",
@@ -132,5 +158,113 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Typing Frankenstein",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "typing_frankenstein.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Typing_Frankenstein.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "typingfrankenstein",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4550811": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "67762752",
+          "gid": "6415936945598505777",
+          "size": "145774560"
+        }
+      }
+    },
+    "4550813": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "59314480",
+          "gid": "2532975143919084911",
+          "size": "110843824"
+        }
+      }
+    },
+    "4550814": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "87390336",
+          "gid": "6741855757157769839",
+          "size": "210119745"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27117980",
+        "timebuildupdated": "1796307425",
+        "timeupdated": "1796307575"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Simen Sollihøgda",
+    "publisher": "Simen Sollihøgda"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "Godot/",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "WinAppDataRoaming"
+      },
+      "1": {
+        "addpath": "/Library/Application Support/Godot/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "2": {
+        "addpath": ".local/share/godot/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "app_userdata/Typing_Frankenstein",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

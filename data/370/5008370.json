@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794598882,
-  "_history": [],
-  "_change_number": 40926610,
-  "_missing_token": true,
-  "_sha": "750e811daefed94c39a65f1137d1913ec25a40d4",
-  "_size": 4212,
+  "_lastChecked": 1796772843,
+  "_history": [
+    {
+      "buildId": "27156309",
+      "branch": "public",
+      "timeUpdated": 1796426681,
+      "firstSeen": 1796772843,
+      "manifests": {
+        "5008371": {
+          "gid": "3343300208472455800",
+          "size": 160259620,
+          "download": 69450432
+        },
+        "5008372": {
+          "gid": "2209625409333669751",
+          "size": 223025102,
+          "download": 87479408
+        },
+        "5008373": {
+          "gid": "746734837530320721",
+          "size": 125314540,
+          "download": 60990208
+        }
+      }
+    }
+  ],
+  "_change_number": 41980666,
+  "_missing_token": false,
+  "_sha": "442c3e455a8a66638d97ff0f8c523ae801cfc3a9",
+  "_size": 6509,
   "appid": "5008370",
   "common": {
     "associations": {
@@ -40,9 +64,9 @@
     "clienticns": "042808752c123f82da59d64ea016f86b2ac4d4c7",
     "clienticon": "74d22668355d88a97504ce779130796443d8630e",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5008370",
     "genres": {
       "0": "4",
@@ -129,11 +153,12 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "91214474af70d3b47d717681249cde064f99cfba/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/app/5008370",
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1788205550",
     "store_tags": {
       "0": "1091588",
@@ -194,5 +219,124 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Pokermancer",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Pokermancer.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Pokermancer.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Pokermancer.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5008371": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "69450432",
+          "gid": "3343300208472455800",
+          "size": "160259620"
+        }
+      }
+    },
+    "5008372": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "87479408",
+          "gid": "2209625409333669751",
+          "size": "223025102"
+        }
+      }
+    },
+    "5008373": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "60990208",
+          "gid": "746734837530320721",
+          "size": "125314540"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27156309",
+        "timebuildupdated": "1796424532",
+        "timeupdated": "1796426681"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Selador Games",
+    "homepage": "https://seladorgames.com",
+    "publisher": "Selador Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Pokermancer",
+            "replace": "godot/app_userdata/Pokermancer"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Pokermancer",
+        "pattern": "save.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Pokermancer",
+        "pattern": "meta.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Pokermancer",
+        "pattern": "run_history.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

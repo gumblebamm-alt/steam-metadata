@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796090382,
+  "_lastChecked": 1796772785,
   "_history": [
     {
       "buildId": "25901410",
@@ -39,12 +39,30 @@
           "download": 6149111904
         }
       }
+    },
+    {
+      "buildId": "27192602",
+      "branch": "public",
+      "timeUpdated": 1796696427,
+      "firstSeen": 1796772785,
+      "manifests": {
+        "2644101": {
+          "gid": "240231676465780675",
+          "size": 7236387710,
+          "download": 6144464528
+        },
+        "2644102": {
+          "gid": "2005848926266163423",
+          "size": 7252813170,
+          "download": 6146879328
+        }
+      }
     }
   ],
-  "_change_number": 41658006,
+  "_change_number": 41973187,
   "_missing_token": false,
-  "_sha": "a6a84bc6189ab18d2f710b41f644dcd718e24b12",
-  "_size": 8023,
+  "_sha": "3bb8fb0986e6b414e15c38c4fbc9851221b7837a",
+  "_size": 8574,
   "appid": "2644100",
   "common": {
     "associations": {
@@ -156,8 +174,9 @@
     "metacritic_score": "83",
     "name": "Allogloom",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,macos",
     "primary_genre": "25",
     "releasestate": "released",
     "review_percentage": "98",
@@ -298,7 +317,16 @@
     "installdir": "Allogloom",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Allogloom.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Allogloom.app"
       }
     },
     "steamcontrollertemplateindex": "4",
@@ -313,18 +341,31 @@
       },
       "manifests": {
         "public": {
-          "download": "6149111904",
-          "gid": "7268380051135414649",
-          "size": "7242315904"
+          "download": "6144464528",
+          "gid": "240231676465780675",
+          "size": "7236387710"
+        }
+      }
+    },
+    "2644102": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "6146879328",
+          "gid": "2005848926266163423",
+          "size": "7252813170"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "26321812",
-        "timebuildupdated": "1793359405",
-        "timeupdated": "1793371846"
+        "buildid": "27192602",
+        "timebuildupdated": "1796605620",
+        "timeupdated": "1796696427"
       }
     },
     "hasdepotsindlc": "0",
@@ -338,6 +379,15 @@
   "ufs": {
     "maxnumfiles": "20",
     "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Galactic Ghosty/Allogloom",

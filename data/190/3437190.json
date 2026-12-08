@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1796696794,
-  "_history": [],
-  "_change_number": 41927548,
-  "_missing_token": true,
-  "_sha": "948cb294e5de974c4ca1a2277ae7327cab5ba467",
-  "_size": 6296,
+  "_lastChecked": 1796772798,
+  "_history": [
+    {
+      "buildId": "19270804",
+      "branch": "beta",
+      "timeUpdated": 1752821222,
+      "firstSeen": 1796772798,
+      "manifests": {
+        "3437191": {
+          "gid": "4253431908016919148",
+          "size": 6216936828,
+          "download": 5922617584
+        }
+      }
+    },
+    {
+      "buildId": "27197081",
+      "branch": "public",
+      "timeUpdated": 1796627391,
+      "firstSeen": 1796772798,
+      "manifests": {
+        "3437191": {
+          "gid": "8450338608115071820",
+          "size": 5613021072,
+          "download": 5424332832
+        }
+      }
+    }
+  ],
+  "_change_number": 41985157,
+  "_missing_token": false,
+  "_sha": "9b6456ca02800580292d089fb1f69968edaa0c75",
+  "_size": 7966,
   "appid": "3437190",
   "common": {
     "associations": {
@@ -38,9 +65,9 @@
     "clienticon": "afa09e60a5549ed9d5d910106dd216c37e375819",
     "clienttga": "34d8fc169e6a81280ef4f4947f89463a7d47a9f7",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3437190",
     "genres": {
       "0": "1",
@@ -150,14 +177,17 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "f24e1a894679c0f12ee1c5a31b8dd7c53b832167/capsule_231x87.jpg",
       "japanese": "4b883fe267c912d6886eadaa752e69cdaefc1776/capsule_231x87_japanese.jpg",
       "schinese": "e970a2285b568b00527b3f84ed7eaf72b9fb745f/capsule_231x87_schinese.jpg",
       "tchinese": "39af42dfa3ed98ea7ba1ceeda8fc4048a9888bd1/capsule_231x87_tchinese.jpg"
     },
-    "store_asset_mtime": "1796545363",
+    "steam_release_date": "1796745640",
+    "store_asset_mtime": "1796745695",
     "store_tags": {
       "0": "597",
       "1": "21",
@@ -215,5 +245,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "AlwaysWithYou",
+    "launch": {
+      "0": {
+        "arguments": "-UserDir=..",
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "AlwaysWithYou.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "7",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3437191": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "5922617584",
+          "gid": "4253431908016919148",
+          "size": "6216936828"
+        },
+        "public": {
+          "download": "5424332832",
+          "gid": "8450338608115071820",
+          "size": "5613021072"
+        }
+      }
+    },
+    "baselanguages": "english,schinese,tchinese,japanese",
+    "branches": {
+      "beta": {
+        "buildid": "19270804",
+        "description": "Private test branch",
+        "timebuildupdated": "1752821222",
+        "timeupdated": "1752821222"
+      },
+      "public": {
+        "buildid": "27197081",
+        "timebuildupdated": "1796626064",
+        "timeupdated": "1796627391"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Snowyowl Studio",
+    "publisher": "Snowyowl Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "10000000000",
+    "savefiles": {
+      "0": {
+        "path": "Saved/SaveGames",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "gameinstall"
+      }
+    }
+  }
 }
