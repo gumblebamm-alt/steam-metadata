@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796630700,
-  "_history": [],
-  "_change_number": 41896557,
-  "_missing_token": true,
-  "_sha": "bcf0b976a4d8db4f4dd0a3c48bc03d305e7e78ab",
-  "_size": 3279,
+  "_lastChecked": 1796696801,
+  "_history": [
+    {
+      "buildId": "27220181",
+      "branch": "public",
+      "timeUpdated": 1796696122,
+      "firstSeen": 1796696801,
+      "manifests": {
+        "3850091": {
+          "gid": "7162006728763025955",
+          "size": 769199556,
+          "download": 170569600
+        },
+        "3850092": {
+          "gid": "5839094664714262093",
+          "size": 793388248,
+          "download": 179629504
+        },
+        "3850093": {
+          "gid": "6467828520686287222",
+          "size": 768264989,
+          "download": 169008256
+        }
+      }
+    }
+  ],
+  "_change_number": 41951533,
+  "_missing_token": false,
+  "_sha": "2fb915c6f52617ba9d6e0672570442e26bb19952",
+  "_size": 5464,
   "appid": "3850090",
   "common": {
     "associations": {
@@ -35,9 +59,9 @@
     "clienticon": "91cbe7515f2677c117da2258777e172abb10ab05",
     "clienttga": "3e5326d84ed9d5d10834e1e6839304ccf64debe1",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3850090",
     "genres": {
       "0": "1",
@@ -110,11 +134,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b7184794bb345e45a9f8cc09a7fb752b67fe90e1/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1791261289",
+    "steam_release_date": "1796693439",
+    "store_asset_mtime": "1796669482",
     "store_tags": {
       "0": "42804",
       "1": "4885",
@@ -144,5 +169,120 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Coup de Koala",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Coup de Koala.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Default Mac desktop.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Default Linux desktop 64-bit.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "3850091": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "170569600",
+          "gid": "7162006728763025955",
+          "size": "769199556"
+        }
+      }
+    },
+    "3850092": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "179629504",
+          "gid": "5839094664714262093",
+          "size": "793388248"
+        }
+      }
+    },
+    "3850093": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "169008256",
+          "gid": "6467828520686287222",
+          "size": "768264989"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27220181",
+        "timebuildupdated": "1796696085",
+        "timeupdated": "1796696122"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Victor Liu",
+    "publisher": "Victor Liu"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "VictorLiu/Coup de Koala",
+            "replace": "VictorLiu/Coup de Koala"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "VictorLiu/Coup de Koala",
+            "replace": ".config/unity2d/VictorLiu/Coup de Koala"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "VictorLiu/Coup de Koala",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "VictorLiu/Coup de Koala",
+        "pattern": "*.settings",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796208612,
-  "_history": [],
-  "_change_number": 41730733,
-  "_missing_token": true,
-  "_sha": "490ca092ce2ac4a0bf04aea75face335a0034a6a",
-  "_size": 3962,
+  "_lastChecked": 1796696787,
+  "_history": [
+    {
+      "buildId": "27189638",
+      "branch": "public",
+      "timeUpdated": 1796591677,
+      "firstSeen": 1796696787,
+      "manifests": {
+        "2938981": {
+          "gid": "256611802000781787",
+          "size": 1750796816,
+          "download": 1575208224
+        },
+        "2938982": {
+          "gid": "7405133707797217472",
+          "size": 1787579032,
+          "download": 1584332256
+        }
+      }
+    }
+  ],
+  "_change_number": 41943984,
+  "_missing_token": false,
+  "_sha": "7f3772e5ff3cf746c0831ad38306c2f7ede0b12a",
+  "_size": 5634,
   "appid": "2938980",
   "common": {
     "associations": {
@@ -31,6 +50,7 @@
     "clienticon": "9ef77492f2663bf2abded7df34c9675b4615df4f",
     "clienttga": "93994df731d95874550bfc44dfa05630654ec17a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -40,7 +60,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2938980",
     "genres": {
       "0": "25",
@@ -128,12 +147,15 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "98",
+    "review_score": "8",
     "small_capsule": {
       "english": "009a3f8b5b6db14ad8eb5422896f6c6d8b290367/capsule_231x87.jpg",
       "schinese": "00edcba7d40e3a243e499ccb665f2835095bb779/capsule_231x87_schinese.jpg",
       "tchinese": "3b84dd7c949799548d218c788fed20760ceb5d32/capsule_231x87_tchinese.jpg"
     },
+    "steam_release_date": "1796219645",
     "store_asset_mtime": "1792620630",
     "store_tags": {
       "0": "21",
@@ -173,5 +195,92 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Unfriendly Friend",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "UnfriendlyFriend.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "UnfriendlyFriend.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "2938981": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1575208224",
+          "gid": "256611802000781787",
+          "size": "1750796816"
+        }
+      }
+    },
+    "2938982": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1584332256",
+          "gid": "7405133707797217472",
+          "size": "1787579032"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27189638",
+        "timebuildupdated": "1796591610",
+        "timeupdated": "1796591677"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "betetiro",
+    "publisher": "betetiro"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Unfriendly Friend/saves",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Unfriendly Friend",
+        "pattern": "glb.dat",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Unfriendly Friend",
+        "pattern": "seen.dat",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

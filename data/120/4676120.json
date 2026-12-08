@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795419343,
-  "_history": [],
-  "_change_number": 41252909,
-  "_missing_token": true,
-  "_sha": "bd3efe1352b6d57c7c6ccc139b0dedb6f890406c",
-  "_size": 3446,
+  "_lastChecked": 1796696822,
+  "_history": [
+    {
+      "buildId": "27195881",
+      "branch": "public",
+      "timeUpdated": 1796622478,
+      "firstSeen": 1796696822,
+      "manifests": {
+        "4676122": {
+          "gid": "2734163764089505880",
+          "size": 198431264,
+          "download": 125491280
+        },
+        "4676123": {
+          "gid": "7137625584993939568",
+          "size": 214854531,
+          "download": 132696368
+        },
+        "4676124": {
+          "gid": "9112913985654390035",
+          "size": 195931017,
+          "download": 124189808
+        }
+      }
+    }
+  ],
+  "_change_number": 41941470,
+  "_missing_token": false,
+  "_sha": "04186858fbfe071bed116ae87387cc9e9a140d83",
+  "_size": 6035,
   "appid": "4676120",
   "common": {
     "associations": {
@@ -39,9 +63,9 @@
     "clienticns": "800f87843c27f97d615a862cc3f6dc0a72be747b",
     "clienticon": "f0d4ed2dd5f532177991ee61120a66af52bfdcce",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4676120",
     "genres": {
       "0": "1",
@@ -116,11 +140,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f81e825cd0e6714c5d35994ca7acfba20b11075b/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1793687807",
+    "steam_release_date": "1796671118",
+    "store_asset_mtime": "1796673856",
     "store_tags": {
       "0": "1100689",
       "1": "1662",
@@ -152,5 +177,138 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Vestalborne",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Vestalborne.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Vestalborne.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Vestalborne.x86_64"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4676122": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "125491280",
+          "gid": "2734163764089505880",
+          "size": "198431264"
+        }
+      }
+    },
+    "4676123": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "132696368",
+          "gid": "7137625584993939568",
+          "size": "214854531"
+        }
+      }
+    },
+    "4676124": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "124189808",
+          "gid": "9112913985654390035",
+          "size": "195931017"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27195881",
+        "timebuildupdated": "1796620243",
+        "timeupdated": "1796622478"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Mythryl Studio",
+    "homepage": "https://mythryl.com/games/vestalborne",
+    "publisher": "Mythryl Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "10000000000",
+    "savefiles": {
+      "0": {
+        "path": "MythrylStudio/Vestalborne/saves",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "MythrylStudio/Vestalborne/saves",
+        "pattern": "*",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "recursive": "1",
+        "root": "MacAppSupport"
+      },
+      "2": {
+        "path": "unity3d/MythrylStudio/Vestalborne/saves",
+        "pattern": "*",
+        "platforms": {
+          "1": "Linux"
+        },
+        "recursive": "1",
+        "root": "LinuxXdgConfigHome"
+      },
+      "3": {
+        "path": "MythrylStudio/Vestalborne",
+        "pattern": "pixelrpg_*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "MythrylStudio/Vestalborne",
+        "pattern": "pixelrpg_*.json",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "5": {
+        "path": "unity3d/MythrylStudio/Vestalborne",
+        "pattern": "pixelrpg_*.json",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgConfigHome"
+      }
+    }
+  }
 }

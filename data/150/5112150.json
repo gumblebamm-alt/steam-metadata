@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796589035,
-  "_history": [],
-  "_change_number": 41901406,
-  "_missing_token": true,
-  "_sha": "864fd787a8bb6173bf3753772ccf395de491e8ea",
-  "_size": 3100,
+  "_lastChecked": 1796696837,
+  "_history": [
+    {
+      "buildId": "27210041",
+      "branch": "public",
+      "timeUpdated": 1796665548,
+      "firstSeen": 1796696837,
+      "manifests": {
+        "5112151": {
+          "gid": "3597747598697111004",
+          "size": 1302182733,
+          "download": 948292544
+        }
+      }
+    }
+  ],
+  "_change_number": 41949535,
+  "_missing_token": false,
+  "_sha": "eed6b9834fee2c55aac76561d8075bab9215eb33",
+  "_size": 4711,
   "appid": "5112150",
   "common": {
     "aicontenttype": "1",
@@ -28,8 +42,8 @@
     },
     "clienticon": "fc8b1d100905e6d0fd03572a8ac6b9d680c2f23f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5112150",
     "genres": {
       "0": "2",
@@ -105,10 +119,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "b3cc404f3dff7adeb8122ec14041fbe831b23db9/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796666104",
     "store_asset_mtime": "1793546557",
     "store_tags": {
       "0": "14139",
@@ -139,5 +156,69 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Steel Wolverines Modern Armored Combat",
+    "launch": {
+      "0": {
+        "executable": "SteelWolverines.exe"
+      },
+      "1": {
+        "arguments": "--rendering-method gl_compatibility --rendering-driver opengl3",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Play in Compatibility Mode  - (Laptop Mode)",
+        "description_loc": {
+          "english": "Play in Compatibility Mode  - (Laptop Mode)"
+        },
+        "executable": "SteelWolverines.exe"
+      }
+    }
+  },
+  "depots": {
+    "5112151": {
+      "manifests": {
+        "public": {
+          "download": "948292544",
+          "gid": "3597747598697111004",
+          "size": "1302182733"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27210041",
+        "timebuildupdated": "1796665397",
+        "timeupdated": "1796665548"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "5112150"
+  },
+  "extended": {
+    "developer": "TboneWargames",
+    "publisher": "TboneWargames"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "268435456",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Steel Wolverines- Modern Armored Combat",
+        "pattern": "campaign_save.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Steel Wolverines- Modern Armored Combat",
+        "pattern": "generated_campaign.sav",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Steel Wolverines- Modern Armored Combat/battle_saves",
+        "pattern": "*.battle",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

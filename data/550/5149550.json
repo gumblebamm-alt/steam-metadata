@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796310295,
-  "_history": [],
-  "_change_number": 41766858,
-  "_missing_token": true,
-  "_sha": "fec583cb6327637a96e93acba184ad4889c7233e",
-  "_size": 3278,
+  "_lastChecked": 1796696838,
+  "_history": [
+    {
+      "buildId": "27213624",
+      "branch": "public",
+      "timeUpdated": 1796675759,
+      "firstSeen": 1796696838,
+      "manifests": {
+        "5149551": {
+          "gid": "5899541981848680810",
+          "size": 3670408339,
+          "download": 1199830096
+        }
+      }
+    }
+  ],
+  "_change_number": 41942390,
+  "_missing_token": false,
+  "_sha": "7d6035e301db5949f37d208728721365a3fc605c",
+  "_size": 4345,
   "appid": "5149550",
   "common": {
     "aicontenttype": "1",
@@ -31,9 +45,9 @@
     },
     "clienticon": "873217095d582955b32da573b9032b7bd3416477",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5149550",
     "genres": {
       "0": "1",
@@ -110,10 +124,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a1934cce27935648d92c7ce1dbacf7541a3d03e1/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1789167543",
     "store_tags": {
       "0": "21",
@@ -149,5 +164,59 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Keep to the Blue",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "KeepToTheBlue.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5149551": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1199830096",
+          "gid": "5899541981848680810",
+          "size": "3670408339"
+        }
+      }
+    },
+    "baselanguages": "english,german",
+    "branches": {
+      "public": {
+        "buildid": "27213624",
+        "timebuildupdated": "1796675425",
+        "timeupdated": "1796675759"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Kool Matter",
+    "publisher": "Kool Matter"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "20000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Keep to the Blue/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Keep to the Blue",
+        "pattern": "achievements.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

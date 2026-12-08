@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796310275,
-  "_history": [],
-  "_change_number": 41772886,
-  "_missing_token": true,
-  "_sha": "ab37db1bb2216b91a72a01c4177ab90c9846f4e2",
-  "_size": 7159,
+  "_lastChecked": 1796696819,
+  "_history": [
+    {
+      "buildId": "27050032",
+      "branch": "public",
+      "timeUpdated": 1796097242,
+      "firstSeen": 1796696819,
+      "manifests": {
+        "4599181": {
+          "gid": "844436584402225228",
+          "size": 1108180045,
+          "download": 911115408
+        }
+      }
+    }
+  ],
+  "_change_number": 41920459,
+  "_missing_token": false,
+  "_sha": "be049db4f9343a7c21ce0089f989465854754f8f",
+  "_size": 8722,
   "appid": "4599180",
   "common": {
     "aicontenttype": "1",
@@ -27,8 +41,8 @@
     "clienticns": "b679b336975bbaf27b2930d05223dd8569f481e6",
     "clienticon": "b679b336975bbaf27b2930d05223dd8569f481e6",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4599180",
     "genres": {
       "0": "3"
@@ -41,6 +55,11 @@
       "tchinese": "1dfe26fa501cbf4d3ad6fc6fe279e85048eb3561/header_tchinese.jpg"
     },
     "icon": "b679b336975bbaf27b2930d05223dd8569f481e6",
+    "languages": {
+      "english": "1",
+      "schinese": "1",
+      "tchinese": "1"
+    },
     "library_assets": {
       "library_capsule": "zh-cn,en,zh-tw,ko,ja",
       "library_header": "zh-cn,en,zh-tw,ko,ja",
@@ -143,7 +162,7 @@
     "osextended": "",
     "oslist": "windows,macos,linux",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "51a76add06390da1760364528647303a8aab6669/capsule_231x87.jpg",
       "japanese": "80ace4c5d70c80d3e9683cad7ff1b986c29d6be6/capsule_231x87_japanese.jpg",
@@ -151,6 +170,7 @@
       "schinese": "473f2937bcde5dfbab815c2ca5f779e09eef2e4e/capsule_231x87_schinese.jpg",
       "tchinese": "473f2937bcde5dfbab815c2ca5f779e09eef2e4e/capsule_231x87_tchinese.jpg"
     },
+    "steam_release_date": "1796637617",
     "store_asset_mtime": "1793414731",
     "store_tags": {
       "0": "3799",
@@ -189,5 +209,87 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "神祇Pantheon",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "pantheon.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "pantheon.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "pantheon.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4599181": {
+      "manifests": {
+        "public": {
+          "download": "911115408",
+          "gid": "844436584402225228",
+          "size": "1108180045"
+        }
+      }
+    },
+    "baselanguages": "english,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27050032",
+        "timebuildupdated": "1796097122",
+        "timeupdated": "1796097242"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Tuanz",
+    "publisher": "Tuanz"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "104857600",
+    "savefiles": {
+      "0": {
+        "path": "Renpy/pantheon1",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Library/Renpy/pantheon1",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "recursive": "1",
+        "root": "MacHome"
+      },
+      "2": {
+        "path": ".renpy/pantheon1",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "Linux"
+        },
+        "recursive": "1",
+        "root": "LinuxHome"
+      }
+    }
+  }
 }

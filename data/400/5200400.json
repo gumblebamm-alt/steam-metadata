@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794866519,
-  "_history": [],
-  "_change_number": 40716691,
-  "_missing_token": true,
-  "_sha": "5ba4b9603dc5fa07d09c746fea59d477ee4f79f2",
-  "_size": 3320,
+  "_lastChecked": 1796696840,
+  "_history": [
+    {
+      "buildId": "27091477",
+      "branch": "public",
+      "timeUpdated": 1796225623,
+      "firstSeen": 1796696840,
+      "manifests": {
+        "5200402": {
+          "gid": "3146201502746137636",
+          "size": 351694192,
+          "download": 216885680
+        },
+        "5200403": {
+          "gid": "627810004514534403",
+          "size": 415483636,
+          "download": 235787408
+        },
+        "5200404": {
+          "gid": "8000267940969824320",
+          "size": 316702000,
+          "download": 208396656
+        }
+      }
+    }
+  ],
+  "_change_number": 41931917,
+  "_missing_token": false,
+  "_sha": "c031c1f743167fdf1ad9739572e0b948abd17ade",
+  "_size": 5269,
   "appid": "5200400",
   "common": {
     "associations": {
@@ -34,9 +58,9 @@
     "clienticns": "91753c7406b3beef4a97895c671a69255bbe3ed2",
     "clienticon": "91753c7406b3beef4a97895c671a69255bbe3ed2",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5200400",
     "genres": {
       "0": "23",
@@ -109,10 +133,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d3af950940a77953d41fccb20cbefd1691e4ff59/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796658040",
     "store_asset_mtime": "1793582833",
     "store_tags": {
       "0": "3843",
@@ -145,5 +170,109 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Meat Safari",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Meat Safari.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Meat Safari.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Meat Safari.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5200402": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "216885680",
+          "gid": "3146201502746137636",
+          "size": "351694192"
+        }
+      }
+    },
+    "5200403": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "235787408",
+          "gid": "627810004514534403",
+          "size": "415483636"
+        }
+      }
+    },
+    "5200404": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "208396656",
+          "gid": "8000267940969824320",
+          "size": "316702000"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27091477",
+        "timebuildupdated": "1796225603",
+        "timeupdated": "1796225623"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "GoblinRunt Games",
+    "dlcavailableonstore": "1",
+    "homepage": "https://goblinruntgames.com",
+    "listofdlc": "5387200",
+    "publisher": "GoblinRunt Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Meat Safari/ini/",
+        "pattern": "*.ini",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "recursive": "1",
+        "root": "MacAppSupport"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Meat Safari/ini/",
+        "pattern": "*.ini",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

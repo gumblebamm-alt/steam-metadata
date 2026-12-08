@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796589036,
-  "_history": [],
-  "_change_number": 41896416,
-  "_missing_token": true,
-  "_sha": "1d76a3a2861d16ec705849438344d639d0378a6f",
-  "_size": 3227,
+  "_lastChecked": 1796696838,
+  "_history": [
+    {
+      "buildId": "27200575",
+      "branch": "public",
+      "timeUpdated": 1796661820,
+      "firstSeen": 1796696838,
+      "manifests": {
+        "5146441": {
+          "gid": "1620894488143777332",
+          "size": 135807508,
+          "download": 85780496
+        },
+        "5146442": {
+          "gid": "8730026701764394985",
+          "size": 126336150,
+          "download": 80291408
+        },
+        "5146443": {
+          "gid": "3337466863780735711",
+          "size": 124106308,
+          "download": 82415056
+        }
+      }
+    }
+  ],
+  "_change_number": 41935244,
+  "_missing_token": false,
+  "_sha": "331aac84c82604e6c069a210bef00f972a6ba26f",
+  "_size": 5558,
   "appid": "5146440",
   "common": {
     "associations": {
@@ -33,9 +57,9 @@
     "clienticns": "ae7bb92ab0388329fe4c1822d2a2178712e86e55",
     "clienticon": "e6a6927c7bc366955c1a4b8ae1a9cc6b2c8326cd",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5146440",
     "genres": {
       "0": "4",
@@ -110,10 +134,11 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "8df27e64d810735e0f3d98b542fbd098e7a85945/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796662842",
     "store_asset_mtime": "1792583967",
     "store_tags": {
       "0": "13070",
@@ -144,5 +169,127 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Solitaire & Cheats",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SolitaireAndCheats.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SolitaireAndCheats.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "SolitaireAndCheats.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5146441": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "85780496",
+          "gid": "1620894488143777332",
+          "size": "135807508"
+        }
+      }
+    },
+    "5146442": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "80291408",
+          "gid": "8730026701764394985",
+          "size": "126336150"
+        }
+      }
+    },
+    "5146443": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "82415056",
+          "gid": "3337466863780735711",
+          "size": "124106308"
+        }
+      }
+    },
+    "baselanguages": "english,italian",
+    "branches": {
+      "public": {
+        "buildid": "27200575",
+        "timebuildupdated": "1796638904",
+        "timeupdated": "1796661820"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1",
+    "workshopdepot": "5146440"
+  },
+  "extended": {
+    "developer": "Wrymask Games",
+    "publisher": "Wrymask Games"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "30000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SolitaireAndCheats\\saves",
+            "replace": "SolitaireAndCheats/saves"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SolitaireAndCheats\\saves",
+            "replace": ".local/share/SolitaireAndCheats/saves"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SolitaireAndCheats\\saves",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

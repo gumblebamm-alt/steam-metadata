@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796502519,
-  "_history": [],
-  "_change_number": 41864100,
-  "_missing_token": true,
-  "_sha": "125bba941eac6455affecdd9c3365cc0da73c1b5",
-  "_size": 4210,
+  "_lastChecked": 1796696806,
+  "_history": [
+    {
+      "buildId": "27196444",
+      "branch": "public",
+      "timeUpdated": 1796622905,
+      "firstSeen": 1796696806,
+      "manifests": {
+        "4080201": {
+          "gid": "5258186374145627463",
+          "size": 476360088,
+          "download": 227993776
+        },
+        "4080202": {
+          "gid": "3525769149876765513",
+          "size": 629718292,
+          "download": 288961584
+        }
+      }
+    }
+  ],
+  "_change_number": 41946462,
+  "_missing_token": false,
+  "_sha": "c9985891966f960e72e970d9a812cbb7bd7ad582",
+  "_size": 5935,
   "appid": "4080200",
   "common": {
     "associations": {
@@ -34,9 +53,9 @@
     },
     "clienticon": "a353a8987d3c3225b771cc19249ab065fba60e6c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4080200",
     "genres": {
       "0": "25",
@@ -128,10 +147,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "599077a975bdb64359df7fb6ed40294e2ef636af/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796684470",
     "store_asset_mtime": "1796395249",
     "store_tags": {
       "0": "1662",
@@ -204,5 +224,90 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Once Upon a Swagman",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Bushcraft.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Bushcraft.app"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "game_actions_4080200.vdf"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4080201": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "227993776",
+          "gid": "5258186374145627463",
+          "size": "476360088"
+        }
+      }
+    },
+    "4080202": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "288961584",
+          "gid": "3525769149876765513",
+          "size": "629718292"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,latam,polish,russian,schinese,spanish,tchinese,turkish,ukrainian",
+    "branches": {
+      "public": {
+        "buildid": "27196444",
+        "timebuildupdated": "1796622887",
+        "timeupdated": "1796622905"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Joshua Morony",
+    "publisher": "Mobirony"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "OnceUponASwagman/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

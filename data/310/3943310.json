@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796589016,
-  "_history": [],
-  "_change_number": 41896485,
-  "_missing_token": true,
-  "_sha": "b364c3f60e93a824595c4c275032626a20f3a6e1",
-  "_size": 4507,
+  "_lastChecked": 1796696803,
+  "_history": [
+    {
+      "buildId": "27183745",
+      "branch": "public",
+      "timeUpdated": 1796565658,
+      "firstSeen": 1796696803,
+      "manifests": {
+        "3943313": {
+          "gid": "1944665845018100941",
+          "size": 1290870746,
+          "download": 1180697232
+        },
+        "3943314": {
+          "gid": "3591350261635526631",
+          "size": 1314979712,
+          "download": 1188793872
+        },
+        "3943315": {
+          "gid": "7228604332898504260",
+          "size": 1281223564,
+          "download": 1176602432
+        }
+      }
+    }
+  ],
+  "_change_number": 41941757,
+  "_missing_token": false,
+  "_sha": "78530b02b6e782281f0692b714b08cb20829a3bf",
+  "_size": 6804,
   "appid": "3943310",
   "common": {
     "aicontenttype": "1",
@@ -29,6 +53,7 @@
     },
     "clienticon": "d3e4c83bf83e80eeaa119640e6d282f38d64cb36",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "3",
@@ -42,7 +67,6 @@
       "3": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3943310",
     "genres": {
       "0": "4"
@@ -113,11 +137,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
     "small_capsule": {
       "english": "4e1d39510ac02cea64f68a0a34a0d9d26b27776d/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796674525",
     "store_asset_mtime": "1796571945",
     "store_tags": {
       "0": "12095",
@@ -220,5 +245,118 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "My Tradwife is a Femboy",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "My_Tradwife_is_a_Femboy.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "My_Tradwife_is_a_Femboy.sh"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "My_Tradwife_is_a_Femboy.app"
+      }
+    }
+  },
+  "depots": {
+    "3943313": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1180697232",
+          "gid": "1944665845018100941",
+          "size": "1290870746"
+        }
+      }
+    },
+    "3943314": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1188793872",
+          "gid": "3591350261635526631",
+          "size": "1314979712"
+        }
+      }
+    },
+    "3943315": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1176602432",
+          "gid": "7228604332898504260",
+          "size": "1281223564"
+        }
+      }
+    },
+    "baselanguages": "dutch,english,french,german,italian,japanese,koreana,russian,schinese,spanish",
+    "branches": {
+      "public": {
+        "buildid": "27183745",
+        "timebuildupdated": "1796565416",
+        "timeupdated": "1796565658"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Bonkcade",
+    "publisher": "Bonkcade"
+  },
+  "ufs": {
+    "maxnumfiles": "250",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/CherryBlossomRenpyGUIKit-1687822080",
+            "replace": "Library/RenPy/CherryBlossomRenpyGUIKit-1687822080"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/CherryBlossomRenpyGUIKit-1687822080",
+            "replace": ".renpy/CherryBlossomRenpyGUIKit-1687822080"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/CherryBlossomRenpyGUIKit-1687822080",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

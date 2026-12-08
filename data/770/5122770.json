@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796542193,
-  "_history": [],
-  "_change_number": 41886777,
-  "_missing_token": true,
-  "_sha": "ef4025db042ee45fbb39a8799ceeaf4aa04247a1",
-  "_size": 4825,
+  "_lastChecked": 1796696837,
+  "_history": [
+    {
+      "buildId": "27216204",
+      "branch": "public",
+      "timeUpdated": 1796689753,
+      "firstSeen": 1796696837,
+      "manifests": {
+        "5122771": {
+          "gid": "191520145398451552",
+          "size": 193794957,
+          "download": 78812848
+        },
+        "5122772": {
+          "gid": "2592338292593100417",
+          "size": 188641150,
+          "download": 75795216
+        },
+        "5122773": {
+          "gid": "7890778255207309120",
+          "size": 223753623,
+          "download": 89563120
+        }
+      }
+    }
+  ],
+  "_change_number": 41950234,
+  "_missing_token": false,
+  "_sha": "ca527ef881bd9a5c6bad4018e2297ea785a99e4b",
+  "_size": 7866,
   "appid": "5122770",
   "common": {
     "associations": {
@@ -22,8 +46,11 @@
       "category_2": "1",
       "category_22": "1",
       "category_23": "1",
+      "category_24": "1",
       "category_28": "1",
       "category_38": "1",
+      "category_39": "1",
+      "category_44": "1",
       "category_62": "1",
       "category_68": "1",
       "category_74": "1",
@@ -32,9 +59,9 @@
     },
     "clienticon": "fd8a5a4b84fc050fce3b11ad2edc9d069660dc68",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5122770",
     "genres": {
       "0": "1",
@@ -123,10 +150,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e4f87e2b83950efdca2e8be33ca6bfef381f7dbd/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796658268",
     "store_asset_mtime": "1791330215",
     "store_tags": {
       "0": "723991",
@@ -241,5 +269,137 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Pigeons Must Die",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "PigeonsMustDie.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "PigeonsMustDie.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "PigeonsMustDie.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5122771": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "78812848",
+          "gid": "191520145398451552",
+          "size": "193794957"
+        }
+      }
+    },
+    "5122772": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "75795216",
+          "gid": "2592338292593100417",
+          "size": "188641150"
+        }
+      }
+    },
+    "5122773": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "89563120",
+          "gid": "7890778255207309120",
+          "size": "223753623"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27216204",
+        "timebuildupdated": "1796683276",
+        "timeupdated": "1796689753"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1",
+    "workshopdepot": "5122770"
+  },
+  "extended": {
+    "developer": "Decaf Bagel Games",
+    "homepage": "https://decafbagel.com",
+    "publisher": "Decaf Bagel Games"
+  },
+  "ufs": {
+    "maxnumfiles": "16",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}",
+            "replace": "unity3d/Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}",
+            "replace": "Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}",
+        "pattern": "profile.save",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}",
+        "pattern": "profile.save.*.bak",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}",
+        "pattern": "run.save",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "Decaf Bagel Games/Pigeons Must Die/Saves/Steam/5122770/{64BitSteamID}",
+        "pattern": "run.save.*.bak",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

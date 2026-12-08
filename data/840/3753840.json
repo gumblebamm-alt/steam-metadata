@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796456625,
-  "_history": [],
-  "_change_number": 41666688,
-  "_missing_token": true,
-  "_sha": "432092eed76a72e9041c3455b9bb5245d22471c7",
-  "_size": 3457,
+  "_lastChecked": 1796696799,
+  "_history": [
+    {
+      "buildId": "27207610",
+      "branch": "public",
+      "timeUpdated": 1796659075,
+      "firstSeen": 1796696799,
+      "manifests": {
+        "3753841": {
+          "gid": "2479393435579919191",
+          "size": 4217136384,
+          "download": 2299787536
+        }
+      }
+    }
+  ],
+  "_change_number": 41932700,
+  "_missing_token": false,
+  "_sha": "a0feba77a59c6a261ee9279dbe14275227040c7e",
+  "_size": 4875,
   "appid": "3753840",
   "common": {
     "associations": {
@@ -34,6 +48,7 @@
     "clienticon": "dd7a61bcd4c8c64025601c25893db0805027b040",
     "clienttga": "d165c90d5f15236391e99b2c12f2d9f463167017",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -43,7 +58,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3753840",
     "genres": {
       "0": "1",
@@ -120,10 +134,11 @@
     "othervrsupport": "1",
     "othervrsupport_rift_13": "1",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9092d91a0d15bf9f459253f8e0c6bdfebbf1ab6c/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796659247",
     "store_asset_mtime": "1794769467",
     "store_tags": {
       "0": "21978",
@@ -156,5 +171,80 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "FrostBite",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "FrostBite",
+        "description_loc": {
+          "english": "FrostBite"
+        },
+        "executable": "FrostBite.exe",
+        "type": "vr"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "FrostBite",
+        "description_loc": {
+          "english": "FrostBite"
+        },
+        "executable": "FrostBite.exe",
+        "type": "openxr"
+      },
+      "2": {
+        "description": "FrostBite",
+        "description_loc": {
+          "english": "FrostBite"
+        },
+        "executable": "FrostBite.exe",
+        "type": "othervr"
+      }
+    }
+  },
+  "depots": {
+    "3753841": {
+      "config": {
+        "language": "english",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "2299787536",
+          "gid": "2479393435579919191",
+          "size": "4217136384"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27207610",
+        "timebuildupdated": "1796659064",
+        "timeupdated": "1796659075"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "MonkeLaysAnEgg",
+    "publisher": "MonkeLaysAnEgg"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "\\MonkeLaysAnEgg\\FrostBite",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

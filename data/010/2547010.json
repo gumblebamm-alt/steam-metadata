@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796630692,
-  "_history": [],
-  "_change_number": 41906194,
-  "_missing_token": true,
-  "_sha": "5c4a36eceb783e286d9ee2b9b2d0e0631ed35d48",
-  "_size": 5300,
+  "_lastChecked": 1796696784,
+  "_history": [
+    {
+      "buildId": "27216287",
+      "branch": "public",
+      "timeUpdated": 1796683604,
+      "firstSeen": 1796696784,
+      "manifests": {
+        "2547012": {
+          "gid": "7518379681416165697",
+          "size": 6173457639,
+          "download": 2295666992
+        },
+        "2547013": {
+          "gid": "5551964644714405114",
+          "size": 6279969746,
+          "download": 2343108416
+        },
+        "2547014": {
+          "gid": "3612615087425951522",
+          "size": 6114310817,
+          "download": 2277022976
+        }
+      }
+    }
+  ],
+  "_change_number": 41951193,
+  "_missing_token": false,
+  "_sha": "894962a245c974078e8882a5b3d8298c90153e29",
+  "_size": 7362,
   "appid": "2547010",
   "common": {
     "associations": {
@@ -36,6 +60,7 @@
     "clienticon": "ea470dc5258fde7116d5b5672c070c4fa25d4b3b",
     "clienttga": "4cd18a7fc0f8a973b6820c9c3063cbc0d33b17e2",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -44,7 +69,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2547010",
     "genres": {
       "0": "1",
@@ -120,7 +144,9 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "96",
+    "review_score": "7",
     "small_capsule": {
       "english": "b1e5e4696aea9939ff5bc292a6e7af4cecc7da4f/capsule_231x87.jpg"
     },
@@ -185,6 +211,7 @@
         }
       }
     },
+    "steam_release_date": "1796666463",
     "store_asset_mtime": "1796594785",
     "store_tags": {
       "0": "4036",
@@ -217,5 +244,117 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Mik",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Mik.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Mik.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Mik.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2547012": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "2295666992",
+          "gid": "7518379681416165697",
+          "size": "6173457639"
+        }
+      }
+    },
+    "2547013": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "2343108416",
+          "gid": "5551964644714405114",
+          "size": "6279969746"
+        }
+      }
+    },
+    "2547014": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "2277022976",
+          "gid": "3612615087425951522",
+          "size": "6114310817"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27216287",
+        "timebuildupdated": "1796683515",
+        "timeupdated": "1796683604"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Stefaaan06",
+    "homepage": "https://stefaaan06.com/games/mik",
+    "publisher": "Stefaaan06"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": ".config/unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Stefaaan06/Mik/save/",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

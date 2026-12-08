@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796630707,
-  "_history": [],
-  "_change_number": 41908770,
-  "_missing_token": true,
-  "_sha": "7e71708a8207c4a4c2852d2283a0c82ea2ca7667",
-  "_size": 4333,
+  "_lastChecked": 1796696822,
+  "_history": [
+    {
+      "buildId": "27192770",
+      "branch": "public",
+      "timeUpdated": 1796606322,
+      "firstSeen": 1796696822,
+      "manifests": {
+        "4696281": {
+          "gid": "2705617511590017044",
+          "size": 417353980,
+          "download": 155922848
+        }
+      }
+    }
+  ],
+  "_change_number": 41945806,
+  "_missing_token": false,
+  "_sha": "80a42afa271776b09c5b49522431accccd4931bf",
+  "_size": 5373,
   "appid": "4696280",
   "common": {
     "aicontenttype": "1",
@@ -16,19 +30,25 @@
       "1": {
         "name": "RubyRooster",
         "type": "publisher"
+      },
+      "2": {
+        "name": "Death by Taxes",
+        "type": "franchise"
       }
     },
     "category": {
       "category_2": "1",
       "category_22": "1",
       "category_23": "1",
+      "category_28": "1",
       "category_62": "1"
     },
     "clienticns": "3ab8e4da4bd168b7d80188ed4ce7c0c72f5d09d1",
     "clienticon": "958734df2aaf08090370f10a9c8eef0cfeae2e38",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4696280",
     "genres": {
       "0": "4",
@@ -108,11 +128,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "4a81de6f253103ebddc89003bfdf6bba37ef40ec/capsule_231x87.jpg",
       "schinese": "902aa66b6cbbb345e6871e5b431c1f33f13ff086/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796639488",
     "store_asset_mtime": "1796597348",
     "store_tags": {
       "0": "597",
@@ -172,5 +193,54 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Death by Taxes",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Death By Taxes.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4696281": {
+      "manifests": {
+        "public": {
+          "download": "155922848",
+          "gid": "2705617511590017044",
+          "size": "417353980"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27192770",
+        "timebuildupdated": "1796606321",
+        "timeupdated": "1796606322"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "RubyRooster",
+    "publisher": "RubyRooster"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Death By Taxes",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

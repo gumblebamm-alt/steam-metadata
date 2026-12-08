@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1795814162,
-  "_history": [],
-  "_change_number": 41552968,
-  "_missing_token": true,
-  "_sha": "c0ceafffac33d369ba705b878f89868294b6a7ed",
-  "_size": 3660,
+  "_lastChecked": 1796696794,
+  "_history": [
+    {
+      "buildId": "27193696",
+      "branch": "beta",
+      "timeUpdated": 1796633543,
+      "firstSeen": 1796696794,
+      "manifests": {
+        "3462781": {
+          "gid": "7323678665139498669",
+          "size": 1423046537,
+          "download": 580723536
+        },
+        "3462782": {
+          "gid": "782892594883706348",
+          "size": 1431430212,
+          "download": 598294816
+        }
+      }
+    },
+    {
+      "buildId": "27193696",
+      "branch": "public",
+      "timeUpdated": 1796633543,
+      "firstSeen": 1796696794,
+      "manifests": {
+        "3462781": {
+          "gid": "7323678665139498669",
+          "size": 1423046537,
+          "download": 580723536
+        },
+        "3462782": {
+          "gid": "782892594883706348",
+          "size": 1431430212,
+          "download": 598294816
+        }
+      }
+    }
+  ],
+  "_change_number": 41936078,
+  "_missing_token": false,
+  "_sha": "efd63dbca4f7bf3540f19e909d364d7f64f5f75d",
+  "_size": 5691,
   "appid": "3462780",
   "common": {
     "associations": {
@@ -32,7 +69,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3462780",
     "genres": {
       "0": "4",
@@ -105,12 +141,13 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "2b0becde7f6e11ca96ccdebaf75446f37e8b8fb6/capsule_231x87.jpg",
       "schinese": "bfcc0cd2cc4c5c242ca258caa6c3fba6be7229f0/capsule_231x87_schinese.jpg"
     },
-    "store_asset_mtime": "1795775141",
+    "steam_release_date": "1796653922",
+    "store_asset_mtime": "1796664939",
     "store_tags": {
       "0": "9",
       "1": "97376",
@@ -161,5 +198,106 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Bee Space",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "BeeSpace.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "BeeSpace.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3462781": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "580723536",
+          "gid": "7323678665139498669",
+          "size": "1423046537"
+        },
+        "public": {
+          "download": "580723536",
+          "gid": "7323678665139498669",
+          "size": "1423046537"
+        }
+      }
+    },
+    "3462782": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "beta": {
+          "download": "598294816",
+          "gid": "782892594883706348",
+          "size": "1431430212"
+        },
+        "public": {
+          "download": "598294816",
+          "gid": "782892594883706348",
+          "size": "1431430212"
+        }
+      }
+    },
+    "branches": {
+      "beta": {
+        "buildid": "27193696",
+        "description": "Beta branch for testing upcoming builds and experimental features. May contain bugs or unfinished content.",
+        "timebuildupdated": "1796610340",
+        "timeupdated": "1796633543"
+      },
+      "public": {
+        "buildid": "27193696",
+        "timebuildupdated": "1796610340",
+        "timeupdated": "1796633543"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Polykite Games",
+    "homepage": "https://beespacegame.com",
+    "publisher": "Polykite Games"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Polykite Games/Bee Space/{64BitSteamID}",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocalLow"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

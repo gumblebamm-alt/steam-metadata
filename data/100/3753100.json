@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795244691,
-  "_history": [],
-  "_change_number": 41318645,
-  "_missing_token": true,
-  "_sha": "facb146b7bb77968860d535cc960bc18ad00301d",
-  "_size": 3276,
+  "_lastChecked": 1796696799,
+  "_history": [
+    {
+      "buildId": "27219905",
+      "branch": "public",
+      "timeUpdated": 1796695273,
+      "firstSeen": 1796696799,
+      "manifests": {
+        "3753101": {
+          "gid": "942813922802267392",
+          "size": 1629184221,
+          "download": 698368448
+        }
+      }
+    }
+  ],
+  "_change_number": 41951140,
+  "_missing_token": false,
+  "_sha": "e8c1ec27ae06bc309e2053edf4ea2b6074d5852b",
+  "_size": 4458,
   "appid": "3753100",
   "common": {
     "associations": {
@@ -38,9 +52,9 @@
     "clienticon": "87505e9ee33479cfbc905e93927c43ad0773e813",
     "clienttga": "19f6e1b62e526c08ff5b9c189124ba362efcbd7d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3753100",
     "genres": {
       "0": "1",
@@ -116,10 +130,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "37",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "043b3fcb7233962ba72d231d60564414a47a8a9e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796695312",
     "store_asset_mtime": "1795214023",
     "store_tags": {
       "0": "19",
@@ -148,5 +163,65 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "DriftWavII",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "DriftWavII\\Drift.Wav II.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3753101": {
+      "manifests": {
+        "public": {
+          "download": "698368448",
+          "gid": "942813922802267392",
+          "size": "1629184221"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27219905",
+        "timebuildupdated": "1796695257",
+        "timeupdated": "1796695273"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1",
+    "workshopdepot": "3753100"
+  },
+  "extended": {
+    "developer": "Matthew Weston",
+    "dlcavailableonstore": "1",
+    "homepage": "https://www.driftwav.com/",
+    "isfreeapp": "1",
+    "listofdlc": "5323840,5323850,5323860",
+    "publisher": "ATR"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "DriftWavII/Drift.Wav II_Data/dwd/dw",
+        "pattern": "*.json",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

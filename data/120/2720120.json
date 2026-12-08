@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796502511,
-  "_history": [],
-  "_change_number": 41864225,
-  "_missing_token": true,
-  "_sha": "c2b7083077bd996a6d311344a427530480c0639f",
-  "_size": 2756,
+  "_lastChecked": 1796696785,
+  "_history": [
+    {
+      "buildId": "27181454",
+      "branch": "public",
+      "timeUpdated": 1796553314,
+      "firstSeen": 1796696785,
+      "manifests": {
+        "2720121": {
+          "gid": "4904618762984380330",
+          "size": 2149481848,
+          "download": 1019534464
+        },
+        "2720122": {
+          "gid": "1871412424758050756",
+          "size": 2109137856,
+          "download": 996354752
+        }
+      }
+    }
+  ],
+  "_change_number": 41936083,
+  "_missing_token": false,
+  "_sha": "06f3c40ebbbdd2cd8cb93c7f7c1e1cfbf6722cf4",
+  "_size": 4250,
   "appid": "2720120",
   "common": {
     "associations": {
@@ -30,7 +49,6 @@
     "clienttga": "3cdaf86767838b743dc7338db7c683dd9abc6673",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2720120",
     "genres": {
       "0": "1",
@@ -95,10 +113,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f40e603d5fb480bde7f07c84e0a3f414a09a6db9/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796664992",
     "store_asset_mtime": "1796464529",
     "store_tags": {
       "0": "1023537",
@@ -136,5 +155,87 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Bullet Speed",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "BulletSpeed.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "BulletSpeed.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "2720121": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1019534464",
+          "gid": "4904618762984380330",
+          "size": "2149481848"
+        }
+      }
+    },
+    "2720122": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "996354752",
+          "gid": "1871412424758050756",
+          "size": "2109137856"
+        }
+      }
+    },
+    "baselanguages": "",
+    "branches": {
+      "public": {
+        "buildid": "27181454",
+        "timebuildupdated": "1796553300",
+        "timeupdated": "1796553314"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "2720120"
+  },
+  "extended": {
+    "developer": "Lambda",
+    "homepage": "https://cesarius.ovh/",
+    "isfreeapp": "1",
+    "publisher": "Lambda"
+  },
+  "ufs": {
+    "maxnumfiles": "128",
+    "quota": "10000000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Bullet Speed",
+        "pattern": "*.tres",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": ".local/share/godot/app_userdata/Bullet Speed",
+        "pattern": "*.tres",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      }
+    }
+  }
 }

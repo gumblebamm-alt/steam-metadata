@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796390888,
-  "_history": [],
-  "_change_number": 41794633,
-  "_missing_token": true,
-  "_sha": "791c2f0f168c6525b91d1c366604cffe1303fe3c",
-  "_size": 3323,
+  "_lastChecked": 1796696835,
+  "_history": [
+    {
+      "buildId": "27183733",
+      "branch": "public",
+      "timeUpdated": 1796664201,
+      "firstSeen": 1796696835,
+      "manifests": {
+        "5069321": {
+          "gid": "755495130552262952",
+          "size": 1385420736,
+          "download": 1299307424
+        }
+      }
+    }
+  ],
+  "_change_number": 41935629,
+  "_missing_token": false,
+  "_sha": "dc3f62716c48110d40976909228341ec21b17975",
+  "_size": 4242,
   "appid": "5069320",
   "common": {
     "aicontenttype": "1",
@@ -26,8 +40,8 @@
     },
     "clienticon": "11bcd9830c0de8555204c3bb246191e0acdfdf23",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5069320",
     "genres": {
       "0": "23",
@@ -101,15 +115,17 @@
         }
       }
     },
+    "market_presence": "1",
     "name": "Portrise Idle",
     "osarch": "64",
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b5c066a0b008a765c90acc4a3f80ba277616b6f0/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796658225",
     "store_asset_mtime": "1794758001",
     "store_tags": {
       "0": "615955",
@@ -155,5 +171,51 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Portrise Idle",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "PortriseIdle.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5069321": {
+      "manifests": {
+        "public": {
+          "download": "1299307424",
+          "gid": "755495130552262952",
+          "size": "1385420736"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27183733",
+        "timebuildupdated": "1796565378",
+        "timeupdated": "1796664201"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "baldgames",
+    "publisher": "baldgames"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "268435456",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Idle Port Game/release/{64BitSteamID}",
+        "pattern": "save_slot_*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794031067,
+  "_lastChecked": 1796696819,
   "_history": [
     {
       "buildId": "26026903",
@@ -40,12 +40,25 @@
           "download": 51066576
         }
       }
+    },
+    {
+      "buildId": "26692268",
+      "branch": "public",
+      "timeUpdated": 1794794493,
+      "firstSeen": 1796696819,
+      "manifests": {
+        "4621971": {
+          "gid": "4139727816235455854",
+          "size": 297802260,
+          "download": 51015408
+        }
+      }
     }
   ],
-  "_change_number": 40693285,
+  "_change_number": 41950197,
   "_missing_token": false,
-  "_sha": "b0067a1fa93ac32d8c3c1b313ec841febb9e85ec",
-  "_size": 6817,
+  "_sha": "783b5a0d621dac9909c1ff54b458615326834c7c",
+  "_size": 7192,
   "appid": "4621970",
   "common": {
     "associations": {
@@ -160,8 +173,9 @@
     },
     "name": "Loop Dungeon - Incremental",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos",
     "primary_genre": "28",
     "releasestate": "released",
     "review_percentage": "66",
@@ -301,7 +315,17 @@
     "installdir": "Loop Dungeon - Incremental",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "loopdungeonFull.exe"
+      },
+      "1": {
+        "config": {
+          "betakey": "verify",
+          "oslist": "macos"
+        },
+        "executable": "loopdungeonFull.app"
       }
     },
     "steamconfigurator3rdpartynative": "65533",
@@ -311,20 +335,29 @@
   },
   "depots": {
     "4621971": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "51066576",
-          "gid": "9150616783133420644",
-          "size": "297829920"
+          "download": "51015408",
+          "gid": "4139727816235455854",
+          "size": "297802260"
         }
       }
+    },
+    "4621972": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {}
     },
     "baselanguages": "brazilian,dutch,english,french,german,italian,japanese,koreana,portuguese,russian,schinese,spanish,tchinese",
     "branches": {
       "public": {
-        "buildid": "26499934",
-        "timebuildupdated": "1794020793",
-        "timeupdated": "1794021951"
+        "buildid": "26692268",
+        "timebuildupdated": "1794794065",
+        "timeupdated": "1794794493"
       }
     },
     "nocommonredists": "1",

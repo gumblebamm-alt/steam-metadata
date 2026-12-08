@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796456635,
+  "_lastChecked": 1796696815,
   "_history": [
     {
       "buildId": "27125827",
@@ -23,12 +23,35 @@
           "download": 237111264
         }
       }
+    },
+    {
+      "buildId": "27168967",
+      "branch": "public",
+      "timeUpdated": 1796485994,
+      "firstSeen": 1796696815,
+      "manifests": {
+        "4456111": {
+          "gid": "7797725441202669808",
+          "size": 540809982,
+          "download": 232383136
+        },
+        "4456112": {
+          "gid": "82518098834196065",
+          "size": 625441335,
+          "download": 254140352
+        },
+        "4456113": {
+          "gid": "631896079165983562",
+          "size": 580491072,
+          "download": 238098224
+        }
+      }
     }
   ],
-  "_change_number": 41857102,
+  "_change_number": 41946369,
   "_missing_token": false,
-  "_sha": "b08518216b2702d7f837a3b6a818a7011850fce9",
-  "_size": 12789,
+  "_sha": "dff4249b23c6f473c871cb6315e5ffbf9d5a2c5d",
+  "_size": 12723,
   "appid": "4456110",
   "common": {
     "associations": {
@@ -188,8 +211,8 @@
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "86",
-    "review_score": "7",
+    "review_percentage": "85",
+    "review_score": "8",
     "small_capsule": {
       "english": "0b5ff6c22be3804f4fdfb7af62e888864d869f07/capsule_231x87.jpg",
       "japanese": "d0c83a7fc1926ecb3a017f38ce64ff35d7732e84/capsule_231x87_japanese.jpg",
@@ -393,9 +416,9 @@
       },
       "manifests": {
         "public": {
-          "download": "231398032",
-          "gid": "2944302000307599262",
-          "size": "539234666"
+          "download": "232383136",
+          "gid": "7797725441202669808",
+          "size": "540809982"
         }
       }
     },
@@ -405,9 +428,9 @@
       },
       "manifests": {
         "public": {
-          "download": "252991648",
-          "gid": "8364273052984740021",
-          "size": "623839553"
+          "download": "254140352",
+          "gid": "82518098834196065",
+          "size": "625441335"
         }
       }
     },
@@ -417,17 +440,17 @@
       },
       "manifests": {
         "public": {
-          "download": "237111264",
-          "gid": "4447618603318317667",
-          "size": "578901428"
+          "download": "238098224",
+          "gid": "631896079165983562",
+          "size": "580491072"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27125827",
-        "timebuildupdated": "1796328111",
-        "timeupdated": "1796328145"
+        "buildid": "27168967",
+        "timebuildupdated": "1796485954",
+        "timeupdated": "1796485994"
       }
     },
     "nocommonredists": "1",
@@ -441,30 +464,27 @@
   "ufs": {
     "maxnumfiles": "100",
     "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "WiseMonkeES/Planet No More/save",
         "pattern": "*.save",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
-      },
-      "1": {
-        "path": "WiseMonkeES/Planet No More/save",
-        "pattern": "*.save",
-        "platforms": {
-          "1": "MacOS"
-        },
-        "root": "MacAppSupport"
-      },
-      "2": {
-        "path": "unity3d/WiseMonkeES/Planet No More/save/",
-        "pattern": "*.save",
-        "platforms": {
-          "1": "Linux"
-        },
-        "root": "LinuxXdgConfigHome"
       }
     }
   }

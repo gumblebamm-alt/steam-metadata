@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796456642,
-  "_history": [],
-  "_change_number": 41858247,
-  "_missing_token": true,
-  "_sha": "c96d5efa29f8e62b0d875e0682087cfb414cc313",
-  "_size": 3148,
+  "_lastChecked": 1796696825,
+  "_history": [
+    {
+      "buildId": "27206620",
+      "branch": "public",
+      "timeUpdated": 1796656341,
+      "firstSeen": 1796696825,
+      "manifests": {
+        "4794163": {
+          "gid": "1305749618152754600",
+          "size": 437558660,
+          "download": 268372592
+        },
+        "4794165": {
+          "gid": "8693618877559790813",
+          "size": 368357552,
+          "download": 228273120
+        }
+      }
+    }
+  ],
+  "_change_number": 41941590,
+  "_missing_token": false,
+  "_sha": "174936e0f91b4d1dc6a841c181377b7e01045dee",
+  "_size": 4574,
   "appid": "4794160",
   "common": {
     "associations": {
@@ -31,8 +50,8 @@
     },
     "clienticon": "37b5227f622df553047100403e9ddb6c2aec5309",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4794160",
     "genres": {
       "0": "1",
@@ -105,10 +124,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c11344650bb7f1bbadefef7f61fab855f830b297/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796674212",
     "store_asset_mtime": "1796109788",
     "store_tags": {
       "0": "19",
@@ -141,5 +161,80 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Catacomb",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "CATACOMB_windows.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "CATACOMB_linux",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4794163": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "268372592",
+          "gid": "1305749618152754600",
+          "size": "437558660"
+        }
+      }
+    },
+    "4794165": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "228273120",
+          "gid": "8693618877559790813",
+          "size": "368357552"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27206620",
+        "timebuildupdated": "1796656340",
+        "timeupdated": "1796656341"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Arthur Audette",
+    "publisher": "Arthur Audette"
+  },
+  "ufs": {
+    "maxnumfiles": "32",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Arthur Audette/Catacomb",
+        "pattern": "save01.ini",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Arthur Audette/Catacomb",
+        "pattern": "save01.ini",
+        "root": "LinuxXdgDataHome"
+      }
+    }
+  }
 }

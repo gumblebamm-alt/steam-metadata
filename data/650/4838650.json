@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796630709,
-  "_history": [],
-  "_change_number": 41913932,
-  "_missing_token": true,
-  "_sha": "da45be5ad79209f9214cd5c57a7745a96937ac3d",
-  "_size": 3334,
+  "_lastChecked": 1796696827,
+  "_history": [
+    {
+      "buildId": "27111535",
+      "branch": "public",
+      "timeUpdated": 1796290463,
+      "firstSeen": 1796696827,
+      "manifests": {
+        "4838652": {
+          "gid": "6083645886636404930",
+          "size": 5666458727,
+          "download": 450981024
+        },
+        "4838653": {
+          "gid": "2849516181115143747",
+          "size": 6012387045,
+          "download": 523003072
+        }
+      }
+    }
+  ],
+  "_change_number": 41928277,
+  "_missing_token": false,
+  "_sha": "fad67ff2263a0a83e2af098d63cbf7a53cd22c3b",
+  "_size": 5247,
   "appid": "4838650",
   "common": {
     "associations": {
@@ -34,7 +53,6 @@
         "version": "3"
       }
     },
-    "exfgls": "8",
     "gameid": "4838650",
     "genres": {
       "0": "4",
@@ -106,10 +124,11 @@
     "osextended": "",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b70d377ad3989399854adc877fd46d01e472cfa2/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796651983",
     "store_asset_mtime": "1793773671",
     "store_tags": {
       "0": "14139",
@@ -150,5 +169,103 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Cardian - Light the Shrines",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "The Cardian - Light the Shrines.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "The Cardian - Light the Shrines.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "The Cardian - Light the Shrines.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4838651": {},
+    "4838652": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "450981024",
+          "gid": "6083645886636404930",
+          "size": "5666458727"
+        }
+      }
+    },
+    "4838653": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "523003072",
+          "gid": "2849516181115143747",
+          "size": "6012387045"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27111535",
+        "timebuildupdated": "1796290325",
+        "timeupdated": "1796290463"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "OFFMOON Inc.",
+    "publisher": "OFFMOON Inc."
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "400000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "OffMoon/The Cardian - Light the Shrines/saveDir",
+            "replace": "com.offmoon.desktop.onevs10000/saveDir"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "OffMoon/The Cardian - Light the Shrines/saveDir",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }
