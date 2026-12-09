@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796772849,
-  "_history": [],
-  "_change_number": 41985569,
-  "_missing_token": true,
-  "_sha": "0167e00ce4c13f16b783465b061c7c413d7259fe",
-  "_size": 3950,
+  "_lastChecked": 1796815078,
+  "_history": [
+    {
+      "buildId": "27241382",
+      "branch": "public",
+      "timeUpdated": 1796761707,
+      "firstSeen": 1796815078,
+      "manifests": {
+        "5190041": {
+          "gid": "124936462181713918",
+          "size": 158129124,
+          "download": 75611360
+        }
+      }
+    }
+  ],
+  "_change_number": 41993401,
+  "_missing_token": false,
+  "_sha": "55fa39f10dada9686ccb767bd40551ed42d1f912",
+  "_size": 5054,
   "appid": "5190040",
   "common": {
     "aicontenttype": "1",
@@ -32,8 +46,8 @@
     },
     "clienticon": "8fb8bf79bbc0a94a4b68ed82ce331e563737d18f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5190040",
     "genres": {
       "0": "4",
@@ -126,10 +140,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b8098062f32771cd5e3eef19608f7196042851b6/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796780169",
     "store_asset_mtime": "1796759150",
     "store_tags": {
       "0": "1716",
@@ -187,5 +202,62 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Pachinko Mayhem",
+    "launch": {
+      "0": {
+        "executable": "PachinkoMayhem.exe"
+      }
+    }
+  },
+  "depots": {
+    "5190041": {
+      "manifests": {
+        "public": {
+          "download": "75611360",
+          "gid": "124936462181713918",
+          "size": "158129124"
+        }
+      }
+    },
+    "baselanguages": "english,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27241382",
+        "timebuildupdated": "1796761335",
+        "timeupdated": "1796761707"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "hf_game_studio",
+    "publisher": "hf_game_studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "PachinkoMayhem/save",
+            "replace": "PachinkoMayhem/save"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "PachinkoMayhem/save",
+        "pattern": "*.sav",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1796390840,
+  "_lastChecked": 1796815050,
   "_history": [
+    {
+      "buildId": "27254180",
+      "branch": "public",
+      "timeUpdated": 1796806272,
+      "firstSeen": 1796815050,
+      "manifests": {
+        "1818452": {
+          "gid": "7656812376845925773",
+          "size": 50225786515,
+          "download": 42187044528
+        },
+        "1818454": {
+          "gid": "4354600167507245432",
+          "size": 574827676,
+          "download": 161914080
+        }
+      }
+    },
     {
       "buildId": "27126148",
       "branch": "public",
@@ -74,24 +92,6 @@
       }
     },
     {
-      "buildId": "25332758",
-      "branch": "public",
-      "timeUpdated": 1789543733,
-      "firstSeen": 1789551464,
-      "manifests": {
-        "1818452": {
-          "gid": "7620626480638700602",
-          "size": 47503404726,
-          "download": 40279932528
-        },
-        "1818454": {
-          "gid": "4327639867935204719",
-          "size": 479801904,
-          "download": 136309280
-        }
-      }
-    },
-    {
       "buildId": "27117235",
       "branch": "open_test_server",
       "timeUpdated": 1796305565,
@@ -110,10 +110,10 @@
       }
     }
   ],
-  "_change_number": 41803835,
+  "_change_number": 42003978,
   "_missing_token": false,
-  "_sha": "81d947c20b999e352a1fb33d82171e879f326fd7",
-  "_size": 14628,
+  "_sha": "bdadfe1bd02aec69e2f637ac4a4cbba58a784da9",
+  "_size": 14674,
   "appid": "1818450",
   "common": {
     "associations": {
@@ -378,7 +378,7 @@
         "type": "default"
       },
       "2": {
-        "arguments": "-platform steam bin_ru/win64/java/bin/stalzonew.exe -classpath \"bin_ru/classes.jar;bin_ru/libs.jar;modassets;bin_ru/patchassets\" -XX:-PrintCommandLineFlags -Xmx2G \"-Djava.library.path=bin_ru/win64/java/bin\" \"-Dfile.encoding=UTF-8\" \"-Dread_derived=true\" \"-DusePrestitchedAtlas=true\" \"-Ddev_languages=true\" \"-Dfar_render_block_distance=true\" \"-Ddisable_anti_macros=true\" -XX:+UseG1GC -XX:MaxGCPauseMillis=3 \"-Dservice_type=STEAM\" \"-Dpatch_assets_dir=bin_ru/patchassets\" exbo.stalcraft.engine.clientcore.Main --gameDir . --assetsDir ./assets",
+        "arguments": "-platform steam -prelaunch -branch pts bin_ru/win64/java/bin/stalzonew.exe -classpath \"bin_ru/classes.jar;bin_ru/libs.jar;modassets;bin_ru/patchassets\" -XX:-PrintCommandLineFlags -Xmx2G \"-Djava.library.path=bin_ru/win64/java/bin\" \"-Dfile.encoding=UTF-8\" \"-Dread_derived=true\" \"-DusePrestitchedAtlas=true\" \"-Ddev_languages=true\" \"-Dfar_render_block_distance=true\" \"-Ddisable_anti_macros=true\" -XX:+UseG1GC -XX:MaxGCPauseMillis=3 \"-Dservice_type=STEAM\" \"-Dpatch_assets_dir=bin_ru/patchassets\" exbo.stalcraft.engine.clientcore.Main --gameDir . --assetsDir ./assets",
         "config": {
           "betakey": "toster",
           "osarch": "64",
@@ -392,7 +392,7 @@
         "type": "option1"
       },
       "3": {
-        "arguments": "-platform steam bin_global/win64/java/bin/stalzonew.exe -classpath \"bin_global/classes.jar;bin_global/libs.jar;modassets;bin_global/patchassets\" -XX:-PrintCommandLineFlags -Xmx2G \"-Djava.library.path=bin_global/win64/java/bin\" \"-Dfile.encoding=UTF-8\" \"-Dread_derived=true\" \"-DusePrestitchedAtlas=true\" \"-Dforced_language_realm=GLOBAL\" \"-Dforced_realm_id=EU\" \"-Ddev_languages=true\" \"-Dfar_render_block_distance=true\" \"-Ddisable_anti_macros=true\" -XX:+UseG1GC -XX:MaxGCPauseMillis=3 \"-Dservice_type=STEAM\" \"-Dpatch_assets_dir=bin_global/patchassets\" exbo.stalcraft.engine.clientcore.Main --gameDir . --assetsDir ./assets",
+        "arguments": "-platform steam -prelaunch -branch gts bin_global/win64/java/bin/stalzonew.exe -classpath \"bin_global/classes.jar;bin_global/libs.jar;modassets;bin_global/patchassets\" -XX:-PrintCommandLineFlags -Xmx2G \"-Djava.library.path=bin_global/win64/java/bin\" \"-Dfile.encoding=UTF-8\" \"-Dread_derived=true\" \"-DusePrestitchedAtlas=true\" \"-Dforced_language_realm=GLOBAL\" \"-Dforced_realm_id=EU\" \"-Ddev_languages=true\" \"-Dfar_render_block_distance=true\" \"-Ddisable_anti_macros=true\" -XX:+UseG1GC -XX:MaxGCPauseMillis=3 \"-Dservice_type=STEAM\" \"-Dpatch_assets_dir=bin_global/patchassets\" exbo.stalcraft.engine.clientcore.Main --gameDir . --assetsDir ./assets",
         "config": {
           "betakey": "toster",
           "osarch": "64",
@@ -489,9 +489,9 @@
           "size": "50262032601"
         },
         "public": {
-          "download": "41788579216",
-          "gid": "4423342004929017950",
-          "size": "49759096253"
+          "download": "42187044528",
+          "gid": "7656812376845925773",
+          "size": "50225786515"
         }
       }
     },
@@ -507,9 +507,9 @@
           "size": "508047266"
         },
         "public": {
-          "download": "160013744",
-          "gid": "5401770448767011967",
-          "size": "570530724"
+          "download": "161914080",
+          "gid": "4354600167507245432",
+          "size": "574827676"
         }
       }
     },
@@ -522,9 +522,9 @@
         "timeupdated": "1796305565"
       },
       "public": {
-        "buildid": "27126148",
-        "timebuildupdated": "1796329065",
-        "timeupdated": "1796330226"
+        "buildid": "27254180",
+        "timebuildupdated": "1796806213",
+        "timeupdated": "1796806272"
       }
     },
     "privatebranches": "1"

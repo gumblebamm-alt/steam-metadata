@@ -1,6 +1,29 @@
 {
-  "_lastChecked": 1795478029,
+  "_lastChecked": 1796815079,
   "_history": [
+    {
+      "buildId": "27255030",
+      "branch": "public",
+      "timeUpdated": 1796808812,
+      "firstSeen": 1796815079,
+      "manifests": {
+        "5380211": {
+          "gid": "6779406914768633415",
+          "size": 1038694188,
+          "download": 622708848
+        },
+        "5380212": {
+          "gid": "4939371289957184745",
+          "size": 563871951,
+          "download": 521954208
+        },
+        "5380213": {
+          "gid": "574991693016304265",
+          "size": 568792476,
+          "download": 388163888
+        }
+      }
+    },
     {
       "buildId": "26875241",
       "branch": "public",
@@ -68,26 +91,12 @@
         }
       },
       "_source": "hubcap"
-    },
-    {
-      "buildId": "26329051",
-      "branch": "public",
-      "timeUpdated": 1793379211,
-      "firstSeen": 1793383926,
-      "manifests": {
-        "5380211": {
-          "gid": "5259513556740193654",
-          "size": null,
-          "download": null
-        }
-      },
-      "_source": "hubcap"
     }
   ],
-  "_change_number": 41397499,
+  "_change_number": 42005762,
   "_missing_token": false,
-  "_sha": "fd012934ab2650c8c5755efcd036a09160780052",
-  "_size": 5558,
+  "_sha": "851424ed0f62b6ef50e723d63341bec477d9807d",
+  "_size": 6088,
   "appid": "5380210",
   "common": {
     "aicontenttype": "1",
@@ -107,6 +116,7 @@
       "category_22": "1",
       "category_23": "1",
       "category_28": "1",
+      "category_30": "1",
       "category_55": "1",
       "category_56": "1",
       "category_57": "1",
@@ -201,11 +211,11 @@
     "name": "Biathlon Manager",
     "osarch": "",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows,linux",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos,linux",
     "primary_genre": "18",
     "releasestate": "released",
-    "review_percentage": "100",
+    "review_percentage": "95",
     "review_score": "7",
     "small_capsule": {
       "english": "b708e93e02d13f49b6321c89b092e47130a91562/capsule_231x87.jpg"
@@ -285,6 +295,12 @@
         },
         "executable": "BiathlonManager",
         "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Biathlon Manager.app/Contents/MacOS/BiathlonManager"
       }
     },
     "steamcontrollertemplateindex": "4",
@@ -298,9 +314,21 @@
       },
       "manifests": {
         "public": {
-          "download": "511113584",
-          "gid": "2717308080191226134",
-          "size": "1080241569"
+          "download": "622708848",
+          "gid": "6779406914768633415",
+          "size": "1038694188"
+        }
+      }
+    },
+    "5380212": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "521954208",
+          "gid": "4939371289957184745",
+          "size": "563871951"
         }
       }
     },
@@ -310,18 +338,18 @@
       },
       "manifests": {
         "public": {
-          "download": "195431408",
-          "gid": "6787149846482382171",
-          "size": "376124389"
+          "download": "388163888",
+          "gid": "574991693016304265",
+          "size": "568792476"
         }
       }
     },
     "baselanguages": "czech,english,finnish,french,german,italian,norwegian,polish,russian,spanish,swedish",
     "branches": {
       "public": {
-        "buildid": "26875241",
-        "timebuildupdated": "1795460209",
-        "timeupdated": "1795460248"
+        "buildid": "27255030",
+        "timebuildupdated": "1796808780",
+        "timeupdated": "1796808812"
       }
     },
     "nocommonredists": "1",
@@ -341,6 +369,13 @@
         "oscompare": "=",
         "root": "WinAppDataRoaming",
         "useinstead": "LinuxHome"
+      },
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
       }
     },
     "savefiles": {

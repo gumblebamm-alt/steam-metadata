@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794866507,
+  "_lastChecked": 1796815073,
   "_history": [
     {
       "buildId": "26303106",
@@ -67,10 +67,10 @@
       }
     }
   ],
-  "_change_number": 41003866,
+  "_change_number": 42008248,
   "_missing_token": false,
-  "_sha": "e5375d615accdc233f83fcf3c86c1d8dc83a8842",
-  "_size": 6456,
+  "_sha": "b3489308cc56c17951c485edd91b4ee819b46469",
+  "_size": 7657,
   "appid": "4870430",
   "common": {
     "aicontenttype": "1",
@@ -81,6 +81,10 @@
       },
       "1": {
         "name": "Casual Human",
+        "type": "publisher"
+      },
+      "2": {
+        "name": "SpaceJazz",
         "type": "publisher"
       }
     },
@@ -166,6 +170,12 @@
       }
     },
     "name": "Tidy Up History",
+    "name_localized": {
+      "japanese": "歴史のお片づけ屋 Tidy Up History",
+      "koreana": "역사 정리꾼 Tidy Up History",
+      "schinese": "历史整理员 Tidy Up History",
+      "tchinese": "歷史整理員 Tidy Up History"
+    },
     "osarch": "64",
     "osextended": "",
     "oslist": "windows",
@@ -346,5 +356,44 @@
   "extended": {
     "developer": "Casual Human",
     "publisher": "Casual Human"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Josue Candela/TidyUpHistory",
+            "replace": "unity.JosueCandela.TidyUpHistory"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Josue Candela/TidyUpHistory",
+            "replace": ".local/share/Steam/steamapps/compatdata/4870430/pfx/drive_c/users/steamuser/AppData/LocalLow/Josue Candela/TidyUpHistory"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Josue Candela/TidyUpHistory",
+        "pattern": "*.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

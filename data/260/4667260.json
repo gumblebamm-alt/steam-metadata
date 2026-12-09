@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796772830,
-  "_history": [],
-  "_change_number": 41966644,
-  "_missing_token": true,
-  "_sha": "3c6e012c50912f188bd14afb6722cc555d6a6c65",
-  "_size": 3354,
+  "_lastChecked": 1796815069,
+  "_history": [
+    {
+      "buildId": "27250742",
+      "branch": "public",
+      "timeUpdated": 1796793723,
+      "firstSeen": 1796815069,
+      "manifests": {
+        "4667261": {
+          "gid": "4387817505204475787",
+          "size": 4038077566,
+          "download": 3639242208
+        }
+      }
+    }
+  ],
+  "_change_number": 42002409,
+  "_missing_token": false,
+  "_sha": "f103018300a0a115f71502a66b778849d8670d36",
+  "_size": 4562,
   "appid": "4667260",
   "common": {
     "aicontenttype": "2",
@@ -26,8 +40,8 @@
     },
     "clienticon": "3719c6d445a1c4c14fc6c790c988425d6adc8f8c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4667260",
     "genres": {
       "0": "23",
@@ -104,7 +118,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9c11b083a85b95d5e65261c54a7dc0cc5ed896dc/capsule_231x87.jpg"
     },
@@ -155,5 +169,71 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Prison Queen",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Prison Queen.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4667261": {
+      "manifests": {
+        "public": {
+          "download": "3639242208",
+          "gid": "4387817505204475787",
+          "size": "4038077566"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27250742",
+        "timebuildupdated": "1796793585",
+        "timeupdated": "1796793723"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Sassy Bananas",
+    "publisher": "Sassy Bananas"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "200000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SassyBananas/Prison Queen/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "SassyBananas/Prison Queen/profile",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

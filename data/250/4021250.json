@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1793908636,
-  "_history": [],
-  "_change_number": 40641846,
-  "_missing_token": true,
-  "_sha": "951451e0aa7760fd675b80887ddf44adc4c68289",
-  "_size": 3271,
+  "_lastChecked": 1796815062,
+  "_history": [
+    {
+      "buildId": "27201547",
+      "branch": "public",
+      "timeUpdated": 1796641915,
+      "firstSeen": 1796815062,
+      "manifests": {
+        "4021251": {
+          "gid": "66096497302653997",
+          "size": 378321283,
+          "download": 321464464
+        },
+        "4021253": {
+          "gid": "8651728718737694592",
+          "size": 366970975,
+          "download": 317059328
+        }
+      }
+    }
+  ],
+  "_change_number": 42006221,
+  "_missing_token": false,
+  "_sha": "414f63f24b1dd565060afb9ffa16d6637d04cfd9",
+  "_size": 4746,
   "appid": "4021250",
   "common": {
     "associations": {
@@ -41,7 +60,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4021250",
     "genres": {
       "0": "25",
@@ -112,10 +130,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6a245ea6d99c7da576c28b36fbf02077d28a2682/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796810412",
     "store_asset_mtime": "1793903910",
     "store_tags": {
       "0": "3799",
@@ -151,5 +170,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Pages of Tomorrow",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "PagesOfTomorrow.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "PagesOfTomorrow.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4021251": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "321464464",
+          "gid": "66096497302653997",
+          "size": "378321283"
+        }
+      }
+    },
+    "4021253": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "317059328",
+          "gid": "8651728718737694592",
+          "size": "366970975"
+        }
+      }
+    },
+    "baselanguages": "english,polish",
+    "branches": {
+      "public": {
+        "buildid": "27201547",
+        "timebuildupdated": "1796641859",
+        "timeupdated": "1796641915"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Doksa",
+    "publisher": "Doksa"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "200000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "game/saves",
+        "pattern": "*.save",
+        "root": "gameinstall"
+      }
+    }
+  }
 }
