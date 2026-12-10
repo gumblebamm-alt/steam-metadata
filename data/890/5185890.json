@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1795478028,
+  "_lastChecked": 1796871649,
   "_history": [
+    {
+      "buildId": "27237077",
+      "branch": "public",
+      "timeUpdated": 1796823063,
+      "firstSeen": 1796871649,
+      "manifests": {
+        "5185891": {
+          "gid": "7656357731290714136",
+          "size": 584723914,
+          "download": 335513776
+        },
+        "5185892": {
+          "gid": "3077041463039865881",
+          "size": 583583710,
+          "download": 335220720
+        }
+      }
+    },
     {
       "buildId": "26799228",
       "branch": "public",
@@ -106,12 +124,66 @@
           "download": 331973600
         }
       }
+    },
+    {
+      "buildId": "26799228",
+      "branch": "archive-update-2",
+      "timeUpdated": 1795443731,
+      "firstSeen": 1796871649,
+      "manifests": {
+        "5185891": {
+          "gid": "8325144546298665731",
+          "size": 579979707,
+          "download": 332130080
+        },
+        "5185892": {
+          "gid": "3305353588419870318",
+          "size": 579336004,
+          "download": 331973600
+        }
+      }
+    },
+    {
+      "buildId": "26920962",
+      "branch": "archive-update-3",
+      "timeUpdated": 1796048290,
+      "firstSeen": 1796871649,
+      "manifests": {
+        "5185891": {
+          "gid": "7778411717507824871",
+          "size": 580399007,
+          "download": 332359168
+        },
+        "5185892": {
+          "gid": "2986166009415838198",
+          "size": 579358011,
+          "download": 332084752
+        }
+      }
+    },
+    {
+      "buildId": "27274233",
+      "branch": "co-op-restore-split-ownership",
+      "timeUpdated": 1796860469,
+      "firstSeen": 1796871649,
+      "manifests": {
+        "5185891": {
+          "gid": "3957759316698306960",
+          "size": 584828756,
+          "download": 335560480
+        },
+        "5185892": {
+          "gid": "721141661836603075",
+          "size": 583673210,
+          "download": 335263488
+        }
+      }
     }
   ],
-  "_change_number": 41391074,
+  "_change_number": 42034864,
   "_missing_token": false,
-  "_sha": "c8a28ddd43245fc09133ec2202655cf93af0713d",
-  "_size": 5644,
+  "_sha": "c6b68e4e86d4adcd2f21524e80a8d24214ff2c65",
+  "_size": 9235,
   "appid": "5185890",
   "common": {
     "aicontenttype": "1",
@@ -241,6 +313,83 @@
     "small_capsule": {
       "english": "4dfc1ad826933c4d3a1d344533b377b1b4a0397c/capsule_231x87.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1795120427",
+      "tested_build_id": "26692741",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
     "steam_release_date": "1794584346",
     "store_asset_mtime": "1793587604",
     "store_tags": {
@@ -248,11 +397,11 @@
       "1": "1645",
       "10": "12472",
       "11": "493",
-      "12": "1678",
-      "13": "7926",
+      "12": "7926",
+      "13": "1678",
       "14": "1685",
-      "15": "4191",
-      "16": "3859",
+      "15": "3859",
+      "16": "4191",
       "17": "492",
       "18": "1084988",
       "19": "3843",
@@ -261,8 +410,8 @@
       "4": "4791",
       "5": "3871",
       "6": "4182",
-      "7": "6730",
-      "8": "4168",
+      "7": "4168",
+      "8": "6730",
       "9": "599"
     },
     "supported_languages": {
@@ -337,10 +486,25 @@
   "depots": {
     "5185891": {
       "manifests": {
-        "public": {
+        "archive-update-2": {
           "download": "332130080",
           "gid": "8325144546298665731",
           "size": "579979707"
+        },
+        "archive-update-3": {
+          "download": "332359168",
+          "gid": "7778411717507824871",
+          "size": "580399007"
+        },
+        "co-op-restore-split-ownership": {
+          "download": "335560480",
+          "gid": "3957759316698306960",
+          "size": "584828756"
+        },
+        "public": {
+          "download": "335513776",
+          "gid": "7656357731290714136",
+          "size": "584723914"
         }
       }
     },
@@ -349,18 +513,51 @@
         "oslist": "macos"
       },
       "manifests": {
-        "public": {
+        "archive-update-2": {
           "download": "331973600",
           "gid": "3305353588419870318",
           "size": "579336004"
+        },
+        "archive-update-3": {
+          "download": "332084752",
+          "gid": "2986166009415838198",
+          "size": "579358011"
+        },
+        "co-op-restore-split-ownership": {
+          "download": "335263488",
+          "gid": "721141661836603075",
+          "size": "583673210"
+        },
+        "public": {
+          "download": "335220720",
+          "gid": "3077041463039865881",
+          "size": "583583710"
         }
       }
     },
     "branches": {
-      "public": {
+      "archive-update-2": {
         "buildid": "26799228",
+        "description": "Old Version - Update 2",
         "timebuildupdated": "1795134100",
-        "timeupdated": "1795445738"
+        "timeupdated": "1795443731"
+      },
+      "archive-update-3": {
+        "buildid": "26920962",
+        "description": "Old Version - Update 3 - 0.45.1",
+        "timebuildupdated": "1795612537",
+        "timeupdated": "1796048290"
+      },
+      "co-op-restore-split-ownership": {
+        "buildid": "27274233",
+        "description": "Brings Split Ownership in co-op back with a toggle control",
+        "timebuildupdated": "1796860287",
+        "timeupdated": "1796860469"
+      },
+      "public": {
+        "buildid": "27237077",
+        "timebuildupdated": "1796749031",
+        "timeupdated": "1796823063"
       }
     },
     "nocommonredists": "1",

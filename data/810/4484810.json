@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796456636,
-  "_history": [],
-  "_change_number": 41848886,
-  "_missing_token": true,
-  "_sha": "8f6473b38ea40a325d95d6b9a4694f52bc8c8df7",
-  "_size": 3126,
+  "_lastChecked": 1796871628,
+  "_history": [
+    {
+      "buildId": "27274594",
+      "branch": "public",
+      "timeUpdated": 1796861552,
+      "firstSeen": 1796871628,
+      "manifests": {
+        "4484811": {
+          "gid": "3300008024140739606",
+          "size": 2051191980,
+          "download": 773759184
+        },
+        "4484812": {
+          "gid": "8854611103327081230",
+          "size": 1882825895,
+          "download": 603563648
+        }
+      }
+    }
+  ],
+  "_change_number": 42035416,
+  "_missing_token": false,
+  "_sha": "f9f40f7ed89e3099b3bf1ef701ac17bc2a1015cd",
+  "_size": 5308,
   "appid": "4484810",
   "common": {
     "associations": {
@@ -19,6 +38,9 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
       "category_62": "1",
       "category_67": "1",
       "category_68": "1",
@@ -29,8 +51,9 @@
     "clienticns": "8343fc358d8400516b8657e4063d53f1e55528ed",
     "clienticon": "8343fc358d8400516b8657e4063d53f1e55528ed",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4484810",
     "genres": {
       "0": "4",
@@ -102,11 +125,12 @@
     "osextended": "macos64",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f332dd3082b37372e33ba2f62062c0fcd87e01dd/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1793679298",
+    "steam_release_date": "1796853751",
+    "store_asset_mtime": "1796848037",
     "store_tags": {
       "0": "599",
       "1": "1654",
@@ -137,5 +161,102 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Winter Whiskers",
+    "launch": {
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Winter Whiskers_Final_v1.0.3\\Winter Whiskers.exe",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Winter Whiskers_Final_v1.0.3_Mac.app\\Contents\\MacOS\\Winter Whiskers"
+      }
+    },
+    "steamconfigurator3rdpartynative": "4",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4484811": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "773759184",
+          "gid": "3300008024140739606",
+          "size": "2051191980"
+        }
+      }
+    },
+    "4484812": {
+      "config": {
+        "language": "english",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "603563648",
+          "gid": "8854611103327081230",
+          "size": "1882825895"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27274594",
+        "timebuildupdated": "1796861440",
+        "timeupdated": "1796861552"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Mango Leaf Games",
+    "homepage": "https://mangoleafgames.com/",
+    "publisher": "Mango Leaf Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "500000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Mango Leaf Games/Winter Whiskers",
+            "replace": "Library/Application Support/Mango Leaf Games/Winter Whiskers"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Mango Leaf Games/Winter Whiskers",
+            "replace": ".config/unity3d/Mango Leaf Games/Winter Whiskers"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Mango Leaf Games/Winter Whiskers",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

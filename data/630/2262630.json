@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796696781,
-  "_history": [],
-  "_change_number": 41945925,
-  "_missing_token": true,
-  "_sha": "22b10fcbebb1a2d1379ccf14c6b8b87f331fb3df",
-  "_size": 5509,
+  "_lastChecked": 1796871590,
+  "_history": [
+    {
+      "buildId": "27246424",
+      "branch": "public",
+      "timeUpdated": 1796778752,
+      "firstSeen": 1796871590,
+      "manifests": {
+        "2262631": {
+          "gid": "6774033012818612535",
+          "size": 807892048,
+          "download": 115441632
+        },
+        "2262632": {
+          "gid": "4909225107186009938",
+          "size": 825608972,
+          "download": 123054016
+        }
+      }
+    }
+  ],
+  "_change_number": 42033873,
+  "_missing_token": false,
+  "_sha": "c413ef152fcddfb1c75d6a68690a4c57a9f555f6",
+  "_size": 7748,
   "appid": "2262630",
   "common": {
     "associations": {
@@ -41,9 +60,9 @@
     "clienticon": "bd53547e8b1b9ad3bdd6d896b4463664e9c45168",
     "clienttga": "b69bc365ffec281ae4202daf67f9c4e26a0db83f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2262630",
     "genres": {
       "0": "4",
@@ -118,7 +137,9 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "d5a947d8fbbbc4fc14f45e36031b97c07cccd121/capsule_231x87.jpg"
     },
@@ -183,7 +204,8 @@
         }
       }
     },
-    "store_asset_mtime": "1795571788",
+    "steam_release_date": "1796839318",
+    "store_asset_mtime": "1796840330",
     "store_tags": {
       "0": "87918",
       "1": "97376",
@@ -234,5 +256,111 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Wish Upon A Llama",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "WishUponALlamaMac.app",
+        "type": "default"
+      },
+      "1": {
+        "executable": "Wish Upon A Llama.exe",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Wish Upon A Llama.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "2262631": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "115441632",
+          "gid": "6774033012818612535",
+          "size": "807892048"
+        }
+      }
+    },
+    "2262632": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "123054016",
+          "gid": "4909225107186009938",
+          "size": "825608972"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27246424",
+        "timebuildupdated": "1796778026",
+        "timeupdated": "1796778752"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Millionhare Studios",
+    "homepage": "https://wishuponallama.com/",
+    "publisher": "Whitethorn Games"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "0",
+    "quota": "0",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Millionhare Studios/Wish Upon A Llama",
+            "replace": "Millionhare Studios/Wish Upon A Llama"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Millionhare Studios/Wish Upon A Llama",
+            "replace": "unity3d/Millionhare Studios/Wish Upon A Llama"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Millionhare Studios/Wish Upon A Llama",
+        "pattern": "*_save.dat",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Millionhare Studios/Wish Upon A Llama\t",
+        "pattern": "accounts.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

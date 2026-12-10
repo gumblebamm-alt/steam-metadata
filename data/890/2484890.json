@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796208607,
-  "_history": [],
-  "_change_number": 41722884,
-  "_missing_token": true,
-  "_sha": "d15cbd60c9cb9e872249a0bb5f9db528589e5246",
-  "_size": 3515,
+  "_lastChecked": 1796871592,
+  "_history": [
+    {
+      "buildId": "27262627",
+      "branch": "public",
+      "timeUpdated": 1796829250,
+      "firstSeen": 1796871592,
+      "manifests": {
+        "2484891": {
+          "gid": "1299040399449420270",
+          "size": 262609458,
+          "download": 133288688
+        }
+      }
+    }
+  ],
+  "_change_number": 42021181,
+  "_missing_token": false,
+  "_sha": "b16d932d6a16be34f5e3ff0132462eb701d86f56",
+  "_size": 5212,
   "appid": "2484890",
   "common": {
     "associations": {
@@ -40,6 +54,7 @@
     "clienticon": "0df43fcf91372b8b480c697d259e749b08f9c280",
     "clienttga": "cc5b8a2fe7ee3c9f977a24e63a8e34b5760a10b5",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -50,7 +65,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2484890",
     "genres": {
       "0": "1",
@@ -121,11 +135,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f17dd6f0267d28a9df2fa321f725817948b65544/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795698970",
+    "steam_release_date": "1796835640",
+    "store_asset_mtime": "1796835417",
     "store_tags": {
       "0": "4667",
       "1": "19",
@@ -157,5 +172,80 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Deeper Still",
+    "launch": {
+      "0": {
+        "arguments": "-vulkan",
+        "description": "Play Deeper Still (Vulkan - Recommended)",
+        "description_loc": {
+          "english": "Play Deeper Still (Vulkan - Recommended)",
+          "french": "Play Deeper Still (Vulkan - Recommended)"
+        },
+        "executable": "DeeperStill.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-dx12",
+        "description": "Play Deeper Still (DirectX 12) - use if the game crashes or won't start",
+        "description_loc": {
+          "english": "Play Deeper Still (DirectX 12) - use if the game crashes or won't start"
+        },
+        "executable": "DeeperStill.exe"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65533",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2484891": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "133288688",
+          "gid": "1299040399449420270",
+          "size": "262609458"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27262627",
+        "timebuildupdated": "1796829050",
+        "timeupdated": "1796829250"
+      }
+    },
+    "workshopdepot": "2484890"
+  },
+  "extended": {
+    "developer": "Alexandre ATANGANA",
+    "publisher": "Alexandre ATANGANA"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "DeeperStill/Saved/SaveGames",
+        "pattern": "Progression.json",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

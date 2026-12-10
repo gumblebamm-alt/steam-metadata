@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796772805,
-  "_history": [],
-  "_change_number": 41977272,
-  "_missing_token": true,
-  "_sha": "20f7f92b8f018ce1b9841e58f22daa4acfbdac91",
-  "_size": 4093,
+  "_lastChecked": 1796871611,
+  "_history": [
+    {
+      "buildId": "27257130",
+      "branch": "public",
+      "timeUpdated": 1796814678,
+      "firstSeen": 1796871611,
+      "manifests": {
+        "3798352": {
+          "gid": "6097246534961674961",
+          "size": 158136336,
+          "download": 88740336
+        },
+        "3798353": {
+          "gid": "3841443586705408408",
+          "size": 234203681,
+          "download": 108608736
+        }
+      }
+    }
+  ],
+  "_change_number": 42012237,
+  "_missing_token": false,
+  "_sha": "7b9c50a937ef1ed8236914961eadf73979edd683",
+  "_size": 5698,
   "appid": "3798350",
   "common": {
     "associations": {
@@ -37,9 +56,9 @@
     "clienticon": "b8462c6a04ec094541d367488564a26905c7f052",
     "clienttga": "011b2c04f7b7ff96e126fa87006e6108ac921ef9",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3798350",
     "genres": {
       "0": "1",
@@ -122,10 +141,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "854750afaa0ebe5b29d3ca106794d39406eccc5d/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796821158",
     "store_asset_mtime": "1794600426",
     "store_tags": {
       "0": "5537",
@@ -185,5 +205,88 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "InOut",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "InOut.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "InOut.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3798352": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "88740336",
+          "gid": "6097246534961674961",
+          "size": "158136336"
+        }
+      }
+    },
+    "3798353": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "108608736",
+          "gid": "3841443586705408408",
+          "size": "234203681"
+        }
+      }
+    },
+    "baselanguages": "english,german,french,italian,koreana,spanish,schinese,tchinese,russian,japanese,turkish,brazilian",
+    "branches": {
+      "public": {
+        "buildid": "27257130",
+        "timebuildupdated": "1796814656",
+        "timeupdated": "1796814678"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Bora Kara",
+    "publisher": "Bora Kara"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Bora Kara/InOut/{64BitSteamID}",
+        "pattern": "*.dat",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Bora Kara/InOut/{64BitSteamID}",
+        "pattern": "*.bak",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

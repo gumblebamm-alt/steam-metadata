@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796589016,
-  "_history": [],
-  "_change_number": 41869857,
-  "_missing_token": true,
-  "_sha": "61bdd94e2558093ee2eaef2a7d19d4abf5fe19c6",
-  "_size": 3329,
+  "_lastChecked": 1796871615,
+  "_history": [
+    {
+      "buildId": "27262692",
+      "branch": "public",
+      "timeUpdated": 1796829198,
+      "firstSeen": 1796871615,
+      "manifests": {
+        "3975251": {
+          "gid": "1690325769956598984",
+          "size": 676264803,
+          "download": 530369232
+        }
+      }
+    }
+  ],
+  "_change_number": 42037182,
+  "_missing_token": false,
+  "_sha": "6f81258fe6e2fdcd928324b1aca4be37d286fada",
+  "_size": 5082,
   "appid": "3975250",
   "common": {
     "associations": {
@@ -32,6 +46,7 @@
     "clienticns": "422fc3f10f6e5d1329da5b3115aa8183d0f5f349",
     "clienticon": "4b3618181010999c075ff929c76631dad8db4d5d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "5"
@@ -41,7 +56,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3975250",
     "genres": {
       "0": "23"
@@ -112,10 +126,11 @@
     "osextended": "macos64",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1039ae70897879a7d4c18d9c1f297b11f8ae41ad/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796865431",
     "store_asset_mtime": "1795944127",
     "store_tags": {
       "0": "3799",
@@ -146,5 +161,93 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Merry Crisis",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "MerryCrisis.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "MerryCrisis.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "MerryCrisis.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3975251": {
+      "manifests": {
+        "public": {
+          "download": "530369232",
+          "gid": "1690325769956598984",
+          "size": "676264803"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27262692",
+        "timebuildupdated": "1796829196",
+        "timeupdated": "1796829198"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Monsoon Games",
+    "homepage": "https://www.monsoon-games.com/merrycrisispresskit",
+    "publisher": "Monsoon Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "75000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/MerryCrisis-1754577175",
+            "replace": "Library/RenPy/MerryCrisis-1754577175"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/MerryCrisis-1754577175",
+            "replace": ".renpy/MerryCrisis-1754577175"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/MerryCrisis-1754577175",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

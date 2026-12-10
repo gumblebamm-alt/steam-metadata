@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796815064,
-  "_history": [],
-  "_change_number": 42005438,
-  "_missing_token": true,
-  "_sha": "1891d32d04e0725d57dd672ad1b3c3ef7292e20e",
-  "_size": 4475,
+  "_lastChecked": 1796871621,
+  "_history": [
+    {
+      "buildId": "27277333",
+      "branch": "public",
+      "timeUpdated": 1796871424,
+      "firstSeen": 1796871621,
+      "manifests": {
+        "4231211": {
+          "gid": "926902732101360221",
+          "size": 195457736,
+          "download": 105735632
+        }
+      }
+    }
+  ],
+  "_change_number": 42039791,
+  "_missing_token": false,
+  "_sha": "5bcc78f167514e6b478ba498236caa91b00a2b80",
+  "_size": 5604,
   "appid": "4231210",
   "common": {
     "aicontenttype": "1",
@@ -26,8 +40,8 @@
     },
     "clienticon": "aec4eaedfaf9354b909c3ce7846573e005f5e202",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4231210",
     "genres": {
       "0": "28",
@@ -98,10 +112,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "4f9ed8b5e84bd1d08ba8d0029258487a78567448/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796835623",
     "store_asset_mtime": "1795029095",
     "store_tags": {
       "0": "615955",
@@ -228,5 +245,59 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Inn Over Your Head",
+    "launch": {
+      "0": {
+        "executable": "Inn Over Your Head.exe"
+      }
+    }
+  },
+  "depots": {
+    "4231211": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "105735632",
+          "gid": "926902732101360221",
+          "size": "195457736"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27277333",
+        "timebuildupdated": "1796870867",
+        "timeupdated": "1796871424"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Tanner Maxwell",
+    "publisher": "Tanner Maxwell"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "addpath": "godot/app_userdata/InnAboveYourHead",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/InnAboveYourHead",
+        "pattern": "savegame_slot_*.tres",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

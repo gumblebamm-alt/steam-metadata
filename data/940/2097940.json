@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1793821526,
-  "_history": [],
-  "_change_number": 40588659,
-  "_missing_token": true,
-  "_sha": "61298216e63d9b7356e85625764f22fd0c5f7066",
-  "_size": 3923,
+  "_lastChecked": 1796871588,
+  "_history": [
+    {
+      "buildId": "27244946",
+      "branch": "public",
+      "timeUpdated": 1796835372,
+      "firstSeen": 1796871588,
+      "manifests": {
+        "2097941": {
+          "gid": "7834290847759119273",
+          "size": 25305778385,
+          "download": 8055645488
+        }
+      }
+    }
+  ],
+  "_change_number": 42038498,
+  "_missing_token": false,
+  "_sha": "29c0cdba4e8bd25d141cf77549e58199c1df0880",
+  "_size": 5932,
   "appid": "2097940",
   "common": {
     "associations": {
@@ -31,16 +45,19 @@
       "category_22": "1",
       "category_23": "1",
       "category_36": "1",
+      "category_38": "1",
       "category_45": "1",
       "category_46": "1",
       "category_47": "1",
+      "category_48": "1",
       "category_49": "1",
-      "category_62": "1"
+      "category_62": "1",
+      "category_9": "1"
     },
     "clienticon": "199b4315e66acc5f4f9e2f4e4ae2e5c83a0c7772",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2097940",
     "genres": {
       "0": "2"
@@ -114,11 +131,14 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "52",
+    "review_score": "5",
     "small_capsule": {
       "english": "c46522f6ee652acfb14e2a58a411b544c9209759/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1792517368",
+    "steam_release_date": "1796835413",
+    "store_asset_mtime": "1796831447",
     "store_tags": {
       "0": "9",
       "1": "1676",
@@ -127,6 +147,11 @@
       "12": "1775",
       "13": "3859",
       "14": "4182",
+      "15": "3993",
+      "16": "8122",
+      "17": "1669",
+      "18": "1685",
+      "19": "3843",
       "2": "3813",
       "3": "4684",
       "4": "4191",
@@ -185,5 +210,96 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Theatre of War Rearmed",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Launch.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Game settings",
+        "description_loc": {
+          "english": "Game settings"
+        },
+        "executable": "options.exe",
+        "type": "config"
+      },
+      "2": {
+        "config": {
+          "betakey": "internal,qloc"
+        },
+        "description": "Testing branch launch option",
+        "description_loc": {
+          "english": "Testing branch launch option"
+        },
+        "executable": "Launch.bat",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "2097941": {
+      "manifests": {
+        "public": {
+          "download": "8055645488",
+          "gid": "7834290847759119273",
+          "size": "25305778385"
+        }
+      }
+    },
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "229007": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,polish,russian,schinese,spanish",
+    "branches": {
+      "public": {
+        "buildid": "27244946",
+        "timebuildupdated": "1796772876",
+        "timeupdated": "1796835372"
+      }
+    },
+    "privatebranches": "1",
+    "workshopdepot": "2097940"
+  },
+  "extended": {
+    "developer": "Sergey Solomanichev",
+    "publisher": "Fulqrum Publishing"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Users",
+        "pattern": "*.*",
+        "recursive": "1",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796772842,
-  "_history": [],
-  "_change_number": 41989303,
-  "_missing_token": true,
-  "_sha": "0bfd78d279258213da22d9b528d899f44f35ffb3",
-  "_size": 3200,
+  "_lastChecked": 1796871643,
+  "_history": [
+    {
+      "buildId": "27273589",
+      "branch": "public",
+      "timeUpdated": 1796859145,
+      "firstSeen": 1796871643,
+      "manifests": {
+        "4999031": {
+          "gid": "7752808811749374685",
+          "size": 37,
+          "download": 96
+        },
+        "4999032": {
+          "gid": "1826632848028553017",
+          "size": 1212581850,
+          "download": 419372752
+        },
+        "4999033": {
+          "gid": "3866713755126177528",
+          "size": 1230130575,
+          "download": 427268032
+        }
+      }
+    }
+  ],
+  "_change_number": 42034225,
+  "_missing_token": false,
+  "_sha": "868074a5a93052a952472b6d2a0ee3506a10bdc4",
+  "_size": 5036,
   "appid": "4999030",
   "common": {
     "associations": {
@@ -34,7 +58,6 @@
     "clienticon": "4094bc69cb4ad0444ec993cca30473cfa9adf4e0",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4999030",
     "genres": {
       "0": "4",
@@ -105,10 +128,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "8a354d58cc504344ddad40db06cdb819cef0feb7/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796859212",
     "store_asset_mtime": "1796753914",
     "store_tags": {
       "0": "7368",
@@ -140,5 +164,107 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Drawnsters",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "drawnsters.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "drawnsters.app/Contents/MacOS/drawnsters",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4999031": {
+      "manifests": {
+        "public": {
+          "download": "96",
+          "gid": "7752808811749374685",
+          "size": "37"
+        }
+      }
+    },
+    "4999032": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "419372752",
+          "gid": "1826632848028553017",
+          "size": "1212581850"
+        }
+      }
+    },
+    "4999033": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "427268032",
+          "gid": "3866713755126177528",
+          "size": "1230130575"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27273589",
+        "timebuildupdated": "1796858512",
+        "timeupdated": "1796859145"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Pillow Fight, Loldwell",
+    "homepage": "http://drawnsters.biz",
+    "publisher": "Pillow Fight"
+  },
+  "ufs": {
+    "maxnumfiles": "3500",
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "PillowFight/drawnsters/{64BitSteamID}",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

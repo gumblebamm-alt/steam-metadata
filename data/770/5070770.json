@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796815077,
-  "_history": [],
-  "_change_number": 42002499,
-  "_missing_token": true,
-  "_sha": "75ee7b565653bcd813d8641a8e5992616e0e872b",
-  "_size": 5847,
+  "_lastChecked": 1796871645,
+  "_history": [
+    {
+      "buildId": "27268855",
+      "branch": "public",
+      "timeUpdated": 1796845344,
+      "firstSeen": 1796871645,
+      "manifests": {
+        "5070771": {
+          "gid": "6739165663375021437",
+          "size": 783272735,
+          "download": 626297568
+        }
+      }
+    }
+  ],
+  "_change_number": 42038120,
+  "_missing_token": false,
+  "_sha": "76f36c69f3c3a2a46b55e130647f3288bdd58c03",
+  "_size": 7422,
   "appid": "5070770",
   "common": {
     "aicontenttype": "1",
@@ -42,7 +56,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5070770",
     "genres": {
       "0": "25",
@@ -143,10 +156,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "fae51115e10d5e0b9c61233731d13b1d441a6873/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796859074",
     "store_asset_mtime": "1794468284",
     "store_tags": {
       "0": "1662",
@@ -206,5 +220,85 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Anpeng",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Anpeng.exe",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "4",
+    "steamcontrollertouchtemplateindex": "8",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5070771": {
+      "manifests": {
+        "public": {
+          "download": "626297568",
+          "gid": "6739165663375021437",
+          "size": "783272735"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27268855",
+        "timebuildupdated": "1796845316",
+        "timeupdated": "1796845344"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "灰森 Grayson.TW",
+    "homepage": "https://anpeng.mumulingames.com/",
+    "publisher": "灰森 Grayson.TW"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Anpeng/saves",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Anpeng/app",
+        "pattern": "stats.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Anpeng/app",
+        "pattern": "stats.cfg.bak",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Anpeng/app",
+        "pattern": "achievements.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "Anpeng/app",
+        "pattern": "achievements.cfg.bak",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

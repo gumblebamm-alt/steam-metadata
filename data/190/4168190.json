@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796630702,
+  "_lastChecked": 1796871620,
   "_history": [
     {
       "buildId": "27196495",
@@ -18,12 +18,30 @@
           "download": 8251241168
         }
       }
+    },
+    {
+      "buildId": "27266522",
+      "branch": "public",
+      "timeUpdated": 1796838847,
+      "firstSeen": 1796871620,
+      "manifests": {
+        "4168191": {
+          "gid": "651529787281368326",
+          "size": 9451965028,
+          "download": 7915585008
+        },
+        "4168192": {
+          "gid": "3747050085665755834",
+          "size": 9404387050,
+          "download": 7894184432
+        }
+      }
     }
   ],
-  "_change_number": 41917049,
+  "_change_number": 42023179,
   "_missing_token": false,
-  "_sha": "6e7802a7a636b1810041cc1e17858e517dce1f05",
-  "_size": 25862,
+  "_sha": "dd450179a942fedf65db84a24e63428e50003595",
+  "_size": 26703,
   "appid": "4168190",
   "common": {
     "aicontenttype": "1",
@@ -68,7 +86,7 @@
       "japanese": "ca448ebe3115c2e13dda0421cbb4e8a72cae2100/header_japanese.jpg",
       "koreana": "cdc89967e122d4337319ee10a5d184732efdc993/header_koreana.jpg",
       "latam": "e57d87aa1c322a46d091b4a1c71636973a06583c/header_latam.jpg",
-      "polish": "4998093a10f50d1303d3e3a5bd8b93813d32655a/header_polish.jpg",
+      "polish": "e7592f843cfed0ec5d9b2740efac1de1ed9294af/header_polish.jpg",
       "portuguese": "797042a882251a71483522ebb0bfe2efaef6b3c3/header_portuguese.jpg",
       "russian": "a37045c875a7c0f256ec57efd8f8f8158355062f/header_russian.jpg",
       "schinese": "7500062d2cef754a132db3aef7ae3fafdf363163/header_schinese.jpg",
@@ -374,12 +392,12 @@
       "vietnamese": "48b9092e05bc2886eb5fda07506e2a061f4cf019/capsule_231x87_vietnamese.jpg"
     },
     "steam_release_date": "1796608767",
-    "store_asset_mtime": "1796618391",
+    "store_asset_mtime": "1796821710",
     "store_tags": {
       "0": "4684",
       "1": "1741",
-      "10": "1678",
-      "11": "9",
+      "10": "9",
+      "11": "1678",
       "12": "4325",
       "13": "8945",
       "14": "4182",
@@ -504,17 +522,43 @@
         "type": "default"
       },
       "2": {
-        "arguments": "--crimson-skip-startup-videos --disable-accelerated-video-decode",
+        "arguments": "--crimson-skip-startup-videos --disable-accelerated-video-decode --use-gl=angle --use-angle=d3d11-warp --disable-gpu-compositing --crimson-force-dom-audio",
         "config": {
           "oslist": "windows"
         },
-        "description": "Compatibility Mode (For Black or White Screens)",
+        "description": "Compatibility Mode (Black/White Screen or No Sound)",
         "description_loc": {
-          "english": "Compatibility Mode (For Black or White Screens)",
-          "schinese": "兼容模式（黑屏或白屏时使用）"
+          "english": "Compatibility Mode (Black/White Screen or No Sound)",
+          "schinese": "兼容模式（黑屏、白屏或无声时使用）"
         },
         "executable": "crimson-banner.exe",
         "type": "option1"
+      },
+      "3": {
+        "arguments": "--disable-gpu-sandbox --disable-features=AudioServiceSandbox",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Emergency Launch",
+        "description_loc": {
+          "english": "Emergency Launch",
+          "schinese": "应急启动"
+        },
+        "executable": "crimson-banner.exe",
+        "type": "option2"
+      },
+      "4": {
+        "arguments": "--in-process-gpu --disable-direct-composition",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Performance Monitor Compatibility Mode",
+        "description_loc": {
+          "english": "Performance Monitor Compatibility Mode",
+          "schinese": "性能监控兼容模式"
+        },
+        "executable": "crimson-banner.exe",
+        "type": "option3"
       }
     }
   },
@@ -532,9 +576,9 @@
       },
       "manifests": {
         "public": {
-          "download": "7889715568",
-          "gid": "8979771388514637443",
-          "size": "9422325820"
+          "download": "7915585008",
+          "gid": "651529787281368326",
+          "size": "9451965028"
         }
       }
     },
@@ -544,18 +588,18 @@
       },
       "manifests": {
         "public": {
-          "download": "8251241168",
-          "gid": "1498776648929076647",
-          "size": "8659523644"
+          "download": "7894184432",
+          "gid": "3747050085665755834",
+          "size": "9404387050"
         }
       }
     },
     "baselanguages": "brazilian,czech,english,french,german,greek,hungarian,italian,japanese,koreana,latam,polish,portuguese,russian,schinese,spanish,tchinese,thai,turkish,ukrainian,vietnamese",
     "branches": {
       "public": {
-        "buildid": "27196495",
-        "timebuildupdated": "1796623169",
-        "timeupdated": "1796623169"
+        "buildid": "27266522",
+        "timebuildupdated": "1796838846",
+        "timeupdated": "1796838847"
       }
     },
     "hasdepotsindlc": "0",

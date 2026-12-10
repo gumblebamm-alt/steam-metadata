@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795984241,
-  "_history": [],
-  "_change_number": 41626571,
-  "_missing_token": true,
-  "_sha": "d9436fdfad2ff7bed26ce8980c0468b69d444dcc",
-  "_size": 4400,
+  "_lastChecked": 1796871642,
+  "_history": [
+    {
+      "buildId": "27033628",
+      "branch": "public",
+      "timeUpdated": 1796049499,
+      "firstSeen": 1796871642,
+      "manifests": {
+        "4956751": {
+          "gid": "355988400951871322",
+          "size": 190374992,
+          "download": 94823312
+        },
+        "4956752": {
+          "gid": "1046894759706252821",
+          "size": 154440776,
+          "download": 86329888
+        },
+        "4956753": {
+          "gid": "1777284381905393078",
+          "size": 122170538,
+          "download": 122083680
+        }
+      }
+    }
+  ],
+  "_change_number": 42018363,
+  "_missing_token": false,
+  "_sha": "0d48348a2f62b545124f66c730b00fd888c68dcb",
+  "_size": 6442,
   "appid": "4956750",
   "common": {
     "aicontenttype": "1",
@@ -36,9 +60,9 @@
     },
     "clienticon": "8aea354b5989ef58f3129b3ac91bd98d77ff4e06",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4956750",
     "genres": {
       "0": "2"
@@ -129,10 +153,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "dd79d6ff204908234b0a62018aefcbd998066e23/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796830217",
     "store_asset_mtime": "1795964536",
     "store_tags": {
       "0": "9",
@@ -214,5 +239,109 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "DiceKnight",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "DiceKnight.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "DiceKnight.x86_64",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65524",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4956751": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "94823312",
+          "gid": "355988400951871322",
+          "size": "190374992"
+        }
+      }
+    },
+    "4956752": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "86329888",
+          "gid": "1046894759706252821",
+          "size": "154440776"
+        }
+      }
+    },
+    "4956753": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "122083680",
+          "gid": "1777284381905393078",
+          "size": "122170538"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27033628",
+        "timebuildupdated": "1796049499",
+        "timeupdated": "1796049499"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Summit Games Interactive",
+    "publisher": "Summit Games Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/DiceKnight",
+            "replace": "godot/app_userdata/DiceKnight"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/DiceKnight",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/DiceKnight",
+        "pattern": "*.tres",
+        "root": "WinAppDataRoaming"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1796589016,
-  "_history": [],
-  "_change_number": 41899370,
-  "_missing_token": true,
-  "_sha": "cc5f8d8e2390aff19c5463907a2fe522423a6408",
-  "_size": 3370,
+  "_lastChecked": 1796871613,
+  "_history": [
+    {
+      "buildId": "19981259",
+      "branch": "local",
+      "timeUpdated": 1757921661,
+      "firstSeen": 1796871613,
+      "manifests": {
+        "3880791": {
+          "gid": "7003680902255563140",
+          "size": 348688573,
+          "download": 93917456
+        },
+        "3880792": {
+          "gid": "396778358210160549",
+          "size": 348688573,
+          "download": 93917456
+        }
+      }
+    },
+    {
+      "buildId": "27272078",
+      "branch": "public",
+      "timeUpdated": 1796854262,
+      "firstSeen": 1796871613,
+      "manifests": {
+        "3880791": {
+          "gid": "7104197883856741068",
+          "size": 547943532,
+          "download": 172275472
+        },
+        "3880792": {
+          "gid": "8377621743502648290",
+          "size": 348688573,
+          "download": 93917456
+        }
+      }
+    }
+  ],
+  "_change_number": 42032123,
+  "_missing_token": false,
+  "_sha": "afcb33f1226415c2662aad9368cbc368f7f9c718",
+  "_size": 5044,
   "appid": "3880790",
   "common": {
     "associations": {
@@ -35,9 +72,9 @@
     "clienticon": "c6da056ec55d8b47dfb0e5ddb36037b160681871",
     "clienttga": "5707b21a09b33f341968f73089d611ed727db476",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3880790",
     "genres": {
       "0": "25",
@@ -105,15 +142,16 @@
       }
     },
     "linuxclienticon": "9aa03f40e2f28af7cdc3b129f4a84de32ec74f2d",
-    "name": "Tinkers Ascent",
+    "name": "Tinker's Ascent",
     "osarch": "",
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6f31ebc3af249dd4d2709be4b6a649059b8fc8cb/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796843992",
     "store_asset_mtime": "1796572354",
     "store_tags": {
       "0": "21",
@@ -145,5 +183,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "TinkersAscent",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Tinkers Ascent.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3880791": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "local": {
+          "download": "93917456",
+          "gid": "7003680902255563140",
+          "size": "348688573"
+        },
+        "public": {
+          "download": "172275472",
+          "gid": "7104197883856741068",
+          "size": "547943532"
+        }
+      }
+    },
+    "3880792": {
+      "config": {
+        "language": "english",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "local": {
+          "download": "93917456",
+          "gid": "396778358210160549",
+          "size": "348688573"
+        },
+        "public": {
+          "download": "93917456",
+          "gid": "8377621743502648290",
+          "size": "348688573"
+        }
+      }
+    },
+    "branches": {
+      "local": {
+        "buildid": "19981259",
+        "description": "Local Content Server",
+        "lcsrequired": "1",
+        "timebuildupdated": "1757921661",
+        "timeupdated": "1757921661"
+      },
+      "public": {
+        "buildid": "27272078",
+        "timebuildupdated": "1796853919",
+        "timeupdated": "1796854262"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Maple Jelly Games",
+    "publisher": "Maple Jelly Games"
+  },
+  "ufs": {
+    "maxnumfiles": "12",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "MapleJelly/Tinkers Ascent/saves",
+        "pattern": "*.txt",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "MapleJelly/Tinkers Ascent",
+        "pattern": "settings.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1796815068,
-  "_history": [],
-  "_change_number": 42004387,
-  "_missing_token": true,
-  "_sha": "b4a251e6793bedba174e894a1b2c4e98c1d38c63",
-  "_size": 3257,
+  "_lastChecked": 1796871630,
+  "_history": [
+    {
+      "buildId": "27226412",
+      "branch": "beta",
+      "timeUpdated": 1796719850,
+      "firstSeen": 1796871630,
+      "manifests": {
+        "4547821": {
+          "gid": "1866103685880641483",
+          "size": 4017019570,
+          "download": 3729985488
+        }
+      }
+    },
+    {
+      "buildId": "27276513",
+      "branch": "public",
+      "timeUpdated": 1796868148,
+      "firstSeen": 1796871630,
+      "manifests": {
+        "4547821": {
+          "gid": "2495727246168592821",
+          "size": 4018036090,
+          "download": 3730846848
+        }
+      }
+    }
+  ],
+  "_change_number": 42038347,
+  "_missing_token": false,
+  "_sha": "15c56a04a882da6a978503710794d770b5ce54d9",
+  "_size": 4619,
   "appid": "4547820",
   "common": {
     "associations": {
@@ -19,6 +46,7 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
       "category_23": "1",
       "category_62": "1",
       "category_68": "1",
@@ -26,6 +54,7 @@
     },
     "clienticon": "3ea5b9af132d895378634b60807ed681cfdc64d4",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "3",
@@ -39,7 +68,6 @@
       "3": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4547820",
     "genres": {
       "0": "4",
@@ -112,11 +140,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
     "small_capsule": {
       "english": "f917afb5de52b604eddefa4ecec2567aa54da9da/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796868199",
     "store_asset_mtime": "1796018818",
     "store_tags": {
       "0": "12095",
@@ -149,5 +178,75 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Lusty Tavern Rush",
+    "launch": {
+      "0": {
+        "executable": "LustyTavernRush.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4547821": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "3729985488",
+          "gid": "1866103685880641483",
+          "size": "4017019570"
+        },
+        "public": {
+          "download": "3730846848",
+          "gid": "2495727246168592821",
+          "size": "4018036090"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "beta": {
+        "buildid": "27226412",
+        "description": "Beta testers",
+        "timebuildupdated": "1796719850",
+        "timeupdated": "1796719850"
+      },
+      "public": {
+        "buildid": "27276513",
+        "timebuildupdated": "1796868020",
+        "timeupdated": "1796868148"
+      }
+    }
+  },
+  "extended": {
+    "developer": "StickySlipper",
+    "publisher": "StickySlipper"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "LustyTavernRush/Saved/SaveGames",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

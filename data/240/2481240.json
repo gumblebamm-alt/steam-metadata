@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796772783,
-  "_history": [],
-  "_change_number": 41988115,
-  "_missing_token": true,
-  "_sha": "8617b8998ba61624655c6500e6fa296498a4baa6",
-  "_size": 5728,
+  "_lastChecked": 1796871592,
+  "_history": [
+    {
+      "buildId": "27243107",
+      "branch": "public",
+      "timeUpdated": 1796773884,
+      "firstSeen": 1796871592,
+      "manifests": {
+        "2481241": {
+          "gid": "599726829420012048",
+          "size": 2359308469,
+          "download": 890215536
+        }
+      }
+    }
+  ],
+  "_change_number": 42030156,
+  "_missing_token": false,
+  "_sha": "87bb1b719f0f84858db59d9282d769a3d46078ed",
+  "_size": 7158,
   "appid": "2481240",
   "common": {
     "associations": {
@@ -39,7 +53,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2481240",
     "genres": {
       "0": "23",
@@ -111,7 +124,9 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "7315c462ba765cf66e622648dbd10c6a1db43b99/capsule_231x87.jpg"
     },
@@ -176,6 +191,7 @@
         }
       }
     },
+    "steam_release_date": "1796824816",
     "store_asset_mtime": "1796743259",
     "store_tags": {
       "0": "599",
@@ -251,5 +267,70 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "HavenCraft",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "HavenCraft.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "2481241": {
+      "manifests": {
+        "public": {
+          "download": "890215536",
+          "gid": "599726829420012048",
+          "size": "2359308469"
+        }
+      }
+    },
+    "baselanguages": "czech,dutch,english,french,german,italian,japanese,koreana,latam,polish,russian,schinese,spanish,turkish,ukrainian",
+    "branches": {
+      "public": {
+        "buildid": "27243107",
+        "timebuildupdated": "1796766630",
+        "timeupdated": "1796773884"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Dionic Software",
+    "homepage": "https://havencraft.dionicsoftware.com",
+    "publisher": "Dionic Software"
+  },
+  "ufs": {
+    "maxnumfiles": "5000",
+    "quota": "2000000000",
+    "rootoverrides": {
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Dionic Software/HavenCraft/saves",
+        "pattern": "*.zip",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "DionicSoftware/HavenCraft/blueprints",
+        "pattern": "*.zip",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

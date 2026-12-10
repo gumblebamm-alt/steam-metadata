@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796542179,
-  "_history": [],
-  "_change_number": 41879547,
-  "_missing_token": true,
-  "_sha": "b9d126e4e6e40c5c063f78a526f9ceb98e0ff2e7",
-  "_size": 2894,
+  "_lastChecked": 1796871600,
+  "_history": [
+    {
+      "buildId": "27260801",
+      "branch": "public",
+      "timeUpdated": 1796824628,
+      "firstSeen": 1796871600,
+      "manifests": {
+        "3162311": {
+          "gid": "4235561981320068562",
+          "size": 10510234201,
+          "download": 603943200
+        }
+      }
+    }
+  ],
+  "_change_number": 42029911,
+  "_missing_token": false,
+  "_sha": "38ca69d5e892a61df641a462b2da4739c2f4e9e0",
+  "_size": 4181,
   "appid": "3162310",
   "common": {
     "associations": {
@@ -35,7 +49,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3162310",
     "genres": {
       "0": "23"
@@ -106,11 +119,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a48349002d2ae8b2a4e9d97940c8f27d9ad99166/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796512586",
+    "steam_release_date": "1796850109",
+    "store_asset_mtime": "1796825322",
     "store_tags": {
       "0": "615955",
       "1": "4434",
@@ -129,5 +143,72 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Peace&Quiet",
+    "launch": {
+      "0": {
+        "executable": "Peace&Quiet.exe"
+      }
+    }
+  },
+  "depots": {
+    "3162311": {
+      "config": {
+        "language": "russian",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "603943200",
+          "gid": "4235561981320068562",
+          "size": "10510234201"
+        }
+      }
+    },
+    "baselanguages": "russian",
+    "branches": {
+      "public": {
+        "buildid": "27260801",
+        "timebuildupdated": "1796824520",
+        "timeupdated": "1796824628"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "hallucinogenia",
+    "publisher": "hallucinogenia"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "hallucinogenia/Peace_Quiet",
+            "replace": "hallucinogenia/Peace_Quiet"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "hallucinogenia/Peace_Quiet",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "hallucinogenia/Peace_Quiet",
+        "pattern": "*.png",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

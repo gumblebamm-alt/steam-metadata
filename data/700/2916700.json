@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796090384,
-  "_history": [],
-  "_change_number": 41647152,
-  "_missing_token": true,
-  "_sha": "faff0f5f242f3516ea32cb66aeafc9c2b0a61bd2",
-  "_size": 7317,
+  "_lastChecked": 1796871597,
+  "_history": [
+    {
+      "buildId": "26917873",
+      "branch": "public",
+      "timeUpdated": 1796275644,
+      "firstSeen": 1796871597,
+      "manifests": {
+        "2916701": {
+          "gid": "8166146345887179895",
+          "size": 127217381601,
+          "download": 100569318272
+        }
+      }
+    }
+  ],
+  "_change_number": 42038037,
+  "_missing_token": false,
+  "_sha": "dce827a6572751c57da3da80934af2abe924e507",
+  "_size": 11683,
   "appid": "2916700",
   "common": {
     "associations": {
@@ -45,6 +59,7 @@
     },
     "clienticon": "37dba5ff4f78e7c4b123ff01e6bec592062b2e66",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "2",
@@ -65,7 +80,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "2916700",
     "genres": {
       "0": "1"
@@ -181,7 +195,9 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "73",
+    "review_score": "6",
     "small_capsule": {
       "english": "b54319595447ecdf726ab86d88c24acab9c5790e/capsule_231x87.jpg",
       "german": "990be21872234c150bb38ad62d56a8a01099edbe/capsule_231x87_german.jpg",
@@ -189,17 +205,60 @@
       "koreana": "b30d7c1787c930c3eb673c7f70cb267d70039f36/capsule_231x87_koreana.jpg",
       "tchinese": "c7e5f208f3818e78001c96663d8d41b9148008fb/capsule_231x87_tchinese.jpg"
     },
-    "store_asset_mtime": "1792542457",
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "1",
+      "steam_machine_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "steamos_compatibility": "1",
+      "steamos_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "test_timestamp": "1796674111",
+      "tested_build_id": "26917873",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+        }
+      }
+    },
+    "steam_release_date": "1796864400",
+    "store_asset_mtime": "1796867460",
     "store_tags": {
       "0": "19",
       "1": "4085",
       "10": "1685",
       "11": "1695",
-      "12": "3859",
-      "2": "4191",
-      "3": "4747",
-      "4": "4604",
-      "5": "1678",
+      "12": "12095",
+      "13": "3859",
+      "2": "4747",
+      "3": "4191",
+      "4": "1678",
+      "5": "4604",
       "6": "4345",
       "7": "4182",
       "8": "4667",
@@ -246,5 +305,145 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "AOT3",
+    "launch": {
+      "1": {
+        "config": {
+          "betakey": "for_pcverification,for_verification,for_verification_a,for_verification_i,for_verification_n,mr_debug,mr_debug_test,mr_profile,mr_profile_test,debug,develop,sanitize,distribution,profile,temporary",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Debug Mode",
+        "description_loc": {
+          "english": "Debug Mode",
+          "japanese": "Debug Mode"
+        },
+        "executable": "AOT3D.exe",
+        "type": "option1"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "AOT3.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "steaminput_setting\\steam_input_manifest.vdf"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2916701": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "100569318272",
+          "gid": "8166146345887179895",
+          "size": "127217381601"
+        }
+      }
+    },
+    "2916702": {
+      "config": {
+        "oslist": "windows"
+      }
+    },
+    "baselanguages": "",
+    "branches": {
+      "public": {
+        "buildid": "26917873",
+        "timebuildupdated": "1795603320",
+        "timeupdated": "1796275644"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "KOEI TECMO GAMES CO., LTD.",
+    "dlcavailableonstore": "1",
+    "homepage": "https://www.koeitecmoamerica.com/attackontitan3/us/",
+    "listofdlc": "4659050,4659060,4659070,4659080,4766830,4766840,4766850,4766860,4766870",
+    "publisher": "KOEI TECMO GAMES CO., LTD."
+  },
+  "ufs": {
+    "maxnumfiles": "400",
+    "quota": "200000000",
+    "savefiles": {
+      "0": {
+        "path": "KoeiTecmo/AOT3/{64BitSteamID}/AUTOSAVE",
+        "pattern": "*.bin",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "KoeiTecmo/AOT3/{64BitSteamID}/COMMONSAVE",
+        "pattern": "*.bin",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      },
+      "3": {
+        "path": "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA1",
+        "pattern": "*.bin",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      },
+      "4": {
+        "path": "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA2",
+        "pattern": "*.bin",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      },
+      "5": {
+        "path": "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA3",
+        "pattern": "*.bin",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      },
+      "6": {
+        "path": "KoeiTecmo/AOT3/{64BitSteamID}/SAVEDATA4",
+        "pattern": "*.bin",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

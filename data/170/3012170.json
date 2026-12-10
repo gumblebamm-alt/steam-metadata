@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796696788,
-  "_history": [],
-  "_change_number": 41925071,
-  "_missing_token": true,
-  "_sha": "0748f5b2acda3853de67ac4fdd47baea288d7d29",
-  "_size": 3369,
+  "_lastChecked": 1796871598,
+  "_history": [
+    {
+      "buildId": "26728100",
+      "branch": "public",
+      "timeUpdated": 1794912047,
+      "firstSeen": 1796871598,
+      "manifests": {
+        "3012171": {
+          "gid": "8018161498072643677",
+          "size": 475285203,
+          "download": 104052992
+        },
+        "3012172": {
+          "gid": "5509601958774454447",
+          "size": 498609173,
+          "download": 112703696
+        }
+      }
+    }
+  ],
+  "_change_number": 42016706,
+  "_missing_token": false,
+  "_sha": "c25cfc37140beba7a96a859ddcfef47df731111a",
+  "_size": 4894,
   "appid": "3012170",
   "common": {
     "associations": {
@@ -26,8 +45,8 @@
     "clienticon": "d0f2f08fcc97a4c6e437baa0a155c108184fdf5b",
     "clienttga": "a7d0d0c706a9c7763195fca137cf7aae54812fec",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3012170",
     "genres": {
       "0": "25",
@@ -114,10 +133,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "eb6f1594baf5b15efc1cdecfb373fbb9dbd43813/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796828451",
     "store_asset_mtime": "1794906274",
     "store_tags": {
       "0": "4486",
@@ -149,5 +169,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Commentator",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "NewsGame.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "NewsGame.app"
+      }
+    }
+  },
+  "depots": {
+    "3012171": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "104052992",
+          "gid": "8018161498072643677",
+          "size": "475285203"
+        }
+      }
+    },
+    "3012172": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "112703696",
+          "gid": "5509601958774454447",
+          "size": "498609173"
+        }
+      }
+    },
+    "baselanguages": "english,japanese",
+    "branches": {
+      "public": {
+        "buildid": "26728100",
+        "timebuildupdated": "1794912044",
+        "timeupdated": "1794912047"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Tebasaki Games",
+    "homepage": "https://lit.link/tebasakigames",
+    "publisher": "G-MODE"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "TebasakiGames/NewsGame",
+            "replace": "TebasakiGames/NewsGame"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "TebasakiGames/NewsGame",
+        "pattern": "savedata_v2.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

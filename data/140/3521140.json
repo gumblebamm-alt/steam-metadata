@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796696795,
-  "_history": [],
-  "_change_number": 41947577,
-  "_missing_token": true,
-  "_sha": "68599fdf69d7790388daa1f3c6f9140f1bcee968",
-  "_size": 3263,
+  "_lastChecked": 1796871607,
+  "_history": [
+    {
+      "buildId": "26997067",
+      "branch": "public",
+      "timeUpdated": 1795884712,
+      "firstSeen": 1796871607,
+      "manifests": {
+        "3521141": {
+          "gid": "1252336491087807743",
+          "size": 112926672,
+          "download": 90749536
+        }
+      }
+    }
+  ],
+  "_change_number": 42025943,
+  "_missing_token": false,
+  "_sha": "36e2281c29b96483ad144680df6a28ff6fd82433",
+  "_size": 4250,
   "appid": "3521140",
   "common": {
     "associations": {
@@ -34,9 +48,9 @@
     },
     "clienticon": "bdbd479929bda8a27686060997d68bc02137ca8c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3521140",
     "genres": {
       "0": "1",
@@ -108,7 +122,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1e85b08bac4b8a7dd4381194c3dbfccc2ff0f8a7/capsule_231x87.jpg"
     },
@@ -149,5 +163,60 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "WightButterfly",
+    "launch": {
+      "0": {
+        "executable": "wightbutterfly.exe"
+      }
+    }
+  },
+  "depots": {
+    "3521141": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "90749536",
+          "gid": "1252336491087807743",
+          "size": "112926672"
+        }
+      }
+    },
+    "baselanguages": "dutch,english,french,spanish",
+    "branches": {
+      "public": {
+        "buildid": "26997067",
+        "timebuildupdated": "1795884690",
+        "timeupdated": "1795884712"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Skyescloud Games",
+    "publisher": "Skyescloud Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "data/saves",
+        "pattern": "*.json",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

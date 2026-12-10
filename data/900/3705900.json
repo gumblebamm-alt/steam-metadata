@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795205718,
+  "_lastChecked": 1796871610,
   "_history": [
     {
       "buildId": "26269669",
@@ -40,12 +40,35 @@
         }
       },
       "_source": "hubcap"
+    },
+    {
+      "buildId": "27255083",
+      "branch": "public",
+      "timeUpdated": 1796836170,
+      "firstSeen": 1796871610,
+      "manifests": {
+        "3705901": {
+          "gid": "7997478698049829342",
+          "size": 2521052033,
+          "download": 1053366848
+        },
+        "3705902": {
+          "gid": "6529013375201524666",
+          "size": 2546341671,
+          "download": 1067369616
+        },
+        "3705903": {
+          "gid": "6994030036376071362",
+          "size": 2672695296,
+          "download": 1134731168
+        }
+      }
     }
   ],
-  "_change_number": 41305757,
+  "_change_number": 42021576,
   "_missing_token": false,
-  "_sha": "468e1d02f825a14271b3fe68191ab22b0253dd9a",
-  "_size": 4595,
+  "_sha": "41fb3d4f7a7ff14565c11eadae03db2818962b52",
+  "_size": 7167,
   "appid": "3705900",
   "common": {
     "associations": {
@@ -145,14 +168,72 @@
     },
     "name": "President Simulator",
     "osarch": "",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,macos,linux",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "45",
+    "review_percentage": "47",
     "review_score": "5",
     "small_capsule": {
       "english": "a033f29b32d8d1976099fd3f9cb2c7e95c972b90/capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1795637158",
+      "tested_build_id": "26814615",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+        }
+      }
     },
     "steam_release_date": "1793206852",
     "store_asset_mtime": "1793209068",
@@ -195,28 +276,70 @@
     "type": "Game"
   },
   "config": {
-    "installdir": "POTUS Simulator",
+    "installdir": "President Simulator",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "PresidentSim.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "PresidentSim.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "PresidentSim.app"
       }
     }
   },
   "depots": {
     "3705901": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "1040708512",
-          "gid": "298104523805188307",
-          "size": "2560813142"
+          "download": "1053366848",
+          "gid": "7997478698049829342",
+          "size": "2521052033"
+        }
+      }
+    },
+    "3705902": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1067369616",
+          "gid": "6529013375201524666",
+          "size": "2546341671"
+        }
+      }
+    },
+    "3705903": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1134731168",
+          "gid": "6994030036376071362",
+          "size": "2672695296"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26325310",
-        "timebuildupdated": "1793369519",
-        "timeupdated": "1793373348"
+        "buildid": "27255083",
+        "timebuildupdated": "1796808927",
+        "timeupdated": "1796836170"
       }
     },
     "nocommonredists": "1",
@@ -229,33 +352,38 @@
   "ufs": {
     "maxnumfiles": "40",
     "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Studio14b/PresidentSim/{64BitSteamID}",
+            "replace": "com.Studio14b.PresidentSim/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Studio14b/PresidentSim/{64BitSteamID}",
+            "replace": "unity3d/Studio14b/PresidentSim/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Studio14b/PresidentSim/{64BitSteamID}",
         "pattern": "*",
-        "platforms": {
-          "1": "Windows"
-        },
         "recursive": "1",
         "root": "WinAppDataLocalLow"
-      },
-      "1": {
-        "path": "unity.Studio14b.PresidentSim/{64BitSteamID}",
-        "pattern": "*",
-        "platforms": {
-          "1": "MacOS"
-        },
-        "recursive": "1",
-        "root": "MacAppSupport"
-      },
-      "2": {
-        "path": "unity3d/Studio14b/PresidentSim/{64BitSteamID}",
-        "pattern": "*",
-        "platforms": {
-          "1": "Linux"
-        },
-        "recursive": "1",
-        "root": "LinuxXdgConfigHome"
       }
     }
   }

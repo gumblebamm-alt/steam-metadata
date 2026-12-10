@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796208626,
-  "_history": [],
-  "_change_number": 41704686,
-  "_missing_token": true,
-  "_sha": "58c52f655b262b6f91b5115ef029a8a6ccc55e68",
-  "_size": 3445,
+  "_lastChecked": 1796871612,
+  "_history": [
+    {
+      "buildId": "27265698",
+      "branch": "public",
+      "timeUpdated": 1796836767,
+      "firstSeen": 1796871612,
+      "manifests": {
+        "3850921": {
+          "gid": "8361120357973336728",
+          "size": 15791081506,
+          "download": 15481045600
+        }
+      }
+    }
+  ],
+  "_change_number": 42022442,
+  "_missing_token": false,
+  "_sha": "830333a045381173fb5a6e836bd0fa5adaaf8b38",
+  "_size": 5365,
   "appid": "3850920",
   "common": {
     "aicontenttype": "1",
@@ -29,8 +43,8 @@
     "clienticon": "493a8750a458711eae53835db3ccce845d2f7420",
     "clienttga": "6ab4373c66b7eecd690cb06b5aa9ebe1eef48f98",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3850920",
     "genres": {
       "0": "23",
@@ -112,7 +126,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "9",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "602f997f1d59430828c4b0b1629662b799d16252/capsule_231x87.jpg"
     },
@@ -158,5 +172,104 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SPEEDING",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SPEEDING.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-d3d12",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "(-d3d12)",
+        "description_loc": {
+          "english": "(-d3d12)",
+          "japanese": "(-d3d12)",
+          "schinese": "(-d3d12)"
+        },
+        "executable": "SPEEDING.exe",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "228988": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3850921": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "15481045600",
+          "gid": "8361120357973336728",
+          "size": "15791081506"
+        }
+      }
+    },
+    "baselanguages": "english,german,japanese,koreana,russian,schinese,tchinese",
+    "branches": {
+      "public": {
+        "buildid": "27265698",
+        "timebuildupdated": "1796836714",
+        "timeupdated": "1796836767"
+      }
+    }
+  },
+  "extended": {
+    "developer": "CATEA  Studio",
+    "publisher": "CATEA  Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "SPEEDING/Saved/SaveGames",
+        "pattern": "RacingRankingRecords.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "SPEEDING/Saved/SaveGames",
+        "pattern": "CareerModeProgress.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      },
+      "2": {
+        "path": "SPEEDING/Saved/SaveGames",
+        "pattern": "ArcadeModeRecords.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796815063,
-  "_history": [],
-  "_change_number": 41993011,
-  "_missing_token": true,
-  "_sha": "de400f52b1a1214748ae36a3a08fe1e0401a3851",
-  "_size": 4359,
+  "_lastChecked": 1796871618,
+  "_history": [
+    {
+      "buildId": "27265063",
+      "branch": "public",
+      "timeUpdated": 1796835380,
+      "firstSeen": 1796871618,
+      "manifests": {
+        "4128932": {
+          "gid": "2860839172364925388",
+          "size": 663076653,
+          "download": 226466928
+        },
+        "4128933": {
+          "gid": "8447681582833360226",
+          "size": 639338770,
+          "download": 217687712
+        }
+      }
+    }
+  ],
+  "_change_number": 42021006,
+  "_missing_token": false,
+  "_sha": "36e358ddb6ed7c554b55444b7a53796f2c235064",
+  "_size": 5985,
   "appid": "4128930",
   "common": {
     "associations": {
@@ -28,8 +47,8 @@
     "clienticns": "2ee1247cfc1b911d8b3c95199e61ad839a88cfd1",
     "clienticon": "2ee1247cfc1b911d8b3c95199e61ad839a88cfd1",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4128930",
     "genres": {
       "0": "2"
@@ -119,11 +138,12 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "992e0226ae96c3d31f4f46bdfb72e5a06184a0d9/capsule_231x87.jpg",
       "schinese": "992e0226ae96c3d31f4f46bdfb72e5a06184a0d9/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796819103",
     "store_asset_mtime": "1795665424",
     "store_tags": {
       "0": "9",
@@ -158,5 +178,94 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "JianghuTD2",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "JianghuTD.app"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "JianghuTD.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4128932": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "226466928",
+          "gid": "2860839172364925388",
+          "size": "663076653"
+        }
+      }
+    },
+    "4128933": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "217687712",
+          "gid": "8447681582833360226",
+          "size": "639338770"
+        }
+      }
+    },
+    "baselanguages": "english,japanese,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27265063",
+        "timebuildupdated": "1796835277",
+        "timeupdated": "1796835380"
+      }
+    }
+  },
+  "extended": {
+    "developer": "GTTK STUDIO",
+    "publisher": "GTTK STUDIO"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "GTTK STUDIO/JianghuTD",
+            "replace": "GTTK STUDIO/JianghuTD"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "GTTK STUDIO/JianghuTD",
+        "pattern": "*.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }
