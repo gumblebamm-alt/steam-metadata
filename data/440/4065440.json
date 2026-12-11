@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794866486,
+  "_lastChecked": 1796968357,
   "_history": [
     {
       "buildId": "26316799",
@@ -36,12 +36,30 @@
           "download": 102579024
         }
       }
+    },
+    {
+      "buildId": "27276899",
+      "branch": "public",
+      "timeUpdated": 1796869561,
+      "firstSeen": 1796968357,
+      "manifests": {
+        "4065441": {
+          "gid": "4441515431823027616",
+          "size": 215183701,
+          "download": 105566320
+        },
+        "4065442": {
+          "gid": "5315742816611573969",
+          "size": 212735538,
+          "download": 103144400
+        }
+      }
     }
   ],
-  "_change_number": 40972015,
+  "_change_number": 42080793,
   "_missing_token": false,
-  "_sha": "5de322b96a7fa7c8e93b3c9eb3f084dbe4150181",
-  "_size": 5348,
+  "_sha": "9fddc69dc93c2623e2932febfb6f7259fe16d644",
+  "_size": 5835,
   "appid": "4065440",
   "common": {
     "aicontenttype": "1",
@@ -57,6 +75,7 @@
     },
     "category": {
       "category_2": "1",
+      "category_23": "1",
       "category_62": "1",
       "category_67": "1",
       "category_68": "1",
@@ -256,9 +275,9 @@
       },
       "manifests": {
         "public": {
-          "download": "105000736",
-          "gid": "2042409096390016572",
-          "size": "214211886"
+          "download": "105566320",
+          "gid": "4441515431823027616",
+          "size": "215183701"
         }
       }
     },
@@ -268,27 +287,49 @@
       },
       "manifests": {
         "public": {
-          "download": "102579024",
-          "gid": "7448023224571571267",
-          "size": "211763979"
+          "download": "103144400",
+          "gid": "5315742816611573969",
+          "size": "212735538"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26681892",
-        "timebuildupdated": "1794746859",
-        "timeupdated": "1794747068"
+        "buildid": "27276899",
+        "timebuildupdated": "1796869438",
+        "timeupdated": "1796869561"
       }
     },
-    "nocommonredists": "1"
+    "nocommonredists": "1",
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "UNDERDEEP",
     "publisher": "Hakony"
   },
   "ufs": {
-    "maxnumfiles": "0",
-    "quota": "0"
+    "maxnumfiles": "1000",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Hakony/UNDERDEEP/Full",
+            "replace": ".config/unity3d/Hakony/UNDERDEEP/Full"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Hakony/UNDERDEEP/Full",
+        "pattern": "*.bytes",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

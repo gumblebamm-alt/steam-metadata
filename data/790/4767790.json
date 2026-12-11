@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794339895,
-  "_history": [],
-  "_change_number": 40793190,
-  "_missing_token": true,
-  "_sha": "b8f60151ff40b22b3ec06ea4d2b8c913a4e38306",
-  "_size": 3123,
+  "_lastChecked": 1796968375,
+  "_history": [
+    {
+      "buildId": "26564091",
+      "branch": "public",
+      "timeUpdated": 1794310460,
+      "firstSeen": 1796968375,
+      "manifests": {
+        "4767791": {
+          "gid": "2371655665359070310",
+          "size": 212445669,
+          "download": 91738560
+        },
+        "4767792": {
+          "gid": "9195292258407967053",
+          "size": 399716238,
+          "download": 147658688
+        },
+        "4767793": {
+          "gid": "7990263243682592923",
+          "size": 188430794,
+          "download": 85560880
+        }
+      }
+    }
+  ],
+  "_change_number": 42085307,
+  "_missing_token": false,
+  "_sha": "d40adf71eab24245f13653838ce8f6cc152898da",
+  "_size": 5479,
   "appid": "4767790",
   "common": {
     "associations": {
@@ -31,9 +55,9 @@
     },
     "clienticon": "05f32fc0981f4be37ff19417069fcf531e158e65",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4767790",
     "genres": {
       "0": "25",
@@ -104,10 +128,11 @@
     "osextended": "macos64",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d9b93fb9a2eb6706c6ae01b552db499db6bc24d6/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796957613",
     "store_asset_mtime": "1794306649",
     "store_tags": {
       "0": "3834",
@@ -140,5 +165,124 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Glandoid",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "glandoid.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "glandoid.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "glandoid.x86_64",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "5",
+    "steaminputmanifestpath": "controller_config/game_actions_4767790.vdf"
+  },
+  "depots": {
+    "4767791": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "91738560",
+          "gid": "2371655665359070310",
+          "size": "212445669"
+        }
+      }
+    },
+    "4767792": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "147658688",
+          "gid": "9195292258407967053",
+          "size": "399716238"
+        }
+      }
+    },
+    "4767793": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "85560880",
+          "gid": "7990263243682592923",
+          "size": "188430794"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26564091",
+        "timebuildupdated": "1794309897",
+        "timeupdated": "1794310460"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Mastrowcorp",
+    "homepage": "https://narnok.com/en/glandoid",
+    "publisher": "Mastrowcorp"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "10048576",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Glandoid/saves",
+            "replace": "godot/app_userdata/Glandoid/saves"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Glandoid/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

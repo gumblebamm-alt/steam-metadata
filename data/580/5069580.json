@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796772845,
-  "_history": [],
-  "_change_number": 41976528,
-  "_missing_token": true,
-  "_sha": "d0798d40e4a6c69dbf032d95b8adf45752f9450c",
-  "_size": 3545,
+  "_lastChecked": 1796968384,
+  "_history": [
+    {
+      "buildId": "27296831",
+      "branch": "public",
+      "timeUpdated": 1796929403,
+      "firstSeen": 1796968384,
+      "manifests": {
+        "5069581": {
+          "gid": "8124590589840059950",
+          "size": 1655278837,
+          "download": 745654720
+        }
+      }
+    }
+  ],
+  "_change_number": 42071849,
+  "_missing_token": false,
+  "_sha": "17da185766b98f5fc6ab6f0168fdaa456c567c37",
+  "_size": 5337,
   "appid": "5069580",
   "common": {
     "aicontenttype": "1",
@@ -26,8 +40,8 @@
     "clienticns": "b4da8e1e0d9d66545bc516a6e7ca1ea0f6754104",
     "clienticon": "632f5a8d6ce8de88e072ea1c00a2480f3c0f2c1d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5069580",
     "genres": {
       "0": "4",
@@ -38,6 +52,10 @@
       "english": "935321e5a8f59e2c6cb86ba467cf283ecc42288b/header.jpg"
     },
     "icon": "632f5a8d6ce8de88e072ea1c00a2480f3c0f2c1d",
+    "languages": {
+      "english": "1",
+      "russian": "1"
+    },
     "library_assets": {
       "library_capsule": "en",
       "library_header": "en",
@@ -100,10 +118,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9e2df585a1e988b32dbd015b03e058c98ecb0493/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796929828",
     "store_asset_mtime": "1796745817",
     "store_tags": {
       "0": "560542",
@@ -166,5 +185,93 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Sneaker Paint",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SneakerPaint.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "macos"
+        },
+        "executable": "Spray to Grail.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5069581": {
+      "manifests": {
+        "public": {
+          "download": "745654720",
+          "gid": "8124590589840059950",
+          "size": "1655278837"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27296831",
+        "timebuildupdated": "1796929227",
+        "timeupdated": "1796929403"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "EllipseHead",
+    "publisher": "EllipseHead"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Spray to Grail",
+        "pattern": "save.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Spray to Grail",
+        "pattern": "save.bak",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Spray to Grail",
+        "pattern": "floor_history_v2.png",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Spray to Grail",
+        "pattern": "floor_history_v2.png.color_space",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "Spray to Grail/drop_feed",
+        "pattern": "*.png",
+        "root": "WinAppDataRoaming"
+      },
+      "5": {
+        "path": "Spray to Grail/workshop_designs",
+        "pattern": "*.png",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

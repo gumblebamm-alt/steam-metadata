@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795559139,
-  "_history": [],
-  "_change_number": 41434176,
-  "_missing_token": true,
-  "_sha": "31041746bcad98f57e85f3aea6c03717453f7fd8",
-  "_size": 4088,
+  "_lastChecked": 1796968356,
+  "_history": [
+    {
+      "buildId": "27286688",
+      "branch": "public",
+      "timeUpdated": 1796903371,
+      "firstSeen": 1796968356,
+      "manifests": {
+        "3994231": {
+          "gid": "1315137815712100594",
+          "size": 2567001532,
+          "download": 1918775024
+        }
+      }
+    }
+  ],
+  "_change_number": 42087615,
+  "_missing_token": false,
+  "_sha": "a364fa83c0efd4ab43c92c2282de651c5a4bd30a",
+  "_size": 5891,
   "appid": "3994230",
   "common": {
     "associations": {
@@ -30,6 +44,7 @@
     "clienticns": "d7e2874c4bb2a537e771f75edc4fac196eb8963e",
     "clienticon": "9f5e872e2c0fad3eb994c2ca33ee31ea534a3d52",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -39,7 +54,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3994230",
     "genres": {
       "0": "23",
@@ -126,11 +140,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "90d38e365810840021a508b396c6d286131eb114/capsule_231x87.jpg",
       "schinese": "8cf0fbed6a4291013b6fe8cac5adf958a0d2c377/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1757469913",
     "store_tags": {
       "0": "122",
@@ -162,5 +177,84 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Brave Old World Tower of Cards",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Play (Default)",
+        "description_loc": {
+          "english": "Play (Default)",
+          "schinese": "开始游戏（默认）"
+        },
+        "executable": "game/Game.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Brave Old World: Tower of Cards (For HDR Displays)",
+        "description_loc": {
+          "english": "Brave Old World: Tower of Cards (For HDR Displays)",
+          "schinese": "美丽旧世界：纸牌塔（HDR 设备兼容）"
+        },
+        "executable": "Game.exe",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "3994231": {
+      "config": {
+        "language": "schinese",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1918775024",
+          "gid": "1315137815712100594",
+          "size": "2567001532"
+        }
+      }
+    },
+    "baselanguages": "schinese",
+    "branches": {
+      "public": {
+        "buildid": "27286688",
+        "timebuildupdated": "1796903193",
+        "timeupdated": "1796903371"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "MuHuo",
+    "publisher": "Nyads Games"
+  },
+  "ufs": {
+    "maxnumfiles": "128",
+    "quota": "67108864",
+    "savefiles": {
+      "0": {
+        "path": "NyadsGames/BOWTOC/steam/{64BitSteamID}/save",
+        "pattern": "file*.rpgsave",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "NyadsGames/BOWTOC/steam/{64BitSteamID}/save",
+        "pattern": "global.rpgsave",
+        "root": "WinAppDataLocal"
+      },
+      "2": {
+        "path": "NyadsGames/BOWTOC/steam/{64BitSteamID}/profile",
+        "pattern": "achievements.bowtoc",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

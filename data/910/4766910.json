@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796772833,
-  "_history": [],
-  "_change_number": 41715923,
-  "_missing_token": true,
-  "_sha": "b447986f2721e79c07ff5f824b984711d0f56144",
-  "_size": 3018,
+  "_lastChecked": 1796968375,
+  "_history": [
+    {
+      "buildId": "27070879",
+      "branch": "public",
+      "timeUpdated": 1796159382,
+      "firstSeen": 1796968375,
+      "manifests": {
+        "4766911": {
+          "gid": "5332500590468870309",
+          "size": 329706140,
+          "download": 221708576
+        }
+      }
+    }
+  ],
+  "_change_number": 42067542,
+  "_missing_token": false,
+  "_sha": "18ff1cdd406e179e9fe609889ac024d4f431e77c",
+  "_size": 4585,
   "appid": "4766910",
   "common": {
     "associations": {
@@ -28,8 +42,8 @@
     },
     "clienticon": "34345490e7e33414faeb607e55e8543bb7d1e166",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4766910",
     "genres": {
       "0": "4",
@@ -100,10 +114,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3aa05ddc6bdb76f386f17f5e9757cfaf5a1d88d3/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796923192",
     "store_asset_mtime": "1785393171",
     "store_tags": {
       "0": "3799",
@@ -135,5 +150,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Project Angels 2",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Project Angels 2.exe"
+      }
+    }
+  },
+  "depots": {
+    "4766911": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "221708576",
+          "gid": "5332500590468870309",
+          "size": "329706140"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27070879",
+        "timebuildupdated": "1796159341",
+        "timeupdated": "1796159382"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Project Angels Dev",
+    "homepage": "https://nijigames.com/",
+    "publisher": "Niji Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "NijiGames\\Project Angels 2",
+            "replace": "unity.NijiGames.ProjectAngels2"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "NijiGames\\Project Angels 2",
+            "replace": ".config/unity3d/Niji Games/Project Angels 2"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "NijiGames\\Project Angels 2",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

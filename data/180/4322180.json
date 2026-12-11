@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1792371618,
-  "_history": [],
-  "_change_number": 39972923,
-  "_missing_token": true,
-  "_sha": "eff4167c2945f4d33f26789d974cdb0f6f5afc97",
-  "_size": 3111,
+  "_lastChecked": 1796968364,
+  "_history": [
+    {
+      "buildId": "26031823",
+      "branch": "public",
+      "timeUpdated": 1792353196,
+      "firstSeen": 1796968364,
+      "manifests": {
+        "4322181": {
+          "gid": "3886190284102950819",
+          "size": 141927580,
+          "download": 110918144
+        }
+      }
+    }
+  ],
+  "_change_number": 42078024,
+  "_missing_token": false,
+  "_sha": "53e430ea31bc3ea9ace0a2d6959c04ac3b333de0",
+  "_size": 4737,
   "appid": "4322180",
   "common": {
     "aicontenttype": "1",
@@ -32,6 +46,7 @@
     },
     "clienticon": "2110c9c4ee99741e65915a92f4c2bead68b15b1a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -39,7 +54,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4322180",
     "genres": {
       "0": "1"
@@ -109,10 +123,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a9865555b025d1e4ee95ae5e1e2d573f3067752c/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796931531",
     "store_asset_mtime": "1792351001",
     "store_tags": {
       "0": "3959",
@@ -138,5 +153,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Coffin Hunter",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "CoffinHunter.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4322181": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "110918144",
+          "gid": "3886190284102950819",
+          "size": "141927580"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26031823",
+        "timebuildupdated": "1792352570",
+        "timeupdated": "1792353196"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "ObsessionSoft",
+    "publisher": "ObsessionSoft"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Coffin Hunter/",
+        "pattern": "save.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Coffin Hunter/",
+        "pattern": "save.backup",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Coffin Hunter/",
+        "pattern": "difficulty.save",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Godot/app_userdata/Coffin Hunter/",
+        "pattern": "runmult.save",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

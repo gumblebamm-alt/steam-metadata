@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796871596,
-  "_history": [],
-  "_change_number": 42038770,
-  "_missing_token": true,
-  "_sha": "868f1f439f82e2be594e7b9d792f5a42407484cc",
-  "_size": 4181,
+  "_lastChecked": 1796968340,
+  "_history": [
+    {
+      "buildId": "27292646",
+      "branch": "public",
+      "timeUpdated": 1796918491,
+      "firstSeen": 1796968340,
+      "manifests": {
+        "2828021": {
+          "gid": "7428454458600989981",
+          "size": 4447159550,
+          "download": 3209317632
+        }
+      }
+    }
+  ],
+  "_change_number": 42087297,
+  "_missing_token": false,
+  "_sha": "09b5012b506195fbe2eadade100dc75bdfeb96e4",
+  "_size": 7051,
   "appid": "2828020",
   "common": {
     "aicontenttype": "1",
@@ -40,8 +54,8 @@
     "clienticon": "0403e6d680c479dce74afb30c781dfe3ec1c2aaa",
     "clienttga": "6edcbd5e64e6e43ce555fe26f190d47f5ee387bf",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2828020",
     "genres": {
       "0": "4",
@@ -132,10 +146,74 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "89",
+    "review_score": "8",
     "small_capsule": {
       "english": "89db936966e2454dffea7b819a2f68c34e86d0ac/capsule_231x87.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1796323833",
+      "tested_build_id": "27061082",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+        }
+      }
+    },
+    "steam_release_date": "1796920159",
     "store_asset_mtime": "1796869018",
     "store_tags": {
       "0": "599",
@@ -206,5 +284,53 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Citystate Metropolis",
+    "launch": {
+      "0": {
+        "executable": "Citystate Metropolis.exe"
+      }
+    }
+  },
+  "depots": {
+    "2828021": {
+      "manifests": {
+        "public": {
+          "download": "3209317632",
+          "gid": "7428454458600989981",
+          "size": "4447159550"
+        }
+      }
+    },
+    "baselanguages": "english,german,french,italian,koreana,spanish,schinese,russian,thai,japanese,polish,dutch,turkish,brazilian",
+    "branches": {
+      "public": {
+        "buildid": "27292646",
+        "timebuildupdated": "1796918457",
+        "timeupdated": "1796918491"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "2828020"
+  },
+  "extended": {
+    "developer": "Andy Sztark",
+    "homepage": "https://www.citystategame.com",
+    "publisher": "Andy Sztark"
+  },
+  "ufs": {
+    "maxnumfiles": "6000",
+    "quota": "3000000000",
+    "savefiles": {
+      "0": {
+        "path": "Andy Sztark/Citystate Metropolis/Saves",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1792816677,
-  "_history": [],
-  "_change_number": 40184636,
-  "_missing_token": true,
-  "_sha": "6c83bae66cdb726e4db795c5aaa1b38565301c54",
-  "_size": 3329,
+  "_lastChecked": 1796968381,
+  "_history": [
+    {
+      "buildId": "27267864",
+      "branch": "public",
+      "timeUpdated": 1796842848,
+      "firstSeen": 1796968381,
+      "manifests": {
+        "4952371": {
+          "gid": "300064823868166371",
+          "size": 34047687,
+          "download": 22636976
+        },
+        "4952372": {
+          "gid": "6236761206349403789",
+          "size": 29652053,
+          "download": 20667984
+        },
+        "4952373": {
+          "gid": "1249169537828253045",
+          "size": 25050873,
+          "download": 18878352
+        }
+      }
+    }
+  ],
+  "_change_number": 42062007,
+  "_missing_token": false,
+  "_sha": "e1a0f7e276b0a19bfb363eb1c6473eba94d1c9f4",
+  "_size": 5138,
   "appid": "4952370",
   "common": {
     "associations": {
@@ -36,9 +60,9 @@
     },
     "clienticon": "246c8b411e260de42df7fbb9ccc407e7c6cc58ed",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4952370",
     "genres": {
       "0": "23"
@@ -109,10 +133,11 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b338c191e47e578e51eee2bfe5b1cf4d1c356034/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1792780385",
     "store_tags": {
       "0": "723991",
@@ -143,5 +168,105 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Nightveld",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Nightveld.app"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "nightveld.exe"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "nightveld"
+      }
+    }
+  },
+  "depots": {
+    "4952371": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "22636976",
+          "gid": "300064823868166371",
+          "size": "34047687"
+        }
+      }
+    },
+    "4952372": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "20667984",
+          "gid": "6236761206349403789",
+          "size": "29652053"
+        }
+      }
+    },
+    "4952373": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "18878352",
+          "gid": "1249169537828253045",
+          "size": "25050873"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27267864",
+        "timebuildupdated": "1796842582",
+        "timeupdated": "1796842848"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Beshr Kayali Reinholdsson",
+    "homepage": "https://nightveld.com",
+    "publisher": "Beshr Kayali Reinholdsson"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "/.config/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Nightveld",
+        "pattern": "run.sav",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Nightveld",
+        "pattern": "records.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

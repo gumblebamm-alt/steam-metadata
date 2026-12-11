@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795559159,
-  "_history": [],
-  "_change_number": 41388100,
-  "_missing_token": true,
-  "_sha": "9eca4b71348b402357c866e9f35395a5d2f844b8",
-  "_size": 3846,
+  "_lastChecked": 1796968384,
+  "_history": [
+    {
+      "buildId": "26813523",
+      "branch": "public",
+      "timeUpdated": 1795442157,
+      "firstSeen": 1796968384,
+      "manifests": {
+        "5070271": {
+          "gid": "1204738330029077361",
+          "size": 1414119572,
+          "download": 435501808
+        },
+        "5070272": {
+          "gid": "7657541432363256872",
+          "size": 1508679448,
+          "download": 446841360
+        }
+      }
+    }
+  ],
+  "_change_number": 42055294,
+  "_missing_token": false,
+  "_sha": "4663f2d5e9520846f07da0f657e687a01bfb4d48",
+  "_size": 6203,
   "appid": "5070270",
   "common": {
     "associations": {
@@ -36,9 +55,9 @@
     },
     "clienticon": "0112c9ded8c336ccd72cc9fe65adf451f6c13054",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5070270",
     "genres": {
       "0": "4",
@@ -111,10 +130,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "53efc5360cb39404357459c0fce5f40b512e602c/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796904983",
     "store_asset_mtime": "1795442983",
     "store_tags": {
       "0": "87918",
@@ -181,5 +201,110 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Cozy Farm Life Simulator",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Cozy_Farm_Life_Simulator.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Cozy_Farm_Life_Simulator.x86_64"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65532",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5070271": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "435501808",
+          "gid": "1204738330029077361",
+          "size": "1414119572"
+        }
+      }
+    },
+    "5070272": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "446841360",
+          "gid": "7657541432363256872",
+          "size": "1508679448"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26813523",
+        "timebuildupdated": "1795184359",
+        "timeupdated": "1795442157"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Own It Interactive",
+    "publisher": "Own It Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "30000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "OWN IT SOLUTIONS/Cozy Farm Life Simulator/Main",
+            "replace": ".config/unity3d/OWN IT SOLUTIONS/Cozy Farm Life Simulator/Main"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "OWN IT SOLUTIONS/Cozy Farm Life Simulator/Main",
+        "pattern": "SaveSlots.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "OWN IT SOLUTIONS/Cozy Farm Life Simulator/Main",
+        "pattern": "SaveSlot_1.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "OWN IT SOLUTIONS/Cozy Farm Life Simulator/Main",
+        "pattern": "SaveSlot_2.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "OWN IT SOLUTIONS/Cozy Farm Life Simulator/Main",
+        "pattern": "SaveSlot_3.ns.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "OWN IT SOLUTIONS/Cozy Farm Life Simulator/Main",
+        "pattern": "SaveSlot_4.ns.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

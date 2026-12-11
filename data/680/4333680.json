@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796456633,
-  "_history": [],
-  "_change_number": 41845304,
-  "_missing_token": true,
-  "_sha": "edec85a36f38f265b9c1a215e26c3b2f5e146087",
-  "_size": 3018,
+  "_lastChecked": 1796968364,
+  "_history": [
+    {
+      "buildId": "27302998",
+      "branch": "public",
+      "timeUpdated": 1796947025,
+      "firstSeen": 1796968364,
+      "manifests": {
+        "4333681": {
+          "gid": "948240197471957426",
+          "size": 345331842,
+          "download": 325274528
+        }
+      }
+    }
+  ],
+  "_change_number": 42080851,
+  "_missing_token": false,
+  "_sha": "f6bdd1f8392d922b2c179d4ae4d67e7e7f9ff138",
+  "_size": 4077,
   "appid": "4333680",
   "common": {
     "associations": {
@@ -36,7 +50,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4333680",
     "genres": {
       "0": "25"
@@ -106,10 +119,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "692d22d57d2fa75eb931ead03c8f9438ba55d4f3/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1795574870",
     "store_tags": {
       "0": "1023537",
@@ -138,5 +152,57 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "DreeM Ascension",
+    "launch": {
+      "0": {
+        "arguments": " -iwad DreemData.ipk3 +vid_preferbackend 1",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "DreeM Ascension.exe",
+        "type": "option1"
+      },
+      "1": {
+        "arguments": " -iwad DreemData.ipk3 +vid_preferbackend 0",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "with OpenGL Rendering",
+        "description_loc": {
+          "english": "with OpenGL Rendering"
+        },
+        "executable": "DreeM Ascension.exe",
+        "type": "option2"
+      }
+    }
+  },
+  "depots": {
+    "4333681": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "325274528",
+          "gid": "948240197471957426",
+          "size": "345331842"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27302998",
+        "timebuildupdated": "1796946936",
+        "timeupdated": "1796947025"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "chazgoat",
+    "publisher": "chazgoat"
+  }
 }

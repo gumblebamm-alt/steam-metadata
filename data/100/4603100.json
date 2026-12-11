@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796630706,
-  "_history": [],
-  "_change_number": 41915113,
-  "_missing_token": true,
-  "_sha": "081e43809b7f3bb035f11d659926e23c7e2ed32c",
-  "_size": 4110,
+  "_lastChecked": 1796968370,
+  "_history": [
+    {
+      "buildId": "27307000",
+      "branch": "public",
+      "timeUpdated": 1796962120,
+      "firstSeen": 1796968370,
+      "manifests": {
+        "4603101": {
+          "gid": "3792590502506607794",
+          "size": 1370777989,
+          "download": 1195954048
+        }
+      }
+    }
+  ],
+  "_change_number": 42087272,
+  "_missing_token": false,
+  "_sha": "6baf8937dcfae65fc3ab4315447b8c3fc1f52825",
+  "_size": 5696,
   "appid": "4603100",
   "common": {
     "aicontenttype": "2",
@@ -33,6 +47,7 @@
     },
     "clienticon": "bb4c296e2da32a445ec8a5f7f07b3ae146fb1a45",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -41,7 +56,6 @@
     },
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4603100",
     "genres": {
       "0": "25",
@@ -114,10 +128,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f33252a80f2f29e4c0b5a866f8cf32a459089cda/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796884235",
     "store_asset_mtime": "1796529399",
     "store_tags": {
       "0": "3799",
@@ -194,5 +209,90 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Asana",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Asana.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Asana.sh",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Asana.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4603101": {
+      "manifests": {
+        "public": {
+          "download": "1195954048",
+          "gid": "3792590502506607794",
+          "size": "1370777989"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27307000",
+        "timebuildupdated": "1796961106",
+        "timeupdated": "1796962120"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Testudo",
+    "publisher": "Testudo"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/Asana-1775144803",
+            "replace": "/Library/RenPy/Asana-1775144803"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/Asana-1775144803",
+            "replace": ".renpy/Asana-1775144803"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/Asana-1775144803",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

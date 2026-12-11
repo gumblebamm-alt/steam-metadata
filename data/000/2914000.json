@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796390848,
-  "_history": [],
-  "_change_number": 41808898,
-  "_missing_token": true,
-  "_sha": "f13ec1956dc325a17d74e601cb85782b8b9691a2",
-  "_size": 2764,
+  "_lastChecked": 1796968341,
+  "_history": [
+    {
+      "buildId": "27296683",
+      "branch": "public",
+      "timeUpdated": 1796929186,
+      "firstSeen": 1796968341,
+      "manifests": {
+        "2914001": {
+          "gid": "7389451384629444717",
+          "size": 210244254,
+          "download": 50625568
+        }
+      }
+    }
+  ],
+  "_change_number": 42071641,
+  "_missing_token": false,
+  "_sha": "07beb3178e969ae04068a7f2d2056cfcc3943fe2",
+  "_size": 4114,
   "appid": "2914000",
   "common": {
     "aicontenttype": "1",
@@ -32,9 +46,9 @@
     "clienticon": "41ec86c892d27ca19773d5508e1d0efbfc424ccb",
     "clienttga": "aba5ed8d0be56dcd65b54cea27aaf6340e801ac8",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2914000",
     "genres": {
       "0": "1",
@@ -105,10 +119,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "capsule_231x87.jpg"
     },
+    "steam_release_date": "1796919675",
     "store_asset_mtime": "1795539818",
     "store_tags": {
       "0": "5379",
@@ -150,5 +165,72 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Jumplife",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Jump Life Remake.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "2914001": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "50625568",
+          "gid": "7389451384629444717",
+          "size": "210244254"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27296683",
+        "timebuildupdated": "1796928813",
+        "timeupdated": "1796929186"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Saondberg",
+    "publisher": "Saondberg"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "DefaultCompany/Jump Life Remake",
+            "replace": "Saondberg/JumpLife/Profiles/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "WinAppDataLocalLow"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "DefaultCompany/Jump Life Remake",
+        "pattern": "jumplife-save.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "DefaultCompany/Jump Life Remake",
+        "pattern": "jumplife-best-runs.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

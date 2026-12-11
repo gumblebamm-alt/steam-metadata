@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1793908664,
-  "_history": [],
-  "_change_number": 40643561,
-  "_missing_token": true,
-  "_sha": "46ee7414d045051158f8affff1913fea59a2c101",
-  "_size": 3087,
+  "_lastChecked": 1796968387,
+  "_history": [
+    {
+      "buildId": "26507284",
+      "branch": "public",
+      "timeUpdated": 1794063584,
+      "firstSeen": 1796968387,
+      "manifests": {
+        "5158311": {
+          "gid": "3910680059389028378",
+          "size": 202180628,
+          "download": 118997408
+        },
+        "5158312": {
+          "gid": "8337555344716956779",
+          "size": 167212988,
+          "download": 110519776
+        }
+      }
+    }
+  ],
+  "_change_number": 42060482,
+  "_missing_token": false,
+  "_sha": "f4b520a03efbc8998973e02b25fa2499da1fab7e",
+  "_size": 5180,
   "appid": "5158310",
   "common": {
     "associations": {
@@ -29,8 +48,8 @@
     },
     "clienticon": "0a4063e7042775317c687708ee7364d4d98923e4",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5158310",
     "genres": {
       "0": "25",
@@ -103,10 +122,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "12d588c52a457354b0fb5af2ac0d574df2a9ad82/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796913045",
     "store_asset_mtime": "1793656139",
     "store_tags": {
       "0": "597",
@@ -139,5 +159,104 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Letter Dragon",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Windows/Letter Dragon.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Linux/Letter Dragon.x86_64"
+      },
+      "2": {
+        "arguments": "--rendering-driver opengl3",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Legacy renderer. Helps with old computers.",
+        "description_loc": {
+          "english": "Legacy renderer. Helps with old computers."
+        },
+        "executable": "Windows/Letter Dragon.exe"
+      },
+      "3": {
+        "arguments": "--rendering-driver opengl3",
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Legacy renderer. Helps with old computers.",
+        "description_loc": {
+          "english": "Legacy renderer. Helps with old computers."
+        },
+        "executable": "Linux/Letter Dragon.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "5158311": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "118997408",
+          "gid": "3910680059389028378",
+          "size": "202180628"
+        }
+      }
+    },
+    "5158312": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "110519776",
+          "gid": "8337555344716956779",
+          "size": "167212988"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26507284",
+        "timebuildupdated": "1794063582",
+        "timeupdated": "1794063584"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Antique Gear Games",
+    "homepage": "https://antiquegeargames.com/",
+    "publisher": "Antique Gear Games"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "50000000",
+    "savefiles": {
+      "0": {
+        "path": "\\Godot\\app_userdata\\Letter Dragon",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": ".local/share/godot/app_userdata/Letter Dragon/",
+        "pattern": "*",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      }
+    }
+  }
 }

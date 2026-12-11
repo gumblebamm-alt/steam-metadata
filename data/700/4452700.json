@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796772823,
-  "_history": [],
-  "_change_number": 41977928,
-  "_missing_token": true,
-  "_sha": "d0f8f57f4b822ab0ef460177f3b59bda59a8a791",
-  "_size": 3477,
+  "_lastChecked": 1796968367,
+  "_history": [
+    {
+      "buildId": "27266962",
+      "branch": "public",
+      "timeUpdated": 1796840177,
+      "firstSeen": 1796968367,
+      "manifests": {
+        "4452701": {
+          "gid": "7133301190089932719",
+          "size": 15928107791,
+          "download": 10196929040
+        },
+        "4452702": {
+          "gid": "6146706528748484373",
+          "size": 16095191653,
+          "download": 10254144784
+        }
+      }
+    }
+  ],
+  "_change_number": 42078254,
+  "_missing_token": false,
+  "_sha": "92b936a9412b3bb1b93e51a95502454af3e24455",
+  "_size": 7622,
   "appid": "4452700",
   "common": {
     "associations": {
@@ -20,6 +39,8 @@
     "category": {
       "category_1": "1",
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
       "category_24": "1",
       "category_28": "1",
       "category_36": "1",
@@ -35,9 +56,9 @@
     },
     "clienticon": "c40a94e9a6390831f39517e4e197782a1ad1ce26",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4452700",
     "genres": {
       "0": "1"
@@ -116,12 +137,96 @@
     "osarch": "64",
     "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "43",
+    "review_score": "5",
     "small_capsule": {
       "english": "0f5bb217d21ad7394d15e9a35e2ba6d0e9ab5142/capsule_231x87.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "1",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "3",
+      "steam_machine_tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "3": {
+          "display": "1",
+          "token": "#SteamMachine_TestResult_CrossPlatformCloudSavesNotSupported"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_CrossPlatformCloudSavesNotSupported"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      },
+      "test_timestamp": "1796755395",
+      "tested_build_id": "27074175",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "4": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_CrossPlatformCloudSavesNotSupported"
+        },
+        "5": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      }
+    },
+    "steam_release_date": "1796878618",
     "store_asset_mtime": "1794560435",
     "store_tags": {
       "0": "19",
@@ -160,5 +265,93 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      }
+    },
+    "installdir": "STAGE TOUR",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "StageTour.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "StageTour"
+      }
+    }
+  },
+  "depots": {
+    "4452701": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "10196929040",
+          "gid": "7133301190089932719",
+          "size": "15928107791"
+        }
+      }
+    },
+    "4452702": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "10254144784",
+          "gid": "6146706528748484373",
+          "size": "16095191653"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27266962",
+        "timebuildupdated": "1796840060",
+        "timeupdated": "1796840177"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "anti_cheat_support_url": "https://www.easy.ac/r/steam/gamebans/?steamAppId=4452700",
+    "developer": "RedOctane Games",
+    "homepage": "https://stagetour.com",
+    "publisher": "RedOctane Games"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": ".config/unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RedOctane Games/Stage Tour/release/save",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

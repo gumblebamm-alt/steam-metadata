@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1794262893,
-  "_history": [],
-  "_change_number": 40770481,
-  "_missing_token": true,
-  "_sha": "d4562d5443613c74b1cedc32e09b39c01a1a6cbd",
-  "_size": 4088,
+  "_lastChecked": 1796968385,
+  "_history": [
+    {
+      "buildId": "26549817",
+      "branch": "public",
+      "timeUpdated": 1794258265,
+      "firstSeen": 1796968385,
+      "manifests": {
+        "5110641": {
+          "gid": "251513170727181422",
+          "size": 232350448,
+          "download": 153954352
+        },
+        "5110642": {
+          "gid": "5478042001584280622",
+          "size": 199514000,
+          "download": 145917456
+        }
+      }
+    }
+  ],
+  "_change_number": 42066826,
+  "_missing_token": false,
+  "_sha": "572c5595c954207a50d6cf7bf7194d2bd967071d",
+  "_size": 6380,
   "appid": "5110640",
   "common": {
     "aicontenttype": "1",
@@ -45,9 +64,9 @@
     },
     "clienticon": "f4ac8a7a8c80f7c3e9ff4f6b4e5cd94cc01c707a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5110640",
     "genres": {
       "0": "4",
@@ -129,11 +148,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "01118bdb18a5cb5692f77454e92d840e601fa52a/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/5110640/announcements/detail/679635225181946211?snr=1_2108_9__2107",
+    "steam_release_date": "1796922200",
     "store_asset_mtime": "1791685188",
     "store_tags": {
       "0": "1664",
@@ -183,5 +203,114 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Royal Bomb Squad POP!",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "rbspop.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "rbspop.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5110641": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "153954352",
+          "gid": "251513170727181422",
+          "size": "232350448"
+        }
+      }
+    },
+    "5110642": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "145917456",
+          "gid": "5478042001584280622",
+          "size": "199514000"
+        }
+      }
+    },
+    "5110643": {
+      "config": {
+        "oslist": "macos"
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26549817",
+        "timebuildupdated": "1794258029",
+        "timeupdated": "1794258265"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "STONEFRUITWORKS",
+    "homepage": "https://www.stonefruitworks.com/games/rbs-pop",
+    "publisher": "STONEFRUITWORKS"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "Library/Application Support/Godot/app_userdata/Royal Bomb Squad POP!",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Royal Bomb Squad POP!",
+            "replace": ".local/share/godot/app_userdata/Royal Bomb Squad POP!"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Royal Bomb Squad POP!",
+        "pattern": "settings.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Royal Bomb Squad POP!",
+        "pattern": "highscores.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Royal Bomb Squad POP!",
+        "pattern": "achievements.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Godot/app_userdata/Royal Bomb Squad POP!",
+        "pattern": "story.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

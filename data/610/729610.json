@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1792198501,
+  "_lastChecked": 1796968327,
   "_history": [
     {
       "buildId": "3640236",
@@ -49,12 +49,48 @@
           "download": 223480144
         }
       }
+    },
+    {
+      "buildId": "27308605",
+      "branch": "public",
+      "timeUpdated": 1796967439,
+      "firstSeen": 1796968327,
+      "manifests": {
+        "729611": {
+          "gid": "5486534462038817507",
+          "size": 407007319,
+          "download": 264485728
+        },
+        "729612": {
+          "gid": "1426031788091182666",
+          "size": 733243984,
+          "download": 264895280
+        }
+      }
+    },
+    {
+      "buildId": "27277788",
+      "branch": "update",
+      "timeUpdated": 1796872504,
+      "firstSeen": 1796968327,
+      "manifests": {
+        "729611": {
+          "gid": "6047152811940288008",
+          "size": 897720927,
+          "download": 548165216
+        },
+        "729612": {
+          "gid": "6766429539874489246",
+          "size": 1223957592,
+          "download": 547843856
+        }
+      }
     }
   ],
-  "_change_number": 38660215,
+  "_change_number": 42089301,
   "_missing_token": false,
-  "_sha": "f9de7d717bfce4165cd8cf186330e579f1ee435b",
-  "_size": 5212,
+  "_sha": "3b2f9b454069572347f0fccaabb29d6d524510b4",
+  "_size": 5470,
   "appid": "729610",
   "common": {
     "associations": {
@@ -68,6 +104,10 @@
       },
       "2": {
         "name": "+(Plus)episode.",
+        "type": "franchise"
+      },
+      "3": {
+        "name": "聖剣レイヴランシル物語",
         "type": "franchise"
       }
     },
@@ -139,7 +179,7 @@
       "english": "capsule_231x87.jpg"
     },
     "steam_release_date": "1523027034",
-    "store_asset_mtime": "1738665729",
+    "store_asset_mtime": "1796883160",
     "store_screenshot": "ss_99ea4a68c564cf35947ab5357a7afc5a34c8f160.jpg",
     "store_tags": {
       "0": "4474",
@@ -164,6 +204,10 @@
       "9": "7481"
     },
     "supported_languages": {
+      "english": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "japanese": {
         "full_audio": "true",
         "subtitles": "true",
@@ -183,29 +227,14 @@
         "description_loc": {
           "japanese": "update"
         },
-        "executable": "rrs_win/Game.exe",
+        "executable": "rrs_win\\rrs_win\\Game.exe",
         "type": "default"
       },
       "1": {
         "config": {
           "oslist": "macos"
         },
-        "executable": "rrs_macOS/Game.app",
-        "type": "default"
-      },
-      "2": {
-        "config": {
-          "osarch": "64",
-          "oslist": "windows"
-        },
-        "executable": "rrs_English_ver/Game.exe",
-        "type": "default"
-      },
-      "3": {
-        "config": {
-          "oslist": "macos"
-        },
-        "executable": "rrs_English_ver/Game.app",
+        "executable": "rrs_macOS/rrs_macOS/Game.app",
         "type": "default"
       }
     },
@@ -229,9 +258,14 @@
           "size": "655785084"
         },
         "public": {
-          "download": "222923840",
-          "gid": "8455377086004045555",
-          "size": "354091090"
+          "download": "264485728",
+          "gid": "5486534462038817507",
+          "size": "407007319"
+        },
+        "update": {
+          "download": "548165216",
+          "gid": "6047152811940288008",
+          "size": "897720927"
         }
       }
     },
@@ -251,13 +285,18 @@
           "size": "856512365"
         },
         "public": {
-          "download": "223480144",
-          "gid": "1847769262825637203",
-          "size": "680327755"
+          "download": "264895280",
+          "gid": "1426031788091182666",
+          "size": "733243984"
+        },
+        "update": {
+          "download": "547843856",
+          "gid": "6766429539874489246",
+          "size": "1223957592"
         }
       }
     },
-    "baselanguages": "japanese",
+    "baselanguages": "english,japanese",
     "branches": {
       "macos": {
         "buildid": "3640236",
@@ -273,12 +312,17 @@
         "timeupdated": "1553260526"
       },
       "public": {
-        "buildid": "17214698",
-        "timebuildupdated": "1738485510",
-        "timeupdated": "1738586085"
+        "buildid": "27308605",
+        "timebuildupdated": "1796967261",
+        "timeupdated": "1796967439"
+      },
+      "update": {
+        "buildid": "27277788",
+        "description": "win&mac&English",
+        "timebuildupdated": "1796872500",
+        "timeupdated": "1796872504"
       }
-    },
-    "privatebranches": "1"
+    }
   },
   "extended": {
     "deckresolutionoverride": "1920x1080",

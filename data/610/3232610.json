@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1792457832,
+  "_lastChecked": 1796968344,
   "_history": [
     {
       "buildId": "21101238",
@@ -13,12 +13,38 @@
           "download": 1425807360
         }
       }
+    },
+    {
+      "buildId": "26620864",
+      "branch": "public",
+      "timeUpdated": 1796908029,
+      "firstSeen": 1796968344,
+      "manifests": {
+        "3232611": {
+          "gid": "9197484681146303007",
+          "size": 1425415932,
+          "download": 717355200
+        }
+      }
+    },
+    {
+      "buildId": "21101238",
+      "branch": "release-2.0.2",
+      "timeUpdated": 1769533476,
+      "firstSeen": 1796968344,
+      "manifests": {
+        "3232611": {
+          "gid": "4448499290209999944",
+          "size": 2078669247,
+          "download": 1425807360
+        }
+      }
     }
   ],
-  "_change_number": 39861827,
+  "_change_number": 42064001,
   "_missing_token": false,
-  "_sha": "d81390e78148516653ca7fbed151019aee0e7e15",
-  "_size": 6391,
+  "_sha": "904f2508e7a34694f4e627ca61cd7f1855f3fc31",
+  "_size": 6982,
   "appid": "3232610",
   "common": {
     "associations": {
@@ -125,19 +151,19 @@
     "oslist": "windows",
     "primary_genre": "1",
     "releasestate": "released",
-    "review_percentage": "77",
+    "review_percentage": "76",
     "review_score": "6",
     "small_capsule": {
       "english": "cc855a03585fb8a2ead5fffd079c43009acac503/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "2",
+      "category": "3",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
         "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-10.0-beta",
+        "recommended_runtime": "proton-11.0-3RC",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
@@ -145,8 +171,8 @@
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "1",
-        "supported_input": "gamepad"
+        "small_text": "0",
+        "supported_input": "other"
       },
       "steam_machine_compatibility": "3",
       "steam_machine_tests": {
@@ -170,20 +196,20 @@
           "token": "#SteamOS_TestResult_GameStartupFunctional"
         }
       },
-      "test_timestamp": "1755820800",
-      "tested_build_id": "19658172",
+      "test_timestamp": "1795102247",
+      "tested_build_id": "26620864",
       "tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
-        },
-        "1": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "2": {
+        "1": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
         },
         "3": {
           "display": "4",
@@ -253,6 +279,10 @@
         "subtitles": "true",
         "supported": "true"
       },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "ukrainian": {
         "subtitles": "true",
         "supported": "true"
@@ -279,6 +309,11 @@
       },
       "manifests": {
         "public": {
+          "download": "717355200",
+          "gid": "9197484681146303007",
+          "size": "1425415932"
+        },
+        "release-2.0.2": {
           "download": "1425807360",
           "gid": "4448499290209999944",
           "size": "2078669247"
@@ -287,7 +322,13 @@
     },
     "branches": {
       "public": {
+        "buildid": "26620864",
+        "timebuildupdated": "1794496805",
+        "timeupdated": "1796908029"
+      },
+      "release-2.0.2": {
         "buildid": "21101238",
+        "description": "Pre 2.1.1 for mod support",
         "timebuildupdated": "1765211188",
         "timeupdated": "1769533476"
       }
@@ -298,5 +339,17 @@
     "developer": "Joey Drew Studios",
     "homepage": "https://www.joeydrewstudios.com/blw",
     "publisher": "Joey Drew Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Joey Drew Studios\\Bendy - Lone Wolf\\data\\",
+        "pattern": "*.game",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

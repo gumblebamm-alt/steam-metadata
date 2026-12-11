@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1794948909,
-  "_history": [],
-  "_change_number": 41115648,
-  "_missing_token": true,
-  "_sha": "895ad15d5aab202f481e2624cb708e4015145397",
-  "_size": 3204,
+  "_lastChecked": 1796968365,
+  "_history": [
+    {
+      "buildId": "27251907",
+      "branch": "public",
+      "timeUpdated": 1796916633,
+      "firstSeen": 1796968365,
+      "manifests": {
+        "4404851": {
+          "gid": "7012481652724651638",
+          "size": 1157288579,
+          "download": 513213680
+        },
+        "4404852": {
+          "gid": "730985441979104536",
+          "size": 1188830149,
+          "download": 524557152
+        }
+      }
+    }
+  ],
+  "_change_number": 42064714,
+  "_missing_token": false,
+  "_sha": "c531b2e7418167a4204cc2607e61103d9073a421",
+  "_size": 4771,
   "appid": "4404850",
   "common": {
     "aicontenttype": "1",
@@ -28,8 +47,8 @@
     "clienticns": "40175aabb47d64736457ecd83a83899dd0d66e12",
     "clienticon": "0bca3adfa93d938387d261b6f5580c710802bb9c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4404850",
     "genres": {
       "0": "4",
@@ -103,10 +122,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "560366a76a06849eac974ce770ddb55df2a1803c/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796919257",
     "store_asset_mtime": "1794922198",
     "store_tags": {
       "0": "599",
@@ -140,5 +160,87 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Grass and Cash",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Grass and Cash.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Grass and Cash.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4404851": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "513213680",
+          "gid": "7012481652724651638",
+          "size": "1157288579"
+        }
+      }
+    },
+    "4404852": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "524557152",
+          "gid": "730985441979104536",
+          "size": "1188830149"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27251907",
+        "timebuildupdated": "1796798180",
+        "timeupdated": "1796916633"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "VirginMage ",
+    "publisher": "VirginMage"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "VirginMage/Grass and Cash/GrassCutter/Saves",
+        "pattern": "*.gcsave",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "VirginMage/Grass and Cash/GrassCutter/Saves",
+        "pattern": "ActiveSaveSelection.bin",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

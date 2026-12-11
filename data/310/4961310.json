@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796090428,
+  "_lastChecked": 1796968381,
   "_history": [
     {
       "buildId": "26996531",
@@ -13,12 +13,35 @@
           "download": 106124912
         }
       }
+    },
+    {
+      "buildId": "27296141",
+      "branch": "public",
+      "timeUpdated": 1796934211,
+      "firstSeen": 1796968381,
+      "manifests": {
+        "4961311": {
+          "gid": "7153645036967610809",
+          "size": 162402816,
+          "download": 136473664
+        },
+        "4961312": {
+          "gid": "3891869042381232530",
+          "size": 334045129,
+          "download": 152049136
+        },
+        "4961313": {
+          "gid": "5207411108170763467",
+          "size": 160433888,
+          "download": 135314224
+        }
+      }
     }
   ],
-  "_change_number": 41664778,
+  "_change_number": 42074544,
   "_missing_token": false,
-  "_sha": "da911960c0000d4e8403b748ba4192cbbf117b0f",
-  "_size": 4103,
+  "_sha": "724fd81ac97cd7578bc95ef0b0e67746c164ae49",
+  "_size": 4902,
   "appid": "4961310",
   "common": {
     "aicontenttype": "1",
@@ -105,8 +128,9 @@
     },
     "name": "Terrahold",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos,linux",
     "primary_genre": "2",
     "releasestate": "released",
     "small_capsule": {
@@ -186,27 +210,70 @@
         },
         "executable": "terrahold.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Terrahold.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "terrahold",
+        "type": "default"
       }
     }
   },
   "depots": {
     "4961311": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "106124912",
-          "gid": "6093760733082457467",
-          "size": "134323200"
+          "download": "136473664",
+          "gid": "7153645036967610809",
+          "size": "162402816"
+        }
+      }
+    },
+    "4961312": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "152049136",
+          "gid": "3891869042381232530",
+          "size": "334045129"
+        }
+      }
+    },
+    "4961313": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "135314224",
+          "gid": "5207411108170763467",
+          "size": "160433888"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26996531",
-        "timebuildupdated": "1795882060",
-        "timeupdated": "1795882114"
+        "buildid": "27296141",
+        "timebuildupdated": "1796927183",
+        "timeupdated": "1796934211"
       }
     },
-    "nocommonredists": "1"
+    "nocommonredists": "1",
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "SMAR Studio",

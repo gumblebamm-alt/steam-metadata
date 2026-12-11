@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796502530,
-  "_history": [],
-  "_change_number": 41579008,
-  "_missing_token": true,
-  "_sha": "9d3d17b50c8e0742b750c4a116c1ff2378348084",
-  "_size": 3704,
+  "_lastChecked": 1796968380,
+  "_history": [
+    {
+      "buildId": "26982713",
+      "branch": "public",
+      "timeUpdated": 1795812218,
+      "firstSeen": 1796968380,
+      "manifests": {
+        "4931461": {
+          "gid": "5028051784206277088",
+          "size": 135318119,
+          "download": 59353264
+        },
+        "4931462": {
+          "gid": "3010116802837839441",
+          "size": 102495471,
+          "download": 51388528
+        }
+      }
+    }
+  ],
+  "_change_number": 42081502,
+  "_missing_token": false,
+  "_sha": "59e5f3ff009ceb01f03397732eb119da9910679c",
+  "_size": 6295,
   "appid": "4931460",
   "common": {
     "aicontenttype": "1",
@@ -40,9 +59,9 @@
     },
     "clienticon": "45f0c31981e54e40406810eda12129056fdbce3c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4931460",
     "genres": {
       "0": "1",
@@ -114,10 +133,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d712d17a987d1cd98a0a00524c9bfc40adf3d6ba/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1789579341",
     "store_tags": {
       "0": "19",
@@ -166,5 +186,126 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Until somewhere",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "until_somewhere.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "until_somewhere.x86_64",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "2",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "game_actions_4931460.vdf"
+  },
+  "depots": {
+    "4931461": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "59353264",
+          "gid": "5028051784206277088",
+          "size": "135318119"
+        }
+      }
+    },
+    "4931462": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "51388528",
+          "gid": "3010116802837839441",
+          "size": "102495471"
+        }
+      }
+    },
+    "baselanguages": "english,french,german,italian,spanish",
+    "branches": {
+      "public": {
+        "buildid": "26982713",
+        "timebuildupdated": "1795812218",
+        "timeupdated": "1795812218"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "SpaghetGames",
+    "publisher": "SpaghetGames"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "500000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Until Somewhere",
+        "pattern": "astrolander_save.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": ".local/share/godot/app_userdata/Until Somewhere",
+        "pattern": "astrolander_save.json",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Until Somewhere",
+        "pattern": "astrolander_save.json.bak",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": ".local/share/godot/app_userdata/Until Somewhere",
+        "pattern": "astrolander_save.json.bak",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      },
+      "4": {
+        "path": "Godot/app_userdata/Until Somewhere",
+        "pattern": "astrolander_settings.cfg",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "5": {
+        "path": ".local/share/godot/app_userdata/Until Somewhere",
+        "pattern": "astrolander_settings.cfg",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

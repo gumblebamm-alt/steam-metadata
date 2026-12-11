@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796772847,
+  "_lastChecked": 1796968385,
   "_history": [
     {
       "buildId": "27241590",
@@ -13,12 +13,35 @@
           "download": 83859584
         }
       }
+    },
+    {
+      "buildId": "27303235",
+      "branch": "public",
+      "timeUpdated": 1796947888,
+      "firstSeen": 1796968385,
+      "manifests": {
+        "5110141": {
+          "gid": "5104393306592437338",
+          "size": 314228345,
+          "download": 84582176
+        },
+        "5110142": {
+          "gid": "6205051485394524290",
+          "size": 311826572,
+          "download": 82299008
+        },
+        "5110143": {
+          "gid": "4612274650829679687",
+          "size": 332788584,
+          "download": 93017216
+        }
+      }
     }
   ],
-  "_change_number": 41985916,
+  "_change_number": 42088737,
   "_missing_token": false,
-  "_sha": "6afe29fe5e74e9d664ea80db360b6d0a7a35a618",
-  "_size": 5975,
+  "_sha": "526d39c868f4d4217b1453142d2286100864a311",
+  "_size": 7580,
   "appid": "5110140",
   "common": {
     "associations": {
@@ -58,6 +81,36 @@
       "english": "00b29e3a09b2e9b41c80123e11a1534c420b67f6/header.jpg"
     },
     "icon": "642a59653d6c7475286729e03e9dd0ebb9f8bb5e",
+    "languages": {
+      "brazilian": "1",
+      "bulgarian": "1",
+      "czech": "1",
+      "danish": "1",
+      "dutch": "1",
+      "english": "1",
+      "finnish": "1",
+      "french": "1",
+      "german": "1",
+      "greek": "1",
+      "hungarian": "1",
+      "indonesian": "1",
+      "italian": "1",
+      "japanese": "1",
+      "koreana": "1",
+      "latam": "1",
+      "norwegian": "1",
+      "polish": "1",
+      "portuguese": "1",
+      "romanian": "1",
+      "russian": "1",
+      "schinese": "1",
+      "spanish": "1",
+      "swedish": "1",
+      "thai": "1",
+      "turkish": "1",
+      "ukrainian": "1",
+      "vietnamese": "1"
+    },
     "library_assets": {
       "library_capsule": "en",
       "library_header": "en",
@@ -122,6 +175,8 @@
     "oslist": "windows",
     "primary_genre": "4",
     "releasestate": "released",
+    "review_percentage": "71",
+    "review_score": "6",
     "small_capsule": {
       "english": "eef602f38ee7ceddf8683aac23407cdf75062678/capsule_231x87.jpg"
     },
@@ -273,24 +328,65 @@
         },
         "executable": "Plinko Mining.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Plinko Mining.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Plinko Mining.app",
+        "type": "default"
       }
     }
   },
   "depots": {
     "5110141": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "83859584",
-          "gid": "7090113028611052853",
-          "size": "302052262"
+          "download": "84582176",
+          "gid": "5104393306592437338",
+          "size": "314228345"
+        }
+      }
+    },
+    "5110142": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "82299008",
+          "gid": "6205051485394524290",
+          "size": "311826572"
+        }
+      }
+    },
+    "5110143": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "93017216",
+          "gid": "4612274650829679687",
+          "size": "332788584"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27241590",
-        "timebuildupdated": "1796762008",
-        "timeupdated": "1796762203"
+        "buildid": "27303235",
+        "timebuildupdated": "1796947888",
+        "timeupdated": "1796947888"
       }
     },
     "nocommonredists": "1"
@@ -303,6 +399,22 @@
   "ufs": {
     "maxnumfiles": "10",
     "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Pixelifact/Plinko Mining",

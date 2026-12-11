@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796871608,
-  "_history": [],
-  "_change_number": 42018903,
-  "_missing_token": true,
-  "_sha": "41adcf5d46bbd29efd2d8890ea3d975803438e4e",
-  "_size": 5043,
+  "_lastChecked": 1796968349,
+  "_history": [
+    {
+      "buildId": "27290163",
+      "branch": "public",
+      "timeUpdated": 1796912407,
+      "firstSeen": 1796968349,
+      "manifests": {
+        "3594971": {
+          "gid": "8006191355494387544",
+          "size": 95614556,
+          "download": 85675568
+        },
+        "3594972": {
+          "gid": "7883734469206182786",
+          "size": 105070508,
+          "download": 87541760
+        },
+        "3594973": {
+          "gid": "6088035321006419354",
+          "size": 94068083,
+          "download": 84987456
+        }
+      }
+    }
+  ],
+  "_change_number": 42061683,
+  "_missing_token": false,
+  "_sha": "7d043f89883f93f399a5cfff31bd91e6bb0a0738",
+  "_size": 7152,
   "appid": "3594970",
   "common": {
     "associations": {
@@ -20,13 +44,18 @@
     "category": {
       "category_2": "1",
       "category_22": "1",
-      "category_62": "1"
+      "category_23": "1",
+      "category_62": "1",
+      "category_68": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_80": "1"
     },
     "clienticon": "cb26131e7eca49ffc8b1897ecb3edb85d8e7a0d3",
     "clienttga": "ab2064b2bb5a67f4c24e5094d9ff2a511286140d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3594970",
     "genres": {
       "0": "25",
@@ -99,7 +128,7 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0bffd9838c2cacf1f4df2d85416067bf2c3b8700/capsule_231x87.jpg"
     },
@@ -172,7 +201,8 @@
         }
       }
     },
-    "store_asset_mtime": "1743533725",
+    "steam_release_date": "1796914892",
+    "store_asset_mtime": "1796908294",
     "store_tags": {
       "0": "454187",
       "1": "198631",
@@ -202,5 +232,110 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Fire & Brimstone",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "fire_brimstone.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "fire_brimstone",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "fire_brimstone.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65524",
+    "steamdecktouchscreen": "5"
+  },
+  "depots": {
+    "3594971": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "85675568",
+          "gid": "8006191355494387544",
+          "size": "95614556"
+        }
+      }
+    },
+    "3594972": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "87541760",
+          "gid": "7883734469206182786",
+          "size": "105070508"
+        }
+      }
+    },
+    "3594973": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "84987456",
+          "gid": "6088035321006419354",
+          "size": "94068083"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27290163",
+        "timebuildupdated": "1796912404",
+        "timeupdated": "1796912407"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "PUNKCAKE Délicieux",
+    "publisher": "PUNKCAKE Délicieux"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "PUNKCAKE Delicieux/Fire and Brimstone/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      },
+      "1": {
+        "addpath": ".local/share/PUNKCAKE Delicieux/Fire and Brimstone/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "save",
+        "pattern": "*.sav",
+        "root": "gameinstall"
+      }
+    }
+  }
 }
