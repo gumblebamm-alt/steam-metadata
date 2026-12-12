@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796968349,
-  "_history": [],
-  "_change_number": 42079322,
-  "_missing_token": true,
-  "_sha": "f30c072e8d924274107cd2d360de90ab9e4916b8",
-  "_size": 3603,
+  "_lastChecked": 1797054781,
+  "_history": [
+    {
+      "buildId": "27323542",
+      "branch": "public",
+      "timeUpdated": 1797010961,
+      "firstSeen": 1797054781,
+      "manifests": {
+        "3578081": {
+          "gid": "4722567784011763804",
+          "size": 485850591,
+          "download": 383504928
+        },
+        "3578082": {
+          "gid": "7847880759036262636",
+          "size": 548170292,
+          "download": 393977056
+        }
+      }
+    }
+  ],
+  "_change_number": 42124894,
+  "_missing_token": false,
+  "_sha": "8c51abbf67e6a26898c71b08cae202b9271b8b93",
+  "_size": 5415,
   "appid": "3578080",
   "common": {
     "associations": {
@@ -45,9 +64,9 @@
     "clienticon": "075a02ca3e0f3c12e0bfd6a40a320ea7e4b062b9",
     "clienttga": "6012ea81d68607ad0dfc5610e61f17101373c1fd",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3578080",
     "genres": {
       "0": "25",
@@ -119,14 +138,15 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "26dab3cb0bc8cf8d5945bb25f0b0726528e8a97d/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797012529",
     "store_asset_mtime": "1791235230",
     "store_tags": {
       "0": "1654",
-      "1": "597",
+      "1": "21",
       "10": "4252",
       "11": "5652",
       "12": "4791",
@@ -134,13 +154,13 @@
       "14": "3854",
       "15": "30358",
       "16": "7481",
-      "17": "42152",
-      "18": "1695",
-      "19": "10235",
-      "2": "21",
-      "3": "4726",
-      "4": "3834",
-      "5": "1685",
+      "17": "1695",
+      "18": "5900",
+      "19": "4305",
+      "2": "4726",
+      "3": "597",
+      "4": "1685",
+      "5": "3834",
       "6": "13577",
       "7": "4166",
       "8": "4975",
@@ -160,5 +180,102 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "WeeBoats",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "wee_boats.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "run.sh",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "steam_input/game_actions_3578080.vdf"
+  },
+  "depots": {
+    "3578081": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "383504928",
+          "gid": "4722567784011763804",
+          "size": "485850591"
+        }
+      }
+    },
+    "3578082": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "393977056",
+          "gid": "7847880759036262636",
+          "size": "548170292"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27323542",
+        "timebuildupdated": "1797010616",
+        "timeupdated": "1797010961"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Meejum Games",
+    "homepage": "https://wee.boats",
+    "publisher": "Meejum Games"
+  },
+  "ufs": {
+    "maxnumfiles": "30",
+    "quota": "50048576",
+    "savefiles": {
+      "0": {
+        "path": "WeeBoats",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "WeeBoats",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgDataHome"
+      },
+      "2": {
+        "path": "WeeBoats",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794598858,
+  "_lastChecked": 1797054780,
   "_history": [
     {
       "buildId": "26568700",
@@ -36,12 +36,48 @@
           "download": 82049232
         }
       }
+    },
+    {
+      "buildId": "27072606",
+      "branch": "insiders",
+      "timeUpdated": 1796312064,
+      "firstSeen": 1797054780,
+      "manifests": {
+        "3499791": {
+          "gid": "6238787909552559049",
+          "size": 17560132428,
+          "download": 6366007200
+        },
+        "3499792": {
+          "gid": "7666580065198932565",
+          "size": 95604173,
+          "download": 82049232
+        }
+      }
+    },
+    {
+      "buildId": "27072606",
+      "branch": "public",
+      "timeUpdated": 1796828507,
+      "firstSeen": 1797054780,
+      "manifests": {
+        "3499791": {
+          "gid": "6238787909552559049",
+          "size": 17560132428,
+          "download": 6366007200
+        },
+        "3499792": {
+          "gid": "7666580065198932565",
+          "size": 95604173,
+          "download": 82049232
+        }
+      }
     }
   ],
-  "_change_number": 40926846,
+  "_change_number": 42117412,
   "_missing_token": false,
-  "_sha": "4fdf98a5656f23bbdca9848d7e0e1f77301fe645",
-  "_size": 8911,
+  "_sha": "e4b72c1f1a8160f20f85cd376f1daaaa1fb87416",
+  "_size": 10284,
   "appid": "3499790",
   "common": {
     "aicontenttype": "1",
@@ -174,7 +210,7 @@
     "oslist": "windows",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "67",
+    "review_percentage": "66",
     "review_score": "5",
     "small_capsule": {
       "english": "9b9f8e8896417ae73ee60cffc30b069864163878/capsule_231x87.jpg"
@@ -228,8 +264,38 @@
         }
       }
     },
+    "steam_frame_compatibility": {
+      "category": "1",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1795008877",
+      "tested_build_id": "26655895",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamFrame_TestResult_UnsupportedGraphicsPerformance"
+        }
+      }
+    },
     "steam_release_date": "1794316672",
-    "store_asset_mtime": "1794576626",
+    "store_asset_mtime": "1797001435",
     "store_tags": {
       "0": "1676",
       "1": "9",
@@ -388,15 +454,25 @@
     },
     "3499791": {
       "manifests": {
+        "insiders": {
+          "download": "6366007200",
+          "gid": "6238787909552559049",
+          "size": "17560132428"
+        },
         "public": {
-          "download": "6358746112",
-          "gid": "5344143214458356103",
-          "size": "17549661212"
+          "download": "6366007200",
+          "gid": "6238787909552559049",
+          "size": "17560132428"
         }
       }
     },
     "3499792": {
       "manifests": {
+        "insiders": {
+          "download": "82049232",
+          "gid": "7666580065198932565",
+          "size": "95604173"
+        },
         "public": {
           "download": "82049232",
           "gid": "7666580065198932565",
@@ -405,24 +481,32 @@
       }
     },
     "branches": {
+      "insiders": {
+        "buildid": "27072606",
+        "description": "Preview of the next upcoming build",
+        "timebuildupdated": "1796164474",
+        "timeupdated": "1796312064"
+      },
       "public": {
-        "buildid": "26622409",
-        "timebuildupdated": "1794500902",
-        "timeupdated": "1794503971"
+        "buildid": "27072606",
+        "timebuildupdated": "1796164474",
+        "timeupdated": "1796828507"
       }
     },
     "hasdepotsindlc": "0",
-    "privatebranches": "1"
+    "privatebranches": "1",
+    "workshopdepot": "3499790"
   },
   "extended": {
     "deckresolutionoverride": "Default",
     "developer": "Oxide Games",
+    "gamemanualurl": "https://store.steampowered.com/manual/3499790/",
     "publisher": "Stardock Entertainment",
     "steammachineresolutionoverride": "Default"
   },
   "ufs": {
-    "maxnumfiles": "32",
-    "quota": "256000000",
+    "maxnumfiles": "100",
+    "quota": "10000000000",
     "savefiles": {
       "0": {
         "path": "{Steam3AccountID}",

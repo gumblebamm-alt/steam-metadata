@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796026699,
-  "_history": [],
-  "_change_number": 41642515,
-  "_missing_token": true,
-  "_sha": "3af95e76436bcfd06e38249cea9b5664735bb233",
-  "_size": 3829,
+  "_lastChecked": 1797054812,
+  "_history": [
+    {
+      "buildId": "27021633",
+      "branch": "public",
+      "timeUpdated": 1796008193,
+      "firstSeen": 1797054812,
+      "manifests": {
+        "5083421": {
+          "gid": "5086661813939892265",
+          "size": 488815123,
+          "download": 375910320
+        },
+        "5083422": {
+          "gid": "1003825132174898991",
+          "size": 551482212,
+          "download": 394027056
+        },
+        "5083423": {
+          "gid": "6763738306314168535",
+          "size": 453940191,
+          "download": 367525856
+        }
+      }
+    }
+  ],
+  "_change_number": 42124935,
+  "_missing_token": false,
+  "_sha": "3cc47134edc494e283a00de49ae1644b0a02d60b",
+  "_size": 6149,
   "appid": "5083420",
   "common": {
     "associations": {
@@ -33,15 +57,16 @@
     },
     "clienticon": "b092d7b3eb4ce35b85ba1025d15c11cc858e6177",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5083420",
     "genres": {
       "0": "1",
       "1": "4",
-      "2": "2",
-      "3": "37"
+      "2": "23",
+      "3": "2",
+      "4": "37"
     },
     "header_image": {
       "english": "76a85f1c95f8c0079cf27e630396b2b66e7eb7b5/header.jpg"
@@ -120,8 +145,8 @@
     "osarch": "",
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
-    "primary_genre": "2",
-    "releasestate": "prerelease",
+    "primary_genre": "37",
+    "releasestate": "released",
     "small_capsule": {
       "english": "02b017fafbdebd26b1d08f30c2e4ad15c7003c2c/capsule_231x87.jpg"
     },
@@ -134,8 +159,9 @@
       "12": "3877",
       "13": "1625",
       "14": "113",
-      "15": "3871",
-      "16": "3916",
+      "15": "492",
+      "16": "3871",
+      "17": "3916",
       "2": "6129",
       "3": "1664",
       "4": "9",
@@ -182,5 +208,123 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SEED STATE",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SEED STATE.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SEED STATE.app"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "SEED STATE.x86_64"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "controller_config/game_actions_5083420.vdf"
+  },
+  "depots": {
+    "5083421": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "375910320",
+          "gid": "5086661813939892265",
+          "size": "488815123"
+        }
+      }
+    },
+    "5083422": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "394027056",
+          "gid": "1003825132174898991",
+          "size": "551482212"
+        }
+      }
+    },
+    "5083423": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "367525856",
+          "gid": "6763738306314168535",
+          "size": "453940191"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27021633",
+        "timebuildupdated": "1796007343",
+        "timeupdated": "1796008193"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Dream Lake Games",
+    "isfreeapp": "1",
+    "publisher": "Dream Lake Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/SEED STATE",
+            "replace": "godot/app_userdata/SEED STATE"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/SEED STATE",
+        "pattern": "level_progress.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/SEED STATE",
+        "pattern": "stats.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795814170,
+  "_lastChecked": 1797054791,
   "_history": [
     {
       "buildId": "25805143",
@@ -106,10 +106,10 @@
       }
     }
   ],
-  "_change_number": 41573998,
+  "_change_number": 42091333,
   "_missing_token": false,
-  "_sha": "25f1686dbf893b5a9cd83892c4db92999136137f",
-  "_size": 6675,
+  "_sha": "2254cdb331ee558f5c98ecdd86538bd6f987bff6",
+  "_size": 7383,
   "appid": "4252340",
   "common": {
     "aicontenttype": "1",
@@ -221,7 +221,7 @@
     "osarch": "",
     "oscpu": "",
     "osextended": "",
-    "oslist": "windows,linux",
+    "oslist": "windows",
     "primary_genre": "37",
     "releasestate": "released",
     "review_percentage": "82",
@@ -230,13 +230,13 @@
       "english": "9230bd8ca0d7b18b6cce2c763ffb009449c1b06f/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "1",
+      "category": "2",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "0",
+        "non_deck_display_glyphs": "1",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-11.0-3RC",
+        "recommended_runtime": "proton-experimental",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
@@ -244,29 +244,49 @@
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "0",
+        "small_text": "1",
         "supported_input": "other"
       },
-      "steam_machine_compatibility": "1",
+      "steam_machine_compatibility": "2",
       "steam_machine_tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
         }
       },
-      "steamos_compatibility": "1",
+      "steamos_compatibility": "2",
       "steamos_tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
         }
       },
-      "test_timestamp": "1795187898",
-      "tested_build_id": "26596207",
+      "test_timestamp": "1796734420",
+      "tested_build_id": "26980010",
       "tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
@@ -278,15 +298,15 @@
       "10": "1685",
       "11": "701",
       "12": "128",
-      "13": "7481",
-      "14": "3839",
-      "15": "9204",
-      "16": "1697",
+      "13": "3839",
+      "14": "7481",
+      "15": "1697",
+      "16": "9204",
       "17": "10383",
       "18": "493",
       "19": "1775",
-      "2": "3859",
-      "3": "1695",
+      "2": "1695",
+      "3": "3859",
       "4": "4175",
       "5": "1100687",
       "6": "4191",
@@ -296,6 +316,9 @@
     },
     "supported_languages": {
       "english": {
+        "supported": "true"
+      },
+      "french": {
         "supported": "true"
       },
       "german": {
@@ -308,6 +331,9 @@
         "supported": "true"
       },
       "russian": {
+        "supported": "true"
+      },
+      "schinese": {
         "supported": "true"
       },
       "spanish": {

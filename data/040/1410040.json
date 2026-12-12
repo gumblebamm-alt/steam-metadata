@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794866463,
-  "_history": [],
-  "_change_number": 41003309,
-  "_missing_token": true,
-  "_sha": "198e77c30cbd7bba8f8339a11702dc36571bfb72",
-  "_size": 3210,
+  "_lastChecked": 1797054763,
+  "_history": [
+    {
+      "buildId": "27327053",
+      "branch": "public",
+      "timeUpdated": 1797023550,
+      "firstSeen": 1797054763,
+      "manifests": {
+        "1410041": {
+          "gid": "1995309420631356606",
+          "size": 1692894087,
+          "download": 1013601264
+        },
+        "1410042": {
+          "gid": "2298424413034257298",
+          "size": 1345794082,
+          "download": 958019664
+        },
+        "1410043": {
+          "gid": "4837503481224286689",
+          "size": 2415199919,
+          "download": 1050537136
+        }
+      }
+    }
+  ],
+  "_change_number": 42120345,
+  "_missing_token": false,
+  "_sha": "b020d1fd86884ed755969297be0dabc060fe3b44",
+  "_size": 5080,
   "appid": "1410040",
   "common": {
     "aicontenttype": "1",
@@ -31,7 +55,6 @@
     "clienttga": "3dd78b8e02d2901ce54d45695633844a0a3c6056",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1410040",
     "genres": {
       "0": "1",
@@ -104,10 +127,11 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c85f0b071f751a662ced9eda5f4ff3fbc22c6f28/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797024681",
     "store_asset_mtime": "1793766155",
     "store_tags": {
       "0": "19",
@@ -138,5 +162,101 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Necro-Matcher",
+    "launch": {
+      "0": {
+        "arguments": "--julia-args -t auto",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "bin\\Battler.exe",
+        "type": "default",
+        "workingdir": "bin\\"
+      },
+      "1": {
+        "arguments": "--julia-args -t auto",
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Battler.app",
+        "type": "default",
+        "workingdir": "Battler.app"
+      },
+      "2": {
+        "arguments": "--julia-args -t auto",
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "bin\\Battler",
+        "type": "default",
+        "workingdir": "bin\\"
+      }
+    },
+    "steamconfigurator3rdpartynative": "2",
+    "steamcontrollertemplateindex": "6",
+    "steamdecktouchscreen": "1",
+    "uselaunchcommandline": "1"
+  },
+  "depots": {
+    "1410041": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1013601264",
+          "gid": "1995309420631356606",
+          "size": "1692894087"
+        }
+      }
+    },
+    "1410042": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "958019664",
+          "gid": "2298424413034257298",
+          "size": "1345794082"
+        }
+      }
+    },
+    "1410043": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1050537136",
+          "gid": "4837503481224286689",
+          "size": "2415199919"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27327053",
+        "timebuildupdated": "1797020379",
+        "timeupdated": "1797023550"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Kyjor",
+    "homepage": "https://necromatcher.com/",
+    "publisher": "Kyjor"
+  }
 }

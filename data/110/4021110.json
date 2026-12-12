@@ -1,10 +1,57 @@
 {
-  "_lastChecked": 1796815062,
-  "_history": [],
-  "_change_number": 41918487,
-  "_missing_token": true,
-  "_sha": "ac78e29c980bb6d9f609e0e3ba051244623846f0",
-  "_size": 3938,
+  "_lastChecked": 1797054787,
+  "_history": [
+    {
+      "buildId": "27316784",
+      "branch": "experimental",
+      "timeUpdated": 1796993439,
+      "firstSeen": 1797054787,
+      "manifests": {
+        "4021111": {
+          "gid": "9112425831602125087",
+          "size": 464272993,
+          "download": 198609584
+        },
+        "4021112": {
+          "gid": "3538595088714212575",
+          "size": 441039778,
+          "download": 183120720
+        },
+        "5628810": {
+          "gid": "330696933436001563",
+          "size": 1437525,
+          "download": 842352
+        }
+      }
+    },
+    {
+      "buildId": "27316784",
+      "branch": "public",
+      "timeUpdated": 1797007043,
+      "firstSeen": 1797054787,
+      "manifests": {
+        "4021111": {
+          "gid": "9112425831602125087",
+          "size": 464272993,
+          "download": 198609584
+        },
+        "4021112": {
+          "gid": "3538595088714212575",
+          "size": 441039778,
+          "download": 183120720
+        },
+        "5628810": {
+          "gid": "330696933436001563",
+          "size": 1437525,
+          "download": 842352
+        }
+      }
+    }
+  ],
+  "_change_number": 42110925,
+  "_missing_token": false,
+  "_sha": "bdcb7cb34953e2dedddc12cd89cff9692eed2609",
+  "_size": 6222,
   "appid": "4021110",
   "common": {
     "associations": {
@@ -37,9 +84,9 @@
     "clienticns": "a5eca25d6beecc85f5bad6ff52d3721ba77be714",
     "clienticon": "84e4d6fc589c233a1c7fda61b85631d5d0e342ab",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4021110",
     "genres": {
       "0": "4",
@@ -125,11 +172,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c1b7b6191d14394e2ab9f54c167c06639fa91388/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1793514830",
+    "steam_release_date": "1797008411",
+    "store_asset_mtime": "1796964916",
     "store_tags": {
       "0": "560542",
       "1": "255534",
@@ -186,5 +234,121 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Factory Time",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "factory-time.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "--no-sandbox",
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "factory-time",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4021111": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "experimental": {
+          "download": "198609584",
+          "gid": "9112425831602125087",
+          "size": "464272993"
+        },
+        "public": {
+          "download": "198609584",
+          "gid": "9112425831602125087",
+          "size": "464272993"
+        }
+      }
+    },
+    "4021112": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "experimental": {
+          "download": "183120720",
+          "gid": "3538595088714212575",
+          "size": "441039778"
+        },
+        "public": {
+          "download": "183120720",
+          "gid": "3538595088714212575",
+          "size": "441039778"
+        }
+      }
+    },
+    "5628810": {
+      "dlcappid": "5628810",
+      "manifests": {
+        "experimental": {
+          "download": "842352",
+          "gid": "330696933436001563",
+          "size": "1437525"
+        },
+        "public": {
+          "download": "842352",
+          "gid": "330696933436001563",
+          "size": "1437525"
+        }
+      }
+    },
+    "branches": {
+      "experimental": {
+        "buildid": "27316784",
+        "description": "Experimental",
+        "timebuildupdated": "1796993439",
+        "timeupdated": "1796993439"
+      },
+      "public": {
+        "buildid": "27316784",
+        "timebuildupdated": "1796993439",
+        "timeupdated": "1797007043"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Denis Zholob",
+    "dlcavailableonstore": "1",
+    "homepage": "https://factorytimegame.com/",
+    "listofdlc": "5628810",
+    "publisher": "Denis Zholob"
+  },
+  "ufs": {
+    "maxnumfiles": "2000",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": ".config",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "1": {
+        "path": "factory-time/saves",
+        "pattern": "*.txt",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "factory-time/saves",
+        "pattern": "*.jpg",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

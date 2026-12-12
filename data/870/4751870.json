@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1795419344,
+  "_lastChecked": 1797054802,
   "_history": [
+    {
+      "buildId": "27328269",
+      "branch": "public",
+      "timeUpdated": 1797024052,
+      "firstSeen": 1797054802,
+      "manifests": {
+        "4751871": {
+          "gid": "1583100160968660130",
+          "size": 1073397084,
+          "download": 743795264
+        },
+        "4751872": {
+          "gid": "5589578351809836450",
+          "size": 1262259595,
+          "download": 805355072
+        }
+      }
+    },
     {
       "buildId": "26732766",
       "branch": "public",
@@ -72,30 +90,12 @@
           "download": 979876912
         }
       }
-    },
-    {
-      "buildId": "25293446",
-      "branch": "public",
-      "timeUpdated": 1789365304,
-      "firstSeen": 1789372454,
-      "manifests": {
-        "4751871": {
-          "gid": "1314358060196795880",
-          "size": 1196011346,
-          "download": 915221072
-        },
-        "4751872": {
-          "gid": "137033805923881229",
-          "size": 1373473503,
-          "download": 973352496
-        }
-      }
     }
   ],
-  "_change_number": 41371491,
+  "_change_number": 42125379,
   "_missing_token": false,
-  "_sha": "7d1fc8c4cdb2e52f8dc6bca380cdce2d56a0fc82",
-  "_size": 6910,
+  "_sha": "9c785d9b80387ef84d9ebf388ef90c73617d4b53",
+  "_size": 7366,
   "appid": "4751870",
   "common": {
     "aicontenttype": "1",
@@ -111,6 +111,7 @@
     },
     "category": {
       "category_2": "1",
+      "category_23": "1",
       "category_62": "1",
       "category_65": "1",
       "category_74": "1",
@@ -410,9 +411,9 @@
     "4751871": {
       "manifests": {
         "public": {
-          "download": "1290823824",
-          "gid": "4044583722254080676",
-          "size": "1646785489"
+          "download": "743795264",
+          "gid": "1583100160968660130",
+          "size": "1073397084"
         }
       }
     },
@@ -424,17 +425,17 @@
       },
       "manifests": {
         "public": {
-          "download": "1350365808",
-          "gid": "4040088406171758915",
-          "size": "1830226898"
+          "download": "805355072",
+          "gid": "5589578351809836450",
+          "size": "1262259595"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26732766",
-        "timebuildupdated": "1794925528",
-        "timeupdated": "1794925528"
+        "buildid": "27328269",
+        "timebuildupdated": "1797024052",
+        "timeupdated": "1797024052"
       }
     }
   },
@@ -442,5 +443,30 @@
     "developer": "Recep Cinet",
     "homepage": "https://utopicgames.com",
     "publisher": "Utopic Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "save",
+            "replace": "Play and Learn English/save"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "save",
+        "pattern": "*.rmmzsave",
+        "root": "gameinstall"
+      }
+    }
   }
 }

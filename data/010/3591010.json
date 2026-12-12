@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796456623,
-  "_history": [],
-  "_change_number": 41847212,
-  "_missing_token": true,
-  "_sha": "99fa47fe64f5cae91767454cc3b4f16ad5fd50c9",
-  "_size": 6549,
+  "_lastChecked": 1797054781,
+  "_history": [
+    {
+      "buildId": "27273346",
+      "branch": "public",
+      "timeUpdated": 1796857759,
+      "firstSeen": 1797054781,
+      "manifests": {
+        "3591011": {
+          "gid": "6762521143364055561",
+          "size": 295431846,
+          "download": 235598896
+        },
+        "3591012": {
+          "gid": "8807031448350971461",
+          "size": 287964230,
+          "download": 236550144
+        }
+      }
+    }
+  ],
+  "_change_number": 42117306,
+  "_missing_token": false,
+  "_sha": "236e37887ea449b2404daa3048296d5d4e186f26",
+  "_size": 8417,
   "appid": "3591010",
   "common": {
     "aicontenttype": "1",
@@ -30,8 +49,8 @@
     "clienticon": "ff26afd5e9589feb1128e8147f917fee265ac7ab",
     "clienttga": "0c227001d5a6f8e767423f48c93e3bbbd3f0190d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3591010",
     "genres": {
       "0": "28",
@@ -104,10 +123,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "31243eba704ceb8de73d9103cfd4ed13cb2ef744/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1796414602",
     "store_tags": {
       "0": "599",
@@ -315,5 +335,103 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Sea Drillers",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Play Sea Drillers",
+        "description_loc": {
+          "english": "Play Sea Drillers"
+        },
+        "executable": "SeaDrillers.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Play Sea Drillers",
+        "description_loc": {
+          "english": "Play Sea Drillers"
+        },
+        "executable": "SeaDrillers.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3591011": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "235598896",
+          "gid": "6762521143364055561",
+          "size": "295431846"
+        }
+      }
+    },
+    "3591012": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "236550144",
+          "gid": "8807031448350971461",
+          "size": "287964230"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27273346",
+        "timebuildupdated": "1796857708",
+        "timeupdated": "1796857759"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "3591010"
+  },
+  "extended": {
+    "developer": "Marian Studios",
+    "publisher": "Marian Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "500000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SeaDrillers/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "SeaDrillers/saves",
+        "pattern": "*.png",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

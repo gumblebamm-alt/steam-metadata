@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796772841,
-  "_history": [],
-  "_change_number": 41886482,
-  "_missing_token": true,
-  "_sha": "ea681651624e861d4765d104f13fea727659a4e5",
-  "_size": 5484,
+  "_lastChecked": 1797054808,
+  "_history": [
+    {
+      "buildId": "27159495",
+      "branch": "public",
+      "timeUpdated": 1796437241,
+      "firstSeen": 1797054808,
+      "manifests": {
+        "4966171": {
+          "gid": "8547819535065313992",
+          "size": 188032698,
+          "download": 54919888
+        },
+        "4966172": {
+          "gid": "612179872883048989",
+          "size": 288722478,
+          "download": 80417552
+        }
+      }
+    }
+  ],
+  "_change_number": 42096891,
+  "_missing_token": false,
+  "_sha": "48de4d0e2e750f59d1b18ebf537dcb54bffbd95d",
+  "_size": 7610,
   "appid": "4966170",
   "common": {
     "associations": {
@@ -25,8 +44,8 @@
     },
     "clienticon": "c5f52ae8d482515a965af6da354f5cdf27ced0f4",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4966170",
     "genres": {
       "0": "4",
@@ -129,13 +148,14 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c2804d6fa3e879c982cd7b6638a5a9cd1aa9d01b/capsule_231x87.jpg",
       "japanese": "c16c8ff0a47f402d0623b145d897c5fd4550b4c0/capsule_231x87_japanese.jpg",
       "koreana": "8247126464cd50c9651b5d0428db242d55cf59ba/capsule_231x87_koreana.jpg",
       "schinese": "1b10b052bdb57eed93cd8feb99412212a2398d3f/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1796983981",
     "store_asset_mtime": "1796019078",
     "store_tags": {
       "0": "597",
@@ -184,5 +204,117 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Unbox Super Card",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "UnboxSuperCard.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "UnboxSuperCard.exe"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "UnboxSuperCard.app"
+      }
+    }
+  },
+  "depots": {
+    "4966171": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "54919888",
+          "gid": "8547819535065313992",
+          "size": "188032698"
+        }
+      }
+    },
+    "4966172": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "80417552",
+          "gid": "612179872883048989",
+          "size": "288722478"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27159495",
+        "timebuildupdated": "1796436955",
+        "timeupdated": "1796437241"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": " Althea Games",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5563700,5563710",
+    "publisher": " Althea Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "AltheaGames/Unbox Super Card"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "WinAppDataLocalLow"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "AltheaGames/Unbox Super Card"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "MacAppSupport"
+      },
+      "2": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "unity3d/AltheaGames/Unbox Super Card"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SavesDir",
+        "pattern": "*.json",
+        "root": "gameinstall"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

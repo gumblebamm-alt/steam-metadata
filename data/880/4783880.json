@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795478016,
+  "_lastChecked": 1797054803,
   "_history": [
     {
       "buildId": "25110124",
@@ -26,12 +26,35 @@
           "download": 274278944
         }
       }
+    },
+    {
+      "buildId": "27191933",
+      "branch": "public",
+      "timeUpdated": 1796604129,
+      "firstSeen": 1797054803,
+      "manifests": {
+        "4783881": {
+          "gid": "2916941236952939858",
+          "size": 673885738,
+          "download": 321646928
+        },
+        "4783882": {
+          "gid": "7629600547242661995",
+          "size": 671155466,
+          "download": 319469936
+        },
+        "4783883": {
+          "gid": "3540478553808346187",
+          "size": 691186094,
+          "download": 329422544
+        }
+      }
     }
   ],
-  "_change_number": 41393645,
+  "_change_number": 41908045,
   "_missing_token": false,
-  "_sha": "b50bf84ec9a88ef5bcb0c63511431114ccd02d99",
-  "_size": 3614,
+  "_sha": "1c5ece850b4239339bb53832a82a1eeb7e7f54b4",
+  "_size": 4384,
   "appid": "4783880",
   "common": {
     "aicontenttype": "1",
@@ -127,8 +150,9 @@
     },
     "name": "Wild Magic",
     "osarch": "",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,macos,linux",
     "primary_genre": "1",
     "releasestate": "released",
     "small_capsule": {
@@ -165,7 +189,22 @@
     "installdir": "Wild Magic",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Wild Magic.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Wild Magic Linux Build.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Wild Magic_Mac.app"
       }
     },
     "steamcontrollertemplateindex": "2",
@@ -173,21 +212,49 @@
   },
   "depots": {
     "4783881": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "274278944",
-          "gid": "2571686985240803457",
-          "size": "599607629"
+          "download": "321646928",
+          "gid": "2916941236952939858",
+          "size": "673885738"
+        }
+      }
+    },
+    "4783882": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "319469936",
+          "gid": "7629600547242661995",
+          "size": "671155466"
+        }
+      }
+    },
+    "4783883": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "329422544",
+          "gid": "3540478553808346187",
+          "size": "691186094"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26712312",
-        "timebuildupdated": "1794860356",
-        "timeupdated": "1794860393"
+        "buildid": "27191933",
+        "timebuildupdated": "1796602611",
+        "timeupdated": "1796604129"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "Phoenixflare1579",

@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796968389,
-  "_history": [],
-  "_change_number": 42089233,
-  "_missing_token": true,
-  "_sha": "b72e7c370351f4d60e940f7d7d289cb619588835",
-  "_size": 3777,
+  "_lastChecked": 1797054816,
+  "_history": [
+    {
+      "buildId": "27329015",
+      "branch": "public",
+      "timeUpdated": 1797026347,
+      "firstSeen": 1797054816,
+      "manifests": {
+        "5273551": {
+          "gid": "7504904835479395378",
+          "size": 6618613316,
+          "download": 6446563952
+        }
+      }
+    }
+  ],
+  "_change_number": 42121352,
+  "_missing_token": false,
+  "_sha": "78c2af27d044075099d39515624bd4da29649095",
+  "_size": 5213,
   "appid": "5273550",
   "common": {
     "aicontenttype": "1",
@@ -33,9 +47,9 @@
     },
     "clienticon": "eb16c37b9303c35a1d9e794ca79be6d9f15ce435",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5273550",
     "genres": {
       "0": "25",
@@ -117,10 +131,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "69f927c7a6ad2f724bb4f31044739b3da0012841/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797007322",
     "store_asset_mtime": "1796677976",
     "store_tags": {
       "0": "3834",
@@ -176,5 +191,68 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Ecos de Valdrenne",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "EcosDeValdrenne.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Ecos de Valdrenne — Compatibility Mode (older PCs)",
+        "description_loc": {
+          "english": "Ecos de Valdrenne — Compatibility Mode (older PCs)",
+          "latam": "Ecos de Valdrenne — Modo compatible (equipos antiguos)",
+          "spanish": "Ecos de Valdrenne — Modo compatible (equipos antiguos)"
+        },
+        "executable": "compatible\\EcosDeValdrenne.exe",
+        "type": "option1"
+      }
+    }
+  },
+  "depots": {
+    "5273551": {
+      "manifests": {
+        "public": {
+          "download": "6446563952",
+          "gid": "7504904835479395378",
+          "size": "6618613316"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27329015",
+        "timebuildupdated": "1797026302",
+        "timeupdated": "1797026347"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Manuel Manzano",
+    "homepage": "https://ecosdevaldrenne.com",
+    "publisher": "Manuel Manzano"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "EcosValdrenneCenitalCompleto",
+        "pattern": "savegame*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

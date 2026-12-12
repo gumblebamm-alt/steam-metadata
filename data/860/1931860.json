@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1795477977,
-  "_history": [],
-  "_change_number": 41380499,
-  "_missing_token": true,
-  "_sha": "e9ad310798899d7905766b1182640eedfbcb3261",
-  "_size": 3436,
+  "_lastChecked": 1797054767,
+  "_history": [
+    {
+      "buildId": "27260420",
+      "branch": "demo",
+      "timeUpdated": 1796823409,
+      "firstSeen": 1797054767,
+      "manifests": {
+        "1931861": {
+          "gid": "2563488397308612617",
+          "size": 883681599,
+          "download": 682266208
+        }
+      }
+    },
+    {
+      "buildId": "27283237",
+      "branch": "public",
+      "timeUpdated": 1796893791,
+      "firstSeen": 1797054767,
+      "manifests": {
+        "1931861": {
+          "gid": "8425557000319439521",
+          "size": 883681599,
+          "download": 682266176
+        }
+      }
+    }
+  ],
+  "_change_number": 42092515,
+  "_missing_token": false,
+  "_sha": "e54e28e4a92c686717950267873f6ccf277b3561",
+  "_size": 4821,
   "appid": "1931860",
   "common": {
     "associations": {
@@ -41,9 +68,9 @@
     "clienticon": "de94417a94830084cb9d463292f11e3f953b5286",
     "clienttga": "37aba066aa67872ea196857ac353fcbb6f7b1e7a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1931860",
     "genres": {
       "0": "9"
@@ -113,10 +140,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "9",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0ce429da8780c00efe6806cd0b7568a75daea775/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796976018",
     "store_asset_mtime": "1795427205",
     "store_tags": {
       "0": "7368",
@@ -168,5 +196,73 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "OctaRace",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "OctaRace.exe",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "1931861": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "demo": {
+          "download": "682266208",
+          "gid": "2563488397308612617",
+          "size": "883681599"
+        },
+        "public": {
+          "download": "682266176",
+          "gid": "8425557000319439521",
+          "size": "883681599"
+        }
+      }
+    },
+    "branches": {
+      "demo": {
+        "buildid": "27260420",
+        "description": "Demo version",
+        "timebuildupdated": "1796823409",
+        "timeupdated": "1796823409"
+      },
+      "public": {
+        "buildid": "27283237",
+        "timebuildupdated": "1796893768",
+        "timeupdated": "1796893791"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Pixel Almost Perfect",
+    "homepage": "https://octarace.com/",
+    "publisher": "PixelHeart"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Pixel Almost Perfect/OctaRace",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Pixel Almost Perfect/OctaRace",
+        "pattern": "*.ini",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

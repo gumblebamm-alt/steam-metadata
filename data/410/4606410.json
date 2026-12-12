@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796871631,
-  "_history": [],
-  "_change_number": 42026003,
-  "_missing_token": true,
-  "_sha": "d3592c72da45c0646965de8528050e31b0a350e8",
-  "_size": 3312,
+  "_lastChecked": 1797054799,
+  "_history": [
+    {
+      "buildId": "27317190",
+      "branch": "public",
+      "timeUpdated": 1796994581,
+      "firstSeen": 1797054799,
+      "manifests": {
+        "4606411": {
+          "gid": "6060689167277277686",
+          "size": 635681277,
+          "download": 215740704
+        }
+      }
+    }
+  ],
+  "_change_number": 42102947,
+  "_missing_token": false,
+  "_sha": "123bfc11591136c65e45329be72a265c34015ee3",
+  "_size": 4763,
   "appid": "4606410",
   "common": {
     "associations": {
@@ -36,8 +50,8 @@
     },
     "clienticon": "6d4f7befeaad1961005fb28794c0304ba5a1d497",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4606410",
     "genres": {
       "0": "4",
@@ -114,10 +128,11 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d5bd05b5a25ee9e6fc0a5b152703259ece59ff86/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796995223",
     "store_asset_mtime": "1795533753",
     "store_tags": {
       "0": "9",
@@ -150,5 +165,84 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Waste No Space",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "WIN/WasteNoSpace.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "LINUX/WasteNoSpace.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "MAC/WasteNoSpace.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4606411": {
+      "manifests": {
+        "public": {
+          "download": "215740704",
+          "gid": "6060689167277277686",
+          "size": "635681277"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27317190",
+        "timebuildupdated": "1796994560",
+        "timeupdated": "1796994581"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Ximossi",
+    "publisher": "Uranium Candy"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "50000000",
+    "savefiles": {
+      "0": {
+        "path": "WasteNoSpaceGame",
+        "pattern": "*.wns",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "WasteNoSpaceGame",
+        "pattern": "*.wns",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "2": {
+        "path": ".local/share/WasteNoSpaceGame",
+        "pattern": "*.wns",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxHome"
+      }
+    }
+  }
 }

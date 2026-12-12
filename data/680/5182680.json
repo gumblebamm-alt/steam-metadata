@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796968388,
+  "_lastChecked": 1797054815,
   "_history": [
     {
       "buildId": "27308756",
@@ -13,12 +13,25 @@
           "download": 1661134112
         }
       }
+    },
+    {
+      "buildId": "27335749",
+      "branch": "public",
+      "timeUpdated": 1797054399,
+      "firstSeen": 1797054815,
+      "manifests": {
+        "5182681": {
+          "gid": "3775266100502157022",
+          "size": 1897562872,
+          "download": 1670074960
+        }
+      }
     }
   ],
-  "_change_number": 42089474,
+  "_change_number": 42131144,
   "_missing_token": false,
-  "_sha": "0f2a27886163084b8cff1456c96d989290ac71d9",
-  "_size": 4874,
+  "_sha": "c266f7996721f76da0d963a114f4eb894627ba9f",
+  "_size": 5656,
   "appid": "5182680",
   "common": {
     "associations": {
@@ -34,6 +47,7 @@
     "category": {
       "category_2": "1",
       "category_22": "1",
+      "category_23": "1",
       "category_25": "1",
       "category_28": "1",
       "category_55": "1",
@@ -218,6 +232,22 @@
           "osarch": "64",
           "oslist": "windows"
         },
+        "description": "Play (DirectX 12, recommended)",
+        "description_loc": {
+          "english": "Play (DirectX 12, recommended)"
+        },
+        "executable": "CashAndStash.exe"
+      },
+      "1": {
+        "arguments": "-dx11",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "DirectX 11 (compatibility mode)",
+        "description_loc": {
+          "english": "DirectX 11 (compatibility mode)"
+        },
         "executable": "CashAndStash.exe"
       }
     }
@@ -233,22 +263,38 @@
     "5182681": {
       "manifests": {
         "public": {
-          "download": "1661134112",
-          "gid": "6850929824084273197",
-          "size": "1882716739"
+          "download": "1670074960",
+          "gid": "3775266100502157022",
+          "size": "1897562872"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27308756",
-        "timebuildupdated": "1796968011",
-        "timeupdated": "1796968050"
+        "buildid": "27335749",
+        "timebuildupdated": "1797054375",
+        "timeupdated": "1797054399"
       }
     }
   },
   "extended": {
     "developer": "Castaways Games",
     "publisher": "Castaways Games"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "CashAndStash/Saved/SaveGames",
+        "pattern": "CashStash*.sav",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "CashAndStash/Saved/SaveGames",
+        "pattern": "EnhancedInputUserSettings.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
   }
 }

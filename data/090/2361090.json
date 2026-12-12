@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1792155350,
-  "_history": [],
-  "_change_number": 39893123,
-  "_missing_token": true,
-  "_sha": "08459dff94a866a915bb67d7954523495fd5040d",
-  "_size": 3501,
+  "_lastChecked": 1797054770,
+  "_history": [
+    {
+      "buildId": "26790692",
+      "branch": "internal",
+      "timeUpdated": 1795107420,
+      "firstSeen": 1797054770,
+      "manifests": {
+        "2361091": {
+          "gid": "1812668108822259165",
+          "size": 790447023,
+          "download": 544760512
+        },
+        "2361092": {
+          "gid": "2369315335671883384",
+          "size": 940701181,
+          "download": 613909472
+        }
+      }
+    },
+    {
+      "buildId": "27334541",
+      "branch": "public",
+      "timeUpdated": 1797047696,
+      "firstSeen": 1797054770,
+      "manifests": {
+        "2361091": {
+          "gid": "484726636890576397",
+          "size": 791605937,
+          "download": 545876096
+        },
+        "2361092": {
+          "gid": "5015820250043880317",
+          "size": 941749255,
+          "download": 615019264
+        }
+      }
+    }
+  ],
+  "_change_number": 42129414,
+  "_missing_token": false,
+  "_sha": "3e695f44652a118b35da595f93a24753932c3aee",
+  "_size": 4992,
   "appid": "2361090",
   "common": {
     "aicontenttype": "1",
@@ -31,13 +68,13 @@
     "clienticon": "3c36fe0485d72c759f47c511407382d327d9ddf1",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2361090",
     "genres": {
       "0": "25",
       "1": "4",
       "2": "23",
-      "3": "3"
+      "3": "3",
+      "4": "70"
     },
     "header_image": {
       "english": "733ce7098fb4148adb8bcbf3e56048161c261402/header.jpg"
@@ -110,11 +147,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "615226ddbdfd7c3c6bc01dc8cc2fba18d74f06db/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1792137444",
+    "store_asset_mtime": "1795103267",
     "store_tags": {
       "0": "42804",
       "1": "723991",
@@ -159,5 +196,82 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Starcore Survivor",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Play Starcore Survivor",
+        "description_loc": {
+          "english": "Play Starcore Survivor"
+        },
+        "executable": "StarcoreSurvivor.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Starcore Survivor.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "2361091": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "internal": {
+          "download": "544760512",
+          "gid": "1812668108822259165",
+          "size": "790447023"
+        },
+        "public": {
+          "download": "545876096",
+          "gid": "484726636890576397",
+          "size": "791605937"
+        }
+      }
+    },
+    "2361092": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "internal": {
+          "download": "613909472",
+          "gid": "2369315335671883384",
+          "size": "940701181"
+        },
+        "public": {
+          "download": "615019264",
+          "gid": "5015820250043880317",
+          "size": "941749255"
+        }
+      }
+    },
+    "branches": {
+      "internal": {
+        "buildid": "26790692",
+        "description": "Internal QA - 0.1.0-pre.29",
+        "timebuildupdated": "1795107342",
+        "timeupdated": "1795107420"
+      },
+      "public": {
+        "buildid": "27334541",
+        "timebuildupdated": "1797047533",
+        "timeupdated": "1797047696"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Starseek",
+    "publisher": "Starseek"
+  }
 }
