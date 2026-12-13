@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1796630714,
-  "_history": [],
-  "_change_number": 41910756,
-  "_missing_token": true,
-  "_sha": "e459b8112037f8b5f3ad475fdb70ec2653b10e4b",
-  "_size": 3093,
+  "_lastChecked": 1797135855,
+  "_history": [
+    {
+      "buildId": "26907570",
+      "branch": "public",
+      "timeUpdated": 1795567117,
+      "firstSeen": 1797135855,
+      "manifests": {
+        "5094091": {
+          "gid": "8847734804554909047",
+          "size": 250840059,
+          "download": 118042576
+        }
+      }
+    },
+    {
+      "buildId": "26907570",
+      "branch": "staging",
+      "timeUpdated": 1795564715,
+      "firstSeen": 1797135855,
+      "manifests": {
+        "5094091": {
+          "gid": "8847734804554909047",
+          "size": 250840059,
+          "download": 118042576
+        }
+      }
+    }
+  ],
+  "_change_number": 42150756,
+  "_missing_token": false,
+  "_sha": "d971af45fdc365e4bfba40e2ce5b21020bc313e4",
+  "_size": 4258,
   "appid": "5094090",
   "common": {
     "associations": {
@@ -25,7 +52,6 @@
     "clienticon": "4417a4ca8c215dfcde0240cfe862ff3822df085f",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5094090",
     "genres": {
       "0": "25",
@@ -98,10 +124,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "37",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3845c963f1d91c5b447b1b6663279a92919ec9f9/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797112011",
     "store_asset_mtime": "1794634933",
     "store_tags": {
       "0": "21",
@@ -134,5 +161,63 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Swarmkeeper",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "StandaloneWindows64.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5094091": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "118042576",
+          "gid": "8847734804554909047",
+          "size": "250840059"
+        },
+        "staging": {
+          "download": "118042576",
+          "gid": "8847734804554909047",
+          "size": "250840059"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "26907570",
+        "timebuildupdated": "1795564715",
+        "timeupdated": "1795567117"
+      },
+      "staging": {
+        "buildid": "26907570",
+        "description": "For internal testing before setting live on default branch",
+        "timebuildupdated": "1795564715",
+        "timeupdated": "1795564715"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Honeycomb Collective",
+    "isfreeapp": "1",
+    "publisher": "Honeycomb Collective"
+  }
 }

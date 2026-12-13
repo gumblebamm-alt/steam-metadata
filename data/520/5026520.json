@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1794768701,
-  "_history": [],
-  "_change_number": 40978676,
-  "_missing_token": true,
-  "_sha": "5fe5bf75731973b9e523bcd10e0f8f223cb1a0d7",
-  "_size": 3674,
+  "_lastChecked": 1797135853,
+  "_history": [
+    {
+      "buildId": "27341913",
+      "branch": "public",
+      "timeUpdated": 1797086337,
+      "firstSeen": 1797135853,
+      "manifests": {
+        "5026521": {
+          "gid": "6473807273134795212",
+          "size": 1382665535,
+          "download": 1129461040
+        },
+        "5026522": {
+          "gid": "3879611704792930123",
+          "size": 1347449167,
+          "download": 1113833632
+        }
+      }
+    }
+  ],
+  "_change_number": 42145861,
+  "_missing_token": false,
+  "_sha": "8a82e14365e88db7dddfbe41fad00687a7d034b5",
+  "_size": 5217,
   "appid": "5026520",
   "common": {
     "aicontenttype": "1",
@@ -26,8 +45,8 @@
     },
     "clienticon": "49c4d2b1b2051a2a1de5811951c40c29db699a50",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5026520",
     "genres": {
       "0": "23",
@@ -110,11 +129,12 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f4f1703b08bd7c03c63340f327730daeb80939c8/capsule_231x87.jpg",
       "greek": "4536ee45e24a578c41d6c3a731b8024f973fd619/capsule_231x87_greek.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1794765687",
     "store_tags": {
       "0": "599",
@@ -144,5 +164,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "POLIS",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "ΠΟΛΙΣ.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "ΠΟΛΙΣ.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5026521": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1129461040",
+          "gid": "6473807273134795212",
+          "size": "1382665535"
+        }
+      }
+    },
+    "5026522": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1113833632",
+          "gid": "3879611704792930123",
+          "size": "1347449167"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27341913",
+        "timebuildupdated": "1797086175",
+        "timeupdated": "1797086337"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Afterwork Studio",
+    "gamemanualurl": "https://store.steampowered.com/manual/5026520/",
+    "homepage": "https://afterworkstudio.gr/en/polis/",
+    "publisher": "Afterwork Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "200000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "polis/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

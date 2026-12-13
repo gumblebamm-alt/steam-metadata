@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1795642887,
-  "_history": [],
-  "_change_number": 41463076,
-  "_missing_token": true,
-  "_sha": "cb0c36a0c010a5428521ed384fde79eb62b1cced",
-  "_size": 3165,
+  "_lastChecked": 1797135853,
+  "_history": [
+    {
+      "buildId": "26917239",
+      "branch": "public",
+      "timeUpdated": 1795601425,
+      "firstSeen": 1797135853,
+      "manifests": {
+        "4994861": {
+          "gid": "8074722606084888622",
+          "size": 353876306,
+          "download": 144773440
+        }
+      }
+    }
+  ],
+  "_change_number": 42156947,
+  "_missing_token": false,
+  "_sha": "96115e5a103adbde2b1beaddb000e3932f228eb2",
+  "_size": 4991,
   "appid": "4994860",
   "common": {
     "aicontenttype": "1",
@@ -26,6 +40,7 @@
     },
     "clienticon": "82b9800fd628b052b6397125a1defa4b85874496",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "4",
@@ -37,7 +52,14 @@
       "2": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
+    "eulas": {
+      "0": {
+        "id": "4994860_eula_0",
+        "name": "Strip Club Empire EULA",
+        "url": "https://store.steampowered.com/eula/4994860_eula_0",
+        "version": "1"
+      }
+    },
     "gameid": "4994860",
     "genres": {
       "0": "23",
@@ -111,7 +133,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
     "small_capsule": {
       "english": "89f83bd1f85b46943ab93cca867a6e7373e0355f/capsule_231x87.jpg"
@@ -146,5 +168,88 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Strip Club Empire",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SCE.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4994861": {
+      "manifests": {
+        "public": {
+          "download": "144773440",
+          "gid": "8074722606084888622",
+          "size": "353876306"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26917239",
+        "timebuildupdated": "1795601422",
+        "timeupdated": "1795601425"
+      }
+    }
+  },
+  "extended": {
+    "developer": "iCandy Games",
+    "homepage": "https://stripclubempire.com",
+    "publisher": "iCandy Games"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Icandy Games/SCE/Saves",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Icandy Games/SCE/Saves",
+        "pattern": "*.info",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Icandy Games/SCE/Saves",
+        "pattern": "*.jpg",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "Icandy Games/SCE/Saves/Sandbox",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "Icandy Games/SCE/Saves/Sandbox",
+        "pattern": "*.info",
+        "root": "WinAppDataLocalLow"
+      },
+      "5": {
+        "path": "Icandy Games/SCE/Saves/Sandbox",
+        "pattern": "*.jpg",
+        "root": "WinAppDataLocalLow"
+      },
+      "6": {
+        "path": "Icandy Games/SCE",
+        "pattern": "campaign_unlocks.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

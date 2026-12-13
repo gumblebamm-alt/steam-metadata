@@ -1,6 +1,19 @@
 {
-  "_lastChecked": 1795072998,
+  "_lastChecked": 1797135827,
   "_history": [
+    {
+      "buildId": "27351883",
+      "branch": "experimental",
+      "timeUpdated": 1797131032,
+      "firstSeen": 1797135827,
+      "manifests": {
+        "1726531": {
+          "gid": "561698805037210541",
+          "size": 7591199013,
+          "download": 5794213872
+        }
+      }
+    },
     {
       "buildId": "26777748",
       "branch": "experimental",
@@ -54,19 +67,6 @@
       }
     },
     {
-      "buildId": "25349440",
-      "branch": "experimental",
-      "timeUpdated": 1789572512,
-      "firstSeen": 1789579156,
-      "manifests": {
-        "1726531": {
-          "gid": "5007570751782060552",
-          "size": 7636312046,
-          "download": 5665894608
-        }
-      }
-    },
-    {
       "buildId": "8569533",
       "branch": "maid_branch",
       "timeUpdated": 1723318581,
@@ -102,6 +102,19 @@
           "gid": "7212815138075952655",
           "size": 1575037629,
           "download": 309934944
+        }
+      }
+    },
+    {
+      "buildId": "27346687",
+      "branch": "public",
+      "timeUpdated": 1797106695,
+      "firstSeen": 1797135827,
+      "manifests": {
+        "1726531": {
+          "gid": "919494368595103992",
+          "size": 7591211301,
+          "download": 5794156416
         }
       }
     },
@@ -145,10 +158,10 @@
       }
     }
   ],
-  "_change_number": 41252384,
+  "_change_number": 42156303,
   "_missing_token": false,
-  "_sha": "61062fbc19cb1c00589b3c5c614aaca1d43ddb46",
-  "_size": 8324,
+  "_sha": "ae68b7f74f14ff7bdd14f8c66013acecbfd3c98e",
+  "_size": 8712,
   "appid": "1726530",
   "common": {
     "associations": {
@@ -193,7 +206,7 @@
         "id": "1726530_eula_0",
         "name": "Toaster Arena EULA",
         "url": "https://store.steampowered.com//eula/1726530_eula_0",
-        "version": "2"
+        "version": "3"
       }
     },
     "gameid": "1726530",
@@ -314,17 +327,16 @@
     "installdir": "Toaster Arena",
     "launch": {
       "0": {
-        "arguments": "-NotInstalled -Game ",
+        "arguments": "-NotInstalled -Game -dx11",
         "config": {
-          "betakey": "default,experimental",
           "oslist": "windows"
         },
-        "description": "Use Direct X",
+        "description": "DX 11 no global ilumination, runs on older hardware.",
         "description_loc": {
-          "english": "Use Direct X"
+          "english": "DX 11 no global ilumination, runs on older hardware."
         },
         "executable": "Toaster_reboot.exe",
-        "type": "default"
+        "type": "option1"
       },
       "3": {
         "arguments": "-NotInstalled -Game",
@@ -376,7 +388,6 @@
       "7": {
         "arguments": "-server -log -nullrhi -nosound",
         "config": {
-          "betakey": "default,experimental",
           "oslist": "windows"
         },
         "description": "Dedicated Server",
@@ -384,6 +395,19 @@
           "english": "Dedicated Server"
         },
         "executable": "Toaster_reboot.exe"
+      },
+      "8": {
+        "arguments": "-NotInstalled -Game -dx12",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "DX 12 supports global ilumination, expensive on hardware.",
+        "description_loc": {
+          "english": "DX 12 supports global ilumination, expensive on hardware."
+        },
+        "executable": "Toaster_reboot.exe",
+        "type": "option2"
       }
     },
     "steamdecktouchscreen": "5"
@@ -392,9 +416,9 @@
     "1726531": {
       "manifests": {
         "experimental": {
-          "download": "5855440832",
-          "gid": "5111736302425996710",
-          "size": "7891804849"
+          "download": "5794213872",
+          "gid": "561698805037210541",
+          "size": "7591199013"
         },
         "maid_branch": {
           "download": "537108304",
@@ -412,9 +436,9 @@
           "size": "1575037629"
         },
         "public": {
-          "download": "5831586864",
-          "gid": "768130083081223513",
-          "size": "7861495059"
+          "download": "5794156416",
+          "gid": "919494368595103992",
+          "size": "7591211301"
         },
         "server": {
           "download": "411216320",
@@ -447,10 +471,10 @@
     "baselanguages": "english",
     "branches": {
       "experimental": {
-        "buildid": "26777748",
+        "buildid": "27351883",
         "description": "Experimental branch used for testing",
-        "timebuildupdated": "1795069607",
-        "timeupdated": "1795069607"
+        "timebuildupdated": "1797131032",
+        "timeupdated": "1797131032"
       },
       "maid_branch": {
         "buildid": "8569533",
@@ -471,9 +495,9 @@
         "timeupdated": "1674098047"
       },
       "public": {
-        "buildid": "26668083",
-        "timebuildupdated": "1794668505",
-        "timeupdated": "1794668574"
+        "buildid": "27346687",
+        "timebuildupdated": "1797106517",
+        "timeupdated": "1797106695"
       },
       "server": {
         "buildid": "21607140",

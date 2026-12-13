@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1795642893,
+  "_lastChecked": 1797135858,
   "_history": [
+    {
+      "buildId": "27085255",
+      "branch": "public",
+      "timeUpdated": 1796237927,
+      "firstSeen": 1797135858,
+      "manifests": {
+        "5335511": {
+          "gid": "1704877408561439609",
+          "size": 1257736120,
+          "download": 540141040
+        },
+        "5335512": {
+          "gid": "1116984209139994958",
+          "size": 1194130881,
+          "download": 469011168
+        }
+      }
+    },
     {
       "buildId": "26682829",
       "branch": "public",
@@ -58,20 +76,6 @@
       "manifests": {
         "5335511": {
           "gid": "2075789876945438117",
-          "size": null,
-          "download": null
-        }
-      },
-      "_source": "hubcap"
-    },
-    {
-      "buildId": "26154243",
-      "branch": "public",
-      "timeUpdated": 1792740917,
-      "firstSeen": 1792775226,
-      "manifests": {
-        "5335511": {
-          "gid": "6411843572839691138",
           "size": null,
           "download": null
         }
@@ -170,12 +174,30 @@
           "download": 468991120
         }
       }
+    },
+    {
+      "buildId": "27085255",
+      "branch": "1.0.7",
+      "timeUpdated": 1796237903,
+      "firstSeen": 1797135858,
+      "manifests": {
+        "5335511": {
+          "gid": "1704877408561439609",
+          "size": 1257736120,
+          "download": 540141040
+        },
+        "5335512": {
+          "gid": "1116984209139994958",
+          "size": 1194130881,
+          "download": 469011168
+        }
+      }
     }
   ],
-  "_change_number": 41483895,
+  "_change_number": 42148506,
   "_missing_token": false,
-  "_sha": "44fc7e259df6a9e7194add83758cb622724a6d2e",
-  "_size": 10209,
+  "_sha": "06ac5f19cc4768cca8c5cccd41db88f24c51e8fe",
+  "_size": 11902,
   "appid": "5335510",
   "common": {
     "aicontenttype": "1",
@@ -293,7 +315,7 @@
     "oslist": "windows,macos",
     "primary_genre": "23",
     "releasestate": "released",
-    "review_percentage": "82",
+    "review_percentage": "83",
     "review_score": "8",
     "small_capsule": {
       "english": "86fae70046ddca14dc1d44312c5eeb310081eb81/capsule_231x87.jpg"
@@ -338,8 +360,8 @@
           "token": "#SteamOS_TestResult_GameStartupFunctional"
         }
       },
-      "test_timestamp": "1792781042",
-      "tested_build_id": "26166121",
+      "test_timestamp": "1796399608",
+      "tested_build_id": "27085255",
       "tests": {
         "0": {
           "display": "3",
@@ -359,29 +381,75 @@
         }
       }
     },
+    "steam_frame_compatibility": {
+      "category": "2",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC-arm64",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1795450876",
+      "tested_build_id": "26682829",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_LauncherInteractionIssues"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_InterfaceTextIsLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
     "steam_release_date": "1792738801",
-    "store_asset_mtime": "1795596213",
+    "store_asset_mtime": "1797106008",
     "store_tags": {
       "0": "255534",
-      "1": "1685",
-      "10": "23491",
+      "1": "560542",
+      "10": "1654",
       "11": "1755",
       "12": "1695",
       "13": "3834",
       "14": "1644",
-      "15": "3968",
-      "16": "3839",
+      "15": "3839",
+      "16": "3968",
       "17": "4191",
       "18": "16598",
       "19": "9",
-      "2": "560542",
+      "2": "1685",
       "3": "7926",
       "4": "492",
       "5": "35079",
       "6": "599",
-      "7": "7332",
-      "8": "1654",
-      "9": "3859"
+      "7": "23491",
+      "8": "3859",
+      "9": "7332"
     },
     "supported_languages": {
       "brazilian": {
@@ -514,10 +582,15 @@
           "gid": "43933022531591698",
           "size": "1257243335"
         },
+        "1.0.7": {
+          "download": "540141040",
+          "gid": "1704877408561439609",
+          "size": "1257736120"
+        },
         "public": {
-          "download": "540063024",
-          "gid": "43933022531591698",
-          "size": "1257243335"
+          "download": "540141040",
+          "gid": "1704877408561439609",
+          "size": "1257736120"
         }
       }
     },
@@ -536,10 +609,15 @@
           "gid": "550080655190914745",
           "size": "1194063533"
         },
+        "1.0.7": {
+          "download": "469011168",
+          "gid": "1116984209139994958",
+          "size": "1194130881"
+        },
         "public": {
-          "download": "468991120",
-          "gid": "550080655190914745",
-          "size": "1194063533"
+          "download": "469011168",
+          "gid": "1116984209139994958",
+          "size": "1194130881"
         }
       }
     },
@@ -575,10 +653,16 @@
         "timebuildupdated": "1794751619",
         "timeupdated": "1794752646"
       },
+      "1.0.7": {
+        "buildid": "27085255",
+        "description": "Preview v1.0.7",
+        "timebuildupdated": "1796208766",
+        "timeupdated": "1796237903"
+      },
       "public": {
-        "buildid": "26682829",
-        "timebuildupdated": "1794751619",
-        "timeupdated": "1794856302"
+        "buildid": "27085255",
+        "timebuildupdated": "1796208766",
+        "timeupdated": "1796237927"
       }
     },
     "nocommonredists": "1",
