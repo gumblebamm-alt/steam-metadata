@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795728659,
+  "_lastChecked": 1797220051,
   "_history": [
     {
       "buildId": "26426107",
@@ -26,12 +26,30 @@
           "download": 915190992
         }
       }
+    },
+    {
+      "buildId": "27180239",
+      "branch": "public",
+      "timeUpdated": 1796545593,
+      "firstSeen": 1797220051,
+      "manifests": {
+        "5099921": {
+          "gid": "6661425901632321379",
+          "size": 1586198560,
+          "download": 915190992
+        },
+        "5099922": {
+          "gid": "4862538621927486209",
+          "size": 1553363576,
+          "download": 908302592
+        }
+      }
     }
   ],
-  "_change_number": 41517266,
+  "_change_number": 41888085,
   "_missing_token": false,
-  "_sha": "7918f08684ae78c84cbed5d02016b5f9f983b222",
-  "_size": 5736,
+  "_sha": "cb93992d1f4476a86a8c05a8c691b204be0b8154",
+  "_size": 6305,
   "appid": "5099920",
   "common": {
     "associations": {
@@ -209,6 +227,14 @@
         },
         "executable": "A Little Faraway.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "A Little Faraway.x86_64",
+        "type": "default"
       }
     },
     "steamcontrollertemplateindex": "4",
@@ -216,6 +242,9 @@
   },
   "depots": {
     "5099921": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
           "download": "915190992",
@@ -224,11 +253,23 @@
         }
       }
     },
+    "5099922": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "908302592",
+          "gid": "4862538621927486209",
+          "size": "1553363576"
+        }
+      }
+    },
     "branches": {
       "public": {
-        "buildid": "26663026",
-        "timebuildupdated": "1794640659",
-        "timeupdated": "1794640690"
+        "buildid": "27180239",
+        "timebuildupdated": "1796545476",
+        "timeupdated": "1796545593"
       }
     },
     "nocommonredists": "1",
@@ -241,6 +282,15 @@
   "ufs": {
     "maxnumfiles": "3000",
     "quota": "4000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Godot/app_userdata/A Little Faraway/save",

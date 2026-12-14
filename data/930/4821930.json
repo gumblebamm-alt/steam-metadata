@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797135849,
-  "_history": [],
-  "_change_number": 42153479,
-  "_missing_token": true,
-  "_sha": "2da23fb03b998733841856c1054449028fd482a7",
-  "_size": 4086,
+  "_lastChecked": 1797220043,
+  "_history": [
+    {
+      "buildId": "27349820",
+      "branch": "public",
+      "timeUpdated": 1797120563,
+      "firstSeen": 1797220043,
+      "manifests": {
+        "4821931": {
+          "gid": "6992991419842688400",
+          "size": 465225345,
+          "download": 385804912
+        }
+      }
+    }
+  ],
+  "_change_number": 42169696,
+  "_missing_token": false,
+  "_sha": "5e4428eeef403a50ac781b61eb55833955fbc147",
+  "_size": 5453,
   "appid": "4821930",
   "common": {
     "aicontenttype": "1",
@@ -40,6 +54,7 @@
     },
     "clienticon": "b823a8c64073ecdd90291328d8df2fd9f67bd218",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -48,7 +63,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4821930",
     "genres": {
       "0": "4",
@@ -131,11 +145,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c00b1eadc95b1cacf6dba090fe02db6ceae9adfe/capsule_231x87.jpg",
       "turkish": "ebb5cefacab8cd974907a00acf7d4c055c1a6f8d/capsule_231x87_turkish.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1796916470",
     "store_tags": {
       "0": "9551",
@@ -160,5 +175,72 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Toxic Dating Simulator",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "ToxicDatingSimulator.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "ToxicDatingSimulator.sh"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4821931": {
+      "manifests": {
+        "public": {
+          "download": "385804912",
+          "gid": "6992991419842688400",
+          "size": "465225345"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27349820",
+        "timebuildupdated": "1797120478",
+        "timeupdated": "1797120563"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Proximity Games",
+    "publisher": "Proximity Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/ToxicDatingSimulator-1780111450",
+            "replace": ".renpy/ToxicDatingSimulator-1780111450"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/ToxicDatingSimulator-1780111450",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

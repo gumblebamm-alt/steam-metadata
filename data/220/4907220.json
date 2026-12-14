@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797054806,
-  "_history": [],
-  "_change_number": 42125225,
-  "_missing_token": true,
-  "_sha": "5260fdac867a944143a004272191574eea583f47",
-  "_size": 5330,
+  "_lastChecked": 1797220045,
+  "_history": [
+    {
+      "buildId": "27360324",
+      "branch": "public",
+      "timeUpdated": 1797176757,
+      "firstSeen": 1797220045,
+      "manifests": {
+        "4907221": {
+          "gid": "1773792749930264687",
+          "size": 1674557950,
+          "download": 367518320
+        },
+        "4907222": {
+          "gid": "2813417271299731859",
+          "size": 1646638990,
+          "download": 361140640
+        },
+        "4907223": {
+          "gid": "5575741399716544190",
+          "size": 1722454851,
+          "download": 386988208
+        }
+      }
+    }
+  ],
+  "_change_number": 42170094,
+  "_missing_token": false,
+  "_sha": "0eedc088e1d44a96e113de1e2f3fa5fb9fed413a",
+  "_size": 7039,
   "appid": "4907220",
   "common": {
     "associations": {
@@ -33,8 +57,8 @@
     },
     "clienticon": "18f4d804ea151b43d33cf05c6fb31e7d76a4c53c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4907220",
     "genres": {
       "0": "1",
@@ -111,10 +135,11 @@
     "osextended": "",
     "oslist": "windows,macos,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3234e865b14b6ce8de09107038fa9449a2763d4f/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797178719",
     "store_asset_mtime": "1787512150",
     "store_tags": {
       "0": "21",
@@ -262,5 +287,101 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Fall Off Reach",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Fall_Off_Reach.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Fall_Off_Reach.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Fall_Off_Reach.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4907221": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "367518320",
+          "gid": "1773792749930264687",
+          "size": "1674557950"
+        }
+      }
+    },
+    "4907222": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "361140640",
+          "gid": "2813417271299731859",
+          "size": "1646638990"
+        }
+      }
+    },
+    "4907223": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "386988208",
+          "gid": "5575741399716544190",
+          "size": "1722454851"
+        }
+      }
+    },
+    "baselanguages": "english,french",
+    "branches": {
+      "public": {
+        "buildid": "27360324",
+        "timebuildupdated": "1797176692",
+        "timeupdated": "1797176757"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "We Are Bots",
+    "publisher": "We Are Bots"
+  },
+  "ufs": {
+    "maxnumfiles": "25",
+    "quota": "250000000",
+    "savefiles": {
+      "0": {
+        "path": "cloud",
+        "pattern": "*",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

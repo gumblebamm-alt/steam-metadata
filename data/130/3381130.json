@@ -1,6 +1,29 @@
 {
-  "_lastChecked": 1792457835,
+  "_lastChecked": 1797220022,
   "_history": [
+    {
+      "buildId": "27361451",
+      "branch": "public",
+      "timeUpdated": 1797180916,
+      "firstSeen": 1797220022,
+      "manifests": {
+        "3381131": {
+          "gid": "4605557790061382214",
+          "size": 202183157,
+          "download": 165135648
+        },
+        "3381132": {
+          "gid": "8138428358161935316",
+          "size": 158521799,
+          "download": 104567248
+        },
+        "3381133": {
+          "gid": "6503782634019077817",
+          "size": 548247179,
+          "download": 284937936
+        }
+      }
+    },
     {
       "buildId": "26004992",
       "branch": "public",
@@ -92,35 +115,12 @@
           "download": 276014272
         }
       }
-    },
-    {
-      "buildId": "25153405",
-      "branch": "public",
-      "timeUpdated": 1788708051,
-      "firstSeen": 1788708129,
-      "manifests": {
-        "3381131": {
-          "gid": "3490643848860276398",
-          "size": 177128356,
-          "download": 142924432
-        },
-        "3381132": {
-          "gid": "4353451407628104299",
-          "size": 153620359,
-          "download": 100808912
-        },
-        "3381133": {
-          "gid": "838002751026700123",
-          "size": 536720689,
-          "download": 276014272
-        }
-      }
     }
   ],
-  "_change_number": 39988647,
+  "_change_number": 42170915,
   "_missing_token": false,
-  "_sha": "5a88d9d675eb88e4a2f947a1cdb7b24de1992169",
-  "_size": 5654,
+  "_sha": "6f6bfc18ef7cebcf149c85f79dcb962244757286",
+  "_size": 5806,
   "appid": "3381130",
   "common": {
     "aicontenttype": "1",
@@ -228,7 +228,7 @@
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "52",
+    "review_percentage": "53",
     "review_score": "5",
     "small_capsule": {
       "english": "c4ad16223aeef85f0aa63a16da9337c8cdaae92e/capsule_231x87.jpg"
@@ -335,9 +335,9 @@
       },
       "manifests": {
         "public": {
-          "download": "154137760",
-          "gid": "1227188278294551401",
-          "size": "190028775"
+          "download": "165135648",
+          "gid": "4605557790061382214",
+          "size": "202183157"
         }
       }
     },
@@ -368,9 +368,9 @@
     },
     "branches": {
       "public": {
-        "buildid": "26004992",
-        "timebuildupdated": "1792217154",
-        "timeupdated": "1792217154"
+        "buildid": "27361451",
+        "timebuildupdated": "1797180916",
+        "timeupdated": "1797180916"
       }
     }
   },
@@ -382,8 +382,6 @@
     "publisher": "SQRT Games"
   },
   "ufs": {
-    "hidecloudui": "1",
-    "ignoreexternalfiles": "1",
     "maxnumfiles": "10000",
     "quota": "10000000000",
     "savefiles": {
@@ -394,7 +392,16 @@
           "1": "Windows"
         },
         "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "com.example.woe_reborn",
+        "pattern": "shared_preferences.json",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "LinuxXdgDataHome"
       }
-    }
+    },
+    "sync_while_suspended": "1"
   }
 }

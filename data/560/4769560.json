@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794339895,
+  "_lastChecked": 1797220042,
   "_history": [
     {
       "buildId": "26430127",
@@ -26,12 +26,38 @@
           "download": 665446096
         }
       }
+    },
+    {
+      "buildId": "27359162",
+      "branch": "beta",
+      "timeUpdated": 1797177468,
+      "firstSeen": 1797220042,
+      "manifests": {
+        "4769561": {
+          "gid": "6809491732987421069",
+          "size": 2410963605,
+          "download": 878313952
+        }
+      }
+    },
+    {
+      "buildId": "27359162",
+      "branch": "public",
+      "timeUpdated": 1797177602,
+      "firstSeen": 1797220042,
+      "manifests": {
+        "4769561": {
+          "gid": "6809491732987421069",
+          "size": 2410963605,
+          "download": 878313952
+        }
+      }
     }
   ],
-  "_change_number": 40805561,
+  "_change_number": 42172289,
   "_missing_token": false,
-  "_sha": "dc401e3e163f0423b1e0e1bf8102e56f59ea5f6b",
-  "_size": 8114,
+  "_sha": "e7c995b0bf174643877da4172216161b9506a363",
+  "_size": 8590,
   "appid": "4769560",
   "common": {
     "associations": {
@@ -173,8 +199,8 @@
     "oslist": "windows",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "78",
-    "review_score": "6",
+    "review_percentage": "85",
+    "review_score": "7",
     "small_capsule": {
       "english": "b5f8f6bd7e9f56262efa9093249fd733b2b933d3/capsule_231x87.jpg",
       "japanese": "06bbd284d86a2c549eb1dac89cfd72c76bb47073/capsule_231x87_japanese.jpg",
@@ -183,7 +209,7 @@
       "schinese": "18d65f11543c61a9b820ef4a2990867db7f6f724/capsule_231x87_schinese.jpg"
     },
     "steam_release_date": "1793899185",
-    "store_asset_mtime": "1793833824",
+    "store_asset_mtime": "1797182839",
     "store_tags": {
       "0": "9",
       "1": "1676",
@@ -260,7 +286,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "Ironholm Reign of the Isles",
@@ -278,22 +305,34 @@
   "depots": {
     "4769561": {
       "manifests": {
+        "beta": {
+          "download": "878313952",
+          "gid": "6809491732987421069",
+          "size": "2410963605"
+        },
         "public": {
-          "download": "665446096",
-          "gid": "8547413032248626263",
-          "size": "1469426896"
+          "download": "878313952",
+          "gid": "6809491732987421069",
+          "size": "2410963605"
         }
       }
     },
     "branches": {
+      "beta": {
+        "buildid": "27359162",
+        "description": "Public beta branch (Early Access 0.8)",
+        "timebuildupdated": "1797172038",
+        "timeupdated": "1797177468"
+      },
       "public": {
-        "buildid": "26539798",
-        "timebuildupdated": "1794228990",
-        "timeupdated": "1794238609"
+        "buildid": "27359162",
+        "timebuildupdated": "1797172038",
+        "timeupdated": "1797177602"
       }
     },
     "nocommonredists": "1",
-    "privatebranches": "1"
+    "privatebranches": "1",
+    "workshopdepot": "4769560"
   },
   "extended": {
     "developer": "Data Innovation Lab",
@@ -302,7 +341,7 @@
   },
   "ufs": {
     "maxnumfiles": "50",
-    "quota": "100000000",
+    "quota": "1006632960",
     "savefiles": {
       "0": {
         "path": "Data Innovation Lab/Ironholm_ Reign of the Isles/Saves",
@@ -311,7 +350,12 @@
       },
       "1": {
         "path": "Data Innovation Lab/Ironholm_ Reign of the Isles",
-        "pattern": "challenge-progress.json",
+        "pattern": "*-progress.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Data Innovation Lab/Ironholm_ Reign of the Isles/Saves",
+        "pattern": "*.ihs",
         "root": "WinAppDataLocalLow"
       }
     }
