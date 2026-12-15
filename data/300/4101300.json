@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797220030,
-  "_history": [],
-  "_change_number": 42180708,
-  "_missing_token": true,
-  "_sha": "5ac88d0aee63a4c25b4547a961630880aac4a2e4",
-  "_size": 3117,
+  "_lastChecked": 1797329126,
+  "_history": [
+    {
+      "buildId": "27404974",
+      "branch": "public",
+      "timeUpdated": 1797321237,
+      "firstSeen": 1797329126,
+      "manifests": {
+        "4101301": {
+          "gid": "3593530733561805439",
+          "size": 333975001,
+          "download": 80968832
+        }
+      }
+    }
+  ],
+  "_change_number": 42236497,
+  "_missing_token": false,
+  "_sha": "4f1248cddecb8cd783200e4802a7839aaebfc3ba",
+  "_size": 4268,
   "appid": "4101300",
   "common": {
     "associations": {
@@ -30,7 +44,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4101300",
     "genres": {
       "0": "1",
@@ -104,10 +117,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0c1b66fd347854215243afdd5b692ded5f0ab6d6/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797321449",
     "store_asset_mtime": "1797199977",
     "store_tags": {
       "0": "42804",
@@ -138,5 +152,67 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Demon Eye",
+    "launch": {
+      "0": {
+        "executable": "DemonEye.exe"
+      }
+    }
+  },
+  "depots": {
+    "4101301": {
+      "manifests": {
+        "public": {
+          "download": "80968832",
+          "gid": "3593530733561805439",
+          "size": "333975001"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27404974",
+        "timebuildupdated": "1797321234",
+        "timeupdated": "1797321237"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Kyle Rhoads",
+    "publisher": "Kyle Rhoads"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "KyleRhoads/DemonEye",
+            "replace": "unity3d/KyleRhoads/DemonEye"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "KyleRhoads/DemonEye",
+        "pattern": "save",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "KyleRhoads/DemonEye",
+        "pattern": "*.bak",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

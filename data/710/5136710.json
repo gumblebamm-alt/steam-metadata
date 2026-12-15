@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797135856,
-  "_history": [],
-  "_change_number": 41714502,
-  "_missing_token": true,
-  "_sha": "b43a98cf2b12d931b29d34da4e1d6e96c2dee94c",
-  "_size": 4973,
+  "_lastChecked": 1797329155,
+  "_history": [
+    {
+      "buildId": "27405722",
+      "branch": "public",
+      "timeUpdated": 1797323978,
+      "firstSeen": 1797329155,
+      "manifests": {
+        "5136711": {
+          "gid": "7527732271243628734",
+          "size": 208601868,
+          "download": 126715184
+        },
+        "5136712": {
+          "gid": "2415619692375175328",
+          "size": 275390942,
+          "download": 148702144
+        }
+      }
+    }
+  ],
+  "_change_number": 42239337,
+  "_missing_token": false,
+  "_sha": "60de51c46a4ed5af6cf71fd1b8c04e8efb5f91c9",
+  "_size": 6701,
   "appid": "5136710",
   "common": {
     "aicontenttype": "1",
@@ -28,8 +47,8 @@
     },
     "clienticon": "5cca7fc93b2f3e22413c29d9c440f161384e635f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5136710",
     "genres": {
       "0": "1",
@@ -135,10 +154,13 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "88",
+    "review_score": "7",
     "small_capsule": {
       "english": "b460880f9be123801ec12a14b50a605b7a820d1a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797271269",
     "store_asset_mtime": "1796110833",
     "store_tags": {
       "0": "560542",
@@ -256,5 +278,91 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Goblin Smasher",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Play Goblin Smasher",
+        "description_loc": {
+          "english": "Play Goblin Smasher"
+        },
+        "executable": "GoblinSmasher.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Play Goblin Smasher",
+        "description_loc": {
+          "english": "Play Goblin Smasher"
+        },
+        "executable": "Goblin Smasher.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5136711": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "126715184",
+          "gid": "7527732271243628734",
+          "size": "208601868"
+        }
+      }
+    },
+    "5136712": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "148702144",
+          "gid": "2415619692375175328",
+          "size": "275390942"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27405722",
+        "timebuildupdated": "1797323855",
+        "timeupdated": "1797323978"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "MONADRA",
+    "homepage": "https://www.monadra.com/goblin_smasher",
+    "publisher": "MONADRA"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Goblin Smasher",
+        "pattern": "save.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

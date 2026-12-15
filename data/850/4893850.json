@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796815073,
-  "_history": [],
-  "_change_number": 42002650,
-  "_missing_token": true,
-  "_sha": "0b8c21757d67eb50c4d01c592aa90381d68daecd",
-  "_size": 8715,
+  "_lastChecked": 1797329148,
+  "_history": [
+    {
+      "buildId": "27369884",
+      "branch": "public",
+      "timeUpdated": 1797215404,
+      "firstSeen": 1797329148,
+      "manifests": {
+        "4893851": {
+          "gid": "9212927258113841543",
+          "size": 53548082746,
+          "download": 53212818368
+        },
+        "4893852": {
+          "gid": "2732297250222328799",
+          "size": 53535855009,
+          "download": 53215523168
+        }
+      }
+    }
+  ],
+  "_change_number": 42236777,
+  "_missing_token": false,
+  "_sha": "06183354aa46f85795ff732687deec9d64406a3d",
+  "_size": 12455,
   "appid": "4893850",
   "common": {
     "aicontenttype": "1",
@@ -21,10 +40,12 @@
     "category": {
       "category_2": "1",
       "category_22": "1",
+      "category_23": "1",
       "category_62": "1"
     },
     "clienticon": "a9e14dfa4dc2326193dc7f95609fb79b17571c91",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "5"
@@ -34,7 +55,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4893850",
     "genres": {
       "0": "25",
@@ -163,7 +183,9 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "99",
+    "review_score": "8",
     "small_capsule": {
       "english": "ac448f7b8542b28815d724203ecf498873e07024/capsule_231x87.jpg",
       "japanese": "361a2df8908551f1800540789ecae3317ea4fda5/capsule_231x87_japanese.jpg",
@@ -173,18 +195,80 @@
       "spanish": "e6a2fb886fc829259f2bae4540282caf8c063735/capsule_231x87_spanish.jpg",
       "tchinese": "a76df290a8dcc990796548c3442cf622450945f6/capsule_231x87_tchinese.jpg"
     },
-    "store_asset_mtime": "1796795604",
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "1",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        }
+      },
+      "test_timestamp": "1797003332",
+      "tested_build_id": "26613724",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
+    "steam_release_date": "1797292820",
+    "store_asset_mtime": "1797290531",
     "store_tags": {
       "0": "4486",
       "1": "9204",
       "10": "3839",
       "11": "599",
-      "12": "4726",
-      "13": "1667",
+      "12": "1667",
+      "13": "4726",
       "14": "21",
       "15": "1654",
-      "16": "97376",
-      "17": "6971",
+      "16": "6971",
+      "17": "97376",
       "18": "6426",
       "19": "1742",
       "2": "3799",
@@ -261,5 +345,98 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "The Serena Villa Files",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "TheSerenaVillaFiles.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "TheSerenaVillaFiles.app"
+      }
+    }
+  },
+  "depots": {
+    "4893851": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "53212818368",
+          "gid": "9212927258113841543",
+          "size": "53548082746"
+        }
+      }
+    },
+    "4893852": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "53215523168",
+          "gid": "2732297250222328799",
+          "size": "53535855009"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27369884",
+        "timebuildupdated": "1797215043",
+        "timeupdated": "1797215404"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Storytaco",
+    "dlcavailableonstore": "1",
+    "homepage": "https://storytaco.com/",
+    "listofdlc": "5183800,5288400,5288420,5288430,5288440",
+    "publisher": "Storytaco"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Storytaco/The Serena Villa Files/SteamSaveDir",
+            "replace": "Storytaco/The Serena Villa Files/SteamSaveDir"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": ".config/unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Storytaco/The Serena Villa Files/SteamSaveDir",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

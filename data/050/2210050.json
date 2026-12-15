@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796772779,
+  "_lastChecked": 1797329100,
   "_history": [
     {
       "buildId": "21308710",
@@ -72,12 +72,35 @@
           "download": 562303072
         }
       }
+    },
+    {
+      "buildId": "27393917",
+      "branch": "public",
+      "timeUpdated": 1797287610,
+      "firstSeen": 1797329100,
+      "manifests": {
+        "2210051": {
+          "gid": "4364595070788188062",
+          "size": 897170219,
+          "download": 642501136
+        },
+        "2210052": {
+          "gid": "1461931186054786933",
+          "size": 1090486366,
+          "download": 720014960
+        },
+        "2210053": {
+          "gid": "4102484226095394680",
+          "size": 902897773,
+          "download": 639882032
+        }
+      }
     }
   ],
-  "_change_number": 41978798,
+  "_change_number": 42221019,
   "_missing_token": false,
-  "_sha": "817d2d647fb171982d974ec24d7ef44241d2244a",
-  "_size": 5873,
+  "_sha": "3435b16e3b92be7603d826eab4af03de7d7caee5",
+  "_size": 6140,
   "appid": "2210050",
   "common": {
     "associations": {
@@ -117,7 +140,7 @@
       "category_77": "1",
       "category_79": "1"
     },
-    "clienticon": "a4c2e89922b1fc61a3e0dc155f1c28e0c872d527",
+    "clienticon": "90e15b90554c6a2ae8d5097dd6b2810284b86d28",
     "clienttga": "68c3d66e5814fe458f61db9da6235a2adfb2633f",
     "community_hub_visible": "1",
     "community_visible_stats": "1",
@@ -128,7 +151,7 @@
         "id": "2210050_eula_0",
         "name": "Dragonium Adventure EULA",
         "url": "https://store.steampowered.com//eula/2210050_eula_0",
-        "version": "7"
+        "version": "8"
       }
     },
     "gameid": "2210050",
@@ -142,7 +165,7 @@
     "header_image": {
       "english": "a708104362d891348b16182f4d5905947b39c58c/header.jpg"
     },
-    "icon": "588cce85dd8b6d59f3f8eb270e32d8d7621d3cca",
+    "icon": "90e15b90554c6a2ae8d5097dd6b2810284b86d28",
     "languages": {
       "english": "1",
       "italian": "1"
@@ -215,7 +238,7 @@
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/2210050/announcements/detail/4545913355788877923",
     "steam_release_date": "1729854036",
-    "store_asset_mtime": "1796394765",
+    "store_asset_mtime": "1797276073",
     "store_tags": {
       "0": "21",
       "1": "122",
@@ -274,7 +297,7 @@
           "osarch": "64",
           "oslist": "linux"
         },
-        "executable": "Dragonium Adventure.exe",
+        "executable": "start.sh",
         "type": "default"
       }
     }
@@ -283,13 +306,13 @@
     "2210051": {
       "config": {
         "osarch": "64",
-        "oslist": "windows,linux"
+        "oslist": "windows"
       },
       "manifests": {
         "public": {
-          "download": "637199392",
-          "gid": "327674608704551018",
-          "size": "885025921"
+          "download": "642501136",
+          "gid": "4364595070788188062",
+          "size": "897170219"
         }
       }
     },
@@ -300,18 +323,31 @@
       },
       "manifests": {
         "public": {
-          "download": "562303072",
-          "gid": "2639696732422894490",
-          "size": "656195255"
+          "download": "720014960",
+          "gid": "1461931186054786933",
+          "size": "1090486366"
+        }
+      }
+    },
+    "2210053": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "639882032",
+          "gid": "4102484226095394680",
+          "size": "902897773"
         }
       }
     },
     "baselanguages": "english,italian",
     "branches": {
       "public": {
-        "buildid": "27235693",
-        "timebuildupdated": "1796745319",
-        "timeupdated": "1796745338"
+        "buildid": "27393917",
+        "timebuildupdated": "1797287560",
+        "timeupdated": "1797287610"
       }
     },
     "hasdepotsindlc": "1",
@@ -327,24 +363,27 @@
   "ufs": {
     "maxnumfiles": "10000",
     "quota": "1073741824",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Dragonium Adventure",
-        "pattern": "*",
-        "platforms": {
-          "1": "Windows"
-        },
-        "recursive": "1",
+        "pattern": "cloud-*.json",
         "root": "WinAppDataRoaming"
-      },
-      "1": {
-        "path": "/Library/Application Support/Dragonium Adventure",
-        "pattern": "*",
-        "platforms": {
-          "1": "MacOS"
-        },
-        "recursive": "1",
-        "root": "MacHome"
       }
     }
   }

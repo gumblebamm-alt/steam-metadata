@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796772842,
+  "_lastChecked": 1797329150,
   "_history": [
     {
       "buildId": "26934528",
@@ -26,12 +26,30 @@
           "download": 621351328
         }
       }
+    },
+    {
+      "buildId": "27390751",
+      "branch": "public",
+      "timeUpdated": 1797278909,
+      "firstSeen": 1797329150,
+      "manifests": {
+        "4986051": {
+          "gid": "1493122549835154401",
+          "size": 1391511527,
+          "download": 623889984
+        },
+        "4986052": {
+          "gid": "2279875535682834274",
+          "size": 509313162,
+          "download": 270049840
+        }
+      }
     }
   ],
-  "_change_number": 41975739,
+  "_change_number": 42216032,
   "_missing_token": false,
-  "_sha": "cecc9de3ed6feb3fade2a667ea411f037275317a",
-  "_size": 4831,
+  "_sha": "22a8da5c4d8995c48d1144c3c96209d5422cb0d6",
+  "_size": 5308,
   "appid": "4986050",
   "common": {
     "associations": {
@@ -122,12 +140,13 @@
     },
     "name": "NETWORK & CYBER SECURITY SIMULATOR",
     "osarch": "",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "81",
-    "review_score": "7",
+    "review_percentage": "82",
+    "review_score": "8",
     "small_capsule": {
       "english": "f8b6e4ce46058bb700ae9edfee8ec9070063846d/capsule_231x87.jpg"
     },
@@ -231,25 +250,51 @@
     "installdir": "NETCORE SIMULATOR & CYBER SECURITY",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Cyber Network Simulator.exe"
+      },
+      "1": {
+        "arguments": "--no-sandbox",
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "CyberNetworkSimulator"
       }
     }
   },
   "depots": {
     "4986051": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "621351328",
-          "gid": "8535339145808837753",
-          "size": "1387275560"
+          "download": "623889984",
+          "gid": "1493122549835154401",
+          "size": "1391511527"
+        }
+      }
+    },
+    "4986052": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "270049840",
+          "gid": "2279875535682834274",
+          "size": "509313162"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27235554",
-        "timebuildupdated": "1796745029",
-        "timeupdated": "1796745055"
+        "buildid": "27390751",
+        "timebuildupdated": "1797278909",
+        "timeupdated": "1797278909"
       }
     },
     "nocommonredists": "1"

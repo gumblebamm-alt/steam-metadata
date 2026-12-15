@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797220033,
-  "_history": [],
-  "_change_number": 42176714,
-  "_missing_token": true,
-  "_sha": "4733748910009be841c4d1fea0fc526fa6f8c95d",
-  "_size": 3435,
+  "_lastChecked": 1797329131,
+  "_history": [
+    {
+      "buildId": "27365221",
+      "branch": "public",
+      "timeUpdated": 1797196082,
+      "firstSeen": 1797329131,
+      "manifests": {
+        "4293801": {
+          "gid": "4920746353027797064",
+          "size": 149543754,
+          "download": 52870224
+        },
+        "4293802": {
+          "gid": "2476654080127447678",
+          "size": 164493632,
+          "download": 59998848
+        },
+        "4293803": {
+          "gid": "5004134997208963221",
+          "size": 144203428,
+          "download": 48977376
+        }
+      }
+    }
+  ],
+  "_change_number": 42216934,
+  "_missing_token": false,
+  "_sha": "513d172eaca8f5c53b4e08baf511e172fb2e68bd",
+  "_size": 5848,
   "appid": "4293800",
   "common": {
     "associations": {
@@ -44,9 +68,9 @@
     },
     "clienticon": "f904eebebf14887d7f83d1efd474a898863683ec",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4293800",
     "genres": {
       "0": "4",
@@ -117,10 +141,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "169660fa0be85747457afa43824751014d8d2569/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797260495",
     "store_asset_mtime": "1797189188",
     "store_tags": {
       "0": "597",
@@ -151,5 +176,123 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "For Good Measure",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "For Good Measure.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "4GM_linux.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Contents/MacOS/For Good Measure",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4293801": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "52870224",
+          "gid": "4920746353027797064",
+          "size": "149543754"
+        }
+      }
+    },
+    "4293802": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "59998848",
+          "gid": "2476654080127447678",
+          "size": "164493632"
+        }
+      }
+    },
+    "4293803": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "48977376",
+          "gid": "5004134997208963221",
+          "size": "144203428"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27365221",
+        "timebuildupdated": "1797196082",
+        "timeupdated": "1797196082"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "4293800"
+  },
+  "extended": {
+    "developer": "Not For Cats",
+    "publisher": "Not For Cats"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Not For Cats/For Good Measure/Saves/steam_{64BitSteamID}",
+            "replace": "unity.Not For Cats.For Good Measure/Saves/steam_{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Not For Cats/For Good Measure/Saves/steam_{64BitSteamID}",
+            "replace": ".config/unity3d/Not For Cats/For Good Measure/Saves/steam_{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Not For Cats/For Good Measure/Saves/steam_{64BitSteamID}",
+        "pattern": "save.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

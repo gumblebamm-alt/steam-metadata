@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795559140,
-  "_history": [],
-  "_change_number": 41437461,
-  "_missing_token": true,
-  "_sha": "aeeb462b9bf5729792a4686424436ea56495adee",
-  "_size": 3414,
+  "_lastChecked": 1797329125,
+  "_history": [
+    {
+      "buildId": "27392327",
+      "branch": "public",
+      "timeUpdated": 1797283322,
+      "firstSeen": 1797329125,
+      "manifests": {
+        "4084361": {
+          "gid": "6228882692957126931",
+          "size": 367818759,
+          "download": 297214944
+        },
+        "4084362": {
+          "gid": "3557426242106174707",
+          "size": 356326816,
+          "download": 292544528
+        },
+        "4084363": {
+          "gid": "3900643147822243373",
+          "size": 393993257,
+          "download": 306501344
+        }
+      }
+    }
+  ],
+  "_change_number": 42218554,
+  "_missing_token": false,
+  "_sha": "93128b977fa314bb298bb2b4395342b494cf934e",
+  "_size": 5351,
   "appid": "4084360",
   "common": {
     "associations": {
@@ -38,6 +62,7 @@
     },
     "clienticon": "5ce2d96b83b97467d19ad19ab8913be8191803c0",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -46,7 +71,6 @@
     },
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4084360",
     "genres": {
       "0": "1",
@@ -119,10 +143,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "5edf39cb9bfb7c7265afe9498d10cb7f1800abf3/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1793477436",
     "store_tags": {
       "0": "597",
@@ -149,5 +174,111 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Welcome To... Chichester 2 - Part I  DayRise",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "WTC21DayRise.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "WTC21DayRise.sh",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "WTC21DayRise.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4084361": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "297214944",
+          "gid": "6228882692957126931",
+          "size": "367818759"
+        }
+      }
+    },
+    "4084362": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "292544528",
+          "gid": "3557426242106174707",
+          "size": "356326816"
+        }
+      }
+    },
+    "4084363": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "306501344",
+          "gid": "3900643147822243373",
+          "size": "393993257"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27392327",
+        "timebuildupdated": "1797283147",
+        "timeupdated": "1797283322"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Triority Interactive Novels",
+    "publisher": "Triority Interactive Novels"
+  },
+  "ufs": {
+    "maxnumfiles": "108",
+    "quota": "301989888",
+    "savefiles": {
+      "0": {
+        "path": "game/saves",
+        "pattern": "*.*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "game/saves",
+        "pattern": "*.*",
+        "platforms": {
+          "1": "Linux"
+        },
+        "root": "gameinstall"
+      },
+      "2": {
+        "path": "Library/RenPy/WTCDayRise-16361725CF",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "gameinstall"
+      }
+    }
+  }
 }

@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797220018,
-  "_history": [],
-  "_change_number": 42176901,
-  "_missing_token": true,
-  "_sha": "f2376a46932c1c2b869e70bb1d5fd548b691b125",
-  "_size": 4053,
+  "_lastChecked": 1797329107,
+  "_history": [
+    {
+      "buildId": "27387793",
+      "branch": "public",
+      "timeUpdated": 1797271160,
+      "firstSeen": 1797329107,
+      "manifests": {
+        "2941451": {
+          "gid": "3162494480161034261",
+          "size": 217091132,
+          "download": 114220544
+        }
+      }
+    }
+  ],
+  "_change_number": 42224053,
+  "_missing_token": false,
+  "_sha": "076077d3870dc8ab9dbf23db501c55ca609d30f3",
+  "_size": 5248,
   "appid": "2941450",
   "common": {
     "aicontenttype": "1",
@@ -32,9 +46,9 @@
     "clienticon": "dbe82c6d8550fea207a2ced782fbeefdd71fe828",
     "clienttga": "610954681d883a386b3e4f0fe1e2040a337cc506",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2941450",
     "genres": {
       "0": "1",
@@ -123,11 +137,14 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
-      "english": "9ea250b68d8b56f2b5e7e65f9a7ab700be575b44/capsule_231x87.jpg"
+      "english": "c1a9d17cc18140503f123a07ec038d002d6a34a5/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796257371",
+    "steam_release_date": "1797271262",
+    "store_asset_mtime": "1797293053",
     "store_tags": {
       "0": "4885",
       "1": "42804",
@@ -199,5 +216,69 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Steal Deal",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Steal Deal.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2941451": {
+      "manifests": {
+        "public": {
+          "download": "114220544",
+          "gid": "3162494480161034261",
+          "size": "217091132"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27387793",
+        "timebuildupdated": "1797271140",
+        "timeupdated": "1797271160"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Iro Games",
+    "publisher": "Iro Games"
+  },
+  "ufs": {
+    "maxnumfiles": "80",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Iro Games\\Steal Deal",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

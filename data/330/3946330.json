@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797135839,
-  "_history": [],
-  "_change_number": 42131581,
-  "_missing_token": true,
-  "_sha": "3b56fdf941a0dfee34b5dd454afb5e07bc14ceba",
-  "_size": 10761,
+  "_lastChecked": 1797329122,
+  "_history": [
+    {
+      "buildId": "27376486",
+      "branch": "public",
+      "timeUpdated": 1797241299,
+      "firstSeen": 1797329122,
+      "manifests": {
+        "3946331": {
+          "gid": "4632068835067195609",
+          "size": 692814313,
+          "download": 512670544
+        },
+        "3946332": {
+          "gid": "2489173254682399513",
+          "size": 710047852,
+          "download": 521416624
+        },
+        "3946333": {
+          "gid": "552799286864563452",
+          "size": 688727181,
+          "download": 510262320
+        }
+      }
+    }
+  ],
+  "_change_number": 42202947,
+  "_missing_token": false,
+  "_sha": "750a9d5974ee577275ca09954e33c2d04db92123",
+  "_size": 12851,
   "appid": "3946330",
   "common": {
     "associations": {
@@ -31,6 +55,8 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
       "category_44": "1",
       "category_62": "1",
       "category_67": "1",
@@ -41,8 +67,8 @@
     "clienticon": "435a10ad9cda2c92d26aa9cba1b366dc50804495",
     "clienttga": "c8b06a89c3229f987e2234992bc31f76c43beb75",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3946330",
     "genres": {
       "0": "4",
@@ -179,7 +205,9 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "63f49bb5922e7b5d4de0f50aecda4cb96085d050/capsule_231x87.jpg",
       "japanese": "0fab4611d731fecc8f3c19d3c1c82ef2257a12d2/capsule_231x87_japanese.jpg",
@@ -248,7 +276,8 @@
         }
       }
     },
-    "store_asset_mtime": "1796710381",
+    "steam_release_date": "1797241402",
+    "store_asset_mtime": "1797240754",
     "store_tags": {
       "0": "35079",
       "1": "84",
@@ -345,5 +374,110 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Snap And Print",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Snap And Print.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "mac.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "app.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "3946331": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "512670544",
+          "gid": "4632068835067195609",
+          "size": "692814313"
+        }
+      }
+    },
+    "3946332": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "521416624",
+          "gid": "2489173254682399513",
+          "size": "710047852"
+        }
+      }
+    },
+    "3946333": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "510262320",
+          "gid": "552799286864563452",
+          "size": "688727181"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27376486",
+        "timebuildupdated": "1797241268",
+        "timeupdated": "1797241299"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Sleepy Bear",
+    "homepage": "https://rogueduck.net",
+    "publisher": "Rogue Duck Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Rogue Duck Interactive/Snap And Print/Saves/Full",
+        "pattern": "slot*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Rogue Duck Interactive/Snap And Print/Saves/Full",
+        "pattern": "achievements.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

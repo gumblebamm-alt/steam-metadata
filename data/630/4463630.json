@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1796772824,
-  "_history": [],
-  "_change_number": 41806471,
-  "_missing_token": true,
-  "_sha": "c766886c0a2f973d4f3ee2a5527fa3adf7cb44c2",
-  "_size": 3800,
+  "_lastChecked": 1797329135,
+  "_history": [
+    {
+      "buildId": "27111009",
+      "branch": "public",
+      "timeUpdated": 1796288935,
+      "firstSeen": 1797329135,
+      "manifests": {
+        "4463631": {
+          "gid": "5280104728347955911",
+          "size": 413290945,
+          "download": 80997120
+        }
+      }
+    }
+  ],
+  "_change_number": 42237033,
+  "_missing_token": false,
+  "_sha": "c70dc97a6c93b262a0cc90dda0007f9246e8415c",
+  "_size": 5248,
   "appid": "4463630",
   "common": {
     "associations": {
@@ -31,9 +45,9 @@
     },
     "clienticon": "591c58f10dc93b8043f8e4453d94f282b4b9be8a",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4463630",
     "genres": {
       "0": "1",
@@ -118,10 +132,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7e4e2a40ab0f6bcda418ce4b66e0579be146ee69/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797322490",
     "store_asset_mtime": "1776932696",
     "store_tags": {
       "0": "42804",
@@ -181,5 +196,77 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Chicken must fry",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Chicken Must Fry.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4463631": {
+      "manifests": {
+        "public": {
+          "download": "80997120",
+          "gid": "5280104728347955911",
+          "size": "413290945"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27111009",
+        "timebuildupdated": "1796288933",
+        "timeupdated": "1796288935"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": " SignatureGamez",
+    "publisher": " SignatureGamez"
+  },
+  "ufs": {
+    "maxnumfiles": "15",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SignatureGamez/Chicken Must Fry",
+            "replace": "SignatureGamez/Chicken Must Fry"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SignatureGamez/Chicken Must Fry",
+            "replace": "SignatureGamez/Chicken Must Fry"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SignatureGamez/Chicken Must Fry",
+        "pattern": "*.es3",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

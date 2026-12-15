@@ -1,12 +1,32 @@
 {
-  "_lastChecked": 1796589027,
-  "_history": [],
-  "_change_number": 41868592,
-  "_missing_token": true,
-  "_sha": "d5e096e2b46e2b1e7d7183e19bf114d6c51397ec",
-  "_size": 3411,
+  "_lastChecked": 1797329141,
+  "_history": [
+    {
+      "buildId": "27396125",
+      "branch": "public",
+      "timeUpdated": 1797291240,
+      "firstSeen": 1797329141,
+      "manifests": {
+        "4682091": {
+          "gid": "8052008420247569343",
+          "size": 1957082720,
+          "download": 1001594592
+        },
+        "4682092": {
+          "gid": "7570998465072770831",
+          "size": 2021056776,
+          "download": 995863600
+        }
+      }
+    }
+  ],
+  "_change_number": 42223075,
+  "_missing_token": false,
+  "_sha": "c032e32770c71086421c9ec8fb22f047182c4e2e",
+  "_size": 5381,
   "appid": "4682090",
   "common": {
+    "aicontenttype": "1",
     "associations": {
       "0": {
         "name": "background blur.",
@@ -19,12 +39,16 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
       "category_62": "1"
     },
     "clienticon": "0a4053ea5d3c7fae6d7dba55bc248b469abad61c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4682090",
     "genres": {
       "0": "3",
@@ -96,11 +120,12 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f66c0089ee4d2ceeac3359c57ee9272e7bb0ca84/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796463586",
+    "steam_release_date": "1797254412",
+    "store_asset_mtime": "1797272005",
     "store_tags": {
       "0": "122",
       "1": "14139",
@@ -124,6 +149,10 @@
       "9": "17389"
     },
     "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "english": {
         "full_audio": "true",
         "subtitles": "true",
@@ -141,7 +170,19 @@
         "subtitles": "true",
         "supported": "true"
       },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
         "subtitles": "true",
         "supported": "true"
       },
@@ -156,5 +197,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Waywardens",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Waywardens.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Waywardens.app",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65526",
+    "steamcontrollertemplateindex": "4",
+    "steamcontrollertouchtemplateindex": "9",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4682091": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1001594592",
+          "gid": "8052008420247569343",
+          "size": "1957082720"
+        }
+      }
+    },
+    "4682092": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "995863600",
+          "gid": "7570998465072770831",
+          "size": "2021056776"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27396125",
+        "timebuildupdated": "1797291183",
+        "timeupdated": "1797291240"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "background blur.",
+    "publisher": "background blur."
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "20000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "background blur/Waywardens/Saves",
+        "pattern": "*.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,10 +1,52 @@
 {
-  "_lastChecked": 1796630703,
-  "_history": [],
-  "_change_number": 41884341,
-  "_missing_token": true,
-  "_sha": "27d9d7511f3e76e7c3c31b198e283ba5e4f1a59f",
-  "_size": 5015,
+  "_lastChecked": 1797329130,
+  "_history": [
+    {
+      "buildId": "27376986",
+      "branch": "public",
+      "timeUpdated": 1797244484,
+      "firstSeen": 1797329130,
+      "manifests": {
+        "4255031": {
+          "gid": "4426124477150423696",
+          "size": 72,
+          "download": 128
+        },
+        "4255032": {
+          "gid": "1861750250924862983",
+          "size": 1109743354,
+          "download": 966961520
+        },
+        "4255033": {
+          "gid": "187280308693238601",
+          "size": 1133852268,
+          "download": 975058144
+        },
+        "5412420": {
+          "gid": "6616556507985267173",
+          "size": 480855178,
+          "download": 456219472
+        }
+      }
+    },
+    {
+      "buildId": "26240638",
+      "branch": "valve_review_20261027",
+      "timeUpdated": 1793119358,
+      "firstSeen": 1797329130,
+      "manifests": {
+        "4255031": {
+          "gid": "6576152251977808189",
+          "size": 2066856988,
+          "download": 905145344
+        }
+      }
+    }
+  ],
+  "_change_number": 42230508,
+  "_missing_token": false,
+  "_sha": "b5004e0a653863c6a4bc0b42d88a8072bec66ef9",
+  "_size": 7394,
   "appid": "4255030",
   "common": {
     "associations": {
@@ -31,8 +73,8 @@
     },
     "clienticon": "cf365a601b72886af6149c0c8a9177d9cf115705",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4255030",
     "genres": {
       "0": "4",
@@ -128,12 +170,13 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "fe7843ba5d57a64e36dbed36295332a087181eb4/capsule_231x87.jpg",
       "sc_schinese": "5cbb3b343499cacf5eb1b44fd3f14f4b2746eb67/capsule_231x87_sc_schinese.jpg",
       "schinese": "5cbb3b343499cacf5eb1b44fd3f14f4b2746eb67/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1797307069",
     "store_asset_mtime": "1792659342",
     "store_tags": {
       "0": "3799",
@@ -165,5 +208,128 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "纤维",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "纤维.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "纤维.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4255031": {
+      "manifests": {
+        "public": {
+          "download": "128",
+          "gid": "4426124477150423696",
+          "size": "72"
+        },
+        "valve_review_20261027": {
+          "download": "905145344",
+          "gid": "6576152251977808189",
+          "size": "2066856988"
+        }
+      }
+    },
+    "4255032": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "966961520",
+          "gid": "1861750250924862983",
+          "size": "1109743354"
+        }
+      }
+    },
+    "4255033": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "975058144",
+          "gid": "187280308693238601",
+          "size": "1133852268"
+        }
+      }
+    },
+    "5412420": {
+      "config": {
+        "oslist": "windows,macos"
+      },
+      "dlcappid": "5412420",
+      "manifests": {
+        "public": {
+          "download": "456219472",
+          "gid": "6616556507985267173",
+          "size": "480855178"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27376986",
+        "timebuildupdated": "1797242689",
+        "timeupdated": "1797244484"
+      },
+      "valve_review_20261027": {
+        "buildid": "26240638",
+        "description": "for value review",
+        "timebuildupdated": "1793096715",
+        "timeupdated": "1793119358"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "冬日煮米游戏制作组",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5412420",
+    "publisher": "冬日煮米游戏制作组"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "268435456",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/1-1760802419",
+            "replace": "Library/RenPy/1-1760802419"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/1-1760802419",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "RenPy/1-1760802419",
+        "pattern": "persistent",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

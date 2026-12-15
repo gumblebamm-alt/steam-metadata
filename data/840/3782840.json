@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796815059,
-  "_history": [],
-  "_change_number": 41997545,
-  "_missing_token": true,
-  "_sha": "f39cd349ba2a0a87d2502158c8d3084b72ea44d2",
-  "_size": 4565,
+  "_lastChecked": 1797329119,
+  "_history": [
+    {
+      "buildId": "27249130",
+      "branch": "public",
+      "timeUpdated": 1796787449,
+      "firstSeen": 1797329119,
+      "manifests": {
+        "3782841": {
+          "gid": "7917336504932259560",
+          "size": 187131616,
+          "download": 100347616
+        },
+        "3782842": {
+          "gid": "291040081158379238",
+          "size": 266235804,
+          "download": 123363520
+        },
+        "3782843": {
+          "gid": "3829418830825918882",
+          "size": 214749247,
+          "download": 102663792
+        }
+      }
+    }
+  ],
+  "_change_number": 42236319,
+  "_missing_token": false,
+  "_sha": "f204790dccf7952319d320aef3b3adfc1c978c8c",
+  "_size": 6726,
   "appid": "3782840",
   "common": {
     "associations": {
@@ -41,9 +65,9 @@
     "clienticon": "4ed20333b0e4665f15e99a148d999c85b5aeca2c",
     "clienttga": "fa28f2a5dcbe99b54e85ae89d3a504a8c270f2fb",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3782840",
     "genres": {
       "0": "4",
@@ -130,10 +154,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d38e4406a6afcb301cbeb3312cb18f52da86856f/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797271575",
     "store_asset_mtime": "1775759183",
     "store_tags": {
       "0": "597",
@@ -209,5 +234,121 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Mingle",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Mingle/Mingle.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Mingle.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Mingle.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3782841": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "100347616",
+          "gid": "7917336504932259560",
+          "size": "187131616"
+        }
+      }
+    },
+    "3782842": {
+      "config": {
+        "language": "english",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "123363520",
+          "gid": "291040081158379238",
+          "size": "266235804"
+        }
+      }
+    },
+    "3782843": {
+      "config": {
+        "language": "english",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "102663792",
+          "gid": "3829418830825918882",
+          "size": "214749247"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27249130",
+        "timebuildupdated": "1796787376",
+        "timeupdated": "1796787449"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Cookiecrayon",
+    "publisher": "Cookiecrayon"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "40000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "cookiecrayon/Mingle",
+            "replace": "cookiecrayon/Mingle"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "cookiecrayon/Mingle",
+            "replace": ".config/unity3d/cookiecrayon/Mingle"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "cookiecrayon/Mingle",
+        "pattern": "MingleGameSave*.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795680939,
+  "_lastChecked": 1797329128,
   "_history": [
     {
       "buildId": "25600321",
@@ -67,6 +67,19 @@
       }
     },
     {
+      "buildId": "27111138",
+      "branch": "public",
+      "timeUpdated": 1796294282,
+      "firstSeen": 1797329128,
+      "manifests": {
+        "4164791": {
+          "gid": "1603489907553308885",
+          "size": 5462231074,
+          "download": 5013091248
+        }
+      }
+    },
+    {
       "buildId": "26781652",
       "branch": "public",
       "timeUpdated": 1795085059,
@@ -117,25 +130,12 @@
           "download": 3911464944
         }
       }
-    },
-    {
-      "buildId": "25269320",
-      "branch": "public",
-      "timeUpdated": 1789207654,
-      "firstSeen": 1789208729,
-      "manifests": {
-        "4164791": {
-          "gid": "3458602074289408797",
-          "size": 4339034747,
-          "download": 3907806688
-        }
-      }
     }
   ],
-  "_change_number": 41498980,
+  "_change_number": 42235484,
   "_missing_token": false,
-  "_sha": "4328619f7f8a99d790a4d08323357efa1ca08aee",
-  "_size": 7021,
+  "_sha": "cec242a03d202f953744797a92dfea4c733755b8",
+  "_size": 7720,
   "appid": "4164790",
   "common": {
     "aicontenttype": "1",
@@ -206,18 +206,18 @@
       },
       "library_hero": {
         "image": {
-          "english": "cf63f2150706852215c25df9f74d7adb6d4d5bca/library_hero.jpg",
-          "schinese": "56f1dd5a78ad6271b11365fa27ec16b1057859fe/library_hero_schinese.jpg"
+          "english": "530ac77428de4bbb4a93adf45a96502c58174829/library_hero.jpg",
+          "schinese": "530ac77428de4bbb4a93adf45a96502c58174829/library_hero_schinese.jpg"
         },
         "image2x": {
-          "english": "cf63f2150706852215c25df9f74d7adb6d4d5bca/library_hero_2x.jpg",
-          "schinese": "56f1dd5a78ad6271b11365fa27ec16b1057859fe/library_hero_schinese_2x.jpg"
+          "english": "530ac77428de4bbb4a93adf45a96502c58174829/library_hero_2x.jpg",
+          "schinese": "530ac77428de4bbb4a93adf45a96502c58174829/library_hero_schinese_2x.jpg"
         }
       },
       "library_hero_blur": {
         "image": {
-          "english": "cf63f2150706852215c25df9f74d7adb6d4d5bca/library_hero_blur.jpg",
-          "schinese": "56f1dd5a78ad6271b11365fa27ec16b1057859fe/library_hero_blur_schinese.jpg"
+          "english": "530ac77428de4bbb4a93adf45a96502c58174829/library_hero_blur.jpg",
+          "schinese": "530ac77428de4bbb4a93adf45a96502c58174829/library_hero_blur_schinese.jpg"
         }
       },
       "library_logo": {
@@ -245,7 +245,7 @@
     "oslist": "windows",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "82",
+    "review_percentage": "83",
     "review_score": "8",
     "small_capsule": {
       "english": "b215e79640de631a7c362063beaab1b61019fa4f/capsule_231x87.jpg",
@@ -293,7 +293,7 @@
       }
     },
     "steam_release_date": "1786521599",
-    "store_asset_mtime": "1795657995",
+    "store_asset_mtime": "1797314222",
     "store_tags": {
       "0": "8945",
       "1": "1662",
@@ -336,24 +336,39 @@
           "oslist": "windows"
         },
         "executable": "SurvivalLog.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SurvivalLog.app"
       }
     }
   },
   "depots": {
     "4164791": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "4986918352",
-          "gid": "1320426799506536368",
-          "size": "5435564581"
+          "download": "5013091248",
+          "gid": "1603489907553308885",
+          "size": "5462231074"
         }
       }
     },
+    "4164792": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {}
+    },
     "branches": {
       "public": {
-        "buildid": "26781652",
-        "timebuildupdated": "1795083368",
-        "timeupdated": "1795085059"
+        "buildid": "27111138",
+        "timebuildupdated": "1796289212",
+        "timeupdated": "1796294282"
       }
     },
     "privatebranches": "1",
@@ -366,53 +381,69 @@
   "ufs": {
     "maxnumfiles": "1000",
     "quota": "1073741824",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "LLS/SLGame/Saves",
         "pattern": "Save_*.bytes",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
       },
       "1": {
         "path": "LLS/SLGame/Saves",
         "pattern": "HistorySave.bytes",
-        "platforms": {
-          "1": "Windows"
-        },
+        "root": "WinAppDataLocalLow"
+      },
+      "10": {
+        "path": "LLS/SLGame/DevSaves",
+        "pattern": "mod_ids.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "11": {
+        "path": "LLS/SLGame/DevSaves",
+        "pattern": "mod_state.json",
         "root": "WinAppDataLocalLow"
       },
       "3": {
         "path": "LLS/SLGame/Saves",
         "pattern": "GameSetting.bytes",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
       },
       "4": {
         "path": "LLS/SLGame/Saves",
         "pattern": "Save_*.bytes.ending.*",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
       },
       "5": {
         "path": "LLS/SLGame/Saves",
         "pattern": "mod_ids.json",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
       },
       "6": {
         "path": "LLS/SLGame/Saves",
         "pattern": "mod_state.json",
-        "platforms": {
-          "1": "Windows"
-        },
+        "root": "WinAppDataLocalLow"
+      },
+      "7": {
+        "path": "LLS/SLGame/DevSaves",
+        "pattern": "Save_*.bytes",
+        "root": "WinAppDataLocalLow"
+      },
+      "8": {
+        "path": "LLS/SLGame/DevSaves",
+        "pattern": "HistorySave.bytes",
+        "root": "WinAppDataLocalLow"
+      },
+      "9": {
+        "path": "LLS/SLGame/DevSaves",
+        "pattern": "GameSetting.bytes",
         "root": "WinAppDataLocalLow"
       }
     }

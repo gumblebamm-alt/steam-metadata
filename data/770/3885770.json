@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796390862,
-  "_history": [],
-  "_change_number": 41830595,
-  "_missing_token": true,
-  "_sha": "8b0aa6ba1e1cf007c82a4fd9c6cc1fbc82eb0004",
-  "_size": 5555,
+  "_lastChecked": 1797329121,
+  "_history": [
+    {
+      "buildId": "27303788",
+      "branch": "public",
+      "timeUpdated": 1797146178,
+      "firstSeen": 1797329121,
+      "manifests": {
+        "3885771": {
+          "gid": "3539607926874386556",
+          "size": 1800136263,
+          "download": 787257984
+        },
+        "3885772": {
+          "gid": "1739530881656417940",
+          "size": 1524968185,
+          "download": 666714800
+        }
+      }
+    }
+  ],
+  "_change_number": 42239370,
+  "_missing_token": false,
+  "_sha": "6c9d0a349e260919bb0f38381751b981655f6d6e",
+  "_size": 7669,
   "appid": "3885770",
   "common": {
     "associations": {
@@ -13,7 +32,7 @@
         "type": "developer"
       },
       "1": {
-        "name": "Paleo",
+        "name": "Vitameow",
         "type": "publisher"
       }
     },
@@ -33,9 +52,9 @@
     },
     "clienticon": "cefc687bc00cea3a05f605b676ad1c083e84ca34",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3885770",
     "genres": {
       "0": "25",
@@ -140,12 +159,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "fc713a9f4187f82af23bfc5b99d02edd12b0d9fe/capsule_231x87.jpg",
       "japanese": "c92ef36835b35d9dbb2b441729e0ba3abf49f84d/capsule_231x87_japanese.jpg",
       "schinese": "aa847db54430ed677cdafac74e11f181f2b12041/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1797300974",
     "store_asset_mtime": "1796384353",
     "store_tags": {
       "0": "1664",
@@ -213,5 +233,110 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Darkphobia",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Start Game",
+        "description_loc": {
+          "english": "Start Game",
+          "schinese": "启动游戏"
+        },
+        "executable": "Darkphobia.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Start Game",
+        "description_loc": {
+          "english": "Start Game",
+          "schinese": "启动游戏"
+        },
+        "executable": "Darkphobia.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3885771": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "787257984",
+          "gid": "3539607926874386556",
+          "size": "1800136263"
+        }
+      }
+    },
+    "3885772": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "666714800",
+          "gid": "1739530881656417940",
+          "size": "1524968185"
+        }
+      }
+    },
+    "baselanguages": "english,japanese,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27303788",
+        "timebuildupdated": "1796949857",
+        "timeupdated": "1797146178"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Vitameow",
+    "publisher": "Vitameow"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Vitameow/Darkphobia/SaveData",
+            "replace": "Vitameow/Darkphobia/SaveData"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Vitameow/Darkphobia/SaveData",
+            "replace": ".config/unity3d/Vitameow/Darkphobia/SaveData"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Vitameow/Darkphobia/SaveData",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

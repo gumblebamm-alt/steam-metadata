@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797220034,
-  "_history": [],
-  "_change_number": 42183342,
-  "_missing_token": true,
-  "_sha": "5ec1c4ac7cb37fca65904c3e8677ba61a0654241",
-  "_size": 4866,
+  "_lastChecked": 1797329131,
+  "_history": [
+    {
+      "buildId": "27376552",
+      "branch": "public",
+      "timeUpdated": 1797241549,
+      "firstSeen": 1797329131,
+      "manifests": {
+        "4303802": {
+          "gid": "4047585708417613966",
+          "size": 917274492,
+          "download": 916915600
+        },
+        "4303803": {
+          "gid": "3544283648405852401",
+          "size": 923161636,
+          "download": 916422656
+        }
+      }
+    }
+  ],
+  "_change_number": 42212385,
+  "_missing_token": false,
+  "_sha": "acc9093ecfe9b0d5d47289c821a1dbf62cf88543",
+  "_size": 6570,
   "appid": "4303800",
   "common": {
     "aicontenttype": "1",
@@ -44,7 +63,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4303800",
     "genres": {
       "0": "1",
@@ -52,7 +70,7 @@
       "2": "37"
     },
     "header_image": {
-      "english": "e9457d5cda5034d9a4b5ed6a90cbbf54d9a0772b/header.jpg"
+      "english": "ebc7e9036d9a5e08d9cbb68f7ddcd965d85b837d/header.jpg"
     },
     "icon": "b959b44ea8ecf23db0b1476f0e17f1f1e7bc02bf",
     "library_assets": {
@@ -62,9 +80,9 @@
       "library_hero_blur": "en",
       "library_logo": "en",
       "logo_position": {
-        "height_pct": "48.47795011637111",
+        "height_pct": "66.18580309344964",
         "pinned_position": "BottomLeft",
-        "width_pct": "98.29192546583852"
+        "width_pct": "86.50975057417998"
       }
     },
     "library_assets_full": {
@@ -99,15 +117,15 @@
       },
       "library_logo": {
         "image": {
-          "english": "3651b2d177b3a053ffb6df9f2c054e5479a7a9cc/logo.png"
+          "english": "9e382529dcd2db1300192a6a15e79000e8728e30/logo.png"
         },
         "image2x": {
-          "english": "3651b2d177b3a053ffb6df9f2c054e5479a7a9cc/logo_2x.png"
+          "english": "9e382529dcd2db1300192a6a15e79000e8728e30/logo_2x.png"
         },
         "logo_position": {
-          "height_pct": "48.47795011637111",
+          "height_pct": "66.18580309344964",
           "pinned_position": "BottomLeft",
-          "width_pct": "98.29192546583852"
+          "width_pct": "86.50975057417998"
         }
       }
     },
@@ -117,11 +135,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
-      "english": "a8f6d576dd6193e027572ad9cb3eb2fcca04bec6/capsule_231x87.jpg"
+      "english": "61831d8af105a408755eeb92313e381fe73c5687/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1797211598",
+    "steam_release_date": "1797272860",
+    "store_asset_mtime": "1797241045",
     "store_tags": {
       "0": "42804",
       "1": "3959",
@@ -233,5 +252,94 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Spider Monkey",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SpiderMonkey.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "SpiderMonkey.sh"
+      }
+    },
+    "steamconfigurator3rdpartynative": "12",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4303801": {},
+    "4303802": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "916915600",
+          "gid": "4047585708417613966",
+          "size": "917274492"
+        }
+      }
+    },
+    "4303803": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "916422656",
+          "gid": "3544283648405852401",
+          "size": "923161636"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27376552",
+        "timebuildupdated": "1797241432",
+        "timeupdated": "1797241549"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Chosen Masters Games",
+    "dlcavailableonstore": "1",
+    "isfreeapp": "1",
+    "listofdlc": "4523450",
+    "publisher": "CM Games"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "LOVE/spider-monkey",
+            "replace": "love/spider-monkey"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "spider-monkey",
+        "pattern": "spider_monkey_profile.lua",
+        "root": "WinAppDataRoaming"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

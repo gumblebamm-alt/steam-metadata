@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797135845,
-  "_history": [],
-  "_change_number": 42149034,
-  "_missing_token": true,
-  "_sha": "854020b04f554a0c97f0fd767cb7b6db41089aea",
-  "_size": 4039,
+  "_lastChecked": 1797329137,
+  "_history": [
+    {
+      "buildId": "27406565",
+      "branch": "public",
+      "timeUpdated": 1797326857,
+      "firstSeen": 1797329137,
+      "manifests": {
+        "4551061": {
+          "gid": "271262401985870428",
+          "size": 374479451,
+          "download": 324538160
+        },
+        "4551062": {
+          "gid": "4812762113309973956",
+          "size": 390561222,
+          "download": 328271168
+        }
+      }
+    }
+  ],
+  "_change_number": 42239331,
+  "_missing_token": false,
+  "_sha": "aa373c599c6c636c84dd4638a7636b6261912dfc",
+  "_size": 5664,
   "appid": "4551060",
   "common": {
     "aicontenttype": "2",
@@ -31,8 +50,8 @@
     "clienticns": "40260780962bfc18d52d5abde4266ca96d98cf99",
     "clienticon": "aa4354632bd37c91273a5a9cf6e58a437d04b4c3",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4551060",
     "genres": {
       "0": "3",
@@ -117,10 +136,13 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "91",
+    "review_score": "8",
     "small_capsule": {
       "english": "3b0027c48d2e43309ea14530feb1bbf99484465f/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797260886",
     "store_asset_mtime": "1797102243",
     "store_tags": {
       "0": "220585",
@@ -188,5 +210,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Salt and Soil",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "vc-dynasty.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "vc-dynasty.app"
+      }
+    }
+  },
+  "depots": {
+    "4551061": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "324538160",
+          "gid": "271262401985870428",
+          "size": "374479451"
+        }
+      }
+    },
+    "4551062": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "328271168",
+          "gid": "4812762113309973956",
+          "size": "390561222"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27406565",
+        "timebuildupdated": "1797326415",
+        "timeupdated": "1797326857"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "DelosX",
+    "homepage": "https://delosx.com/salt-and-soil/",
+    "publisher": "DelosX"
+  },
+  "ufs": {
+    "maxnumfiles": "2000",
+    "quota": "268435456",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "salt_and_soil/saves/standalone",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "salt_and_soil/saves/standalone",
+        "pattern": "current_rev.txt",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

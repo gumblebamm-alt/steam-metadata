@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1796871643,
-  "_history": [],
-  "_change_number": 41761319,
-  "_missing_token": true,
-  "_sha": "732afd1ef6974ddcc1f087bfa5ee8525a1633144",
-  "_size": 4971,
+  "_lastChecked": 1797329150,
+  "_history": [
+    {
+      "buildId": "27390029",
+      "branch": "public",
+      "timeUpdated": 1797276949,
+      "firstSeen": 1797329150,
+      "manifests": {
+        "4989571": {
+          "gid": "5958081497883368503",
+          "size": 269944438,
+          "download": 202276656
+        },
+        "4989572": {
+          "gid": "4685408110302835046",
+          "size": 303574854,
+          "download": 209586496
+        },
+        "4989573": {
+          "gid": "6656224708948579046",
+          "size": 359288299,
+          "download": 222215968
+        }
+      }
+    }
+  ],
+  "_change_number": 42214801,
+  "_missing_token": false,
+  "_sha": "afcd1e5c2e2eaa87da8975fbeb1a1f91f966f5fd",
+  "_size": 7454,
   "appid": "4989570",
   "common": {
     "associations": {
@@ -31,8 +55,8 @@
     },
     "clienticon": "026c33ed38b8a373341400c8ce6aa8a212277562",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4989570",
     "genres": {
       "0": "4",
@@ -135,10 +159,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f433c0ac84be2dc45a0d1ef0337c01f48b64954f/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797264025",
     "store_asset_mtime": "1795807455",
     "store_tags": {
       "0": "1654",
@@ -253,5 +278,122 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Grand Opening The Apothecary",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Windows",
+        "description_loc": {
+          "english": "Windows"
+        },
+        "executable": "Grand Opening the Apothecary.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Grand Opening the Apothecary.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Grand Opening the Apothecary.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4989571": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "202276656",
+          "gid": "5958081497883368503",
+          "size": "269944438"
+        }
+      }
+    },
+    "4989572": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "209586496",
+          "gid": "4685408110302835046",
+          "size": "303574854"
+        }
+      }
+    },
+    "4989573": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "222215968",
+          "gid": "6656224708948579046",
+          "size": "359288299"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27390029",
+        "timebuildupdated": "1797276908",
+        "timeupdated": "1797276949"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Sockhouse Studios",
+    "homepage": "https://impress.games/press-kit/sockhouse-studios/grand-opening-the-apothecary",
+    "publisher": "Sockhouse Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Grand Opening- The Apothecary",
+            "replace": ".local/share/godot/app_userdata/Grand Opening- The Apothecary"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Grand Opening- The Apothecary",
+            "replace": "Godot/app_userdata/Grand Opening- The Apothecary"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Grand Opening- The Apothecary",
+        "pattern": "full_save_file.tres",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795477984,
+  "_lastChecked": 1797329107,
   "_history": [
     {
       "buildId": "25130550",
@@ -54,10 +54,10 @@
       }
     }
   ],
-  "_change_number": 41381329,
+  "_change_number": 42235809,
   "_missing_token": false,
-  "_sha": "f8378563146724e7934314d5dacb93fa2b331ce2",
-  "_size": 7156,
+  "_sha": "01378051ac8904ace0e1d63a01c64d295f50668f",
+  "_size": 7903,
   "appid": "2948190",
   "common": {
     "associations": {
@@ -74,6 +74,7 @@
       "category_1": "1",
       "category_20": "1",
       "category_22": "1",
+      "category_29": "1",
       "category_35": "1",
       "category_36": "1",
       "category_38": "1",
@@ -324,16 +325,45 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "branch": "macos-linux",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "World of Sea Battle",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "WorldOfSeaBattleClient.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "betakey": "macos-linux",
+          "oslist": "macos"
+        },
+        "executable": "WorldOfSeaBattle.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "betakey": "macos-linux",
+          "oslist": "linux"
+        },
+        "executable": "WorldOfSeaBattleClient",
         "type": "default"
       }
     }
   },
   "depots": {
     "2948191": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
           "download": "1570593136",
@@ -341,6 +371,18 @@
           "size": "1763869475"
         }
       }
+    },
+    "2948192": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {}
+    },
+    "2948193": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {}
     },
     "branches": {
       "public": {

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796871638,
-  "_history": [],
-  "_change_number": 42036838,
-  "_missing_token": true,
-  "_sha": "92d6cec2c5c22f3812618a09da3f58b280b55c9b",
-  "_size": 3046,
+  "_lastChecked": 1797329146,
+  "_history": [
+    {
+      "buildId": "27404574",
+      "branch": "public",
+      "timeUpdated": 1797319753,
+      "firstSeen": 1797329146,
+      "manifests": {
+        "4846671": {
+          "gid": "8468100252329333072",
+          "size": 52574354,
+          "download": 26233200
+        },
+        "4846672": {
+          "gid": "8197749512226524538",
+          "size": 52574354,
+          "download": 26234688
+        }
+      }
+    }
+  ],
+  "_change_number": 42238672,
+  "_missing_token": false,
+  "_sha": "f2f4f20e99a716187897b8cdd4984e758ce94a4c",
+  "_size": 4932,
   "appid": "4846670",
   "common": {
     "associations": {
@@ -26,6 +45,7 @@
     },
     "clienticon": "f3326a6bc2ad305ee59e46c97e242788e9952ee1",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
     "eulas": {
       "0": {
@@ -35,10 +55,11 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "4846670",
     "genres": {
-      "0": "23"
+      "0": "1",
+      "1": "25",
+      "2": "23"
     },
     "header_image": {
       "english": "0c74479b9206b9116dc2f8fe730d184a885ce5ed/header.jpg"
@@ -106,10 +127,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "af37ed554ae59bbef36af5d9a1bf1e23a56980f8/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797321867",
     "store_asset_mtime": "1795512111",
     "store_tags": {
       "0": "5379",
@@ -133,5 +155,104 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "PixelRift",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "PixelRift.exe"
+      }
+    }
+  },
+  "depots": {
+    "4846671": {
+      "manifests": {
+        "public": {
+          "download": "26233200",
+          "gid": "8468100252329333072",
+          "size": "52574354"
+        }
+      }
+    },
+    "4846672": {
+      "manifests": {
+        "public": {
+          "download": "26234688",
+          "gid": "8197749512226524538",
+          "size": "52574354"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27404574",
+        "timebuildupdated": "1797319753",
+        "timeupdated": "1797319753"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "AniGamer Studios",
+    "homepage": "https://pixelrift.pages.dev/",
+    "publisher": "AniGamer Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "10000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": ".local/share/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "PixelRift",
+        "pattern": "progress.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "PixelRift",
+        "pattern": "profile.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "PixelRift/userlevels/created",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "PixelRift",
+        "pattern": "auth.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "PixelRift",
+        "pattern": "settings.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796871607,
+  "_lastChecked": 1797329115,
   "_history": [
     {
       "buildId": "26997067",
@@ -13,12 +13,48 @@
           "download": 90749536
         }
       }
+    },
+    {
+      "buildId": "27387757",
+      "branch": "beta",
+      "timeUpdated": 1797271581,
+      "firstSeen": 1797329115,
+      "manifests": {
+        "3521141": {
+          "gid": "8397207545436640539",
+          "size": 113424763,
+          "download": 91065344
+        },
+        "3521142": {
+          "gid": "4557522841606564910",
+          "size": 109385005,
+          "download": 90053696
+        }
+      }
+    },
+    {
+      "buildId": "27387757",
+      "branch": "public",
+      "timeUpdated": 1797279682,
+      "firstSeen": 1797329115,
+      "manifests": {
+        "3521141": {
+          "gid": "8397207545436640539",
+          "size": 113424763,
+          "download": 91065344
+        },
+        "3521142": {
+          "gid": "4557522841606564910",
+          "size": 109385005,
+          "download": 90053696
+        }
+      }
     }
   ],
-  "_change_number": 42025943,
+  "_change_number": 42216391,
   "_missing_token": false,
-  "_sha": "36e2281c29b96483ad144680df6a28ff6fd82433",
-  "_size": 4250,
+  "_sha": "5684fc913f11ee4d57b13c273287ff1d88c38e40",
+  "_size": 5176,
   "appid": "3521140",
   "common": {
     "associations": {
@@ -120,12 +156,13 @@
     "osarch": "64",
     "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "1",
     "releasestate": "released",
     "small_capsule": {
       "english": "1e85b08bac4b8a7dd4381194c3dbfccc2ff0f8a7/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796843301",
     "store_asset_mtime": "1795741307",
     "store_tags": {
       "0": "19",
@@ -164,10 +201,27 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "WightButterfly",
     "launch": {
       "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
         "executable": "wightbutterfly.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "wightbutterfly"
       }
     }
   },
@@ -178,19 +232,48 @@
         "oslist": "windows"
       },
       "manifests": {
+        "beta": {
+          "download": "91065344",
+          "gid": "8397207545436640539",
+          "size": "113424763"
+        },
         "public": {
-          "download": "90749536",
-          "gid": "1252336491087807743",
-          "size": "112926672"
+          "download": "91065344",
+          "gid": "8397207545436640539",
+          "size": "113424763"
+        }
+      }
+    },
+    "3521142": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "beta": {
+          "download": "90053696",
+          "gid": "4557522841606564910",
+          "size": "109385005"
+        },
+        "public": {
+          "download": "90053696",
+          "gid": "4557522841606564910",
+          "size": "109385005"
         }
       }
     },
     "baselanguages": "dutch,english,french,spanish",
     "branches": {
+      "beta": {
+        "buildid": "27387757",
+        "description": "test branch",
+        "timebuildupdated": "1797271063",
+        "timeupdated": "1797271581"
+      },
       "public": {
-        "buildid": "26997067",
-        "timebuildupdated": "1795884690",
-        "timeupdated": "1795884712"
+        "buildid": "27387757",
+        "timebuildupdated": "1797271063",
+        "timeupdated": "1797279682"
       }
     },
     "nocommonredists": "1"
