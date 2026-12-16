@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1790944526,
+  "_lastChecked": 1797454985,
   "_history": [
     {
       "buildId": "24354606",
@@ -31,12 +31,38 @@
           "download": 5809247376
         }
       }
+    },
+    {
+      "buildId": "27071373",
+      "branch": "hotfix",
+      "timeUpdated": 1797350319,
+      "firstSeen": 1797454985,
+      "manifests": {
+        "2225071": {
+          "gid": "4867583515403152270",
+          "size": 7267433321,
+          "download": 6129195184
+        }
+      }
+    },
+    {
+      "buildId": "27071373",
+      "branch": "public",
+      "timeUpdated": 1797350373,
+      "firstSeen": 1797454985,
+      "manifests": {
+        "2225071": {
+          "gid": "4867583515403152270",
+          "size": 7267433321,
+          "download": 6129195184
+        }
+      }
     }
   ],
-  "_change_number": 39421705,
+  "_change_number": 42253529,
   "_missing_token": false,
-  "_sha": "df473f26e734c06d971e856c4b933d74a6bd00ad",
-  "_size": 9233,
+  "_sha": "50163bc7feceabb857420af4bd741444f1d357dd",
+  "_size": 7937,
   "appid": "2225070",
   "common": {
     "associations": {
@@ -157,52 +183,40 @@
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "1",
+        "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-9.0-3RC",
+        "recommended_runtime": "proton-11.0-3RC",
         "requires_h264": "0",
         "requires_internet_for_setup": "1",
-        "requires_internet_for_singleplayer": "1",
+        "requires_internet_for_singleplayer": "0",
         "requires_manual_keyboard_invoke": "1",
-        "requires_non_controller_launcher_nav": "1",
+        "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
         "small_text": "0",
-        "supported_input": "gamepad"
+        "supported_input": "other"
       },
       "steam_machine_compatibility": "2",
       "steam_machine_tests": {
         "0": {
           "display": "3",
-          "token": "#SteamMachine_TestResult_LauncherInteractionIssues"
-        },
-        "1": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
-        },
-        "2": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
-        },
-        "3": {
-          "display": "3",
           "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         },
-        "4": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_GameOrLauncherDoesntExitCleanly"
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "5": {
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "3": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
         },
-        "6": {
+        "4": {
           "display": "1",
           "token": "#SteamMachine_TestResult_FirstTimeSetupRequiresActiveInternetConnection"
-        },
-        "7": {
-          "display": "1",
-          "token": "#SteamMachine_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
         }
       },
       "steamos_compatibility": "2",
@@ -213,67 +227,39 @@
         },
         "1": {
           "display": "1",
-          "token": "#SteamOS_TestResult_LauncherInteractionIssues"
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         },
         "2": {
           "display": "1",
-          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
-        },
-        "3": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "4": {
-          "display": "1",
           "token": "#SteamOS_TestResult_FirstTimeSetupRequiresActiveInternetConnection"
-        },
-        "5": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
-        },
-        "6": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_GameOrLauncherDoesntExitCleanly"
         }
       },
-      "test_timestamp": "1741996800",
-      "tested_build_id": "14962747",
+      "test_timestamp": "1794594837",
+      "tested_build_id": "21751642",
       "tests": {
         "0": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_LauncherInteractionIssues"
-        },
-        "1": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
-        },
-        "2": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
-        },
-        "3": {
-          "display": "3",
           "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         },
-        "4": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_GameOrLauncherDoesntExitCleanly"
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "5": {
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
         },
-        "6": {
+        "4": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         },
-        "7": {
+        "5": {
           "display": "1",
           "token": "#SteamDeckVerified_TestResult_FirstTimeSetupRequiresActiveInternetConnection"
-        },
-        "8": {
-          "display": "1",
-          "token": "#SteamDeckVerified_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
         }
       }
     },
@@ -282,8 +268,8 @@
     "store_tags": {
       "0": "699",
       "1": "3859",
-      "10": "8122",
-      "11": "10816",
+      "10": "10816",
+      "11": "8122",
       "12": "1644",
       "13": "1775",
       "14": "5390",
@@ -297,8 +283,8 @@
       "4": "4191",
       "5": "4305",
       "6": "3878",
-      "7": "4252",
-      "8": "7481",
+      "7": "7481",
+      "8": "4252",
       "9": "1773"
     },
     "supported_languages": {
@@ -354,7 +340,7 @@
     "installdir": "Trackmania",
     "launch": {
       "0": {
-        "arguments": "-upc_steam_free_package_id 62710  -uplay_steam_mode",
+        "arguments": "-upc_steam_free_package_id 62710  -uplay_steam_mode -upc_ucs_mode",
         "config": {
           "osarch": "64",
           "oslist": "windows"
@@ -367,16 +353,6 @@
     "steamdecktouchscreen": "1"
   },
   "depots": {
-    "1716751": {
-      "depotfromapp": "1716750",
-      "manifests": {
-        "public": {
-          "download": "264401856",
-          "gid": "686731643572352019",
-          "size": "264488168"
-        }
-      }
-    },
     "2225071": {
       "config": {
         "osarch": "64",
@@ -384,29 +360,33 @@
       },
       "manifests": {
         "hotfix": {
-          "download": "5809719456",
-          "gid": "1435103313754512841",
-          "size": "6898237565"
+          "download": "6129195184",
+          "gid": "4867583515403152270",
+          "size": "7267433321"
         },
         "public": {
-          "download": "5809247376",
-          "gid": "9066463832979889462",
-          "size": "6897633717"
+          "download": "6129195184",
+          "gid": "4867583515403152270",
+          "size": "7267433321"
         }
       }
+    },
+    "4099821": {
+      "depotfromapp": "4099820",
+      "sharedinstall": "1"
     },
     "baselanguages": "english,german,french,italian,koreana,spanish,schinese,tchinese,russian,japanese,polish,dutch,czech,turkish,brazilian",
     "branches": {
       "hotfix": {
-        "buildid": "24354606",
+        "buildid": "27071373",
         "description": "opt-in preview of the next update",
-        "timebuildupdated": "1784813082",
-        "timeupdated": "1784884253"
+        "timebuildupdated": "1796160755",
+        "timeupdated": "1797350319"
       },
       "public": {
-        "buildid": "21751642",
-        "timebuildupdated": "1770054060",
-        "timeupdated": "1770207163"
+        "buildid": "27071373",
+        "timebuildupdated": "1796160755",
+        "timeupdated": "1797350373"
       }
     },
     "privatebranches": "1"

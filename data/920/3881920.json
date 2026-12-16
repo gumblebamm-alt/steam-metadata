@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794866483,
+  "_lastChecked": 1797455004,
   "_history": [
     {
       "buildId": "26173596",
@@ -72,12 +72,35 @@
           "download": 41753984
         }
       }
+    },
+    {
+      "buildId": "27375949",
+      "branch": "public",
+      "timeUpdated": 1797240415,
+      "firstSeen": 1797455004,
+      "manifests": {
+        "3881921": {
+          "gid": "6672285415021369540",
+          "size": 3287290723,
+          "download": 3041658032
+        },
+        "3881922": {
+          "gid": "8634447955672330645",
+          "size": 3473416683,
+          "download": 3053949600
+        },
+        "5323660": {
+          "gid": "3001386637289359059",
+          "size": 101101857,
+          "download": 41753984
+        }
+      }
     }
   ],
-  "_change_number": 41029402,
+  "_change_number": 42193117,
   "_missing_token": false,
-  "_sha": "bca5bb6fa61f3ad05301877e243d9ecce8a83018",
-  "_size": 5970,
+  "_sha": "8be203426007d308808ecfb51dec577e365429f7",
+  "_size": 7549,
   "appid": "3881920",
   "common": {
     "aicontenttype": "1",
@@ -98,6 +121,8 @@
     "category": {
       "category_2": "1",
       "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
       "category_62": "1"
     },
     "clienticns": "73d13ab7fa4d7899a297feb6f2600cedd9e40d8b",
@@ -113,6 +138,7 @@
       "0": "2",
       "1": "5"
     },
+    "controller_support": "full",
     "controllertagwizard": "1",
     "gameid": "3881920",
     "genres": {
@@ -197,13 +223,23 @@
     "linuxclienticon": "104d13cc2b66d9833e806e3ce60f7f3801794da1",
     "name": "Good Children Say Grace",
     "name_localized": {
+      "brazilian": "Crianças boas rezam à mesa (Good Children Say Grace)",
+      "french": "Les enfants sages prient avant de manger (Good Children Say Grace)",
+      "german": "Brave Kinder beten vor dem Essen (Good Children Say Grace)",
+      "italian": "I bravi bambini dicono la preghiera (Good Children Say Grace)",
       "japanese": "いい子は、お祈りを捧げる（Good Children Say Grace）",
-      "schinese": "乖孩子会祷告（Good Children Say Grace）"
+      "koreana": "착한 아이는 기도를 드린다 (Good Children Say Grace)",
+      "latam": "Los niños buenos bendicen la mesa (Good Children Say Grace)",
+      "polish": "Grzeczne dzieci odmawiają modlitwę (Good Children Say Grace)",
+      "portuguese": "Crianças boas rezam à mesa (Good Children Say Grace)",
+      "russian": "Хорошие дети читают молитву (Good Children Say Grace)",
+      "schinese": "乖孩子会祷告（Good Children Say Grace）",
+      "spanish": "Los niños buenos bendicen la mesa (Good Children Say Grace)"
     },
     "osarch": "",
     "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "25",
     "releasestate": "released",
     "review_percentage": "93",
@@ -294,6 +330,12 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "Good Children Say Grace",
     "launch": {
       "0": {
@@ -302,8 +344,19 @@
         },
         "executable": "GCSG.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "GCSG.sh",
+        "type": "default"
       }
-    }
+    },
+    "steamconfigurator3rdpartynative": "65533",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
   },
   "depots": {
     "228989": {
@@ -321,18 +374,31 @@
       "sharedinstall": "1"
     },
     "3881921": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "3041446976",
-          "gid": "4270621840072893830",
-          "size": "3287271131"
+          "download": "3041658032",
+          "gid": "6672285415021369540",
+          "size": "3287290723"
+        }
+      }
+    },
+    "3881922": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "3053949600",
+          "gid": "8634447955672330645",
+          "size": "3473416683"
         }
       }
     },
     "5323660": {
-      "config": {
-        "oslist": "windows"
-      },
       "dlcappid": "5323660",
       "manifests": {
         "public": {
@@ -344,21 +410,28 @@
     },
     "branches": {
       "public": {
-        "buildid": "26712465",
-        "timebuildupdated": "1794860887",
-        "timeupdated": "1794861014"
+        "buildid": "27375949",
+        "timebuildupdated": "1797239798",
+        "timeupdated": "1797240415"
       }
     }
   },
   "extended": {
     "developer": "Denis Morozov",
     "dlcavailableonstore": "1",
-    "homepage": "https://morozovdenis.com/goodchildrensaygrace/",
+    "homepage": "https://morozovdenis.com/games/goodchildrensaygrace/",
     "listofdlc": "5323660",
     "publisher": "Denis Morozov"
   },
   "ufs": {
-    "maxnumfiles": "0",
-    "quota": "0"
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "SavedGame",
+        "pattern": "StoryProgress.sav",
+        "root": "gameinstall"
+      }
+    }
   }
 }

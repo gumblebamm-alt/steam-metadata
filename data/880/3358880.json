@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793734347,
+  "_lastChecked": 1797454996,
   "_history": [
     {
       "buildId": "23625889",
@@ -56,10 +56,10 @@
       }
     }
   ],
-  "_change_number": 39939258,
+  "_change_number": 42268846,
   "_missing_token": false,
-  "_sha": "0d5b1540bf4738ad0179597e6d02fd34b70e49b5",
-  "_size": 7570,
+  "_sha": "9b91539b7f1d3510a7b2fba71749fe00bf5dea2b",
+  "_size": 7702,
   "appid": "3358880",
   "common": {
     "associations": {
@@ -370,22 +370,26 @@
   "ufs": {
     "maxnumfiles": "300",
     "quota": "304857601",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "OnionSoupInteractive\\NipponMarathon2",
+            "replace": ".config/unity3d/OnionSoupInteractive/NipponMarathon2"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "OnionSoupInteractive\\NipponMarathon2",
         "pattern": "*.es3",
-        "platforms": {
-          "1": "Windows"
-        },
+        "recursive": "1",
         "root": "WinAppDataLocalLow"
-      },
-      "1": {
-        "path": "OnionSoupInteractive/NipponMarathon2",
-        "pattern": "*.es3",
-        "platforms": {
-          "1": "Linux"
-        },
-        "root": "LinuxXdgDataHome"
       }
     }
   }
