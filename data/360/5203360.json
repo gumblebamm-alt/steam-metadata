@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795205742,
-  "_history": [],
-  "_change_number": 41314211,
-  "_missing_token": true,
-  "_sha": "d81ee4c4b92b27d07f6abf1a7aba84332d45c869",
-  "_size": 3003,
+  "_lastChecked": 1797400654,
+  "_history": [
+    {
+      "buildId": "27153401",
+      "branch": "public",
+      "timeUpdated": 1796415120,
+      "firstSeen": 1797400654,
+      "manifests": {
+        "5203361": {
+          "gid": "6871514029508475055",
+          "size": 77944918,
+          "download": 40456320
+        },
+        "5203362": {
+          "gid": "5132609716160295051",
+          "size": 81327118,
+          "download": 41626784
+        }
+      }
+    }
+  ],
+  "_change_number": 42260419,
+  "_missing_token": false,
+  "_sha": "a9f0b6e478a36184d52d370f8382b1d0ac61c39a",
+  "_size": 4677,
   "appid": "5203360",
   "common": {
     "associations": {
@@ -32,7 +51,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5203360",
     "genres": {
       "0": "1",
@@ -104,10 +122,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "a9c74a643a51f2b0ea3cdc93e496b69b2a39ef75/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797338329",
     "store_asset_mtime": "1795200581",
     "store_tags": {
       "0": "19",
@@ -133,5 +152,100 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Viper Strike",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "ViperStrike",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "ViperStrike.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5203361": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "40456320",
+          "gid": "6871514029508475055",
+          "size": "77944918"
+        }
+      }
+    },
+    "5203362": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "41626784",
+          "gid": "5132609716160295051",
+          "size": "81327118"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27153401",
+        "timebuildupdated": "1796415056",
+        "timeupdated": "1796415120"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Native Logic",
+    "publisher": "Native Logic"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "",
+            "replace": "NativeLogic/ViperStrike"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "LinuxXdgDataHome"
+      },
+      "1": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "",
+            "replace": "NativeLogic/ViperStrike"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "WinAppDataRoaming"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "",
+        "pattern": "settings.bin",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

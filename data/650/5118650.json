@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797054813,
-  "_history": [],
-  "_change_number": 41943226,
-  "_missing_token": true,
-  "_sha": "5198f297b817c648482787627e296a90a4d859bd",
-  "_size": 4173,
+  "_lastChecked": 1797400653,
+  "_history": [
+    {
+      "buildId": "27423496",
+      "branch": "public",
+      "timeUpdated": 1797369961,
+      "firstSeen": 1797400653,
+      "manifests": {
+        "5118651": {
+          "gid": "8222097577618238211",
+          "size": 317471949,
+          "download": 78044208
+        },
+        "5118652": {
+          "gid": "1648388621393739158",
+          "size": 314425125,
+          "download": 75303328
+        },
+        "5118653": {
+          "gid": "6084360182597751118",
+          "size": 336300856,
+          "download": 86458080
+        }
+      }
+    }
+  ],
+  "_change_number": 42266024,
+  "_missing_token": false,
+  "_sha": "b7917d43dd8d586103bcbcecd3201c3c9979070f",
+  "_size": 6045,
   "appid": "5118650",
   "common": {
     "associations": {
@@ -30,8 +54,8 @@
     },
     "clienticon": "5c8f5e25f31ec72c3a4ec7f5270f04a4b00016ea",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5118650",
     "genres": {
       "0": "1",
@@ -126,7 +150,7 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b04a32e353de7acf83f8b6e1a50803e734e2f958/capsule_231x87.jpg"
     },
@@ -204,5 +228,107 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Summoner's Legacy",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Summoner's Legacy.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Summoner's Legacy.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Summoner's Legacy.app"
+      }
+    }
+  },
+  "depots": {
+    "5118651": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "78044208",
+          "gid": "8222097577618238211",
+          "size": "317471949"
+        }
+      }
+    },
+    "5118652": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "75303328",
+          "gid": "1648388621393739158",
+          "size": "314425125"
+        }
+      }
+    },
+    "5118653": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "86458080",
+          "gid": "6084360182597751118",
+          "size": "336300856"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27423496",
+        "timebuildupdated": "1797368115",
+        "timeupdated": "1797369961"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "RogueWave",
+    "publisher": "RogueWave"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "unity3d/RogueWave/Summoner's Legacy",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      },
+      "1": {
+        "addpath": "unity.RogueWave.Summoner's Legacy",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RogueWave/Summoner's Legacy",
+        "pattern": "*.JSON",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

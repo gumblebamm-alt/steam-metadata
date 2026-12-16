@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797329114,
-  "_history": [],
-  "_change_number": 42222637,
-  "_missing_token": true,
-  "_sha": "b5bbafcce38d87409ee46f689c34dbb2793bba7a",
-  "_size": 5332,
+  "_lastChecked": 1797400625,
+  "_history": [
+    {
+      "buildId": "27401186",
+      "branch": "public",
+      "timeUpdated": 1797331066,
+      "firstSeen": 1797400625,
+      "manifests": {
+        "3474891": {
+          "gid": "8285892837231536479",
+          "size": 2160428785,
+          "download": 656795232
+        },
+        "3474892": {
+          "gid": "7208650345141078209",
+          "size": 1868181098,
+          "download": 596247424
+        }
+      }
+    }
+  ],
+  "_change_number": 42253372,
+  "_missing_token": false,
+  "_sha": "8d77a8c6f0c79d441fd495f52eff8a217fa5391c",
+  "_size": 6850,
   "appid": "3474890",
   "common": {
     "associations": {
@@ -38,8 +57,8 @@
     "clienticon": "df9d7e4aac1714c273430814db968d5d1f5b6c0f",
     "clienttga": "17b6a3077d4412c660fdbccce398a44a4ff72d84",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3474890",
     "genres": {
       "0": "23",
@@ -143,11 +162,12 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1429fcc52871f1d4e8c04cd3cef586ad86399191/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1797289812",
+    "steam_release_date": "1797350175",
+    "store_asset_mtime": "1797350027",
     "store_tags": {
       "0": "4328",
       "1": "1643",
@@ -268,5 +288,85 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SuperCitycon",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SuperCitycon.app",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SuperCitycon.exe",
+        "type": "default"
+      }
+    },
+    "uselaunchcommandline": "1"
+  },
+  "depots": {
+    "3474891": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "656795232",
+          "gid": "8285892837231536479",
+          "size": "2160428785"
+        }
+      }
+    },
+    "3474892": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "596247424",
+          "gid": "7208650345141078209",
+          "size": "1868181098"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27401186",
+        "timebuildupdated": "1797307358",
+        "timeupdated": "1797331066"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "3474890"
+  },
+  "extended": {
+    "developer": "Sunapie Games",
+    "homepage": "https://supercitycon.net/",
+    "publisher": "Sunapie Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "10000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Sunapie/SuperCitycon/CloudSync/{64BitSteamID}",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

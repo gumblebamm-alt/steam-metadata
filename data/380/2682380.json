@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1790987688,
+  "_lastChecked": 1797400618,
   "_history": [
     {
       "buildId": "23456161",
@@ -13,12 +13,25 @@
           "download": 830711328
         }
       }
+    },
+    {
+      "buildId": "25936805",
+      "branch": "public",
+      "timeUpdated": 1791989699,
+      "firstSeen": 1797400618,
+      "manifests": {
+        "2682381": {
+          "gid": "4854996138362149944",
+          "size": 2192357161,
+          "download": 840488656
+        }
+      }
     }
   ],
-  "_change_number": 39409929,
+  "_change_number": 42264114,
   "_missing_token": false,
-  "_sha": "05507b5993b85975400304cdf9969d980008adad",
-  "_size": 5954,
+  "_sha": "8b133b87de87c63594557e1d374f7dee2c9ff407",
+  "_size": 6637,
   "appid": "2682380",
   "common": {
     "aicontenttype": "1",
@@ -132,21 +145,21 @@
     "oslist": "windows",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "74",
+    "review_percentage": "73",
     "review_score": "6",
     "small_capsule": {
       "english": "86c7a27dc77607f1fc34313060c73fad61d722ef/capsule_231x87.jpg",
       "schinese": "2eaacff6d44026f4f09d858c17482befdd4d970c/capsule_231x87_schinese.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "1",
+      "category": "2",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
         "non_deck_display_glyphs": "1",
         "primary_player_is_controller_slot_0": "0",
         "recommended_runtime": "proton-stable",
-        "requires_h264": "0",
+        "requires_h264": "1",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
         "requires_manual_keyboard_invoke": "0",
@@ -154,10 +167,23 @@
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
         "small_text": "1",
-        "supported_input": "gamepad"
+        "supported_input": "other"
       },
-      "steam_machine_compatibility": "0",
-      "steam_machine_tests": {},
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
       "steamos_compatibility": "2",
       "steamos_tests": {
         "0": {
@@ -165,12 +191,24 @@
           "token": "#SteamOS_TestResult_GameStartupFunctional"
         }
       },
-      "test_timestamp": "1775174400",
+      "test_timestamp": "1790617433",
       "tested_build_id": "22572418",
       "tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
@@ -204,7 +242,6 @@
         "supported": "true"
       },
       "english": {
-        "full_audio": "true",
         "subtitles": "true",
         "supported": "true"
       },
@@ -252,18 +289,18 @@
       },
       "manifests": {
         "public": {
-          "download": "830711328",
-          "gid": "4094852366784069396",
-          "size": "2182590260"
+          "download": "840488656",
+          "gid": "4854996138362149944",
+          "size": "2192357161"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "23456161",
-        "timebuildupdated": "1779988596",
-        "timeupdated": "1779988650"
+        "buildid": "25936805",
+        "timebuildupdated": "1791989659",
+        "timeupdated": "1791989699"
       }
     },
     "privatebranches": "1"

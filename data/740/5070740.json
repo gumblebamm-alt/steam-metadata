@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797220050,
-  "_history": [],
-  "_change_number": 42182435,
-  "_missing_token": true,
-  "_sha": "34f9d598c408996e740891d669a9808b61e735f9",
-  "_size": 3320,
+  "_lastChecked": 1797400651,
+  "_history": [
+    {
+      "buildId": "27421828",
+      "branch": "public",
+      "timeUpdated": 1797371101,
+      "firstSeen": 1797400651,
+      "manifests": {
+        "5070741": {
+          "gid": "1608460392335876365",
+          "size": 52823641,
+          "download": 49949536
+        }
+      }
+    }
+  ],
+  "_change_number": 42266682,
+  "_missing_token": false,
+  "_sha": "77b0e40f7f4671c1d0c5833516cc3e3cdadd1b6f",
+  "_size": 4789,
   "appid": "5070740",
   "common": {
     "aicontenttype": "1",
@@ -32,7 +46,6 @@
     "clienticon": "9ade9ae4d5db87aa7e226fd76fa7dd982ecca475",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5070740",
     "genres": {
       "0": "23",
@@ -106,10 +119,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "8eb9f3e40c0ae9bad84e8d1127bb51cf390fb298/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797350164",
     "store_asset_mtime": "1797198739",
     "store_tags": {
       "0": "599",
@@ -152,5 +166,72 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Main Street Operator",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "main-street-operator.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5070741": {
+      "manifests": {
+        "public": {
+          "download": "49949536",
+          "gid": "1608460392335876365",
+          "size": "52823641"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27421828",
+        "timebuildupdated": "1797363667",
+        "timeupdated": "1797371101"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Vitalis Interactive",
+    "publisher": "Vitalis Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "8192",
+    "quota": "536870912",
+    "savefiles": {
+      "0": {
+        "path": "com.vitalisinteractive.mainstreetoperator/steam/5070740/{64BitSteamID}/cloud",
+        "pattern": "steam-cloud_v1.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "com.vitalisinteractive.mainstreetoperator/steam/5070740/{64BitSteamID}/cloud",
+        "pattern": "steam-cloud_v1.backup.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "com.vitalisinteractive.mainstreetoperator/steam/5070740/{64BitSteamID}/cloud",
+        "pattern": "deletion_*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793773130,
+  "_lastChecked": 1797400620,
   "_history": [
     {
       "buildId": "24491684",
@@ -26,12 +26,30 @@
           "download": 177306032
         }
       }
+    },
+    {
+      "buildId": "27416165",
+      "branch": "public",
+      "timeUpdated": 1797350712,
+      "firstSeen": 1797400620,
+      "manifests": {
+        "3078002": {
+          "gid": "5893777825515354727",
+          "size": 282806761,
+          "download": 198058384
+        },
+        "3078003": {
+          "gid": "7778676214554621556",
+          "size": 304665301,
+          "download": 201380352
+        }
+      }
     }
   ],
-  "_change_number": 40567683,
+  "_change_number": 42253949,
   "_missing_token": false,
-  "_sha": "49553994e353664fef789294aeaacaccc9e55e18",
-  "_size": 3159,
+  "_sha": "50931e5b961412d7ec1061496d086584a5021d61",
+  "_size": 3637,
   "appid": "3078000",
   "common": {
     "aicontenttype": "1",
@@ -117,8 +135,9 @@
     "name": "Kung Pao Banqi",
     "name_localized": {},
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "2",
     "releasestate": "released",
     "small_capsule": {
@@ -153,6 +172,9 @@
       },
       "schinese": {
         "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
       }
     },
     "type": "Game"
@@ -166,26 +188,49 @@
         },
         "executable": "KungPaoBanqi.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "KungPaoBanqi",
+        "type": "default"
       }
     }
   },
   "depots": {
     "3078002": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "177306032",
-          "gid": "2235123537321638163",
-          "size": "296348037"
+          "download": "198058384",
+          "gid": "5893777825515354727",
+          "size": "282806761"
+        }
+      }
+    },
+    "3078003": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "201380352",
+          "gid": "7778676214554621556",
+          "size": "304665301"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "25334417",
-        "timebuildupdated": "1789514938",
-        "timeupdated": "1789515339"
+        "buildid": "27416165",
+        "timebuildupdated": "1797350672",
+        "timeupdated": "1797350712"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "Heroic Forge Games",

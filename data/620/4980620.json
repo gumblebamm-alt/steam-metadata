@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797329150,
-  "_history": [],
-  "_change_number": 41846413,
-  "_missing_token": true,
-  "_sha": "ebd29dbedbfdebac876d0db254544c82733313d8",
-  "_size": 3623,
+  "_lastChecked": 1797400649,
+  "_history": [
+    {
+      "buildId": "27149303",
+      "branch": "public",
+      "timeUpdated": 1796403876,
+      "firstSeen": 1797400649,
+      "manifests": {
+        "4980621": {
+          "gid": "3286652195339637542",
+          "size": 2754227123,
+          "download": 2107222208
+        }
+      }
+    }
+  ],
+  "_change_number": 42262504,
+  "_missing_token": false,
+  "_sha": "8053fe3b178ef327fcb8e65b9e443a4859b0a27e",
+  "_size": 6946,
   "appid": "4980620",
   "common": {
     "associations": {
@@ -17,7 +31,7 @@
         "type": "developer"
       },
       "2": {
-        "name": "Ziggurat Interactive",
+        "name": "Ziggurat",
         "type": "publisher"
       },
       "3": {
@@ -36,6 +50,7 @@
     },
     "clienticon": "fad3887a8f923ee3a3f06d90256bb65822800533",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -44,7 +59,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4980620",
     "genres": {
       "0": "25"
@@ -120,10 +134,84 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6058ed08cd7a586c06909bd8dc42c729a379ccf7/capsule_231x87.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1796238767",
+      "tested_build_id": "26771484",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
+    "steam_release_date": "1797357690",
     "store_asset_mtime": "1795125544",
     "store_tags": {
       "0": "21",
@@ -166,5 +254,65 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Sanitarium Enhanced",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64"
+        },
+        "executable": "Sanitarium.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65524",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "5"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4980621": {
+      "config": {
+        "osarch": "64"
+      },
+      "manifests": {
+        "public": {
+          "download": "2107222208",
+          "gid": "3286652195339637542",
+          "size": "2754227123"
+        }
+      }
+    },
+    "baselanguages": "english,french,german",
+    "branches": {
+      "public": {
+        "buildid": "27149303",
+        "timebuildupdated": "1796403256",
+        "timeupdated": "1796403876"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "QUByte Interactive",
+    "homepage": "https://ziggurat.games/",
+    "publisher": "Ziggurat"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Ziggurat Interactive/Sanitarium/Steam/{Steam3AccountID}/",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

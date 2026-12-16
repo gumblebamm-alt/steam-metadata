@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794679222,
+  "_lastChecked": 1797400623,
   "_history": [
     {
       "buildId": "23486281",
@@ -11,6 +11,19 @@
           "gid": "3517196046781412084",
           "size": 11415265312,
           "download": 11083185200
+        }
+      }
+    },
+    {
+      "buildId": "27411327",
+      "branch": "public",
+      "timeUpdated": 1797345417,
+      "firstSeen": 1797400623,
+      "manifests": {
+        "3295811": {
+          "gid": "5828476585465173953",
+          "size": 4575678249,
+          "download": 4366072976
         }
       }
     },
@@ -169,12 +182,25 @@
           "download": 3878403392
         }
       }
+    },
+    {
+      "buildId": "27411327",
+      "branch": "version_1.1.0_preview",
+      "timeUpdated": 1797339282,
+      "firstSeen": 1797400623,
+      "manifests": {
+        "3295811": {
+          "gid": "5828476585465173953",
+          "size": 4575678249,
+          "download": 4366072976
+        }
+      }
     }
   ],
-  "_change_number": 40947595,
+  "_change_number": 42266059,
   "_missing_token": false,
-  "_sha": "7138f8397a92f59714f5aec0e09520bf9df0b7fb",
-  "_size": 8219,
+  "_sha": "1bb874cb400ae2d28bd498c55272f6284965eef4",
+  "_size": 9373,
   "appid": "3295810",
   "common": {
     "aicontenttype": "1",
@@ -193,6 +219,7 @@
       "category_17": "1",
       "category_18": "1",
       "category_2": "1",
+      "category_22": "1",
       "category_23": "1",
       "category_30": "1",
       "category_38": "1",
@@ -206,6 +233,7 @@
     "clienticon": "d367ead52544fa6c26b99c20e6f8ceeacaf9650f",
     "clienttga": "362f73a832fe254ef3cc01410cd5ea10f7d67b33",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -226,6 +254,18 @@
       "english": "e79384282647df1cebfd2ba8d9f37b10253bcb68/header.jpg"
     },
     "icon": "0248b0a9413867a7996024dcca3f5c8d11dac63b",
+    "languages": {
+      "brazilian": "1",
+      "english": "1",
+      "french": "1",
+      "german": "1",
+      "italian": "1",
+      "latam": "1",
+      "polish": "1",
+      "portuguese": "1",
+      "spanish": "1",
+      "ukrainian": "1"
+    },
     "library_assets": {
       "library_capsule": "en",
       "library_header": "en",
@@ -298,9 +338,9 @@
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "0",
+        "non_deck_display_glyphs": "1",
         "primary_player_is_controller_slot_0": "1",
-        "recommended_runtime": "proton-10.0-beta",
+        "recommended_runtime": "proton-stable",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
@@ -309,10 +349,27 @@
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
         "small_text": "1",
-        "supported_input": "gamepad"
+        "supported_input": "other"
       },
-      "steam_machine_compatibility": "0",
-      "steam_machine_tests": {},
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
       "steamos_compatibility": "2",
       "steamos_tests": {
         "0": {
@@ -332,8 +389,8 @@
           "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
         }
       },
-      "test_timestamp": "1765411200",
-      "tested_build_id": "20485209",
+      "test_timestamp": "1796931417",
+      "tested_build_id": "27288730",
       "tests": {
         "0": {
           "display": "3",
@@ -341,24 +398,28 @@
         },
         "1": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
         },
         "2": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         },
         "3": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsNotPerformant"
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
         },
         "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "5": {
           "display": "1",
           "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
         }
       }
     },
     "steam_release_date": "1791961375",
-    "store_asset_mtime": "1794660319",
+    "store_asset_mtime": "1797352612",
     "store_tags": {
       "0": "599",
       "1": "3810",
@@ -445,9 +506,9 @@
           "size": "11415265312"
         },
         "public": {
-          "download": "3874704992",
-          "gid": "6286493329983759583",
-          "size": "4061718185"
+          "download": "4366072976",
+          "gid": "5828476585465173953",
+          "size": "4575678249"
         },
         "version_0.7.5": {
           "download": "12549716352",
@@ -458,6 +519,11 @@
           "download": "11083185200",
           "gid": "3517196046781412084",
           "size": "11415265312"
+        },
+        "version_1.1.0_preview": {
+          "download": "4366072976",
+          "gid": "5828476585465173953",
+          "size": "4575678249"
         },
         "workshop_on_linux_test": {
           "download": "3878403392",
@@ -474,9 +540,9 @@
         "timeupdated": "1780170978"
       },
       "public": {
-        "buildid": "26302220",
-        "timebuildupdated": "1793291096",
-        "timeupdated": "1793291692"
+        "buildid": "27411327",
+        "timebuildupdated": "1797339243",
+        "timeupdated": "1797345417"
       },
       "version_0.7.5": {
         "buildid": "21621384",
@@ -489,6 +555,12 @@
         "description": "0.8.2",
         "timebuildupdated": "1780151235",
         "timeupdated": "1780170978"
+      },
+      "version_1.1.0_preview": {
+        "buildid": "27411327",
+        "description": "Version 1.1 Preview",
+        "timebuildupdated": "1797339243",
+        "timeupdated": "1797339282"
       },
       "workshop_on_linux_test": {
         "buildid": "26344249",

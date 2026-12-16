@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795680936,
+  "_lastChecked": 1797400625,
   "_history": [
     {
       "buildId": "26940440",
@@ -62,6 +62,24 @@
       "_source": "hubcap"
     },
     {
+      "buildId": "27134119",
+      "branch": "crossplaycompatibility",
+      "timeUpdated": 1796355341,
+      "firstSeen": 1797400625,
+      "manifests": {
+        "3569421": {
+          "gid": "5768358191754628604",
+          "size": 3407575939,
+          "download": 986269680
+        },
+        "3569422": {
+          "gid": "2803651177455785099",
+          "size": 3791869048,
+          "download": 1043454304
+        }
+      }
+    },
+    {
       "buildId": "26934631",
       "branch": "crossplaycompatibility",
       "timeUpdated": 1795651105,
@@ -116,6 +134,24 @@
       }
     },
     {
+      "buildId": "27372677",
+      "branch": "beta",
+      "timeUpdated": 1797226588,
+      "firstSeen": 1797400625,
+      "manifests": {
+        "3569421": {
+          "gid": "5841804938156176003",
+          "size": 3534560620,
+          "download": 1033871312
+        },
+        "3569422": {
+          "gid": "5634814167213889815",
+          "size": 3916578111,
+          "download": 1089426512
+        }
+      }
+    },
+    {
       "buildId": "26935803",
       "branch": "beta",
       "timeUpdated": 1795655397,
@@ -152,10 +188,10 @@
       }
     }
   ],
-  "_change_number": 41499479,
+  "_change_number": 42243646,
   "_missing_token": false,
-  "_sha": "1c6d393d7be619b9b7b2dfe96776578632ee8373",
-  "_size": 8136,
+  "_sha": "2e41317abd65d72879e6e40555e1d926f54f35f7",
+  "_size": 11075,
   "appid": "3569420",
   "common": {
     "associations": {
@@ -295,12 +331,115 @@
     "oslist": "windows,macos",
     "primary_genre": "1",
     "releasestate": "released",
-    "review_percentage": "85",
+    "review_percentage": "86",
     "review_score": "8",
     "small_capsule": {
       "english": "37a1f130512c4537b4a2b556bd104adb710bb0c5/capsule_231x87.jpg",
       "schinese": "f447e958e62118aa7e3bbc0e26fc795c9d8edacb/capsule_231x87_schinese.jpg",
       "tchinese": "f447e958e62118aa7e3bbc0e26fc795c9d8edacb/capsule_231x87_tchinese.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "3",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "3",
+      "steam_machine_tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        }
+      },
+      "test_timestamp": "1795724009",
+      "tested_build_id": "26369255",
+      "tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
+    "steam_frame_compatibility": {
+      "category": "3",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1796238499",
+      "tested_build_id": "26369255",
+      "tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
     },
     "steam_release_date": "1792082628",
     "store_asset_mtime": "1795673528",
@@ -410,14 +549,14 @@
       },
       "manifests": {
         "beta": {
+          "download": "1033871312",
+          "gid": "5841804938156176003",
+          "size": "3534560620"
+        },
+        "crossplaycompatibility": {
           "download": "986269680",
           "gid": "5768358191754628604",
           "size": "3407575939"
-        },
-        "crossplaycompatibility": {
-          "download": "975792048",
-          "gid": "5294407968673862347",
-          "size": "3349098521"
         },
         "public": {
           "download": "986269680",
@@ -432,14 +571,14 @@
       },
       "manifests": {
         "beta": {
+          "download": "1089426512",
+          "gid": "5634814167213889815",
+          "size": "3916578111"
+        },
+        "crossplaycompatibility": {
           "download": "1043454304",
           "gid": "2803651177455785099",
           "size": "3791869048"
-        },
-        "crossplaycompatibility": {
-          "download": "1033097840",
-          "gid": "6562110424799975412",
-          "size": "3730173516"
         },
         "public": {
           "download": "1043454304",
@@ -450,16 +589,16 @@
     },
     "branches": {
       "beta": {
-        "buildid": "26935803",
+        "buildid": "27372677",
         "description": "Public beta testing for upcoming updates",
-        "timebuildupdated": "1795655396",
-        "timeupdated": "1795655397"
+        "timebuildupdated": "1797226588",
+        "timeupdated": "1797226588"
       },
       "crossplaycompatibility": {
-        "buildid": "26934631",
+        "buildid": "27134119",
         "description": "For crossplay with platforms on older versions",
-        "timebuildupdated": "1795651105",
-        "timeupdated": "1795651105"
+        "timebuildupdated": "1796355341",
+        "timeupdated": "1796355341"
       },
       "public": {
         "buildid": "26940440",

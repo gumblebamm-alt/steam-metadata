@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797329130,
-  "_history": [],
-  "_change_number": 42226683,
-  "_missing_token": true,
-  "_sha": "03064483d02df61962d3674f98eca9d26856299c",
-  "_size": 3484,
+  "_lastChecked": 1797400635,
+  "_history": [
+    {
+      "buildId": "27398405",
+      "branch": "public",
+      "timeUpdated": 1797298385,
+      "firstSeen": 1797400635,
+      "manifests": {
+        "4247051": {
+          "gid": "8899696612941766231",
+          "size": 1740152061,
+          "download": 1187758000
+        },
+        "4247052": {
+          "gid": "7152686884252348067",
+          "size": 1889146101,
+          "download": 1249963008
+        }
+      }
+    }
+  ],
+  "_change_number": 42262447,
+  "_missing_token": false,
+  "_sha": "aa6ab297c55a337a8f5a5f8fc0ecf2f4091b51a7",
+  "_size": 5267,
   "appid": "4247050",
   "common": {
     "associations": {
@@ -29,7 +48,6 @@
     "clienticon": "7819ebd290ca9c6472b35f3ceb086574cc5aef39",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4247050",
     "genres": {
       "0": "23",
@@ -103,10 +121,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d7af961923b0af33d3505e77320fd736045d0945/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797357573",
     "store_asset_mtime": "1797277173",
     "store_tags": {
       "0": "16598",
@@ -159,7 +178,106 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "9.8",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "9.8.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "9.8.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4247051": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1187758000",
+          "gid": "8899696612941766231",
+          "size": "1740152061"
+        }
+      }
+    },
+    "4247052": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1249963008",
+          "gid": "7152686884252348067",
+          "size": "1889146101"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27398405",
+        "timebuildupdated": "1797298385",
+        "timeupdated": "1797298385"
+      }
+    },
+    "workshopdepot": "4247050"
+  },
+  "extended": {
+    "developer": "André B. Silva",
+    "homepage": "https://tremocogames.com/",
+    "publisher": "Tremoço Games"
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "536870912",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "9.8/saves",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "9.8/saves",
+        "pattern": "*.json.bak",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "9.8/saves",
+        "pattern": "*.json.bak2",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

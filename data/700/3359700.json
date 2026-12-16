@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1797329112,
-  "_history": [],
-  "_change_number": 42226609,
-  "_missing_token": true,
-  "_sha": "6bb2d7c45937f1e5e1ca384c42df6746801c5d74",
-  "_size": 3446,
+  "_lastChecked": 1797400623,
+  "_history": [
+    {
+      "buildId": "27421605",
+      "branch": "playtest",
+      "timeUpdated": 1797363043,
+      "firstSeen": 1797400623,
+      "manifests": {
+        "3359702": {
+          "gid": "3972209978454809549",
+          "size": 137289740,
+          "download": 67588192
+        },
+        "3359703": {
+          "gid": "3437417845194724373",
+          "size": 111831068,
+          "download": 61069024
+        }
+      }
+    },
+    {
+      "buildId": "27421605",
+      "branch": "public",
+      "timeUpdated": 1797363145,
+      "firstSeen": 1797400623,
+      "manifests": {
+        "3359702": {
+          "gid": "3972209978454809549",
+          "size": 137289740,
+          "download": 67588192
+        },
+        "3359703": {
+          "gid": "3437417845194724373",
+          "size": 111831068,
+          "download": 61069024
+        }
+      }
+    }
+  ],
+  "_change_number": 42261974,
+  "_missing_token": false,
+  "_sha": "d6acbc344d42a3704ce2a713b906d58bc399aa05",
+  "_size": 5616,
   "appid": "3359700",
   "common": {
     "associations": {
@@ -36,9 +73,9 @@
     },
     "clienticon": "7f085499319d4c7c21afaea1d19f629f4ff9f7f2",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3359700",
     "genres": {
       "0": "4",
@@ -115,10 +152,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "fe184b2b2630ea39b53916fd2c70a18d93ff7f00/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797357850",
     "store_asset_mtime": "1793035779",
     "store_tags": {
       "0": "91114",
@@ -156,5 +194,112 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "RunesAndRevenue",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "RunesAndRevenue.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "RunesAndRevenue.x86_64"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65526",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "steam_input/steam_input_manifest_3359700.vdf"
+  },
+  "depots": {
+    "3359702": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "playtest": {
+          "download": "67588192",
+          "gid": "3972209978454809549",
+          "size": "137289740"
+        },
+        "public": {
+          "download": "67588192",
+          "gid": "3972209978454809549",
+          "size": "137289740"
+        }
+      }
+    },
+    "3359703": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "playtest": {
+          "download": "61069024",
+          "gid": "3437417845194724373",
+          "size": "111831068"
+        },
+        "public": {
+          "download": "61069024",
+          "gid": "3437417845194724373",
+          "size": "111831068"
+        }
+      }
+    },
+    "branches": {
+      "playtest": {
+        "buildid": "27421605",
+        "description": "Playtest Branch",
+        "timebuildupdated": "1797363043",
+        "timeupdated": "1797363043"
+      },
+      "public": {
+        "buildid": "27421605",
+        "timebuildupdated": "1797363043",
+        "timeupdated": "1797363145"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Snowbit Interactive",
+    "publisher": "Snowbit Interactive"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "40000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RunesAndRevenue/savegames",
+        "pattern": "*.tres",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

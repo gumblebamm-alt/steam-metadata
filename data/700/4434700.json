@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797135844,
-  "_history": [],
-  "_change_number": 42143275,
-  "_missing_token": true,
-  "_sha": "7f41f87960d59590a7f1660bc5645956bb8d7dae",
-  "_size": 3057,
+  "_lastChecked": 1797400638,
+  "_history": [
+    {
+      "buildId": "27343368",
+      "branch": "public",
+      "timeUpdated": 1797092242,
+      "firstSeen": 1797400638,
+      "manifests": {
+        "4434701": {
+          "gid": "3131270109571016759",
+          "size": 572073697,
+          "download": 206885600
+        }
+      }
+    }
+  ],
+  "_change_number": 42243712,
+  "_missing_token": false,
+  "_sha": "0da70f3ed698307ba8072392aa69a7f91036e84e",
+  "_size": 4290,
   "appid": "4434700",
   "common": {
     "associations": {
@@ -32,8 +46,8 @@
     "clienticns": "87dad1870e6ce7121cc7358e2ba97f7c63d3db82",
     "clienticon": "f46435ceb524586c61a231b988dbd27875f01d43",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4434700",
     "genres": {
       "0": "23",
@@ -106,10 +120,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "63342eeea18d535c5c4aebea65e2affae0bff56c/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1797068394",
     "store_tags": {
       "0": "3959",
@@ -132,5 +147,70 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Postponed",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "postponed.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Postponed.app"
+      }
+    }
+  },
+  "depots": {
+    "4434701": {
+      "manifests": {
+        "public": {
+          "download": "206885600",
+          "gid": "3131270109571016759",
+          "size": "572073697"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27343368",
+        "timebuildupdated": "1797092220",
+        "timeupdated": "1797092242"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Filip Krzyzynski",
+    "publisher": "Pixel Soup"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "20000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Postponed",
+            "replace": "Godot/app_userdata/Postponed"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Postponed",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

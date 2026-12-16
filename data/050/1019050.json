@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793947302,
+  "_lastChecked": 1797400610,
   "_history": [
     {
       "buildId": "12435148",
@@ -31,12 +31,30 @@
           "download": 24566128
         }
       }
+    },
+    {
+      "buildId": "27222543",
+      "branch": "public",
+      "timeUpdated": 1796704534,
+      "firstSeen": 1797400610,
+      "manifests": {
+        "1019051": {
+          "gid": "737592206737196523",
+          "size": 150115712,
+          "download": 64914592
+        },
+        "1019052": {
+          "gid": "1719884366061770875",
+          "size": 185050040,
+          "download": 73364112
+        }
+      }
     }
   ],
-  "_change_number": 40656572,
+  "_change_number": 41955033,
   "_missing_token": false,
-  "_sha": "14ab25a7a7f803296d89bf3822e41de9c473405e",
-  "_size": 3764,
+  "_sha": "d68c0cbd006d3808a7a1e6210fdfdfc41107cc9c",
+  "_size": 4205,
   "appid": "1019050",
   "common": {
     "associations": {
@@ -121,9 +139,10 @@
     "logo": "22be2e6875b7022f04454baccfc06597abe987e9",
     "logo_small": "22be2e6875b7022f04454baccfc06597abe987e9_thumb",
     "name": "Primal Threat",
-    "osarch": "",
+    "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "23",
     "releasestate": "released",
     "small_capsule": {
@@ -187,24 +206,40 @@
   "config": {
     "installdir": "content",
     "launch": {
-      "0": {
-        "config": {
-          "osarch": "32",
-          "oslist": "windows"
-        },
-        "executable": "PrimalThreat.exe"
-      },
       "1": {
         "config": {
           "osarch": "64",
           "oslist": "windows"
         },
         "executable": "PrimalThreat.exe"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Linux / Steam Deck",
+        "description_loc": {
+          "english": "Linux / Steam Deck"
+        },
+        "executable": "PrimalThreat"
       }
     },
     "steamdecktouchscreen": "1"
   },
   "depots": {
+    "1019051": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "64914592",
+          "gid": "737592206737196523",
+          "size": "150115712"
+        }
+      }
+    },
     "1019052": {
       "config": {
         "osarch": "64",
@@ -212,23 +247,26 @@
       },
       "manifests": {
         "public": {
-          "download": "24566128",
-          "gid": "2286535868413643281",
-          "size": "46543974"
+          "download": "73364112",
+          "gid": "1719884366061770875",
+          "size": "185050040"
         }
       }
     },
     "baselanguages": "english,german,french,italian,spanish,schinese,russian,japanese,brazilian",
     "branches": {
       "public": {
-        "buildid": "26476428",
-        "timebuildupdated": "1793940614",
-        "timeupdated": "1793940758"
+        "buildid": "27222543",
+        "timebuildupdated": "1796704457",
+        "timeupdated": "1796704534"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
+    "absolutemousecoordinates": "0",
     "developer": "Jordan Keith",
-    "publisher": "Jordan Keith"
+    "publisher": "Jordan Keith",
+    "remoteplaytogethertestingbranches": "default,beta"
   }
 }

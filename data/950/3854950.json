@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795642868,
-  "_history": [],
-  "_change_number": 41389963,
-  "_missing_token": true,
-  "_sha": "d174ac4da41389f4a2d132d13ad9a45baeb80f3c",
-  "_size": 7238,
+  "_lastChecked": 1797400629,
+  "_history": [
+    {
+      "buildId": "27382230",
+      "branch": "public",
+      "timeUpdated": 1797257579,
+      "firstSeen": 1797400629,
+      "manifests": {
+        "3854951": {
+          "gid": "1955432579447194091",
+          "size": 1009383074,
+          "download": 420058208
+        },
+        "3854952": {
+          "gid": "3454878144451837680",
+          "size": 1017807457,
+          "download": 404148192
+        },
+        "3854953": {
+          "gid": "3788239935436552708",
+          "size": 1016591266,
+          "download": 413231824
+        }
+      }
+    }
+  ],
+  "_change_number": 42267638,
+  "_missing_token": false,
+  "_sha": "68f82c39590889faf47d7223ebe3a4de0c47062b",
+  "_size": 9664,
   "appid": "3854950",
   "common": {
     "associations": {
@@ -47,6 +71,7 @@
     },
     "clienticon": "8e6c3492fe785b48defe9268a0cb0152aa37f7f3",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
     "eulas": {
@@ -57,7 +82,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "3854950",
     "genres": {
       "0": "25",
@@ -175,11 +199,14 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "9ee296b4ded54ae8ce45c4dc0599e26fd8145e96/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1794927453",
+    "steam_release_date": "1797357607",
+    "store_asset_mtime": "1797330093",
     "store_tags": {
       "0": "1664",
       "1": "7178",
@@ -247,5 +274,129 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "You're Nuts!",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "YoureNuts.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "YoureNuts.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "YoureNuts.x64"
+      }
+    },
+    "steamconfigurator3rdpartynative": "4",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3854951": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "420058208",
+          "gid": "1955432579447194091",
+          "size": "1009383074"
+        }
+      }
+    },
+    "3854952": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "404148192",
+          "gid": "3454878144451837680",
+          "size": "1017807457"
+        }
+      }
+    },
+    "3854953": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "413231824",
+          "gid": "3788239935436552708",
+          "size": "1016591266"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27382230",
+        "timebuildupdated": "1797257579",
+        "timeupdated": "1797257579"
+      }
+    }
+  },
+  "extended": {
+    "developer": "EP Games®",
+    "homepage": "https://yourenuts.epgames.gg/",
+    "publisher": "EP Games®"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "20000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "EP Games/You're Nuts!",
+            "replace": "EP Games/You're Nuts!"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "EP Games/You're Nuts!",
+            "replace": ".config/unity3d/EP Games/You're Nuts!/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "EP Games\\You're Nuts!",
+        "pattern": "savegame.dat",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "EP Games/You're Nuts!",
+        "pattern": "settings.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }
