@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1791247317,
+  "_lastChecked": 1797486629,
   "_history": [
+    {
+      "buildId": "27423991",
+      "branch": "public",
+      "timeUpdated": 1797369406,
+      "firstSeen": 1797486629,
+      "manifests": {
+        "3205021": {
+          "gid": "2679290254371760744",
+          "size": 717737148,
+          "download": 544654528
+        },
+        "3205022": {
+          "gid": "658952676577580610",
+          "size": 824671218,
+          "download": 543355584
+        }
+      }
+    },
     {
       "buildId": "25737194",
       "branch": "public",
@@ -62,30 +80,12 @@
           "download": 542105168
         }
       }
-    },
-    {
-      "buildId": "25310320",
-      "branch": "public",
-      "timeUpdated": 1789425536,
-      "firstSeen": 1789428728,
-      "manifests": {
-        "3205021": {
-          "gid": "8933570774631104863",
-          "size": 461205552,
-          "download": 321191936
-        },
-        "3205022": {
-          "gid": "7752629029100294921",
-          "size": 829263039,
-          "download": 549729248
-        }
-      }
     }
   ],
-  "_change_number": 39519045,
+  "_change_number": 42265715,
   "_missing_token": false,
-  "_sha": "abc3948f5e643a7767bcb4f42a6942eec26b9bed",
-  "_size": 4623,
+  "_sha": "57de6c95efb26f4a49fdd256fdcf662b9ab1d042",
+  "_size": 5012,
   "appid": "3205020",
   "common": {
     "associations": {
@@ -196,6 +196,8 @@
     "oslist": "windows,macos",
     "primary_genre": "23",
     "releasestate": "released",
+    "review_percentage": "81",
+    "review_score": "7",
     "small_capsule": {
       "english": "f13c1667ee94b9d260b42dc7c328d4fe74f560dc/capsule_231x87.jpg"
     },
@@ -258,9 +260,9 @@
       },
       "manifests": {
         "public": {
-          "download": "324550688",
-          "gid": "7006258106400039084",
-          "size": "465651272"
+          "download": "544654528",
+          "gid": "2679290254371760744",
+          "size": "717737148"
         }
       }
     },
@@ -268,14 +270,20 @@
       "config": {
         "oslist": "macos"
       },
-      "manifests": {}
+      "manifests": {
+        "public": {
+          "download": "543355584",
+          "gid": "658952676577580610",
+          "size": "824671218"
+        }
+      }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "25737194",
-        "timebuildupdated": "1791234541",
-        "timeupdated": "1791234826"
+        "buildid": "27423991",
+        "timebuildupdated": "1797369406",
+        "timeupdated": "1797369406"
       }
     },
     "privatebranches": "1"
@@ -293,6 +301,17 @@
       "0": {
         "path": "Uncharted Spaces\\Coven All Powerful",
         "pattern": "CovenData*.txt",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Uncharted Spaces\\Coven All Powerful",
+        "pattern": "CovenData*.txt",
+        "platforms": {
+          "1": "MacOS"
+        },
         "root": "WinAppDataLocalLow"
       }
     },

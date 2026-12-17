@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794902031,
+  "_lastChecked": 1797486625,
   "_history": [
     {
       "buildId": "26382248",
@@ -26,12 +26,25 @@
           "download": 262370400
         }
       }
+    },
+    {
+      "buildId": "27148886",
+      "branch": "public",
+      "timeUpdated": 1796405017,
+      "firstSeen": 1797486625,
+      "manifests": {
+        "1686231": {
+          "gid": "8393553539645550549",
+          "size": 482766275,
+          "download": 262642032
+        }
+      }
     }
   ],
-  "_change_number": 41039803,
+  "_change_number": 41983088,
   "_missing_token": false,
-  "_sha": "e0ec67b61162fbe9d7ef3cba77c09d2ecc6d22fc",
-  "_size": 7417,
+  "_sha": "3df33a5de4a6b000871f06b2154e40574d5daf1c",
+  "_size": 8743,
   "appid": "1686230",
   "common": {
     "associations": {
@@ -150,13 +163,13 @@
       "english": "7a09f2593e88ed9c8fe01d9a45817f2553fd7010/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "2",
+      "category": "3",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
         "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "1",
-        "recommended_runtime": "proton-11.0-3RC",
+        "recommended_runtime": "native",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
@@ -164,7 +177,7 @@
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "1",
+        "small_text": "0",
         "supported_input": "other"
       },
       "steam_machine_compatibility": "3",
@@ -193,20 +206,20 @@
           "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
         }
       },
-      "test_timestamp": "1793815143",
-      "tested_build_id": "26409308",
+      "test_timestamp": "1796055052",
+      "tested_build_id": "26739107",
       "tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
-        },
-        "1": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "2": {
+        "1": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
         },
         "3": {
           "display": "4",
@@ -218,29 +231,71 @@
         }
       }
     },
+    "steam_frame_compatibility": {
+      "category": "3",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC-arm64",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1795457503",
+      "tested_build_id": "26839645",
+      "tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
     "steam_release_date": "1793638734",
     "store_asset_mtime": "1793639493",
     "store_tags": {
       "0": "1100689",
-      "1": "1702",
-      "10": "3871",
-      "11": "1684",
-      "12": "5350",
-      "13": "599",
-      "14": "16689",
-      "15": "8945",
-      "16": "3993",
-      "17": "4726",
-      "18": "122",
-      "19": "9",
-      "2": "1662",
-      "3": "3810",
+      "1": "1662",
+      "10": "599",
+      "11": "8945",
+      "12": "1702",
+      "13": "1654",
+      "14": "4726",
+      "15": "122",
+      "16": "9",
+      "17": "1720",
+      "18": "4791",
+      "19": "22602",
+      "2": "3810",
+      "3": "7332",
       "4": "1695",
       "5": "3834",
-      "6": "7332",
-      "7": "1643",
-      "8": "3964",
-      "9": "21"
+      "6": "1643",
+      "7": "3871",
+      "8": "1684",
+      "9": "5350"
     },
     "supported_languages": {
       "brazilian": {
@@ -291,6 +346,13 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "branch": "linux_test",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "Mayday The Survival Island",
     "launch": {
       "0": {
@@ -318,9 +380,9 @@
       },
       "manifests": {
         "public": {
-          "download": "262370400",
-          "gid": "4378697882821836115",
-          "size": "482754500"
+          "download": "262642032",
+          "gid": "8393553539645550549",
+          "size": "482766275"
         }
       }
     },
@@ -333,9 +395,9 @@
     "baselanguages": "",
     "branches": {
       "public": {
-        "buildid": "26676172",
-        "timebuildupdated": "1794710339",
-        "timeupdated": "1794711855"
+        "buildid": "27148886",
+        "timebuildupdated": "1796402094",
+        "timeupdated": "1796405017"
       }
     },
     "hasdepotsindlc": "0",

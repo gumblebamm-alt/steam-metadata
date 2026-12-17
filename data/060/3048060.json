@@ -1,6 +1,29 @@
 {
-  "_lastChecked": 1795477985,
+  "_lastChecked": 1797486628,
   "_history": [
+    {
+      "buildId": "27084845",
+      "branch": "public",
+      "timeUpdated": 1796334915,
+      "firstSeen": 1797486628,
+      "manifests": {
+        "3048062": {
+          "gid": "7758378110503469543",
+          "size": 4463559114,
+          "download": 4128000432
+        },
+        "3048063": {
+          "gid": "6843514585610495955",
+          "size": 6006702754,
+          "download": 5561117600
+        },
+        "3048064": {
+          "gid": "695944972468846514",
+          "size": 4510289080,
+          "download": 3753745568
+        }
+      }
+    },
     {
       "buildId": "26787374",
       "branch": "public",
@@ -92,35 +115,12 @@
           "download": 4482325344
         }
       }
-    },
-    {
-      "buildId": "25945110",
-      "branch": "public",
-      "timeUpdated": 1792087160,
-      "firstSeen": 1792644413,
-      "manifests": {
-        "3048062": {
-          "gid": "8287220809403874930",
-          "size": 4591716290,
-          "download": 4248745120
-        },
-        "3048063": {
-          "gid": "6843514585610495955",
-          "size": 6006702754,
-          "download": 5561117600
-        },
-        "3048064": {
-          "gid": "5458234808878150663",
-          "size": 5047841219,
-          "download": 4243910192
-        }
-      }
     }
   ],
-  "_change_number": 41398837,
+  "_change_number": 42268775,
   "_missing_token": false,
-  "_sha": "213a1a5288f09f128bad74fd050f58d39f108542",
-  "_size": 9528,
+  "_sha": "88164cd2f1e18a898d4b079d14a0d625f5fbb3ad",
+  "_size": 9590,
   "appid": "3048060",
   "common": {
     "associations": {
@@ -243,7 +243,7 @@
     "oslist": "windows",
     "primary_genre": "70",
     "releasestate": "released",
-    "review_percentage": "61",
+    "review_percentage": "64",
     "review_score": "5",
     "small_capsule": {
       "english": "f7824703cd46e1f600fdf72d6961e897f1ef18fe/capsule_231x87.jpg"
@@ -358,7 +358,12 @@
         "tool": "SteamLinuxRuntime_4"
       },
       "4": {
-        "branch": "steventest",
+        "branch": "main",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      },
+      "5": {
+        "branch": "ue-merge",
         "platform": "linux",
         "tool": "SteamLinuxRuntime_4"
       }
@@ -375,7 +380,7 @@
       },
       "1": {
         "config": {
-          "betakey": "cert,main,main-shipping,latest-linux,steventest",
+          "betakey": "cert,main,main-shipping,latest-linux,steventest,ue-merge,0.92.0,0.92.1,0.92.2",
           "osarch": "64",
           "oslist": "linux"
         },
@@ -383,18 +388,16 @@
         "type": "default"
       },
       "2": {
-        "arguments": "-networkversionoverride=632731",
         "config": {
-          "betakey": "cert,main,main-shipping",
+          "betakey": "cert,main-shipping,ue-merge-shipping",
           "oslist": "macos"
         },
         "executable": "TMP3-Mac-Shipping.app",
         "type": "default"
       },
       "3": {
-        "arguments": "-log -networkversionoverride=632731",
         "config": {
-          "betakey": "main",
+          "betakey": "main,ue-merge,0.92.0,0.92.1,0.92.2",
           "oslist": "macos"
         },
         "description": "Trivia Murder Party 3 (TEST)",
@@ -472,9 +475,9 @@
       },
       "manifests": {
         "public": {
-          "download": "4112119088",
-          "gid": "1502280776582575848",
-          "size": "4443315310"
+          "download": "4128000432",
+          "gid": "7758378110503469543",
+          "size": "4463559114"
         }
       }
     },
@@ -504,9 +507,9 @@
     },
     "branches": {
       "public": {
-        "buildid": "26787374",
-        "timebuildupdated": "1795099053",
-        "timeupdated": "1795118084"
+        "buildid": "27084845",
+        "timebuildupdated": "1796207486",
+        "timeupdated": "1796334915"
       }
     },
     "privatebranches": "1"

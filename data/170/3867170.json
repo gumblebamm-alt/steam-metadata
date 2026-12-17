@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1790944537,
+  "_lastChecked": 1797486631,
   "_history": [
     {
       "buildId": "25565749",
@@ -28,12 +28,40 @@
           "download": 1544055232
         }
       }
+    },
+    {
+      "buildId": "26003733",
+      "branch": "public",
+      "timeUpdated": 1792458493,
+      "firstSeen": 1797486631,
+      "manifests": {
+        "3867171": {
+          "gid": "2883776470440190594",
+          "size": 963605518,
+          "download": 936585792
+        },
+        "3867172": {
+          "gid": "5834273811404445530",
+          "size": 1655663304,
+          "download": 1544055232
+        },
+        "3867173": {
+          "gid": "8992226581640166231",
+          "size": 976482879,
+          "download": 915975648
+        },
+        "3867174": {
+          "gid": "8074113942698168046",
+          "size": 1655663304,
+          "download": 1544055232
+        }
+      }
     }
   ],
-  "_change_number": 39419828,
+  "_change_number": 42224979,
   "_missing_token": false,
-  "_sha": "29ebbec002892969cc6d72cfbb30f27decaac9db",
-  "_size": 6348,
+  "_sha": "1e0dbc352a3337a670b0b14e30e8f401f01ae90a",
+  "_size": 9042,
   "appid": "3867170",
   "common": {
     "associations": {
@@ -61,6 +89,7 @@
     },
     "clienticon": "9bb7e8cfea4a3342590225deac51f71b1c8d12a5",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "2",
@@ -84,6 +113,11 @@
       "schinese": "22093cf0e139851369a442016604ed15d6bf187e/header_schinese.jpg"
     },
     "icon": "9bb7e8cfea4a3342590225deac51f71b1c8d12a5",
+    "languages": {
+      "english": "1",
+      "japanese": "1",
+      "schinese": "1"
+    },
     "library_assets": {
       "library_capsule": "en,zh-cn,ja",
       "library_header": "en,zh-cn,ja",
@@ -162,25 +196,118 @@
     "oslist": "windows",
     "primary_genre": "3",
     "releasestate": "released",
-    "review_percentage": "96",
-    "review_score": "8",
+    "review_percentage": "95",
+    "review_score": "9",
     "small_capsule": {
       "english": "b93c26e6cb14b3bdc4c83d32b9c2b2bcabd6b108/capsule_231x87.jpg",
       "japanese": "f61901d3be412dc43db532c56120c2d3cce6f9ce/capsule_231x87_japanese.jpg",
       "schinese": "1586453ead51c62af18cca8d36cd76ee96f82568/capsule_231x87_schinese.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "1",
+      "steam_machine_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "steamos_compatibility": "1",
+      "steamos_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "test_timestamp": "1790361470",
+      "tested_build_id": "25491793",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+        }
+      }
+    },
+    "steam_frame_compatibility": {
+      "category": "2",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1791980764",
+      "tested_build_id": "25660663",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_InterfaceTextIsLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
     "steam_release_date": "1790913602",
     "store_asset_mtime": "1790783225",
     "store_tags": {
       "0": "122",
-      "1": "21",
-      "10": "4434",
+      "1": "12095",
+      "10": "4136",
+      "11": "4434",
+      "12": "6650",
+      "13": "4085",
+      "14": "1742",
+      "15": "4364",
+      "16": "4726",
       "2": "9",
-      "3": "4325",
+      "3": "21",
       "4": "4182",
-      "5": "12095",
-      "6": "4667",
-      "7": "9130",
+      "5": "9130",
+      "6": "4325",
+      "7": "4667",
       "8": "1756",
       "9": "3799"
     },
@@ -237,9 +364,9 @@
       },
       "manifests": {
         "public": {
-          "download": "915694032",
-          "gid": "5680894969897154465",
-          "size": "975869362"
+          "download": "915975648",
+          "gid": "8992226581640166231",
+          "size": "976482879"
         }
       }
     },
@@ -257,11 +384,12 @@
     },
     "branches": {
       "public": {
-        "buildid": "25565749",
-        "timebuildupdated": "1790543028",
-        "timeupdated": "1790543176"
+        "buildid": "26003733",
+        "timebuildupdated": "1792210038",
+        "timeupdated": "1792458493"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "Alicesoft",

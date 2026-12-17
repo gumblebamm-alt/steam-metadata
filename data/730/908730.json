@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793425400,
+  "_lastChecked": 1797486623,
   "_history": [
     {
       "buildId": "5075143",
@@ -38,10 +38,10 @@
       }
     }
   ],
-  "_change_number": 40447043,
+  "_change_number": 42125393,
   "_missing_token": false,
-  "_sha": "73eba31bf9a3f346d7e8680eba9b88b2e093ca96",
-  "_size": 5030,
+  "_sha": "b42d28cf893e17600122149ae5f950e3b8db99f3",
+  "_size": 6294,
   "appid": "908730",
   "common": {
     "associations": {
@@ -127,30 +127,28 @@
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
     "releasestate": "released",
-    "restricted_countries": "DE",
     "small_capsule": {
       "english": "capsule_231x87.jpg"
     },
     "steam_release_date": "1541676197",
     "store_asset_mtime": "1582929673",
     "store_tags": {
-      "0": "492",
-      "1": "493",
-      "10": "19",
-      "11": "597",
-      "12": "1741",
-      "13": "4791",
-      "14": "1708",
-      "15": "1775",
-      "16": "7368",
-      "2": "9",
-      "3": "1717",
-      "4": "4325",
-      "5": "14139",
-      "6": "7569",
-      "7": "1684",
-      "8": "4182",
-      "9": "1677"
+      "0": "14139",
+      "1": "3959",
+      "10": "1708",
+      "11": "1717",
+      "12": "7569",
+      "13": "4182",
+      "14": "493",
+      "15": "492",
+      "2": "6730",
+      "3": "1677",
+      "4": "1741",
+      "5": "1716",
+      "6": "9",
+      "7": "4975",
+      "8": "4325",
+      "9": "1684"
     },
     "supported_languages": {
       "english": {
@@ -181,7 +179,36 @@
           "osarch": "64",
           "oslist": "linux"
         },
-        "executable": "time_scar_hyperion",
+        "description": "Astromancer Hyperion",
+        "description_loc": {
+          "english": "Astromancer Hyperion"
+        },
+        "executable": "astromancer_hyperion",
+        "type": "default"
+      },
+      "3": {
+        "config": {
+          "betakey": "unstable",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Astromancer Hyperion",
+        "description_loc": {
+          "english": "Astromancer Hyperion"
+        },
+        "executable": "AstromancerHyperion.exe",
+        "type": "default"
+      },
+      "4": {
+        "config": {
+          "betakey": "unstable",
+          "oslist": "macos"
+        },
+        "description": "Astromancer Hyperion",
+        "description_loc": {
+          "english": "Astromancer Hyperion"
+        },
+        "executable": "AstromancerHyperion.app",
         "type": "default"
       }
     }
@@ -251,8 +278,8 @@
     "publisher": "Miroslav Farkas - Games"
   },
   "ufs": {
-    "maxnumfiles": "10",
-    "quota": "1000000",
+    "maxnumfiles": "500",
+    "quota": "10000000",
     "rootoverrides": {
       "2": {
         "os": "Windows",
@@ -277,6 +304,20 @@
         },
         "root": "SteamCloudDocuments",
         "useinstead": "MacAppSupport"
+      },
+      "4": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "5": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
       }
     },
     "savefiles": {
@@ -284,6 +325,21 @@
         "path": "SavesDir",
         "pattern": "Adventure.map",
         "root": "SteamCloudDocuments"
+      },
+      "2": {
+        "path": "AstromancerHyperion",
+        "pattern": "profile.json",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "WinAppDataRoaming",
+        "pattern": "campaign.json",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "AstromancerHyperion/daily",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
       }
     }
   }
