@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795477999,
-  "_history": [],
-  "_change_number": 41394164,
-  "_missing_token": true,
-  "_sha": "fa4dfc9113a8f579f874cb9976d43487380ee66a",
-  "_size": 3206,
+  "_lastChecked": 1797530198,
+  "_history": [
+    {
+      "buildId": "26865858",
+      "branch": "public",
+      "timeUpdated": 1795442290,
+      "firstSeen": 1797530198,
+      "manifests": {
+        "4075211": {
+          "gid": "8921378886713497654",
+          "size": 1559422168,
+          "download": 498697616
+        },
+        "4075212": {
+          "gid": "8627005132433708700",
+          "size": 1658436947,
+          "download": 540504560
+        },
+        "4075213": {
+          "gid": "8701550768321156193",
+          "size": 1688880765,
+          "download": 532532224
+        }
+      }
+    }
+  ],
+  "_change_number": 42352959,
+  "_missing_token": false,
+  "_sha": "f06bbcfe98b7890f14673c57dfaa12189b21617c",
+  "_size": 5730,
   "appid": "4075210",
   "common": {
     "associations": {
@@ -33,9 +57,9 @@
     },
     "clienticon": "5d41b08de39c2b1884fc0672a1eb006d1c224f4e",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4075210",
     "genres": {
       "0": "23",
@@ -107,10 +131,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9e3d2f09b49cf27e32822db22668da39a9ece1a1/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797527753",
     "store_asset_mtime": "1795426255",
     "store_tags": {
       "0": "91114",
@@ -141,5 +166,126 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Collectible Cars Shop Simulator",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Collectible_Cars_Shop_Simulator.exe"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "Collectible_Cars_Shop_Simulator.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Collectible_Cars_Shop_Simulator.app"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65532",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4075211": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "498697616",
+          "gid": "8921378886713497654",
+          "size": "1559422168"
+        }
+      }
+    },
+    "4075212": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "540504560",
+          "gid": "8627005132433708700",
+          "size": "1658436947"
+        }
+      }
+    },
+    "4075213": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "532532224",
+          "gid": "8701550768321156193",
+          "size": "1688880765"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26865858",
+        "timebuildupdated": "1795431986",
+        "timeupdated": "1795442290"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "NOSTRA.GAMES",
+    "publisher": "NOSTRA.GAMES"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "NOSTRA GAMES/Collectible Cars Shop Simulator/Main/",
+            "replace": ".config/unity3d/NOSTRA GAMES/Collectible Cars Shop Simulator/Main/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "NOSTRA GAMES/Collectible Cars Shop Simulator/Main/",
+            "replace": "unity.NOSTRA GAMES.Collectible Cars Shop Simulator.Main"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "NOSTRA GAMES/Collectible Cars Shop Simulator/Main/",
+        "pattern": "Player.ns.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

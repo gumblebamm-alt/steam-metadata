@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797486632,
+  "_lastChecked": 1797530197,
   "_history": [
     {
       "buildId": "25344263",
@@ -54,12 +54,35 @@
           "download": 356135440
         }
       }
+    },
+    {
+      "buildId": "27464085",
+      "branch": "public",
+      "timeUpdated": 1797486078,
+      "firstSeen": 1797530197,
+      "manifests": {
+        "4034491": {
+          "gid": "437293177363858903",
+          "size": 1076629925,
+          "download": 335317408
+        },
+        "4034492": {
+          "gid": "906660090219123945",
+          "size": 1108427813,
+          "download": 356135440
+        },
+        "4034493": {
+          "gid": "3874683904460298471",
+          "size": 362570807,
+          "download": 314169808
+        }
+      }
     }
   ],
-  "_change_number": 40513099,
+  "_change_number": 42333413,
   "_missing_token": false,
-  "_sha": "3bdbbe2ee55e4cb9b0052e50585124493d0d3dd2",
-  "_size": 6636,
+  "_sha": "e2d035c86b0e6a326e68e7ba5b087eb5a6b8ae7f",
+  "_size": 7382,
   "appid": "4034490",
   "common": {
     "associations": {
@@ -76,6 +99,7 @@
       "category_2": "1",
       "category_22": "1",
       "category_28": "1",
+      "category_53": "1",
       "category_57": "1",
       "category_58": "1",
       "category_62": "1",
@@ -174,9 +198,11 @@
       }
     },
     "name": "Driving Test Simulator",
+    "openvrsupport": "1",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "macos64,macosapplesilicon",
-    "oslist": "windows,macos",
+    "oslist": "windows,macos,android",
     "primary_genre": "28",
     "releasestate": "released",
     "small_capsule": {
@@ -187,7 +213,7 @@
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/4034490/partnerevents/preview/712278712419093658",
     "steam_release_date": "1789577989",
-    "store_asset_mtime": "1789822676",
+    "store_asset_mtime": "1797499331",
     "store_tags": {
       "0": "1644",
       "1": "1100687",
@@ -257,8 +283,27 @@
         "executable": "DTS.app"
       },
       "2": {
-        "executable": "game.exe",
-        "type": "none"
+        "arguments": "-vr",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "VR Mode (Required SteamVR app)",
+        "description_loc": {
+          "english": "VR Mode (Required SteamVR app)"
+        },
+        "executable": "DrivingTestSim.exe",
+        "type": "vr"
+      },
+      "3": {
+        "config": {
+          "oslist": "android"
+        },
+        "description": "Launch Standalone VR",
+        "description_loc": {
+          "english": "Launch Standalone VR"
+        },
+        "executable": "DTS.apk",
+        "type": "default"
       }
     }
   },
@@ -266,9 +311,9 @@
     "4034491": {
       "manifests": {
         "public": {
-          "download": "335309392",
-          "gid": "4382614968827195817",
-          "size": "1076584125"
+          "download": "335317408",
+          "gid": "437293177363858903",
+          "size": "1076629925"
         }
       }
     },
@@ -284,17 +329,30 @@
         }
       }
     },
+    "4034493": {
+      "config": {
+        "oslist": "android"
+      },
+      "manifests": {
+        "public": {
+          "download": "314169808",
+          "gid": "3874683904460298471",
+          "size": "362570807"
+        }
+      }
+    },
     "branches": {
       "public": {
-        "buildid": "26382856",
-        "timebuildupdated": "1793633207",
-        "timeupdated": "1793633207"
+        "buildid": "27464085",
+        "timebuildupdated": "1797486078",
+        "timeupdated": "1797486078"
       }
     }
   },
   "extended": {
     "developer": "aitchGames",
-    "publisher": "aitchGames"
+    "publisher": "aitchGames",
+    "vrheadsetstreaming": "1"
   },
   "ufs": {
     "maxnumfiles": "1",

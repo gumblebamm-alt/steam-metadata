@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796310245,
+  "_lastChecked": 1797530185,
   "_history": [
     {
       "buildId": "21471457",
@@ -26,12 +26,51 @@
           "download": 1476847456
         }
       }
+    },
+    {
+      "buildId": "27189510",
+      "branch": "experimental",
+      "timeUpdated": 1796595796,
+      "firstSeen": 1797530185,
+      "manifests": {
+        "3114501": {
+          "gid": "4381137630909700783",
+          "size": 3383278322,
+          "download": 1496749728
+        }
+      }
+    },
+    {
+      "buildId": "21471457",
+      "branch": "legacy",
+      "timeUpdated": 1768262016,
+      "firstSeen": 1797530185,
+      "manifests": {
+        "3114501": {
+          "gid": "1449180615904690960",
+          "size": 1734500346,
+          "download": 1476847456
+        }
+      }
+    },
+    {
+      "buildId": "27159672",
+      "branch": "public",
+      "timeUpdated": 1796438501,
+      "firstSeen": 1797530185,
+      "manifests": {
+        "3114501": {
+          "gid": "635295543753515907",
+          "size": 3383008522,
+          "download": 1496616016
+        }
+      }
     }
   ],
-  "_change_number": 41788352,
+  "_change_number": 42335202,
   "_missing_token": false,
-  "_sha": "dee84c37cf98ac3e90542188493aa06e99a08c78",
-  "_size": 6873,
+  "_sha": "4cddced472b63a912fdf4d2ee5f096ec9eaef906",
+  "_size": 7340,
   "appid": "3114500",
   "common": {
     "associations": {
@@ -53,9 +92,13 @@
       }
     },
     "category": {
+      "category_1": "1",
       "category_2": "1",
       "category_22": "1",
-      "category_62": "1"
+      "category_30": "1",
+      "category_38": "1",
+      "category_62": "1",
+      "category_9": "1"
     },
     "clienticon": "c7b0893c7346b6fd638dbb66f9e7bd923732b7ca",
     "clienttga": "69a7931ace609c1fb4f9a807e468c9410e637f31",
@@ -259,7 +302,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "Cumrooms",
@@ -285,14 +329,19 @@
       },
       "manifests": {
         "experimental": {
+          "download": "1496749728",
+          "gid": "4381137630909700783",
+          "size": "3383278322"
+        },
+        "legacy": {
           "download": "1476847456",
           "gid": "1449180615904690960",
           "size": "1734500346"
         },
         "public": {
-          "download": "1476847456",
-          "gid": "1449180615904690960",
-          "size": "1734500346"
+          "download": "1496616016",
+          "gid": "635295543753515907",
+          "size": "3383008522"
         }
       }
     },
@@ -304,15 +353,21 @@
     },
     "branches": {
       "experimental": {
-        "buildid": "21471457",
+        "buildid": "27189510",
         "description": "Public experimental branch",
-        "timebuildupdated": "1768261958",
-        "timeupdated": "1768261960"
+        "timebuildupdated": "1796591071",
+        "timeupdated": "1796595796"
       },
-      "public": {
+      "legacy": {
         "buildid": "21471457",
+        "description": "Previous public version of Cumrooms, kept available as a fallback for compatibility or troubleshooting",
         "timebuildupdated": "1768261958",
         "timeupdated": "1768262016"
+      },
+      "public": {
+        "buildid": "27159672",
+        "timebuildupdated": "1796437929",
+        "timeupdated": "1796438501"
       }
     },
     "privatebranches": "1",

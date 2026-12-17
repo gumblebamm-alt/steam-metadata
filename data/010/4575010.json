@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797486635,
-  "_history": [],
-  "_change_number": 42263205,
-  "_missing_token": true,
-  "_sha": "4bf1325b542cb66e62ba0588f714f588949724f6",
-  "_size": 6203,
+  "_lastChecked": 1797530206,
+  "_history": [
+    {
+      "buildId": "27466564",
+      "branch": "public",
+      "timeUpdated": 1797494791,
+      "firstSeen": 1797530206,
+      "manifests": {
+        "4575011": {
+          "gid": "2753875737446134889",
+          "size": 37845724975,
+          "download": 37100973712
+        },
+        "4575012": {
+          "gid": "8328248618313020495",
+          "size": 37984506663,
+          "download": 37138630992
+        }
+      }
+    }
+  ],
+  "_change_number": 42352843,
+  "_missing_token": false,
+  "_sha": "5852c6ee168b13ae8891203e794780d7c02c0800",
+  "_size": 8372,
   "appid": "4575010",
   "common": {
     "associations": {
@@ -19,10 +38,13 @@
     },
     "category": {
       "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
       "category_62": "1"
     },
     "clienticon": "9ec2e9b9fb897d45ac1b5576442ea1d288a669eb",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "5"
@@ -32,7 +54,14 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
+    "eulas": {
+      "0": {
+        "id": "4575010_eula_0",
+        "name": "Too Hot to Be True EULA",
+        "url": "https://store.steampowered.com/eula/4575010_eula_0",
+        "version": "1"
+      }
+    },
     "gameid": "4575010",
     "genres": {
       "0": "25",
@@ -134,35 +163,39 @@
       "tchinese": "哦莫！美女們的閃婚修羅場"
     },
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "90",
+    "review_score": "7",
     "small_capsule": {
       "english": "3f5deac5c5b975dea1e79bee40951f71a1063331/capsule_231x87.jpg",
       "koreana": "7dec1dcd7ddc4bf753b3f2402e22b7db90896499/capsule_231x87_koreana.jpg",
       "schinese": "16de6ca18d81f418c96d63b289256bb859f7da02/capsule_231x87_schinese.jpg",
       "tchinese": "a6b44315286eb56a99bd77bab086a53ab830b954/capsule_231x87_tchinese.jpg"
     },
+    "steam_release_date": "1797465885",
     "store_asset_mtime": "1787801415",
     "store_tags": {
       "0": "122",
       "1": "18594",
       "10": "6971",
       "11": "6426",
-      "12": "11014",
-      "13": "9551",
-      "14": "4182",
-      "15": "7208",
-      "16": "4486",
-      "17": "12095",
+      "12": "9551",
+      "13": "11014",
+      "14": "12095",
+      "15": "4182",
+      "16": "7208",
+      "17": "4486",
       "18": "1742",
       "19": "29482",
       "2": "3839",
       "3": "599",
       "4": "5608",
-      "5": "21",
-      "6": "4947",
+      "5": "4947",
+      "6": "21",
       "7": "1654",
       "8": "9204",
       "9": "3799"
@@ -220,5 +253,100 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Too Hot to Be True",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "THBT.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "THBT.app"
+      }
+    }
+  },
+  "depots": {
+    "4575011": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "37100973712",
+          "gid": "2753875737446134889",
+          "size": "37845724975"
+        }
+      }
+    },
+    "4575012": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "37138630992",
+          "gid": "8328248618313020495",
+          "size": "37984506663"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27466564",
+        "timebuildupdated": "1797494791",
+        "timeupdated": "1797494791"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Storytaco",
+    "homepage": "https://storytaco.com/",
+    "publisher": "Storytaco"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Storytaco/THBT/SteamSaveDir",
+            "replace": "Storytaco/THBT/SteamSaveDir"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Storytaco/THBT/SteamSaveDir",
+            "replace": ".config/unity3d/Storytaco/THBT/SteamSaveDir/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Storytaco/THBT/SteamSaveDir",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

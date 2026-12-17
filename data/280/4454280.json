@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797486634,
-  "_history": [],
-  "_change_number": 42177329,
-  "_missing_token": true,
-  "_sha": "9ab2267a491e4a09a64331ed597ae417d68015c0",
-  "_size": 3248,
+  "_lastChecked": 1797530204,
+  "_history": [
+    {
+      "buildId": "27474667",
+      "branch": "public",
+      "timeUpdated": 1797515616,
+      "firstSeen": 1797530204,
+      "manifests": {
+        "4454288": {
+          "gid": "7431751888418790531",
+          "size": 1314466639,
+          "download": 536397088
+        }
+      }
+    }
+  ],
+  "_change_number": 42345334,
+  "_missing_token": false,
+  "_sha": "386009d8f0f5bf6b666f4c5f69c0c990feb482cb",
+  "_size": 4193,
   "appid": "4454280",
   "common": {
     "aicontenttype": "1",
@@ -31,7 +45,6 @@
     "clienticon": "0b60c4086515c7a7a48f04d3465931adac40c459",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4454280",
     "genres": {
       "0": "4",
@@ -74,15 +87,15 @@
       },
       "library_hero": {
         "image": {
-          "english": "cedb1cfcb63b4e25e4e004f406f9316c0b0138ff/library_hero.jpg"
+          "english": "3cd9df8456c256f39a2689cb9bd4d889d6d33de2/library_hero.jpg"
         },
         "image2x": {
-          "english": "cedb1cfcb63b4e25e4e004f406f9316c0b0138ff/library_hero_2x.jpg"
+          "english": "3cd9df8456c256f39a2689cb9bd4d889d6d33de2/library_hero_2x.jpg"
         }
       },
       "library_hero_blur": {
         "image": {
-          "english": "cedb1cfcb63b4e25e4e004f406f9316c0b0138ff/library_hero_blur.jpg"
+          "english": "3cd9df8456c256f39a2689cb9bd4d889d6d33de2/library_hero_blur.jpg"
         }
       },
       "library_logo": {
@@ -104,11 +117,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "95c2cd377a530e3572a222537248b53491885148/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1790184656",
+    "steam_release_date": "1797517905",
+    "store_asset_mtime": "1797517113",
     "store_tags": {
       "0": "35079",
       "1": "1239876",
@@ -117,6 +131,7 @@
       "12": "597",
       "13": "492",
       "14": "493",
+      "15": "7926",
       "2": "599",
       "3": "23491",
       "4": "1654",
@@ -151,5 +166,58 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "archive17",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "archive17.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4454288": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "536397088",
+          "gid": "7431751888418790531",
+          "size": "1314466639"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27474667",
+        "timebuildupdated": "1797515476",
+        "timeupdated": "1797515616"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Hanpan",
+    "publisher": "Hanpan"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "hanpan_code/archive17/Saves",
+        "pattern": "*.session.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

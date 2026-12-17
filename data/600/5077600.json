@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1792857619,
-  "_history": [],
-  "_change_number": 40201822,
-  "_missing_token": true,
-  "_sha": "0fb80daff890e260c43469c598d70def5bb2c341",
-  "_size": 2995,
+  "_lastChecked": 1797530217,
+  "_history": [
+    {
+      "buildId": "26181888",
+      "branch": "public",
+      "timeUpdated": 1792844813,
+      "firstSeen": 1797530217,
+      "manifests": {
+        "5077601": {
+          "gid": "5588084604522395044",
+          "size": 79230168,
+          "download": 28369712
+        },
+        "5077602": {
+          "gid": "4169926194454882408",
+          "size": 114218256,
+          "download": 36872208
+        }
+      }
+    }
+  ],
+  "_change_number": 42354185,
+  "_missing_token": false,
+  "_sha": "1efd31498e732a8642c074da03e1497af8efd7ae",
+  "_size": 4570,
   "appid": "5077600",
   "common": {
     "aicontenttype": "1",
@@ -32,8 +51,8 @@
     },
     "clienticon": "43780f1541d23b9cf616f697c7b787cf1c28ba5b",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5077600",
     "genres": {
       "0": "4",
@@ -101,16 +120,18 @@
       }
     },
     "name": "Marble Mill",
+    "noeulas": "1",
     "osarch": "",
     "oscpu": "",
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "61999208f0e6f3e5e6efe88c1e970bd4df42c502/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1787842637",
+    "steam_release_date": "1797526870",
+    "store_asset_mtime": "1792828846",
     "store_tags": {
       "0": "597",
       "1": "615955",
@@ -133,5 +154,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Marble Mill",
+    "launch": {
+      "0": {
+        "arguments": "-- --sfl-channel=steam",
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "marble-mill.exe"
+      },
+      "1": {
+        "arguments": "-- --sfl-channel=steam",
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "marble-mill.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "5077601": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "28369712",
+          "gid": "5588084604522395044",
+          "size": "79230168"
+        }
+      }
+    },
+    "5077602": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "36872208",
+          "gid": "4169926194454882408",
+          "size": "114218256"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26181888",
+        "timebuildupdated": "1792844715",
+        "timeupdated": "1792844813"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "StoneForge Labs",
+    "publisher": "StoneForge Labs"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Marble Mill",
+            "replace": "godot/app_userdata/Marble Mill"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Marble Mill",
+        "pattern": "save.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

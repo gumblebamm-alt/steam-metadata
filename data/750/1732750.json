@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797329097,
+  "_lastChecked": 1797530174,
   "_history": [
     {
       "buildId": "9185150",
@@ -13,12 +13,30 @@
           "download": 447868064
         }
       }
+    },
+    {
+      "buildId": "27478393",
+      "branch": "public",
+      "timeUpdated": 1797523663,
+      "firstSeen": 1797530174,
+      "manifests": {
+        "1732751": {
+          "gid": "5561115096204377453",
+          "size": 581490088,
+          "download": 447868064
+        },
+        "1732752": {
+          "gid": "2438161903190852392",
+          "size": 1654442915,
+          "download": 428910592
+        }
+      }
     }
   ],
-  "_change_number": 41095907,
+  "_change_number": 42350454,
   "_missing_token": false,
-  "_sha": "fd49f244717e0ee8ef9b1b8df470b947de22d705",
-  "_size": 5840,
+  "_sha": "d9a0e04682d14444a081fd9470987b0df8505def",
+  "_size": 7277,
   "appid": "1732750",
   "common": {
     "associations": {
@@ -50,6 +68,7 @@
     "category": {
       "category_2": "1",
       "category_22": "1",
+      "category_23": "1",
       "category_44": "1",
       "category_62": "1",
       "category_65": "1",
@@ -63,6 +82,7 @@
     "clienttga": "badf43a2dff79816ecf62c5ac56e8a7d0cd11dc7",
     "community_hub_visible": "1",
     "community_visible_stats": "1",
+    "controllertagwizard": "1",
     "gameid": "1732750",
     "genres": {
       "0": "25",
@@ -149,8 +169,9 @@
       "tchinese": "靈魂殿堂"
     },
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64",
+    "oslist": "windows,macos",
     "primary_genre": "23",
     "releasestate": "released",
     "review_percentage": "91",
@@ -187,15 +208,51 @@
       "9": "4026"
     },
     "supported_languages": {
+      "brazilian": {
+        "subtitles": "1",
+        "supported": "1"
+      },
       "english": {
         "full_audio": "true",
         "subtitles": "true",
         "supported": "true"
       },
+      "german": {
+        "subtitles": "1",
+        "supported": "1"
+      },
+      "japanese": {
+        "subtitles": "1",
+        "supported": "1"
+      },
+      "koreana": {
+        "subtitles": "1",
+        "supported": "1"
+      },
+      "latam": {
+        "subtitles": "1",
+        "supported": "1"
+      },
+      "russian": {
+        "subtitles": "1",
+        "supported": "1"
+      },
+      "schinese": {
+        "subtitles": "1",
+        "supported": "1"
+      },
+      "tchinese": {
+        "subtitles": "1",
+        "supported": "1"
+      },
       "turkish": {
         "full_audio": "true",
         "subtitles": "true",
         "supported": "true"
+      },
+      "ukrainian": {
+        "subtitles": "1",
+        "supported": "1"
       }
     },
     "type": "Game"
@@ -214,16 +271,40 @@
       "1": {
         "executable": "game.exe",
         "type": "none"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "macos"
+        },
+        "executable": "Havsala.app",
+        "type": "default"
       }
     }
   },
   "depots": {
     "1732751": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
           "download": "447868064",
           "gid": "5561115096204377453",
           "size": "581490088"
+        }
+      }
+    },
+    "1732752": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "428910592",
+          "gid": "2438161903190852392",
+          "size": "1654442915"
         }
       }
     },
@@ -244,9 +325,9 @@
     "baselanguages": "english,turkish",
     "branches": {
       "public": {
-        "buildid": "9185150",
-        "timebuildupdated": "1658754425",
-        "timeupdated": "1658754549"
+        "buildid": "27478393",
+        "timebuildupdated": "1797523663",
+        "timeupdated": "1797523663"
       }
     }
   },
@@ -254,5 +335,25 @@
     "developer": "Ubik Studios",
     "homepage": "https://stratera.co/havsala",
     "publisher": "Stratera Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "Epic/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Havsala/Saved/SaveGames",
+        "pattern": "Havsala.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
   }
 }

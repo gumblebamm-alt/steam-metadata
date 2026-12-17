@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793734353,
+  "_lastChecked": 1797530196,
   "_history": [
     {
       "buildId": "23968693",
@@ -26,12 +26,56 @@
           "download": 72314000
         }
       }
+    },
+    {
+      "buildId": "26686419",
+      "branch": "pre-release",
+      "timeUpdated": 1794768383,
+      "firstSeen": 1797530196,
+      "manifests": {
+        "3974111": {
+          "gid": "3167239934043483616",
+          "size": 461785669,
+          "download": 65546704
+        }
+      }
+    },
+    {
+      "buildId": "27020546",
+      "branch": "public",
+      "timeUpdated": 1797517096,
+      "firstSeen": 1797530196,
+      "manifests": {
+        "3974111": {
+          "gid": "2598809456963524998",
+          "size": 470391355,
+          "download": 66294032
+        },
+        "3974112": {
+          "gid": "2418392652505116911",
+          "size": 511819094,
+          "download": 66120208
+        }
+      }
+    },
+    {
+      "buildId": "26686419",
+      "branch": "steamdeck-pre-release",
+      "timeUpdated": 1794768406,
+      "firstSeen": 1797530196,
+      "manifests": {
+        "3974111": {
+          "gid": "3167239934043483616",
+          "size": 461785669,
+          "download": 65546704
+        }
+      }
     }
   ],
-  "_change_number": 39465425,
+  "_change_number": 42344947,
   "_missing_token": false,
-  "_sha": "52d2c0d958ef759f032775058e9f65ac52512b43",
-  "_size": 7217,
+  "_sha": "ce090705bd4d5c9574947d0765e563225231b614",
+  "_size": 8210,
   "appid": "3974110",
   "common": {
     "associations": {
@@ -60,6 +104,7 @@
       "category_79": "1",
       "category_80": "1"
     },
+    "clienticns": "95c6f24b7f6c7885e6c8fa5cc591f0f92d0f9197",
     "clienticon": "f54f2aa2fed4556ff573fee71d8f721dc2c4d77a",
     "community_hub_visible": "1",
     "community_visible_stats": "1",
@@ -146,11 +191,12 @@
     },
     "name": "Suitcase Stories",
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "72",
+    "review_percentage": "73",
     "review_score": "6",
     "small_capsule": {
       "english": "0cae0fe2379061b53127d0b2bf628200190f9a49/capsule_231x87.jpg"
@@ -217,7 +263,7 @@
       }
     },
     "steam_release_date": "1773165812",
-    "store_asset_mtime": "1773167408",
+    "store_asset_mtime": "1796052529",
     "store_tags": {
       "0": "1239876",
       "1": "97376",
@@ -289,6 +335,13 @@
         },
         "executable": "suitcase_stories.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "suitcase_stories.app",
+        "type": "default"
       }
     },
     "steamcontrollertemplateindex": "2",
@@ -300,37 +353,63 @@
         "oslist": "windows"
       },
       "manifests": {
+        "pre-release": {
+          "download": "65546704",
+          "gid": "3167239934043483616",
+          "size": "461785669"
+        },
         "public": {
-          "download": "72314000",
-          "gid": "3062729443082135902",
-          "size": "1016185284"
+          "download": "66294032",
+          "gid": "2598809456963524998",
+          "size": "470391355"
         },
         "steamdeck-pre-release": {
-          "download": "72314000",
-          "gid": "3062729443082135902",
-          "size": "1016185284"
+          "download": "65546704",
+          "gid": "3167239934043483616",
+          "size": "461785669"
+        }
+      }
+    },
+    "3974112": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "66120208",
+          "gid": "2418392652505116911",
+          "size": "511819094"
         }
       }
     },
     "baselanguages": "english,german,french,koreana,spanish,schinese,russian,japanese,polish,turkish,brazilian,latam",
     "branches": {
+      "pre-release": {
+        "buildid": "26686419",
+        "description": "Versao de teste antes de ir para Public",
+        "timebuildupdated": "1794768381",
+        "timeupdated": "1794768383"
+      },
       "public": {
-        "buildid": "23968693",
-        "timebuildupdated": "1782748127",
-        "timeupdated": "1783105969"
+        "buildid": "27020546",
+        "timebuildupdated": "1796002758",
+        "timeupdated": "1797517096"
       },
       "steamdeck-pre-release": {
-        "buildid": "23968693",
+        "buildid": "26686419",
         "description": "SteamDeck Internal Testing Branch",
-        "timebuildupdated": "1782748127",
-        "timeupdated": "1782748129"
+        "timebuildupdated": "1794768381",
+        "timeupdated": "1794768406"
       }
     },
+    "hasdepotsindlc": "1",
     "privatebranches": "1"
   },
   "extended": {
     "developer": "Creative Hand",
+    "dlcavailableonstore": "1",
     "homepage": "https://www.creativehand.com.br/games/suitcase-stories",
+    "listofdlc": "5702560",
     "publisher": "Creative Hand"
   },
   "ufs": {
@@ -344,6 +423,14 @@
           "1": "Windows"
         },
         "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "com.creativehand.suitcasestories/save_suitcase_stories/",
+        "pattern": "*.dat",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
       }
     },
     "sync_while_suspended": "1"
