@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797530218,
+  "_lastChecked": 1797615858,
   "_history": [
     {
       "buildId": "27476523",
@@ -13,12 +13,30 @@
           "download": 60575088
         }
       }
+    },
+    {
+      "buildId": "27493984",
+      "branch": "public",
+      "timeUpdated": 1797566717,
+      "firstSeen": 1797615858,
+      "manifests": {
+        "5125321": {
+          "gid": "8738331762408020415",
+          "size": 161947296,
+          "download": 60575088
+        },
+        "5125322": {
+          "gid": "1672409999334210652",
+          "size": 314818566,
+          "download": 107785696
+        }
+      }
     }
   ],
-  "_change_number": 42346973,
+  "_change_number": 42379062,
   "_missing_token": false,
-  "_sha": "92060894fcb89e489f4e79363d3d871144bcecd7",
-  "_size": 3385,
+  "_sha": "42ad68d54441d7735104d524f6a9c898ba18a1cd",
+  "_size": 3853,
   "appid": "5125320",
   "common": {
     "associations": {
@@ -107,8 +125,9 @@
     "name": "Night Drive",
     "name_localized": {},
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos",
     "primary_genre": "28",
     "releasestate": "released",
     "small_capsule": {
@@ -149,13 +168,24 @@
     "installdir": "Night Drive",
     "launch": {
       "0": {
-        "executable": "game.exe",
-        "type": "none"
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "game.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "NightDrive.app"
       }
     }
   },
   "depots": {
     "5125321": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
           "download": "60575088",
@@ -164,11 +194,24 @@
         }
       }
     },
+    "5125322": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "107785696",
+          "gid": "1672409999334210652",
+          "size": "314818566"
+        }
+      }
+    },
+    "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "27476523",
-        "timebuildupdated": "1797519714",
-        "timeupdated": "1797519776"
+        "buildid": "27493984",
+        "timebuildupdated": "1797566717",
+        "timeupdated": "1797566717"
       }
     },
     "nocommonredists": "1"

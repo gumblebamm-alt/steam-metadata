@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797455029,
-  "_history": [],
-  "_change_number": 42163561,
-  "_missing_token": true,
-  "_sha": "e0893f6c9750e926eb8cf58782310dddd2b7c649",
-  "_size": 3494,
+  "_lastChecked": 1797615857,
+  "_history": [
+    {
+      "buildId": "27356634",
+      "branch": "public",
+      "timeUpdated": 1797159764,
+      "firstSeen": 1797615857,
+      "manifests": {
+        "5045221": {
+          "gid": "4434611830929937581",
+          "size": 156241730,
+          "download": 55022688
+        }
+      }
+    }
+  ],
+  "_change_number": 42399089,
+  "_missing_token": false,
+  "_sha": "336dda1846bd96beec978b1cae7fd98b70d3348b",
+  "_size": 4863,
   "appid": "5045220",
   "common": {
     "associations": {
@@ -36,8 +50,8 @@
     },
     "clienticon": "70f7afe07961496429a6303468f6c868825aba5f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5045220",
     "genres": {
       "0": "4",
@@ -46,7 +60,7 @@
       "3": "2"
     },
     "header_image": {
-      "english": "b854301e775a3e7155d117b88785838d430d2200/header.jpg"
+      "english": "58290cbaa9b088e1bd6952adfa2838f7a017b067/header.jpg"
     },
     "icon": "ed134cfebfa786b1d296951d6933a8a502a09fe0",
     "languages": {
@@ -71,18 +85,18 @@
     "library_assets_full": {
       "library_capsule": {
         "image": {
-          "english": "79efdf5b00ecc47d55cb7336c746e68b86950b9b/library_capsule.jpg"
+          "english": "fe6af4edbc47d9b754fdddf47c491fce3df8d65e/library_capsule.jpg"
         },
         "image2x": {
-          "english": "79efdf5b00ecc47d55cb7336c746e68b86950b9b/library_capsule_2x.jpg"
+          "english": "fe6af4edbc47d9b754fdddf47c491fce3df8d65e/library_capsule_2x.jpg"
         }
       },
       "library_header": {
         "image": {
-          "english": "b854301e775a3e7155d117b88785838d430d2200/library_header.jpg"
+          "english": "58290cbaa9b088e1bd6952adfa2838f7a017b067/library_header.jpg"
         },
         "image2x": {
-          "english": "b854301e775a3e7155d117b88785838d430d2200/library_header_2x.jpg"
+          "english": "58290cbaa9b088e1bd6952adfa2838f7a017b067/library_header_2x.jpg"
         }
       },
       "library_hero": {
@@ -119,11 +133,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
-      "english": "2f5dbb5be638325a2f307fb21fd283790518ff10/capsule_231x87.jpg"
+      "english": "2e6ad76399b790b68957a997e6ae37fbc298ea4a/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796580334",
+    "steam_release_date": "1797441610",
+    "store_asset_mtime": "1797587076",
     "store_tags": {
       "0": "615955",
       "1": "597",
@@ -165,5 +180,77 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "CivDle",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "CivDle.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5045221": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "55022688",
+          "gid": "4434611830929937581",
+          "size": "156241730"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27356634",
+        "timebuildupdated": "1797159409",
+        "timeupdated": "1797159764"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "5045220"
+  },
+  "extended": {
+    "developer": "StarSoftware",
+    "publisher": "StarSoftware"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "200000000",
+    "savefiles": {
+      "0": {
+        "path": "CivDle",
+        "pattern": "profile.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "CivDle",
+        "pattern": "settings.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "CivDle/saves",
+        "pattern": "*.civdle",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "CivDle/saves",
+        "pattern": "platform.json",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "CivDle/saves/archiv",
+        "pattern": "*.civdle",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

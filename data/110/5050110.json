@@ -1,10 +1,39 @@
 {
-  "_lastChecked": 1797486639,
-  "_history": [],
-  "_change_number": 41417100,
-  "_missing_token": true,
-  "_sha": "932f26a732cbafa46bcd24df373e7336682323be",
-  "_size": 4874,
+  "_lastChecked": 1797615857,
+  "_history": [
+    {
+      "buildId": "27452395",
+      "branch": "public",
+      "timeUpdated": 1797455034,
+      "firstSeen": 1797615857,
+      "manifests": {
+        "5050111": {
+          "gid": "7718269118659136016",
+          "size": 235342756,
+          "download": 123712672
+        },
+        "5050112": {
+          "gid": "5031410359307638190",
+          "size": 228821464,
+          "download": 123643232
+        },
+        "5050113": {
+          "gid": "1799176578636698833",
+          "size": 233506519,
+          "download": 124093616
+        },
+        "5050114": {
+          "gid": "1804456459345296150",
+          "size": 226985227,
+          "download": 122982112
+        }
+      }
+    }
+  ],
+  "_change_number": 42406654,
+  "_missing_token": false,
+  "_sha": "f4cd75f3fdad9a4e103004172f3628caff35823a",
+  "_size": 7049,
   "appid": "5050110",
   "common": {
     "aicontenttype": "1",
@@ -30,8 +59,8 @@
     },
     "clienticon": "b84f7c52f7721f4bddefff6580b2dcbe7c4ed876",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5050110",
     "genres": {
       "0": "28",
@@ -117,11 +146,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f1055a9239583d3668448da3efbbbecd90d27ebb/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1794623590",
+    "steam_release_date": "1797581109",
+    "store_asset_mtime": "1797580695",
     "store_tags": {
       "0": "599",
       "1": "9",
@@ -254,5 +284,122 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Money Wars  Modern Ages",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "MoneyWars.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "money-wars",
+        "type": "default"
+      }
+    },
+    "steamcontrollertouchtemplateindex": "8",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "5050111": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "123712672",
+          "gid": "7718269118659136016",
+          "size": "235342756"
+        }
+      }
+    },
+    "5050112": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "123643232",
+          "gid": "5031410359307638190",
+          "size": "228821464"
+        }
+      }
+    },
+    "5050113": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "124093616",
+          "gid": "1799176578636698833",
+          "size": "233506519"
+        }
+      }
+    },
+    "5050114": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "122982112",
+          "gid": "1804456459345296150",
+          "size": "226985227"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27452395",
+        "timebuildupdated": "1797450639",
+        "timeupdated": "1797455034"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "5050110"
+  },
+  "extended": {
+    "developer": "EarthQuick",
+    "homepage": "https://mwma.earthquick.dev/",
+    "publisher": "EarthQuick"
+  },
+  "ufs": {
+    "maxnumfiles": "400",
+    "quota": "209715200",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "MoneyWarsModernAges/saves",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "MoneyWarsModernAges",
+        "pattern": "meta.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

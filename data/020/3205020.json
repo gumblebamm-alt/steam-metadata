@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1797486629,
+  "_lastChecked": 1797615838,
   "_history": [
+    {
+      "buildId": "27510496",
+      "branch": "public",
+      "timeUpdated": 1797612944,
+      "firstSeen": 1797615838,
+      "manifests": {
+        "3205021": {
+          "gid": "6750438680999599149",
+          "size": 1584927491,
+          "download": 547738032
+        },
+        "3205022": {
+          "gid": "8680208320427177072",
+          "size": 2888028776,
+          "download": 848457328
+        }
+      }
+    },
     {
       "buildId": "27423991",
       "branch": "public",
@@ -62,30 +80,12 @@
           "download": 586345952
         }
       }
-    },
-    {
-      "buildId": "25313921",
-      "branch": "public",
-      "timeUpdated": 1789441456,
-      "firstSeen": 1789443869,
-      "manifests": {
-        "3205021": {
-          "gid": "8933570774631104863",
-          "size": 461205552,
-          "download": 321191936
-        },
-        "3205022": {
-          "gid": "5086338344718134885",
-          "size": 821447037,
-          "download": 542105168
-        }
-      }
     }
   ],
-  "_change_number": 42265715,
+  "_change_number": 42405329,
   "_missing_token": false,
-  "_sha": "57de6c95efb26f4a49fdd256fdcf662b9ab1d042",
-  "_size": 5012,
+  "_sha": "e9522fe7dd6ddd5a5768b6b49f4feef3a1caa6bc",
+  "_size": 5259,
   "appid": "3205020",
   "common": {
     "associations": {
@@ -192,7 +192,7 @@
     "name": "Coven: All Powerful",
     "osarch": "",
     "oscpu": "",
-    "osextended": "macos64",
+    "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "23",
     "releasestate": "released",
@@ -202,7 +202,7 @@
       "english": "f13c1667ee94b9d260b42dc7c328d4fe74f560dc/capsule_231x87.jpg"
     },
     "steam_release_date": "1785449765",
-    "store_asset_mtime": "1782960582",
+    "store_asset_mtime": "1797467648",
     "store_tags": {
       "0": "7178",
       "1": "597",
@@ -226,8 +226,23 @@
       "9": "1646"
     },
     "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
       "english": {
         "full_audio": "true",
+        "supported": "true"
+      },
+      "french": {
+        "supported": "true"
+      },
+      "italian": {
+        "supported": "true"
+      },
+      "latam": {
+        "supported": "true"
+      },
+      "schinese": {
         "supported": "true"
       }
     },
@@ -260,9 +275,9 @@
       },
       "manifests": {
         "public": {
-          "download": "544654528",
-          "gid": "2679290254371760744",
-          "size": "717737148"
+          "download": "547738032",
+          "gid": "6750438680999599149",
+          "size": "1584927491"
         }
       }
     },
@@ -272,18 +287,18 @@
       },
       "manifests": {
         "public": {
-          "download": "543355584",
-          "gid": "658952676577580610",
-          "size": "824671218"
+          "download": "848457328",
+          "gid": "8680208320427177072",
+          "size": "2888028776"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "27423991",
-        "timebuildupdated": "1797369406",
-        "timeupdated": "1797369406"
+        "buildid": "27510496",
+        "timebuildupdated": "1797612944",
+        "timeupdated": "1797612944"
       }
     },
     "privatebranches": "1"
@@ -295,22 +310,23 @@
     "publisher": "Uncharted Spaces"
   },
   "ufs": {
-    "maxnumfiles": "5",
-    "quota": "1048576",
+    "maxnumfiles": "20",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Uncharted Spaces\\Coven All Powerful",
         "pattern": "CovenData*.txt",
         "platforms": {
           "1": "Windows"
-        },
-        "root": "WinAppDataLocalLow"
-      },
-      "1": {
-        "path": "Uncharted Spaces\\Coven All Powerful",
-        "pattern": "CovenData*.txt",
-        "platforms": {
-          "1": "MacOS"
         },
         "root": "WinAppDataLocalLow"
       }

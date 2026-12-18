@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1796772839,
-  "_history": [],
-  "_change_number": 41985304,
-  "_missing_token": true,
-  "_sha": "fda1f8670fc3111dfdf5ea8984887cc3adeb6082",
-  "_size": 4338,
+  "_lastChecked": 1797615855,
+  "_history": [
+    {
+      "buildId": "27296091",
+      "branch": "beta",
+      "timeUpdated": 1796927307,
+      "firstSeen": 1797615855,
+      "manifests": {
+        "4935201": {
+          "gid": "3915079851021594332",
+          "size": 76978074,
+          "download": 67448176
+        }
+      }
+    },
+    {
+      "buildId": "27296091",
+      "branch": "public",
+      "timeUpdated": 1796927307,
+      "firstSeen": 1797615855,
+      "manifests": {
+        "4935201": {
+          "gid": "3915079851021594332",
+          "size": 76978074,
+          "download": 67448176
+        }
+      }
+    }
+  ],
+  "_change_number": 42401284,
+  "_missing_token": false,
+  "_sha": "dc3e0b4a096569c9df09d56bcfbf93ebe46c2567",
+  "_size": 5515,
   "appid": "4935200",
   "common": {
     "associations": {
@@ -29,8 +56,8 @@
     },
     "clienticon": "bcbc0c39a61fa5d489b0cf6ed933dedf7079db4b",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4935200",
     "genres": {
       "0": "23",
@@ -102,10 +129,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "16ec0242090aeecf4000b218702f0979a1839bae/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797607050",
     "store_asset_mtime": "1796755178",
     "store_tags": {
       "0": "1645",
@@ -221,5 +249,65 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "OrdinaryTD",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "OrdinaryTD.exe"
+      }
+    }
+  },
+  "depots": {
+    "4935201": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "67448176",
+          "gid": "3915079851021594332",
+          "size": "76978074"
+        },
+        "public": {
+          "download": "67448176",
+          "gid": "3915079851021594332",
+          "size": "76978074"
+        }
+      }
+    },
+    "4935202": {},
+    "branches": {
+      "beta": {
+        "buildid": "27296091",
+        "description": "Beta testing for OTD",
+        "timebuildupdated": "1796927053",
+        "timeupdated": "1796927307"
+      },
+      "public": {
+        "buildid": "27296091",
+        "timebuildupdated": "1796927053",
+        "timeupdated": "1796927307"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Redgrim AB",
+    "homepage": "https://redgrim.com/ordinarytd/",
+    "publisher": "Redgrim AB"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "OrdinaryTD",
+        "pattern": "otdsave_encrypted.txt",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797571192,
+  "_lastChecked": 1797615835,
   "_history": [
     {
       "buildId": "21241841",
@@ -46,10 +46,10 @@
       }
     }
   ],
-  "_change_number": 42373485,
+  "_change_number": 42393580,
   "_missing_token": false,
-  "_sha": "2921698113a40c2ca7b7b8238c9756aa075b8dfe",
-  "_size": 7158,
+  "_sha": "5f3fec8bfb33646a7d62c062054824513664f446",
+  "_size": 7490,
   "appid": "2572560",
   "common": {
     "associations": {
@@ -186,8 +186,9 @@
       "tchinese": "萌寵拆拆樂"
     },
     "osarch": "",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,macos",
     "primary_genre": "4",
     "releasestate": "released",
     "releasestatesteamchina": "released",
@@ -270,7 +271,16 @@
     "installdir": "Messy Up",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Messy Up\\Messy Up.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Messy Up.app"
       }
     },
     "steam_china_only": {
@@ -302,6 +312,13 @@
           "size": "2214704178"
         }
       }
+    },
+    "2572563": {
+      "config": {
+        "oslist": "macos",
+        "realm": "steamglobal"
+      },
+      "manifests": {}
     },
     "3345370": {
       "dlcappid": "3345370"
@@ -341,6 +358,9 @@
       "0": {
         "path": "LiquidMeowGames/Messy Up/{64BitSteamID}/PlayerBinaryData",
         "pattern": "*.bytes",
+        "platforms": {
+          "1": "Windows"
+        },
         "recursive": "1",
         "root": "WinAppDataLocalLow"
       }

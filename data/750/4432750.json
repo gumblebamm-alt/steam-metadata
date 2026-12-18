@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1791592996,
-  "_history": [],
-  "_change_number": 39675594,
-  "_missing_token": true,
-  "_sha": "11156fd2514a9fdf85adcdad633c8c9ddd7c482b",
-  "_size": 3853,
+  "_lastChecked": 1797615849,
+  "_history": [
+    {
+      "buildId": "27119068",
+      "branch": "public",
+      "timeUpdated": 1796310353,
+      "firstSeen": 1797615849,
+      "manifests": {
+        "4432751": {
+          "gid": "4352033487076549696",
+          "size": 1945258029,
+          "download": 420889552
+        },
+        "4432752": {
+          "gid": "3176085448961499834",
+          "size": 1956548651,
+          "download": 424085840
+        }
+      }
+    }
+  ],
+  "_change_number": 42405929,
+  "_missing_token": false,
+  "_sha": "fe336fbc76b1149787df6a382c8e62dbf2d3c987",
+  "_size": 5166,
   "appid": "4432750",
   "common": {
     "associations": {
@@ -29,6 +48,7 @@
     },
     "clienticon": "92280c36ef65b93f05d2b3f18f777428c9be75d4",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "3",
@@ -50,7 +70,6 @@
         "version": "2"
       }
     },
-    "exfgls": "8",
     "gameid": "4432750",
     "genres": {
       "0": "4",
@@ -131,29 +150,33 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
     "small_capsule": {
       "english": "b10f93ac751590a15c510d8dbc4db73fc6a20348/capsule_231x87.jpg"
     },
+    "steam_release_date": "1796109335",
     "store_asset_mtime": "1788864548",
     "store_tags": {
-      "0": "599",
-      "1": "4202",
-      "10": "91114",
-      "11": "4115",
-      "12": "12472",
-      "13": "1654",
-      "14": "4695",
+      "0": "12472",
+      "1": "599",
+      "10": "1742",
+      "11": "4182",
+      "12": "4166",
+      "13": "4115",
+      "14": "1654",
       "15": "4747",
-      "2": "10235",
+      "16": "4085",
+      "17": "6650",
+      "18": "9130",
+      "2": "91114",
       "3": "3839",
-      "4": "12095",
-      "5": "597",
-      "6": "492",
-      "7": "1742",
-      "8": "4182",
-      "9": "4166"
+      "4": "4695",
+      "5": "4202",
+      "6": "10235",
+      "7": "12095",
+      "8": "597",
+      "9": "492"
     },
     "supported_languages": {
       "english": {
@@ -179,5 +202,74 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "BDSM Shop Simulator",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "BDSMShopSimulator.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "BDSMShopSimulator.app"
+      }
+    }
+  },
+  "depots": {
+    "4432751": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "420889552",
+          "gid": "4352033487076549696",
+          "size": "1945258029"
+        }
+      }
+    },
+    "4432752": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "424085840",
+          "gid": "3176085448961499834",
+          "size": "1956548651"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27119068",
+        "timebuildupdated": "1796310195",
+        "timeupdated": "1796310353"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Ryxelune",
+    "publisher": "Ryxelune"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "104857600",
+    "savefiles": {
+      "0": {
+        "path": "Ryxelune Studio/BDSM Shop Simulator",
+        "pattern": "save_slot_*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1797530188,
+  "_lastChecked": 1797615839,
   "_history": [
+    {
+      "buildId": "27508532",
+      "branch": "public",
+      "timeUpdated": 1797609357,
+      "firstSeen": 1797615839,
+      "manifests": {
+        "3373501": {
+          "gid": "3580654005515876775",
+          "size": 871197024,
+          "download": 634266784
+        },
+        "3373502": {
+          "gid": "8628734904212181189",
+          "size": 851332338,
+          "download": 626504560
+        }
+      }
+    },
     {
       "buildId": "27479619",
       "branch": "public",
@@ -55,19 +73,6 @@
           "gid": "5411352315105560206",
           "size": 1171107305,
           "download": 916751632
-        }
-      }
-    },
-    {
-      "buildId": "25339586",
-      "branch": "public",
-      "timeUpdated": 1789540225,
-      "firstSeen": 1789542804,
-      "manifests": {
-        "3373501": {
-          "gid": "417139283787672341",
-          "size": 1170938526,
-          "download": 916630960
         }
       }
     },
@@ -148,12 +153,30 @@
           "download": 762170832
         }
       }
+    },
+    {
+      "buildId": "27508537",
+      "branch": "steam-runtime-4.0",
+      "timeUpdated": 1797608212,
+      "firstSeen": 1797615839,
+      "manifests": {
+        "3373501": {
+          "gid": "4908127617223368536",
+          "size": 867401118,
+          "download": 632038112
+        },
+        "3373502": {
+          "gid": "4652547809580746825",
+          "size": 851332394,
+          "download": 626499824
+        }
+      }
     }
   ],
-  "_change_number": 42352718,
+  "_change_number": 42404809,
   "_missing_token": false,
-  "_sha": "a5ea44a8647987678bd5134ec4ae9e0d11cbc053",
-  "_size": 8841,
+  "_sha": "60d476f969a65ab642cdd4d5a4361a6529c46279",
+  "_size": 9091,
   "appid": "3373500",
   "common": {
     "associations": {
@@ -435,8 +458,13 @@
   "config": {
     "app_mappings": {
       "0": {
+        "branch": "steam-runtime-4.0",
         "platform": "linux",
         "tool": "SteamLinuxRuntime_4"
+      },
+      "1": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
       }
     },
     "installdir": "Scavland",
@@ -481,15 +509,15 @@
         "oslist": "windows"
       },
       "manifests": {
-        "experimental": {
-          "download": "762117520",
-          "gid": "1446837246062709731",
-          "size": "931711666"
-        },
         "public": {
-          "download": "632777584",
-          "gid": "8081790578808332279",
-          "size": "868446679"
+          "download": "634266784",
+          "gid": "3580654005515876775",
+          "size": "871197024"
+        },
+        "steam-runtime-4.0": {
+          "download": "632038112",
+          "gid": "4908127617223368536",
+          "size": "867401118"
         }
       }
     },
@@ -500,24 +528,29 @@
       },
       "manifests": {
         "public": {
-          "download": "625014304",
-          "gid": "6185466529353455510",
-          "size": "848581149"
+          "download": "626504560",
+          "gid": "8628734904212181189",
+          "size": "851332338"
+        },
+        "steam-runtime-4.0": {
+          "download": "626499824",
+          "gid": "4652547809580746825",
+          "size": "851332394"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
-      "experimental": {
-        "buildid": "26034536",
-        "description": "May be unstable",
-        "timebuildupdated": "1792362981",
-        "timeupdated": "1792363065"
-      },
       "public": {
-        "buildid": "27479619",
-        "timebuildupdated": "1797526155",
-        "timeupdated": "1797526318"
+        "buildid": "27508532",
+        "timebuildupdated": "1797608195",
+        "timeupdated": "1797609357"
+      },
+      "steam-runtime-4.0": {
+        "buildid": "27508537",
+        "description": "steam runtime 4.0",
+        "timebuildupdated": "1797608212",
+        "timeupdated": "1797608212"
       }
     },
     "privatebranches": "1"

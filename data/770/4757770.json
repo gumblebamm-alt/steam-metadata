@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797571216,
-  "_history": [],
-  "_change_number": 42377892,
-  "_missing_token": true,
-  "_sha": "fe8d1405b45bb313fd99db6bded7266ea88da29a",
-  "_size": 4127,
+  "_lastChecked": 1797615852,
+  "_history": [
+    {
+      "buildId": "27498514",
+      "branch": "public",
+      "timeUpdated": 1797582841,
+      "firstSeen": 1797615852,
+      "manifests": {
+        "4757771": {
+          "gid": "5557899481425492841",
+          "size": 3794363574,
+          "download": 3382531792
+        },
+        "4757772": {
+          "gid": "4215248799436883532",
+          "size": 3686853219,
+          "download": 3346536464
+        }
+      }
+    }
+  ],
+  "_change_number": 42385755,
+  "_missing_token": false,
+  "_sha": "e18c37b859e3a05571c661b8d8339a90f1d8ec7b",
+  "_size": 5649,
   "appid": "4757770",
   "common": {
     "aicontenttype": "1",
@@ -29,8 +48,8 @@
     "clienticns": "7eadd51f9b13171720fda991596974106914ffc6",
     "clienticon": "ae6ea925e8f1ecdbfa557ddee26091ca6ca90c12",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4757770",
     "genres": {
       "0": "4",
@@ -118,10 +137,11 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6ed46f4ea25fc274f3168559d62d6034e024baef/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797572381",
     "store_asset_mtime": "1797498803",
     "store_tags": {
       "0": "597",
@@ -166,10 +186,6 @@
         "subtitles": "true",
         "supported": "true"
       },
-      "koreana": {
-        "subtitles": "true",
-        "supported": "true"
-      },
       "russian": {
         "subtitles": "true",
         "supported": "true"
@@ -193,5 +209,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "AnomalySweepers",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "AnomalySweepers.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "AnomalySweepers.app"
+      }
+    }
+  },
+  "depots": {
+    "4757771": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "3382531792",
+          "gid": "5557899481425492841",
+          "size": "3794363574"
+        }
+      }
+    },
+    "4757772": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "3346536464",
+          "gid": "4215248799436883532",
+          "size": "3686853219"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english,french,german,japanese,koreana,russian,schinese,spanish,tchinese,vietnamese",
+    "branches": {
+      "public": {
+        "buildid": "27498514",
+        "timebuildupdated": "1797582507",
+        "timeupdated": "1797582841"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "sugarscone",
+    "publisher": "sugarscone"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "AnomalySweepers/steam/{64BitSteamID}/saves",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

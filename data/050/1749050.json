@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795288458,
-  "_history": [],
-  "_change_number": 41339298,
-  "_missing_token": true,
-  "_sha": "81f69485669db4e2d5bdf52588020b3e5d5fc9e6",
-  "_size": 5551,
+  "_lastChecked": 1797615831,
+  "_history": [
+    {
+      "buildId": "26834567",
+      "branch": "public",
+      "timeUpdated": 1795273896,
+      "firstSeen": 1797615831,
+      "manifests": {
+        "1749051": {
+          "gid": "9067280012076570786",
+          "size": 126025651,
+          "download": 46695680
+        },
+        "1749052": {
+          "gid": "5550428727484083392",
+          "size": 302726652,
+          "download": 80202512
+        },
+        "1749053": {
+          "gid": "35629243720184964",
+          "size": 185290287,
+          "download": 53317232
+        }
+      }
+    }
+  ],
+  "_change_number": 42385364,
+  "_missing_token": false,
+  "_sha": "d7188b1d1dce59e3fe82f499e33d75510411cb36",
+  "_size": 7352,
   "appid": "1749050",
   "common": {
     "associations": {
@@ -36,9 +60,9 @@
     "clienticon": "e2526907d62de1cafcb3a3fee362d4fac8091c78",
     "clienttga": "85ae729e2a8f424677d9723be4c7b389177d4abc",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1749050",
     "genres": {
       "0": "1",
@@ -147,10 +171,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "2859310b8a05489cb22185db28c3d6fd655c4086/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797582158",
     "store_asset_mtime": "1795168087",
     "store_tags": {
       "0": "1773",
@@ -272,5 +297,104 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Revasion",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Revasion.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Revasion.x86_64"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Revasion.app"
+      }
+    }
+  },
+  "depots": {
+    "1749051": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "46695680",
+          "gid": "9067280012076570786",
+          "size": "126025651"
+        }
+      }
+    },
+    "1749052": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "80202512",
+          "gid": "5550428727484083392",
+          "size": "302726652"
+        }
+      }
+    },
+    "1749053": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "53317232",
+          "gid": "35629243720184964",
+          "size": "185290287"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26834567",
+        "timebuildupdated": "1795273057",
+        "timeupdated": "1795273896"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Invisible Game Design",
+    "publisher": "Invisible Game Design"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Invisible Game Design/Revasion",
+        "pattern": "revasion_save.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

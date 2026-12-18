@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797530211,
-  "_history": [],
-  "_change_number": 42238413,
-  "_missing_token": true,
-  "_sha": "ee8321894bc866bbd4d7389231248d31b8d788a0",
-  "_size": 3237,
+  "_lastChecked": 1797615853,
+  "_history": [
+    {
+      "buildId": "27406124",
+      "branch": "public",
+      "timeUpdated": 1797325080,
+      "firstSeen": 1797615853,
+      "manifests": {
+        "4822591": {
+          "gid": "6893567991759177896",
+          "size": 329286027,
+          "download": 210812432
+        },
+        "4822592": {
+          "gid": "4891504593785263623",
+          "size": 345033483,
+          "download": 204356048
+        }
+      }
+    }
+  ],
+  "_change_number": 42401024,
+  "_missing_token": false,
+  "_sha": "da870225a01b3d58f30e3914af96d1e287332f9d",
+  "_size": 4870,
   "appid": "4822590",
   "common": {
     "associations": {
@@ -31,15 +50,15 @@
     },
     "clienticon": "5a363f8da7dc44250bd98c3d27c31fae3b96d1a5",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4822590",
     "genres": {
       "0": "4",
       "1": "2"
     },
     "header_image": {
-      "english": "005e2c130442b0fb6f23a05e9281bb6fbb77293a/header.jpg"
+      "english": "1c9376f3b3e940a97463d7b552ecd4a8e9a53643/header.jpg"
     },
     "icon": "5a363f8da7dc44250bd98c3d27c31fae3b96d1a5",
     "languages": {
@@ -61,18 +80,18 @@
     "library_assets_full": {
       "library_capsule": {
         "image": {
-          "english": "5b1d2a1e279652b1d44df3b01f0efa9fee1eea4e/library_capsule.jpg"
+          "english": "27314579369ce23467441ab913f16b39338f2c90/library_capsule.jpg"
         },
         "image2x": {
-          "english": "5b1d2a1e279652b1d44df3b01f0efa9fee1eea4e/library_capsule_2x.jpg"
+          "english": "27314579369ce23467441ab913f16b39338f2c90/library_capsule_2x.jpg"
         }
       },
       "library_header": {
         "image": {
-          "english": "b884858b99588a950748d0370c935f7fc2afbe04/library_header.jpg"
+          "english": "c251ea74df3a6f3f5fe15d22539cf07b7d083192/library_header.jpg"
         },
         "image2x": {
-          "english": "b884858b99588a950748d0370c935f7fc2afbe04/library_header_2x.jpg"
+          "english": "c251ea74df3a6f3f5fe15d22539cf07b7d083192/library_header_2x.jpg"
         }
       },
       "library_hero": {
@@ -107,11 +126,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
-      "english": "e775219ffe297bb9036908493ead34070848f943/capsule_231x87.jpg"
+      "english": "5da648baf2fc29c9f1dd7f79b8cd177026326807/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795081037",
+    "steam_release_date": "1797584480",
+    "store_asset_mtime": "1797606607",
     "store_tags": {
       "0": "9",
       "1": "560542",
@@ -146,5 +166,92 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Holoplanet Architect",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "HoloplanetArchitect.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "HoloplanetArchitect.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4822591": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "210812432",
+          "gid": "6893567991759177896",
+          "size": "329286027"
+        }
+      }
+    },
+    "4822592": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "204356048",
+          "gid": "4891504593785263623",
+          "size": "345033483"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27406124",
+        "timebuildupdated": "1797325079",
+        "timeupdated": "1797325080"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "FrogBird Games",
+    "publisher": "FrogBird Games"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "40000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "Holoplanet Architect/",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "WinAppDataRoaming"
+      },
+      "1": {
+        "addpath": ".local/share/Holoplanet Architect/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "profiles",
+        "pattern": "*",
+        "root": "gameinstall"
+      }
+    }
+  }
 }
