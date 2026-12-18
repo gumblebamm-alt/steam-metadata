@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794205473,
+  "_lastChecked": 1797571200,
   "_history": [
     {
       "buildId": "26443691",
@@ -46,12 +46,35 @@
           "download": 1994993008
         }
       }
+    },
+    {
+      "buildId": "26993390",
+      "branch": "public",
+      "timeUpdated": 1796024397,
+      "firstSeen": 1797571200,
+      "manifests": {
+        "3581231": {
+          "gid": "6087465588612120070",
+          "size": 0,
+          "download": 0
+        },
+        "3581232": {
+          "gid": "4705771733873331853",
+          "size": 6573776363,
+          "download": 2005613456
+        },
+        "3581233": {
+          "gid": "4657127916026037535",
+          "size": 6657210631,
+          "download": 2039468976
+        }
+      }
     }
   ],
-  "_change_number": 40744561,
+  "_change_number": 42371475,
   "_missing_token": false,
-  "_sha": "d348e32cfe5f00af41f363e1c7102517164be425",
-  "_size": 7983,
+  "_sha": "d69b821d4664e3917ae7080d41a1d64e238233fa",
+  "_size": 9346,
   "appid": "3581230",
   "common": {
     "associations": {
@@ -67,6 +90,7 @@
     "category": {
       "category_2": "1",
       "category_22": "1",
+      "category_23": "1",
       "category_28": "1",
       "category_55": "1",
       "category_56": "1",
@@ -180,8 +204,8 @@
     "oslist": "windows,macos",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "74",
-    "review_score": "6",
+    "review_percentage": "80",
+    "review_score": "8",
     "small_capsule": {
       "english": "a8adcd17a914a45a9d6e05c7f274f59dd3712b05/capsule_231x87.jpg"
     },
@@ -246,23 +270,53 @@
         }
       }
     },
+    "steam_frame_compatibility": {
+      "category": "1",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC-arm64",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1794577326",
+      "tested_build_id": "26629260",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamFrame_TestResult_UnsupportedGraphicsPerformance"
+        }
+      }
+    },
     "steam_release_date": "1793837922",
     "store_asset_mtime": "1793838031",
     "store_tags": {
       "0": "23491",
-      "1": "97376",
+      "1": "6276",
       "10": "4182",
       "11": "1702",
       "12": "9204",
       "13": "6691",
-      "14": "3968",
-      "15": "35079",
+      "14": "35079",
+      "15": "3968",
       "16": "3839",
       "17": "4236",
       "18": "4791",
       "19": "4191",
-      "2": "597",
-      "3": "6276",
+      "2": "97376",
+      "3": "597",
       "4": "10235",
       "5": "1654",
       "6": "599",
@@ -361,6 +415,7 @@
     },
     "steamconfigurator3rdpartynative": "4",
     "steamcontrollertemplateindex": "2",
+    "steamcontrollertouchtemplateindex": "8",
     "steamdecktouchscreen": "1"
   },
   "depots": {
@@ -380,9 +435,9 @@
       },
       "manifests": {
         "public": {
-          "download": "1946373104",
-          "gid": "2988898633456609808",
-          "size": "6584633585"
+          "download": "2005613456",
+          "gid": "4705771733873331853",
+          "size": "6573776363"
         }
       }
     },
@@ -392,17 +447,17 @@
       },
       "manifests": {
         "public": {
-          "download": "1994993008",
-          "gid": "7725837525696062747",
-          "size": "6667968545"
+          "download": "2039468976",
+          "gid": "4657127916026037535",
+          "size": "6657210631"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26480077",
-        "timebuildupdated": "1793955456",
-        "timeupdated": "1794038049"
+        "buildid": "26993390",
+        "timebuildupdated": "1795866940",
+        "timeupdated": "1796024397"
       }
     },
     "nocommonredists": "1",
@@ -414,9 +469,29 @@
     "publisher": "Parasol Corp"
   },
   "ufs": {
-    "hidecloudui": "1",
-    "ignoreexternalfiles": "1",
-    "maxnumfiles": "5000",
-    "quota": "5000000000"
+    "maxnumfiles": "10000",
+    "quota": "10000000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Parasol Corp/GameRestoration_URP/",
+            "replace": "dev.ParasolCorp.CozyGameRestoration/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Parasol Corp/GameRestoration_URP/",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

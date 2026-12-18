@@ -1,10 +1,47 @@
 {
-  "_lastChecked": 1797400637,
-  "_history": [],
-  "_change_number": 42265674,
-  "_missing_token": true,
-  "_sha": "46a724838642eaceaf64f98d01e6e52880af10af",
-  "_size": 3026,
+  "_lastChecked": 1797571211,
+  "_history": [
+    {
+      "buildId": "27494892",
+      "branch": "oldcpu",
+      "timeUpdated": 1797570062,
+      "firstSeen": 1797571211,
+      "manifests": {
+        "4424051": {
+          "gid": "7577546776972130933",
+          "size": 1754264,
+          "download": 1561104
+        },
+        "4424052": {
+          "gid": "6587940221949385940",
+          "size": 1777416,
+          "download": 1515776
+        }
+      }
+    },
+    {
+      "buildId": "27494845",
+      "branch": "public",
+      "timeUpdated": 1797570087,
+      "firstSeen": 1797571211,
+      "manifests": {
+        "4424051": {
+          "gid": "790491136555816171",
+          "size": 1738392,
+          "download": 1545120
+        },
+        "4424052": {
+          "gid": "7216778321429267275",
+          "size": 1829440,
+          "download": 1567792
+        }
+      }
+    }
+  ],
+  "_change_number": 42378697,
+  "_missing_token": false,
+  "_sha": "39a25b4122ea6f3bf2167a3a39f8b3ad5fba179b",
+  "_size": 5312,
   "appid": "4424050",
   "common": {
     "associations": {
@@ -34,9 +71,9 @@
     },
     "clienticon": "b4300aa9e0c98e8635b54ad48f85e45b338508f5",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4424050",
     "genres": {
       "0": "1"
@@ -107,11 +144,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "4713dd618fb38f5e8ec08f08ed3fdae2119d9d50/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796017840",
+    "steam_release_date": "1797539568",
+    "store_asset_mtime": "1797538980",
     "store_tags": {
       "0": "19",
       "1": "8666",
@@ -132,5 +170,118 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Throw a Barrel Down a Hill",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "ThrowABarrelDownAHill.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "ThrowABarrelDownAHill",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65526",
+    "steamcontrollertemplateindex": "4",
+    "steamcontrollertouchtemplateindex": "9",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4424051": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "oldcpu": {
+          "download": "1561104",
+          "gid": "7577546776972130933",
+          "size": "1754264"
+        },
+        "public": {
+          "download": "1545120",
+          "gid": "790491136555816171",
+          "size": "1738392"
+        }
+      }
+    },
+    "4424052": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "oldcpu": {
+          "download": "1515776",
+          "gid": "6587940221949385940",
+          "size": "1777416"
+        },
+        "public": {
+          "download": "1567792",
+          "gid": "7216778321429267275",
+          "size": "1829440"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "oldcpu": {
+        "buildid": "27494892",
+        "description": "Old CPU Compatibility",
+        "timebuildupdated": "1797569807",
+        "timeupdated": "1797570062"
+      },
+      "public": {
+        "buildid": "27494845",
+        "timebuildupdated": "1797569673",
+        "timeupdated": "1797570087"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Bikkies Games",
+    "homepage": "https://bikkies.games",
+    "publisher": "Bikkies Games"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "WinAppDataLocal"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "1": {
+        "path": "Bikkies/ThrowABarrelDownAHill",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

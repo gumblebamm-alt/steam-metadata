@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797530205,
-  "_history": [],
-  "_change_number": 42353402,
-  "_missing_token": true,
-  "_sha": "8a532f9ebce1d84a7219759638f526ffb0e0a8e9",
-  "_size": 3657,
+  "_lastChecked": 1797571213,
+  "_history": [
+    {
+      "buildId": "27344169",
+      "branch": "public",
+      "timeUpdated": 1797516704,
+      "firstSeen": 1797571213,
+      "manifests": {
+        "4522671": {
+          "gid": "7089393180821580417",
+          "size": 19881589772,
+          "download": 17159427824
+        }
+      }
+    }
+  ],
+  "_change_number": 42377469,
+  "_missing_token": false,
+  "_sha": "e783c8aeb0ba25b5983bf9b21d67d3568ea0e9c4",
+  "_size": 5487,
   "appid": "4522670",
   "common": {
     "associations": {
@@ -45,6 +59,7 @@
     },
     "clienticon": "904faa40805cc3fe9653699578fa7db09504c70d",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
     "eulas": {
@@ -55,7 +70,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "4522670",
     "genres": {
       "0": "28",
@@ -126,10 +140,13 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "18",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "95",
+    "review_score": "7",
     "small_capsule": {
       "english": "a3a4d696e2c65ccefd4dc5c3827f5b7c8bfcb63a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797530781",
     "store_asset_mtime": "1796160889",
     "store_tags": {
       "0": "701",
@@ -162,5 +179,87 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "PBA Pro Bowling 2027",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "PBA27.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-EPICPORTAL -epicsandboxid=p-9b832hbze4vd3252tbx822sblk6xlf -epicdeploymentid=0fc3caab0aa24cd2a761b6093a3835d1",
+        "config": {
+          "betakey": "prodstage",
+          "oslist": "windows"
+        },
+        "description": "(Epic crossplay review)",
+        "description_loc": {
+          "english": "(Epic crossplay review)"
+        },
+        "executable": "PBA27.exe",
+        "type": "option1"
+      }
+    },
+    "steamconfigurator3rdpartynative": "13",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4522671": {
+      "manifests": {
+        "public": {
+          "download": "17159427824",
+          "gid": "7089393180821580417",
+          "size": "19881589772"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27344169",
+        "timebuildupdated": "1797095552",
+        "timeupdated": "1797516704"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "FarSight Studios",
+    "dlcavailableonstore": "1",
+    "homepage": "https://probowling.com",
+    "listofdlc": "5518210,5518220,5518230,5518240,5518250",
+    "publisher": "FarSight Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "PBA27/Saved/SaveGames",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "PBA27\\Saved\\Config\\Windows",
+        "pattern": "*.ini",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1796630709,
+  "_lastChecked": 1797571217,
   "_history": [
+    {
+      "buildId": "27430161",
+      "branch": "public",
+      "timeUpdated": 1797474183,
+      "firstSeen": 1797571217,
+      "manifests": {
+        "4824831": {
+          "gid": "4594812182919690378",
+          "size": 411658704,
+          "download": 300151104
+        },
+        "4824832": {
+          "gid": "1021698255574389299",
+          "size": 451949219,
+          "download": 318725232
+        }
+      }
+    },
     {
       "buildId": "27169585",
       "branch": "public",
@@ -72,30 +90,12 @@
           "download": 104894384
         }
       }
-    },
-    {
-      "buildId": "25182955",
-      "branch": "public",
-      "timeUpdated": 1788856813,
-      "firstSeen": 1788861985,
-      "manifests": {
-        "4824831": {
-          "gid": "1225419890162022638",
-          "size": 155277664,
-          "download": 100185184
-        },
-        "4824832": {
-          "gid": "6530337055171409954",
-          "size": 182159105,
-          "download": 104894384
-        }
-      }
     }
   ],
-  "_change_number": 41878001,
+  "_change_number": 42365009,
   "_missing_token": false,
-  "_sha": "7080afd4f6f5a12a4a879acedc1833b828a3df0c",
-  "_size": 4876,
+  "_sha": "c83d7ba2291c67b13b90f434f2c0da280232ee08",
+  "_size": 4939,
   "appid": "4824830",
   "common": {
     "aicontenttype": "1",
@@ -234,6 +234,10 @@
       "english": {
         "subtitles": "true",
         "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
       }
     },
     "type": "Game"
@@ -262,9 +266,9 @@
       },
       "manifests": {
         "public": {
-          "download": "141881808",
-          "gid": "1703079733881847546",
-          "size": "199407845"
+          "download": "300151104",
+          "gid": "4594812182919690378",
+          "size": "411658704"
         }
       }
     },
@@ -274,19 +278,20 @@
       },
       "manifests": {
         "public": {
-          "download": "160412944",
-          "gid": "4124875396940023195",
-          "size": "239752571"
+          "download": "318725232",
+          "gid": "1021698255574389299",
+          "size": "451949219"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27169585",
-        "timebuildupdated": "1796488692",
-        "timeupdated": "1796501162"
+        "buildid": "27430161",
+        "timebuildupdated": "1797387790",
+        "timeupdated": "1797474183"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "Hello World Labs",
@@ -294,8 +299,8 @@
     "publisher": "Hello World Labs"
   },
   "ufs": {
-    "maxnumfiles": "50",
-    "quota": "100000000",
+    "maxnumfiles": "2000",
+    "quota": "500000000",
     "rootoverrides": {
       "0": {
         "os": "MacOS",
@@ -303,7 +308,7 @@
         "pathtransforms": {
           "0": {
             "find": "The Last Factory/SteamCloud",
-            "replace": "Library/Containers/com.hwl.thelastfactory.app/Data/Library/Application Support/SteamCloud"
+            "replace": "Library/Application Support/The Last Factory/SteamCloud"
           }
         },
         "root": "WinAppDataRoaming",

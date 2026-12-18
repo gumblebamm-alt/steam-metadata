@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796968371,
-  "_history": [],
-  "_change_number": 42083053,
-  "_missing_token": true,
-  "_sha": "75491f4ecef868bdab97baee26ddb22295914860",
-  "_size": 3177,
+  "_lastChecked": 1797571214,
+  "_history": [
+    {
+      "buildId": "27364275",
+      "branch": "public",
+      "timeUpdated": 1797192611,
+      "firstSeen": 1797571214,
+      "manifests": {
+        "4606911": {
+          "gid": "2363870181034428338",
+          "size": 111344860,
+          "download": 101254272
+        },
+        "4606912": {
+          "gid": "4101225435318196807",
+          "size": 120320268,
+          "download": 103900528
+        }
+      }
+    }
+  ],
+  "_change_number": 42363066,
+  "_missing_token": false,
+  "_sha": "54c17fb68327d17f73ea5589f62c866feecd0fa8",
+  "_size": 4898,
   "appid": "4606910",
   "common": {
     "associations": {
@@ -33,9 +52,9 @@
     },
     "clienticon": "8ed0c66762ce3b3d16fcc64d3863534d7090dfd5",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4606910",
     "genres": {
       "0": "1",
@@ -108,11 +127,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7f55c9da25bb24e44e76e793d0ecee40588306b1/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1793404441",
+    "steam_release_date": "1797541649",
+    "store_asset_mtime": "1797541584",
     "store_tags": {
       "0": "5379",
       "1": "4885",
@@ -142,5 +162,102 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Archa",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "archa.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "ArchaGM",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4606911": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "101254272",
+          "gid": "2363870181034428338",
+          "size": "111344860"
+        }
+      }
+    },
+    "4606912": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "103900528",
+          "gid": "4101225435318196807",
+          "size": "120320268"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27364275",
+        "timebuildupdated": "1797192526",
+        "timeupdated": "1797192611"
+      }
+    }
+  },
+  "extended": {
+    "developer": "OPagel",
+    "homepage": "https://opagel.neocities.org/archa",
+    "publisher": "OPagel"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "5000000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "ArchaGM",
+            "replace": "ArchaGM"
+          }
+        },
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "ArchaGM",
+        "pattern": "*.ini",
+        "recursive": "1",
+        "root": "WinAppDataLocal"
+      },
+      "2": {
+        "path": "SavesDir",
+        "pattern": "*.ini",
+        "recursive": "1",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794513252,
+  "_lastChecked": 1797571182,
   "_history": [
     {
       "buildId": "24269177",
@@ -21,6 +21,34 @@
           "gid": "261321725502850169",
           "size": 229719465,
           "download": 98404624
+        },
+        "577840": {
+          "gid": "1847681229230730152",
+          "size": 583508428,
+          "download": 541488448
+        }
+      }
+    },
+    {
+      "buildId": "27318045",
+      "branch": "public",
+      "timeUpdated": 1797006688,
+      "firstSeen": 1797571182,
+      "manifests": {
+        "440901": {
+          "gid": "96890226261104359",
+          "size": 61991511733,
+          "download": 53363297248
+        },
+        "440902": {
+          "gid": "4280688550708844408",
+          "size": 0,
+          "download": 0
+        },
+        "440903": {
+          "gid": "1404120940075248975",
+          "size": 0,
+          "download": 0
         },
         "577840": {
           "gid": "1847681229230730152",
@@ -140,40 +168,12 @@
           "download": 541488448
         }
       }
-    },
-    {
-      "buildId": "24921066",
-      "branch": "public",
-      "timeUpdated": 1787752883,
-      "firstSeen": 1788616195,
-      "manifests": {
-        "440901": {
-          "gid": "3271588147291787679",
-          "size": 64303300403,
-          "download": 51618374800
-        },
-        "440902": {
-          "gid": "8374080680790355237",
-          "size": 286427409,
-          "download": 116542976
-        },
-        "440903": {
-          "gid": "4117553855113091513",
-          "size": 229607673,
-          "download": 98276992
-        },
-        "577840": {
-          "gid": "1847681229230730152",
-          "size": 583508428,
-          "download": 541488448
-        }
-      }
     }
   ],
-  "_change_number": 40877282,
+  "_change_number": 42369015,
   "_missing_token": false,
-  "_sha": "c2fb20281b84e1858874906ff8f0844a04eec4e6",
-  "_size": 10812,
+  "_sha": "8a1373612ebf7ecc876f8c5d1f95b2fb476fe28f",
+  "_size": 13791,
   "appid": "440900",
   "common": {
     "associations": {
@@ -324,7 +324,7 @@
     "oslist": "windows",
     "primary_genre": "3",
     "releasestate": "released",
-    "review_percentage": "78",
+    "review_percentage": "79",
     "review_score": "6",
     "small_capsule": {
       "english": "374a2283e9154beb85ba88850578e1cbf1d1c169/capsule_231x87.jpg"
@@ -407,6 +407,36 @@
         "5": {
           "display": "1",
           "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      }
+    },
+    "steam_frame_compatibility": {
+      "category": "1",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC-arm64",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1794835262",
+      "tested_build_id": "26668213",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamFrame_TestResult_SteamOSDoesNotSupport"
         }
       }
     },
@@ -494,11 +524,63 @@
     "launch": {
       "11": {
         "config": {
+          "betakey": "conan-exiles-legacy,rc-retail-ue5",
           "osarch": "64",
           "oslist": "windows"
         },
         "executable": "Launcher\\FuncomLauncher.exe",
         "type": "default"
+      },
+      "12": {
+        "arguments": "-battleye",
+        "config": {
+          "betakey": "public,rc-retail-ue5,rc-retail-ue5-test",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Conan Exiles Enhanced with BattlEye",
+        "description_loc": {
+          "brazilian": "Conan Exiles Enhanced com BattlEye",
+          "english": "Conan Exiles Enhanced with BattlEye",
+          "french": "Conan Exiles Enhanced avec BattlEye",
+          "german": "Conan Exiles Enhanced mit BattlEye",
+          "italian": "Conan Exiles Enhanced con BattlEye",
+          "japanese": "BattlEye搭載の『Conan Exiles Enhanced』",
+          "koreana": "Conan Exiles Enhanced (BattlEye 적용)",
+          "polish": "Conan Exiles Enhanced z BattlEye",
+          "portuguese": "Conan Exiles Enhanced com BattlEye",
+          "russian": "Conan Exiles Enhanced с BattlEye",
+          "schinese": "带BattlEye的《Conan Exiles Enhanced",
+          "spanish": "Conan Exiles Enhanced con BattlEye",
+          "tchinese": "同時載入Conan Exiles Enhanced與BattlEye "
+        },
+        "executable": "ConanSandbox.exe",
+        "type": "option1"
+      },
+      "13": {
+        "config": {
+          "betakey": "public,rc-retail-ue5,rc-retail-ue5-test",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Conan Exiles Enhanced without Battleye",
+        "description_loc": {
+          "brazilian": "Conan Exiles Enhanced sem BattlEye",
+          "english": "Conan Exiles Enhanced without Battleye",
+          "french": "Conan Exiles Enhanced sans BattlEye",
+          "german": "Conan Exiles Enhanced ohne BattlEye",
+          "italian": "Conan Exiles Enhanced senza BattlEye ",
+          "japanese": "BattlEye非搭載の『Conan Exiles Enhanced』",
+          "koreana": "Conan Exiles Enhanced (BattlEye 미적용)",
+          "polish": "Conan Exiles Enhanced bez BattlEye",
+          "portuguese": "Conan Exiles Enhanced sem BattlEye",
+          "russian": "Conan Exiles Enhanced без BattlEye",
+          "schinese": "不带BattlEye的《Conan Exiles Enhanced》",
+          "spanish": "Conan Exiles Enhanced sin BattlEye",
+          "tchinese": "載入Conan Exiles Enhanced不載入BattlEye"
+        },
+        "executable": "ConanSandbox.exe",
+        "type": "option1"
       }
     },
     "steamconfigurator3rdpartynative": "9",
@@ -548,9 +630,9 @@
           "size": "115655738165"
         },
         "public": {
-          "download": "53655868144",
-          "gid": "2048187231614425140",
-          "size": "62514244793"
+          "download": "53363297248",
+          "gid": "96890226261104359",
+          "size": "61991511733"
         }
       }
     },
@@ -567,9 +649,9 @@
           "size": "123043793"
         },
         "public": {
-          "download": "124717120",
-          "gid": "1577265733204746841",
-          "size": "308023657"
+          "download": "0",
+          "gid": "4280688550708844408",
+          "size": "0"
         }
       }
     },
@@ -586,9 +668,9 @@
           "size": "229719465"
         },
         "public": {
-          "download": "98276992",
-          "gid": "4117553855113091513",
-          "size": "229607673"
+          "download": "0",
+          "gid": "1404120940075248975",
+          "size": "0"
         }
       }
     },
@@ -619,9 +701,9 @@
         "timeupdated": "1785247205"
       },
       "public": {
-        "buildid": "26551968",
-        "timebuildupdated": "1794264654",
-        "timeupdated": "1794495606"
+        "buildid": "27318045",
+        "timebuildupdated": "1796996710",
+        "timeupdated": "1797006688"
       }
     },
     "depotdeltapatches": "1",

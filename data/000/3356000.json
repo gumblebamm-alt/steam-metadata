@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795073006,
+  "_lastChecked": 1797571198,
   "_history": [
     {
       "buildId": "25869742",
@@ -52,12 +52,30 @@
           "download": 17876935216
         }
       }
+    },
+    {
+      "buildId": "27419251",
+      "branch": "public",
+      "timeUpdated": 1797357316,
+      "firstSeen": 1797571198,
+      "manifests": {
+        "3356001": {
+          "gid": "2127717056995054026",
+          "size": 18245551967,
+          "download": 17876935216
+        },
+        "3356002": {
+          "gid": "1253829825918632474",
+          "size": 18455246480,
+          "download": 17945062848
+        }
+      }
     }
   ],
-  "_change_number": 41240774,
+  "_change_number": 42259225,
   "_missing_token": false,
-  "_sha": "f0cfb7867918ea3a6a907cdc6e303e52dfbdd511",
-  "_size": 4513,
+  "_sha": "9fbcebfe2f6a606197e6606c7e7283f77a57af6d",
+  "_size": 4995,
   "appid": "3356000",
   "common": {
     "associations": {
@@ -166,10 +184,12 @@
     "name": "The Traveller's Sight",
     "osarch": "64",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos",
     "primary_genre": "25",
     "releasestate": "released",
+    "review_percentage": "91",
+    "review_score": "7",
     "small_capsule": {
       "english": "a07d79959d22c6298ab4c3237f6dcb008e5cb3b6/capsule_231x87.jpg"
     },
@@ -214,9 +234,18 @@
     "installdir": "The Traveller's Sight Playtest",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "TTS.exe"
       },
       "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "TTS.app/Contents/MacOS/The Traveller's Sight"
+      },
+      "3": {
         "config": {
           "oslist": "linux"
         },
@@ -237,11 +266,23 @@
         }
       }
     },
+    "3356002": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "17945062848",
+          "gid": "1253829825918632474",
+          "size": "18455246480"
+        }
+      }
+    },
     "branches": {
       "public": {
-        "buildid": "26769016",
-        "timebuildupdated": "1795036264",
-        "timeupdated": "1795036264"
+        "buildid": "27419251",
+        "timebuildupdated": "1797357316",
+        "timeupdated": "1797357316"
       }
     },
     "privatebranches": "1"

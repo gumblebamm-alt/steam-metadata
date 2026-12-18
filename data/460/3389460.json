@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795513994,
+  "_lastChecked": 1797571198,
   "_history": [
     {
       "buildId": "26884401",
@@ -67,10 +67,10 @@
       }
     }
   ],
-  "_change_number": 41411198,
+  "_change_number": 42373254,
   "_missing_token": false,
-  "_sha": "952ada24a57fb914bf3208f85be71574f6093efc",
-  "_size": 6752,
+  "_sha": "079646f4da4d0c209a2063266ceff12f2c5b579e",
+  "_size": 7129,
   "appid": "3389460",
   "common": {
     "associations": {
@@ -91,6 +91,7 @@
     "clienticon": "83155656432acca90206bb424af495c45c5c3f2e",
     "clienttga": "dc8283f0877181ffe3482792cb773e7f65851856",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -292,6 +293,9 @@
     "launch": {
       "0": {
         "arguments": "--rendering-method forward_plus",
+        "config": {
+          "oslist": "windows"
+        },
         "description": "Default (Vulkan)",
         "description_loc": {
           "english": "Default (Vulkan)"
@@ -301,6 +305,9 @@
       },
       "1": {
         "arguments": "--rendering-method mobile",
+        "config": {
+          "oslist": "windows"
+        },
         "description": "Red Tears (Compatibility) improved performance on low-end devices.",
         "description_loc": {
           "english": "Red Tears (Compatibility) improved performance on low-end devices."
@@ -309,11 +316,21 @@
       },
       "2": {
         "arguments": "--rendering-method forward_plus --rendering-driver d3d12",
+        "config": {
+          "oslist": "windows"
+        },
         "description": "Red tears (DirectX)",
         "description_loc": {
           "english": "Red tears (DirectX)"
         },
         "executable": "RedTears.exe"
+      },
+      "3": {
+        "config": {
+          "betakey": "testing",
+          "oslist": "macos"
+        },
+        "executable": "Red Tears- Angola.app\\Contents\\MacOS\\Red Tears- Angola"
       }
     }
   },
@@ -330,7 +347,8 @@
     "3389462": {
       "config": {
         "oslist": "macos"
-      }
+      },
+      "manifests": {}
     },
     "branches": {
       "public": {

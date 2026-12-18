@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796542176,
+  "_lastChecked": 1797571190,
   "_history": [
     {
       "buildId": "26619449",
@@ -62,12 +62,35 @@
           "download": 179567200
         }
       }
+    },
+    {
+      "buildId": "27455542",
+      "branch": "public",
+      "timeUpdated": 1797523297,
+      "firstSeen": 1797571190,
+      "manifests": {
+        "2280361": {
+          "gid": "2693823826370381842",
+          "size": 596106766,
+          "download": 432359072
+        },
+        "2280362": {
+          "gid": "3270542476494111259",
+          "size": 650121320,
+          "download": 448265040
+        },
+        "5573050": {
+          "gid": "2852465799146649340",
+          "size": 218573811,
+          "download": 179567200
+        }
+      }
     }
   ],
-  "_change_number": 41764183,
+  "_change_number": 42363236,
   "_missing_token": false,
-  "_sha": "76eafb2cd2a1f9b5e774a3fa3ad2bd59f026ef97",
-  "_size": 7406,
+  "_sha": "1f1c7fb37462fa08f64c059c747108ec81110901",
+  "_size": 8237,
   "appid": "2280360",
   "common": {
     "associations": {
@@ -84,6 +107,7 @@
       "category_2": "1",
       "category_22": "1",
       "category_23": "1",
+      "category_25": "1",
       "category_28": "1",
       "category_57": "1",
       "category_58": "1",
@@ -93,6 +117,7 @@
       "category_74": "1",
       "category_78": "1"
     },
+    "clienticns": "31e8c2cfe4b339ba9069753ecbb2880d0fafbbd8",
     "clienticon": "321b56e33144d975977685349bb48bb3bf5960cf",
     "clienttga": "51db346d37fe7e2e6c9873d8b8a0ba1f504a9449",
     "community_hub_visible": "1",
@@ -145,10 +170,10 @@
     "library_assets_full": {
       "library_capsule": {
         "image": {
-          "english": "77709a39de940d5259a07ce38ca4f55ff46ba812/library_capsule.jpg"
+          "english": "c34b1bb0ddb6edd9f6d339cd4469c47a0140c623/library_capsule.jpg"
         },
         "image2x": {
-          "english": "77709a39de940d5259a07ce38ca4f55ff46ba812/library_capsule_2x.jpg"
+          "english": "c34b1bb0ddb6edd9f6d339cd4469c47a0140c623/library_capsule_2x.jpg"
         }
       },
       "library_header": {
@@ -189,8 +214,8 @@
     "name": "Scarecrow: 90s Crime Story",
     "osarch": "64",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos",
     "primary_genre": "25",
     "releasestate": "released",
     "review_percentage": "97",
@@ -260,7 +285,7 @@
       }
     },
     "steam_release_date": "1794470545",
-    "store_asset_mtime": "1794473078",
+    "store_asset_mtime": "1797536901",
     "store_tags": {
       "0": "4637",
       "1": "19",
@@ -277,11 +302,11 @@
       "2": "1734",
       "3": "1742",
       "4": "3964",
-      "5": "6052",
-      "6": "4166",
+      "5": "4166",
+      "6": "6052",
       "7": "4345",
-      "8": "6378",
-      "9": "6691"
+      "8": "6691",
+      "9": "6378"
     },
     "supported_languages": {
       "brazilian": {
@@ -337,16 +362,38 @@
         },
         "executable": "ScarecrowRun.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "ScarecrowChapterBack.app/Contents/MacOS/ScarecrowChapterBack",
+        "type": "default"
       }
     }
   },
   "depots": {
     "2280361": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "431756816",
-          "gid": "3087979940457971030",
-          "size": "594390434"
+          "download": "432359072",
+          "gid": "2693823826370381842",
+          "size": "596106766"
+        }
+      }
+    },
+    "2280362": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "448265040",
+          "gid": "3270542476494111259",
+          "size": "650121320"
         }
       }
     },
@@ -363,9 +410,9 @@
     "baselanguages": "",
     "branches": {
       "public": {
-        "buildid": "26905739",
-        "timebuildupdated": "1795558446",
-        "timeupdated": "1795559771"
+        "buildid": "27455542",
+        "timebuildupdated": "1797459341",
+        "timeupdated": "1797523297"
       }
     },
     "hasdepotsindlc": "0",
@@ -382,6 +429,20 @@
   "ufs": {
     "maxnumfiles": "200",
     "quota": "64000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "ScarecrowChapterBack",
+            "replace": "com.eitansverdlin.scarecrow"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "ScarecrowChapterBack",

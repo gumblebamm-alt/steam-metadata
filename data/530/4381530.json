@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796696813,
-  "_history": [],
-  "_change_number": 41944842,
-  "_missing_token": true,
-  "_sha": "71498e41626c799fa8eec25223c00ef6b3810df1",
-  "_size": 3234,
+  "_lastChecked": 1797571211,
+  "_history": [
+    {
+      "buildId": "26825860",
+      "branch": "public",
+      "timeUpdated": 1795224110,
+      "firstSeen": 1797571211,
+      "manifests": {
+        "4381531": {
+          "gid": "2425444109422248763",
+          "size": 91152080,
+          "download": 51811936
+        },
+        "4381532": {
+          "gid": "139036149996327778",
+          "size": 117930788,
+          "download": 59987520
+        }
+      }
+    }
+  ],
+  "_change_number": 42374947,
+  "_missing_token": false,
+  "_sha": "b056133e2244a76ba5c5fb2ee303d53670bafbda",
+  "_size": 4796,
   "appid": "4381530",
   "common": {
     "associations": {
@@ -33,8 +52,8 @@
     },
     "clienticon": "ed4542000c9243214aa0bf276a857ceb2cfb8536",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4381530",
     "genres": {
       "0": "1",
@@ -107,10 +126,11 @@
     "osextended": "macos64",
     "oslist": "windows,macos",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "69a0fc4fb6247cce55c7c67472bc30ce487326b9/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797562658",
     "store_asset_mtime": "1793009508",
     "store_tags": {
       "0": "42804",
@@ -149,5 +169,90 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Space Slinger",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Space Slinger.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Space_Slinger.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4381531": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "51811936",
+          "gid": "2425444109422248763",
+          "size": "91152080"
+        }
+      }
+    },
+    "4381532": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "59987520",
+          "gid": "139036149996327778",
+          "size": "117930788"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "26825860",
+        "timebuildupdated": "1795224095",
+        "timeupdated": "1795224110"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "8bitdits",
+    "publisher": "D^2"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "0",
+    "quota": "0",
+    "rootoverrides": {
+      "0": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "com.dsquared.spaceslinger",
+            "replace": "Space Slinger"
+          }
+        },
+        "root": "MacAppSupport",
+        "useinstead": "WinAppDataLocal"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "com.dsquared.spaceslinger",
+        "pattern": "save.ini",
+        "root": "MacAppSupport"
+      }
+    }
+  }
 }

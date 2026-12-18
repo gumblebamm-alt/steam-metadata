@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1795642889,
-  "_history": [],
-  "_change_number": 39961042,
-  "_missing_token": true,
-  "_sha": "3d70e55caab58ca3f38445e5486497181be62d1c",
-  "_size": 3920,
+  "_lastChecked": 1797571222,
+  "_history": [
+    {
+      "buildId": "27231352",
+      "branch": "public",
+      "timeUpdated": 1797486903,
+      "firstSeen": 1797571222,
+      "manifests": {
+        "5049521": {
+          "gid": "8044784638515362190",
+          "size": 94666214,
+          "download": 67970496
+        },
+        "5049522": {
+          "gid": "8601469088900497576",
+          "size": 99219351,
+          "download": 69118496
+        }
+      }
+    }
+  ],
+  "_change_number": 42359811,
+  "_missing_token": false,
+  "_sha": "a343cf9b079a9216d5ac1b98349b91407325109a",
+  "_size": 5754,
   "appid": "5049520",
   "common": {
     "associations": {
@@ -30,9 +49,9 @@
     },
     "clienticon": "7bb825318f667760f1562aa63b4ad1ad6e4a0616",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5049520",
     "genres": {
       "0": "25",
@@ -101,14 +120,16 @@
       }
     },
     "name": "Adventure Reznara",
+    "noeulas": "1",
     "osarch": "64",
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "2a3f78bb55f1106c0a585d0a21b1cbf8e97411c2/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797535244",
     "store_asset_mtime": "1792042293",
     "store_tags": {
       "0": "122",
@@ -184,5 +205,101 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Adventure Reznara",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "launch.sh",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Adventure Reznara.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5049521": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "67970496",
+          "gid": "8044784638515362190",
+          "size": "94666214"
+        }
+      }
+    },
+    "5049522": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "69118496",
+          "gid": "8601469088900497576",
+          "size": "99219351"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27231352",
+        "timebuildupdated": "1796733915",
+        "timeupdated": "1797486903"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "5 Years Now",
+    "homepage": "https://reznara.com",
+    "publisher": "5 Years Now"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "20000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": ".config/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Adventure_Reznara",
+        "pattern": "savegame*.json",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "Adventure_Reznara",
+        "pattern": "savegame*.json.bak",
+        "root": "WinAppDataLocal"
+      },
+      "2": {
+        "path": "Adventure_Reznara",
+        "pattern": "profile.json",
+        "root": "WinAppDataLocal"
+      },
+      "3": {
+        "path": "Adventure_Reznara",
+        "pattern": "profile.json.bak",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }
