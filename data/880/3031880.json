@@ -1,6 +1,42 @@
 {
-  "_lastChecked": 1792644412,
+  "_lastChecked": 1797656958,
   "_history": [
+    {
+      "buildId": "27508779",
+      "branch": "public",
+      "timeUpdated": 1797616640,
+      "firstSeen": 1797656958,
+      "manifests": {
+        "3031881": {
+          "gid": "3103798721998910022",
+          "size": 780778900,
+          "download": 647239984
+        },
+        "3031882": {
+          "gid": "1208505105597376568",
+          "size": 819129374,
+          "download": 660754288
+        }
+      }
+    },
+    {
+      "buildId": "25985572",
+      "branch": "public",
+      "timeUpdated": 1792166287,
+      "firstSeen": 1792414536,
+      "manifests": {
+        "3031881": {
+          "gid": "5260023347367488724",
+          "size": 778462998,
+          "download": 645372832
+        },
+        "3031882": {
+          "gid": "2844778118524203426",
+          "size": 817047164,
+          "download": 659242480
+        }
+      }
+    },
     {
       "buildId": "25801659",
       "branch": "public",
@@ -63,9 +99,9 @@
     },
     {
       "buildId": "25985572",
-      "branch": "public",
-      "timeUpdated": 1792166287,
-      "firstSeen": 1792414536,
+      "branch": "ea1.0.1",
+      "timeUpdated": 1792150905,
+      "firstSeen": 1797656958,
       "manifests": {
         "3031881": {
           "gid": "5260023347367488724",
@@ -80,10 +116,10 @@
       }
     }
   ],
-  "_change_number": 39993866,
+  "_change_number": 42408285,
   "_missing_token": false,
-  "_sha": "a531da7a5e4eaee668ebcb926148c2ca77d5598c",
-  "_size": 6110,
+  "_sha": "5b6d4c312487151db8fe932e0d60228cc642df74",
+  "_size": 9498,
   "appid": "3031880",
   "common": {
     "associations": {
@@ -100,6 +136,7 @@
       "category_17": "1",
       "category_2": "1",
       "category_23": "1",
+      "category_30": "1",
       "category_62": "1",
       "category_68": "1",
       "category_79": "1"
@@ -187,6 +224,109 @@
     "small_capsule": {
       "english": "8416d25fdaea7768497e09b3e741b7f92024b9df/capsule_231x87.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "native",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        }
+      },
+      "test_timestamp": "1793031168",
+      "tested_build_id": "25985572",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
+    "steam_frame_compatibility": {
+      "category": "2",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "native",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1794835663",
+      "tested_build_id": "25985572",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
     "steam_release_date": "1791539735",
     "store_asset_mtime": "1792405684",
     "store_tags": {
@@ -244,7 +384,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "Car Park Capital",
@@ -301,10 +442,15 @@
           "gid": "7426875822183117580",
           "size": "776411307"
         },
-        "public": {
+        "ea1.0.1": {
           "download": "645372832",
           "gid": "5260023347367488724",
           "size": "778462998"
+        },
+        "public": {
+          "download": "647239984",
+          "gid": "3103798721998910022",
+          "size": "780778900"
         }
       }
     },
@@ -318,10 +464,15 @@
           "gid": "4973726736103107679",
           "size": "814917284"
         },
-        "public": {
+        "ea1.0.1": {
           "download": "659242480",
           "gid": "2844778118524203426",
           "size": "817047164"
+        },
+        "public": {
+          "download": "660754288",
+          "gid": "1208505105597376568",
+          "size": "819129374"
         }
       }
     },
@@ -332,10 +483,16 @@
         "timebuildupdated": "1791456964",
         "timeupdated": "1791457844"
       },
-      "public": {
+      "ea1.0.1": {
         "buildid": "25985572",
+        "description": "Early Access 1.0.1 (Old version)",
         "timebuildupdated": "1792150851",
-        "timeupdated": "1792166287"
+        "timeupdated": "1792150905"
+      },
+      "public": {
+        "buildid": "27508779",
+        "timebuildupdated": "1797608851",
+        "timeupdated": "1797616640"
       }
     },
     "privatebranches": "1",

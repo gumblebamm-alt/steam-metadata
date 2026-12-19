@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797615832,
-  "_history": [],
-  "_change_number": 42392659,
-  "_missing_token": true,
-  "_sha": "ad1a01d55b81b37e8c6b08ce6bd16a88d562c584",
-  "_size": 2751,
+  "_lastChecked": 1797656953,
+  "_history": [
+    {
+      "buildId": "27518458",
+      "branch": "public",
+      "timeUpdated": 1797635779,
+      "firstSeen": 1797656953,
+      "manifests": {
+        "1999831": {
+          "gid": "8429665345702038044",
+          "size": 2753784097,
+          "download": 470142176
+        },
+        "1999832": {
+          "gid": "91301901542397189",
+          "size": 290713986,
+          "download": 259102736
+        }
+      }
+    }
+  ],
+  "_change_number": 42419776,
+  "_missing_token": false,
+  "_sha": "b20fadeaa32f51499d466dd7de093d6025838d87",
+  "_size": 4321,
   "appid": "1999830",
   "common": {
     "associations": {
@@ -30,7 +49,6 @@
     "clienttga": "fce37d779f48c82c2566a9019e32624775dfe743",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1999830",
     "genres": {
       "0": "1",
@@ -101,10 +119,11 @@
     "osextended": "",
     "oslist": "windows,android",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "ca2fa5637402ba2046370c2db47e52c81cd93fa5/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1792607428",
     "store_tags": {
       "0": "21978",
@@ -135,5 +154,84 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Pin City",
+    "launch": {
+      "0": {
+        "description": "Pin City PCVR Ver.",
+        "description_loc": {
+          "english": "Pin City PCVR Ver."
+        },
+        "executable": "PinCity.exe",
+        "type": "openxr"
+      },
+      "1": {
+        "config": {
+          "oslist": "android"
+        },
+        "description": "Pin City Steam Frame Standalone Ver.",
+        "description_loc": {
+          "english": "Pin City Steam Frame Standalone Ver."
+        },
+        "executable": "PinCity.apk",
+        "type": "openxr"
+      }
+    }
+  },
+  "depots": {
+    "1999831": {
+      "config": {
+        "language": "english",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "470142176",
+          "gid": "8429665345702038044",
+          "size": "2753784097"
+        }
+      }
+    },
+    "1999832": {
+      "config": {
+        "language": "english",
+        "oslist": "android"
+      },
+      "manifests": {
+        "public": {
+          "download": "259102736",
+          "gid": "91301901542397189",
+          "size": "290713986"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27518458",
+        "timebuildupdated": "1797635671",
+        "timeupdated": "1797635779"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Studio217, LLC",
+    "homepage": "https://www.studio217games.com/pin-city",
+    "publisher": "Studio217, LLC",
+    "vrheadsetstreaming": "1"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "com.Studio217Games.PinCity/files/SaveFile",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Android"
+        },
+        "root": "AndroidExternalData"
+      }
+    }
+  }
 }
