@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1792816658,
-  "_history": [],
-  "_change_number": 40168521,
-  "_missing_token": true,
-  "_sha": "114b818a5ab895830996469a65f49fd99b08137c",
-  "_size": 3479,
+  "_lastChecked": 1797699758,
+  "_history": [
+    {
+      "buildId": "22442576",
+      "branch": "beta-bath-scene-review",
+      "timeUpdated": 1774065003,
+      "firstSeen": 1797699758,
+      "manifests": {
+        "2661882": {
+          "gid": "7513627673146616609",
+          "size": 520897685,
+          "download": 229353104
+        }
+      }
+    },
+    {
+      "buildId": "27526644",
+      "branch": "public",
+      "timeUpdated": 1797670673,
+      "firstSeen": 1797699758,
+      "manifests": {
+        "2661882": {
+          "gid": "975511710120451904",
+          "size": 476756228,
+          "download": 328111536
+        }
+      }
+    }
+  ],
+  "_change_number": 42433809,
+  "_missing_token": false,
+  "_sha": "00a5d7e75086fa66756844bb8676302779dc99c8",
+  "_size": 5075,
   "appid": "2661880",
   "common": {
     "associations": {
@@ -25,6 +52,7 @@
     "clienticns": "fafc17263d35ad7bf67762a7de4cf93d1987c69d",
     "clienticon": "658aba059ce0f9391561600480df4b4715b872e1",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "5"
@@ -42,7 +70,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "2661880",
     "genres": {
       "0": "4",
@@ -112,14 +139,15 @@
     "name": "T-Ghoul",
     "osarch": "64",
     "oscpu": "",
-    "osextended": "macos64,macosapplesilicon",
-    "oslist": "windows,macos",
+    "osextended": "",
+    "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "restricted_countries": "DE",
     "small_capsule": {
       "english": "228711ccfc65741070d5497c663f2b1ea63e6d49/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1771932752",
     "store_tags": {
       "0": "4486",
@@ -156,5 +184,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "T-Ghoul",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "T-Ghoul-Game.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "2661881": {
+      "config": {
+        "language": "english",
+        "osarch": "64",
+        "oslist": "macos"
+      }
+    },
+    "2661882": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta-bath-scene-review": {
+          "download": "229353104",
+          "gid": "7513627673146616609",
+          "size": "520897685"
+        },
+        "public": {
+          "download": "328111536",
+          "gid": "975511710120451904",
+          "size": "476756228"
+        }
+      }
+    },
+    "baselanguages": "english,thai",
+    "branches": {
+      "beta-bath-scene-review": {
+        "buildid": "22442576",
+        "description": "Branch for steam review",
+        "timebuildupdated": "1774064590",
+        "timeupdated": "1774065003"
+      },
+      "public": {
+        "buildid": "27526644",
+        "timebuildupdated": "1797670512",
+        "timeupdated": "1797670673"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "AdaBrain Studio",
+    "homepage": "https://t-ghoul.com",
+    "publisher": "AdaBrain Studio"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "10",
+    "quota": "10485760",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/TGhoul",
+        "pattern": "savefile_0.tgdb",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

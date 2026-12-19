@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795513998,
+  "_lastChecked": 1797699763,
   "_history": [
     {
       "buildId": "20549051",
@@ -28,10 +28,10 @@
       }
     }
   ],
-  "_change_number": 41406366,
+  "_change_number": 42428020,
   "_missing_token": false,
-  "_sha": "33a095093a5ab638697324c66a4d56cc67460698",
-  "_size": 5349,
+  "_sha": "ac9184fc0084248e906528dbc7871453f06b4a4e",
+  "_size": 5589,
   "appid": "4060720",
   "common": {
     "associations": {
@@ -136,8 +136,9 @@
     },
     "name": "Arrow Survival: 15 Seconds",
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "4",
     "releasestate": "released",
     "review_percentage": "100",
@@ -229,11 +230,19 @@
     "installdir": "arrowsurvival15seconds",
     "launch": {
       "0": {
-        "arguments": "--in-process-gpu --disable-direct-composition",
         "config": {
-          "osarch": "64"
+          "osarch": "64",
+          "oslist": "windows"
         },
         "executable": "Arrow Survival 15 Seconds.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "arrow-survival-15-seconds",
         "type": "default"
       }
     }
@@ -241,7 +250,8 @@
   "depots": {
     "4060721": {
       "config": {
-        "osarch": "64"
+        "osarch": "64",
+        "oslist": "windows"
       },
       "manifests": {
         "public": {
@@ -249,6 +259,12 @@
           "gid": "2981521996149343362",
           "size": "373990434"
         }
+      }
+    },
+    "4060722": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
       }
     },
     "baselanguages": "brazilian,english,french,german,italian,japanese,koreana,polish,russian,schinese,spanish",
