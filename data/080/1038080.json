@@ -1,10 +1,83 @@
 {
-  "_lastChecked": 1797699755,
-  "_history": [],
-  "_change_number": 42445362,
-  "_missing_token": true,
-  "_sha": "aa56d95b81c7f796079bbcfdafb673d831ad8d8d",
-  "_size": 3290,
+  "_lastChecked": 1797787236,
+  "_history": [
+    {
+      "buildId": "27549760",
+      "branch": "bleeding_edge",
+      "timeUpdated": 1797777139,
+      "firstSeen": 1797787236,
+      "manifests": {
+        "1038081": {
+          "gid": "1737979065836480150",
+          "size": 8015912169,
+          "download": 3564374400
+        },
+        "1038082": {
+          "gid": "8547364199016710825",
+          "size": 7337990489,
+          "download": 3298210976
+        },
+        "1038083": {
+          "gid": "829392198347794797",
+          "size": 4879916866,
+          "download": 3261433216
+        }
+      }
+    },
+    {
+      "buildId": "25009950",
+      "branch": "known_good_old_branch",
+      "timeUpdated": 1788009414,
+      "firstSeen": 1797787236,
+      "manifests": {
+        "1038081": {
+          "gid": "2771001196247016461",
+          "size": 6587552299,
+          "download": 2469013776
+        }
+      }
+    },
+    {
+      "buildId": "27539261",
+      "branch": "public",
+      "timeUpdated": 1797761968,
+      "firstSeen": 1797787236,
+      "manifests": {
+        "1038081": {
+          "gid": "6228039045041238011",
+          "size": 5219223230,
+          "download": 3811969008
+        },
+        "1038082": {
+          "gid": "2207885117030234324",
+          "size": 4597142209,
+          "download": 3525523344
+        },
+        "1038083": {
+          "gid": "829392198347794797",
+          "size": 4879916866,
+          "download": 3261433216
+        }
+      }
+    },
+    {
+      "buildId": "27421463",
+      "branch": "unsafe",
+      "timeUpdated": 1797362662,
+      "firstSeen": 1797787236,
+      "manifests": {
+        "1038081": {
+          "gid": "4950256642994471462",
+          "size": 8015106907,
+          "download": 3565471392
+        }
+      }
+    }
+  ],
+  "_change_number": 42479466,
+  "_missing_token": false,
+  "_sha": "2d16476b678389b86d94b923f12a461fd0d096bb",
+  "_size": 11838,
   "appid": "1038080",
   "common": {
     "associations": {
@@ -36,7 +109,6 @@
     "community_hub_visible": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1038080",
     "genres": {
       "0": "23",
@@ -110,10 +182,13 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "70",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "100",
+    "review_score": "7",
     "small_capsule": {
       "english": "7b7b1d8883403fa5d588c38f75fbed6bd85d6e62/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797762057",
     "store_asset_mtime": "1796762466",
     "store_tags": {
       "0": "9",
@@ -144,7 +219,355 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "FortressCraft  Phoenix",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Rise from the Ashes",
+        "description_loc": {
+          "english": "Rise from the Ashes"
+        },
+        "executable": "FortressCraftPhoenix.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Rise from the Ashes",
+        "description_loc": {
+          "english": "Rise from the Ashes"
+        },
+        "executable": "FortressCraftPhoenix.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "betakey": "bleeding_edge",
+          "oslist": "macos"
+        },
+        "executable": "FortressCraftPhoenix.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "1038081": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "bleeding_edge": {
+          "download": "3564374400",
+          "gid": "1737979065836480150",
+          "size": "8015912169"
+        },
+        "known_good_old_branch": {
+          "download": "2469013776",
+          "gid": "2771001196247016461",
+          "size": "6587552299"
+        },
+        "public": {
+          "download": "3811969008",
+          "gid": "6228039045041238011",
+          "size": "5219223230"
+        },
+        "unsafe": {
+          "download": "3565471392",
+          "gid": "4950256642994471462",
+          "size": "8015106907"
+        }
+      }
+    },
+    "1038082": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "bleeding_edge": {
+          "download": "3298210976",
+          "gid": "8547364199016710825",
+          "size": "7337990489"
+        },
+        "public": {
+          "download": "3525523344",
+          "gid": "2207885117030234324",
+          "size": "4597142209"
+        }
+      }
+    },
+    "1038083": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "bleeding_edge": {
+          "download": "3261433216",
+          "gid": "829392198347794797",
+          "size": "4879916866"
+        },
+        "public": {
+          "download": "3261433216",
+          "gid": "829392198347794797",
+          "size": "4879916866"
+        }
+      }
+    },
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "229007": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "branches": {
+      "bleeding_edge": {
+        "buildid": "27549760",
+        "description": "Bleeding Edge - Use with Care!",
+        "timebuildupdated": "1797777139",
+        "timeupdated": "1797777139"
+      },
+      "known_good_old_branch": {
+        "buildid": "25009950",
+        "description": "safe but not current",
+        "timebuildupdated": "1788009349",
+        "timeupdated": "1788009414"
+      },
+      "public": {
+        "buildid": "27539261",
+        "timebuildupdated": "1797724524",
+        "timeupdated": "1797761968"
+      },
+      "unsafe": {
+        "buildid": "27421463",
+        "description": "Do not use",
+        "timebuildupdated": "1797362662",
+        "timeupdated": "1797362662"
+      }
+    },
+    "workshopdepot": "1038080"
+  },
+  "extended": {
+    "developer": "DjArcas",
+    "gamedir": "FortressCraft Phoenix",
+    "publisher": "ProjectorGames",
+    "serverbrowsername": "FortressCraft : Phoenix"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "5000",
+    "quota": "5000000000",
+    "savefiles": {
+      "0": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "*.zip",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "*.zip.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "10": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "activity.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "11": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "research.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "12": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "research.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "13": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "scans.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "14": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "scans.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "15": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "rewards.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "16": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "rewards.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "17": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "Survival_TD.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "18": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "Survival_TD.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "19": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "Wildfire.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "world.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "20": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "Wildfire.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "21": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "OreMonitor.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "22": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "OreMonitor.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "23": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "Waypoints.xml",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "24": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "Waypoints.xml.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "25": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "modsettings.xml",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "26": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "modsettings.xml.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "27": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "modmappings.xml",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "28": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "modmappings.xml.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "29": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "SurvivalInventory_Overflow.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "SurvivalInventory_Items.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "30": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "detailBlockSlots.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "31": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "*.detailBlock",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "SurvivalInventory_Items.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "5": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "settings.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "6": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "settings.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "7": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "persistent.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "8": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "persistent.dat.crc",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "9": {
+        "path": "ProjectorGames/FortressCraftPhoenix/Worlds/",
+        "pattern": "activity.dat",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

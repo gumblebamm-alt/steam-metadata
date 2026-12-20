@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1797329103,
+  "_lastChecked": 1797787238,
   "_history": [
+    {
+      "buildId": "27435137",
+      "branch": "public",
+      "timeUpdated": 1797405454,
+      "firstSeen": 1797787238,
+      "manifests": {
+        "2585861": {
+          "gid": "4735340815737553560",
+          "size": 895636493,
+          "download": 185593760
+        },
+        "2585862": {
+          "gid": "4792156383075130537",
+          "size": 953949574,
+          "download": 192688896
+        }
+      }
+    },
     {
       "buildId": "27383226",
       "branch": "public",
@@ -74,24 +92,6 @@
       }
     },
     {
-      "buildId": "27064702",
-      "branch": "public",
-      "timeUpdated": 1796142185,
-      "firstSeen": 1796208608,
-      "manifests": {
-        "2585861": {
-          "gid": "973844836648623689",
-          "size": 786527184,
-          "download": 179609968
-        },
-        "2585862": {
-          "gid": "604461035405887666",
-          "size": 841310141,
-          "download": 186241600
-        }
-      }
-    },
-    {
       "buildId": "26915560",
       "branch": "beta_0.9.0",
       "timeUpdated": 1795596282,
@@ -110,12 +110,13 @@
       }
     }
   ],
-  "_change_number": 42224251,
+  "_change_number": 42450020,
   "_missing_token": false,
-  "_sha": "6fa8a45770e041c20ef8e15119925d95b172a00a",
-  "_size": 8340,
+  "_sha": "ec28156f2f465e93300f10af1f469438261bd8fd",
+  "_size": 8109,
   "appid": "2585860",
   "common": {
+    "aicontenttype": "1",
     "associations": {
       "0": {
         "name": "NimbleBeasts",
@@ -267,34 +268,30 @@
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "1",
-        "primary_player_is_controller_slot_0": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "1",
         "recommended_runtime": "native",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
-        "requires_manual_keyboard_invoke": "1",
+        "requires_manual_keyboard_invoke": "0",
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "0",
-        "supported_input": "gamepad"
+        "small_text": "1",
+        "supported_input": "other"
       },
-      "steam_machine_compatibility": "2",
+      "steam_machine_compatibility": "3",
       "steam_machine_tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
-        },
-        "1": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "2": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "3": {
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
         }
@@ -307,61 +304,57 @@
         },
         "1": {
           "display": "1",
-          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+          "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
         }
       },
-      "test_timestamp": "1737590400",
-      "tested_build_id": "17048021",
+      "test_timestamp": "1796943566",
+      "tested_build_id": "27284482",
       "tests": {
         "0": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
         },
         "1": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "2": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_NativeResolutionNotDefault"
-        },
-        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "4": {
+        "2": {
           "display": "4",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
         },
-        "5": {
+        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "4": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
         }
       }
     },
     "steam_release_date": "1797293427",
     "store_asset_mtime": "1797063173",
     "store_tags": {
-      "0": "1100689",
-      "1": "3843",
-      "10": "3810",
-      "11": "1774",
-      "12": "1662",
-      "13": "3871",
-      "14": "353880",
-      "15": "3835",
-      "16": "19",
-      "17": "1643",
+      "0": "3798",
+      "1": "7332",
+      "10": "1695",
+      "11": "19",
+      "12": "3964",
+      "13": "5030",
+      "14": "1702",
+      "15": "4004",
+      "16": "1685",
+      "17": "128",
       "18": "3859",
-      "19": "599",
-      "2": "1685",
-      "3": "3964",
+      "19": "3843",
+      "2": "1662",
+      "3": "5379",
       "4": "6730",
       "5": "1775",
-      "6": "1702",
-      "7": "7332",
-      "8": "1695",
-      "9": "15564"
+      "6": "1774",
+      "7": "3871",
+      "8": "1643",
+      "9": "3835"
     },
     "supported_languages": {
       "brazilian": {
@@ -447,9 +440,9 @@
       },
       "manifests": {
         "public": {
-          "download": "185523568",
-          "gid": "4179920470433230935",
-          "size": "895457988"
+          "download": "185593760",
+          "gid": "4735340815737553560",
+          "size": "895636493"
         }
       }
     },
@@ -459,18 +452,18 @@
       },
       "manifests": {
         "public": {
-          "download": "192625072",
-          "gid": "7758372212295971895",
-          "size": "953690493"
+          "download": "192688896",
+          "gid": "4792156383075130537",
+          "size": "953949574"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "27383226",
-        "timebuildupdated": "1797260070",
-        "timeupdated": "1797260070"
+        "buildid": "27435137",
+        "timebuildupdated": "1797405454",
+        "timeupdated": "1797405454"
       }
     },
     "workshopdepot": "2585860"

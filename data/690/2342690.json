@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795595440,
+  "_lastChecked": 1797787238,
   "_history": [
     {
       "buildId": "24449571",
@@ -39,12 +39,30 @@
           "download": 329261184
         }
       }
+    },
+    {
+      "buildId": "27544555",
+      "branch": "public",
+      "timeUpdated": 1797751851,
+      "firstSeen": 1797787238,
+      "manifests": {
+        "2342691": {
+          "gid": "5537828403746387202",
+          "size": 392728562,
+          "download": 342887088
+        },
+        "2342692": {
+          "gid": "1763353839750594321",
+          "size": 516964992,
+          "download": 379064000
+        }
+      }
     }
   ],
-  "_change_number": 41450073,
+  "_change_number": 42465869,
   "_missing_token": false,
-  "_sha": "0244b0e77222c30657cbb545d98dd2938ffd1d88",
-  "_size": 5899,
+  "_sha": "684b53db328d66d3f793bf224739057c1fd4b151",
+  "_size": 6537,
   "appid": "2342690",
   "common": {
     "associations": {
@@ -153,12 +171,13 @@
       "schinese": "啵啵鸡物语"
     },
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "67",
-    "review_score": "5",
+    "review_percentage": "70",
+    "review_score": "6",
     "small_capsule": {
       "english": "capsule_231x87.jpg",
       "schinese": "capsule_231x87_schinese.jpg"
@@ -269,6 +288,13 @@
         },
         "executable": "CallofBoba.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "CallOfBoba.app",
+        "type": "default"
       }
     },
     "steamcontrollertemplateindex": "2",
@@ -281,20 +307,33 @@
       },
       "manifests": {
         "public": {
-          "download": "329261184",
-          "gid": "2268491465090686598",
-          "size": "373095565"
+          "download": "342887088",
+          "gid": "5537828403746387202",
+          "size": "392728562"
+        }
+      }
+    },
+    "2342692": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "379064000",
+          "gid": "1763353839750594321",
+          "size": "516964992"
         }
       }
     },
     "baselanguages": "english,schinese",
     "branches": {
       "public": {
-        "buildid": "26810409",
-        "timebuildupdated": "1795175487",
-        "timeupdated": "1795175564"
+        "buildid": "27544555",
+        "timebuildupdated": "1797751851",
+        "timeupdated": "1797751851"
       }
-    }
+    },
+    "workshopdepot": "2342690"
   },
   "extended": {
     "developer": "Tomatoast",
@@ -304,13 +343,24 @@
   "ufs": {
     "maxnumfiles": "10000",
     "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "CallOfBoba",
+            "replace": "com.tomatoast.callofboba"
+          }
+        },
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "CallOfBoba",
         "pattern": "*",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocal"
       }
     }

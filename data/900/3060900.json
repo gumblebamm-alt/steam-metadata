@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796696789,
+  "_lastChecked": 1797787239,
   "_history": [
     {
       "buildId": "22660913",
@@ -54,12 +54,30 @@
           "download": 1254913488
         }
       }
+    },
+    {
+      "buildId": "27224846",
+      "branch": "public",
+      "timeUpdated": 1797320411,
+      "firstSeen": 1797787239,
+      "manifests": {
+        "3060901": {
+          "gid": "292999660376623312",
+          "size": 5518093974,
+          "download": 1328993296
+        },
+        "3060902": {
+          "gid": "1585466895880220356",
+          "size": 5502159007,
+          "download": 1323921440
+        }
+      }
     }
   ],
-  "_change_number": 41932043,
+  "_change_number": 42480371,
   "_missing_token": false,
-  "_sha": "3feea9f36fea927407b3559c1ecfe45db8932530",
-  "_size": 10319,
+  "_sha": "a0919dd5dd1dc4f3e01ecf9c0601ccf8fdc74b78",
+  "_size": 11581,
   "appid": "3060900",
   "common": {
     "associations": {
@@ -207,44 +225,40 @@
     "primary_genre": "4",
     "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
-    "review_percentage": "84",
+    "review_percentage": "83",
     "review_score": "8",
     "small_capsule": {
       "english": "04979e72c1c19594b597b3152bb6d5f43ce0ea70/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "2",
+      "category": "3",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "1",
+        "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-10.0-beta",
+        "recommended_runtime": "proton-stable",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
-        "requires_manual_keyboard_invoke": "1",
+        "requires_manual_keyboard_invoke": "0",
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "1",
+        "small_text": "0",
         "supported_input": "other"
       },
-      "steam_machine_compatibility": "2",
+      "steam_machine_compatibility": "3",
       "steam_machine_tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
-        },
-        "1": {
-          "display": "3",
-          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "2": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "3": {
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
         }
@@ -254,34 +268,68 @@
         "0": {
           "display": "3",
           "token": "#SteamOS_TestResult_GameStartupFunctional"
-        },
-        "1": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         }
       },
-      "test_timestamp": "1764028800",
-      "tested_build_id": "20841606",
+      "test_timestamp": "1797251980",
+      "tested_build_id": "27224846",
       "tests": {
         "0": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
-        },
-        "1": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "2": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
-        },
-        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "4": {
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
+    "steam_frame_compatibility": {
+      "category": "2",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "1",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1796682655",
+      "tested_build_id": "27159866",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamFrame_TestResult_InterfaceTextIsNotLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamFrame_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
@@ -338,11 +386,23 @@
         "subtitles": "true",
         "supported": "true"
       },
+      "finnish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "french": {
         "subtitles": "true",
         "supported": "true"
       },
       "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "greek": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "hungarian": {
         "subtitles": "true",
         "supported": "true"
       },
@@ -367,11 +427,23 @@
         "subtitles": "true",
         "supported": "true"
       },
+      "malay": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "norwegian": {
         "subtitles": "true",
         "supported": "true"
       },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
       "portuguese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "romanian": {
         "subtitles": "true",
         "supported": "true"
       },
@@ -384,6 +456,10 @@
         "supported": "true"
       },
       "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "swedish": {
         "subtitles": "true",
         "supported": "true"
       },
@@ -433,14 +509,11 @@
   },
   "depots": {
     "3060901": {
-      "config": {
-        "oslist": "windows"
-      },
       "manifests": {
         "public": {
-          "download": "1256343696",
-          "gid": "6161668949719068353",
-          "size": "5445283403"
+          "download": "1328993296",
+          "gid": "292999660376623312",
+          "size": "5518093974"
         }
       }
     },
@@ -450,18 +523,18 @@
       },
       "manifests": {
         "public": {
-          "download": "1254913488",
-          "gid": "643766852538066891",
-          "size": "5429348436"
+          "download": "1323921440",
+          "gid": "1585466895880220356",
+          "size": "5502159007"
         }
       }
     },
     "baselanguages": "english,schinese",
     "branches": {
       "public": {
-        "buildid": "27159866",
-        "timebuildupdated": "1796438708",
-        "timeupdated": "1796438790"
+        "buildid": "27224846",
+        "timebuildupdated": "1796714464",
+        "timeupdated": "1797320411"
       }
     },
     "privatebranches": "1"
