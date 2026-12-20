@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1793947317,
-  "_history": [],
-  "_change_number": 40648191,
-  "_missing_token": true,
-  "_sha": "e6c112772dd8613c2cd9bf6ffc9e0ba2f21de0de",
-  "_size": 3873,
+  "_lastChecked": 1797742675,
+  "_history": [
+    {
+      "buildId": "26997809",
+      "branch": "public",
+      "timeUpdated": 1795888246,
+      "firstSeen": 1797742675,
+      "manifests": {
+        "4138541": {
+          "gid": "1967112553891631013",
+          "size": 278151654,
+          "download": 144177600
+        }
+      }
+    }
+  ],
+  "_change_number": 42455384,
+  "_missing_token": false,
+  "_sha": "9cdc8d62594bae43fa84b011f5e5aa983673001b",
+  "_size": 5191,
   "appid": "4138540",
   "common": {
     "aicontenttype": "1",
@@ -38,7 +52,6 @@
       "0": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4138540",
     "genres": {
       "0": "3",
@@ -109,10 +122,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "51dae67fb8d97cfd18e1662137a254724716fdbf/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1788292216",
     "store_tags": {
       "0": "5382",
@@ -188,5 +202,72 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Stuck_in_a_Trench",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Stuck_in_a_Trench.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4138541": {
+      "manifests": {
+        "public": {
+          "download": "144177600",
+          "gid": "1967112553891631013",
+          "size": "278151654"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "26997809",
+        "timebuildupdated": "1795888095",
+        "timeupdated": "1795888246"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Iron Otter",
+    "homepage": "https://www.stuckinatrench.com",
+    "publisher": "Iron Otter"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": ".config/unity3d",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "OtterTime/Stuck in a Trench",
+        "pattern": "GlobalLegacySave.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "OtterTime/Stuck in a Trench",
+        "pattern": "arRoomSave_*.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

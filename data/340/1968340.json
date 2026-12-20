@@ -1,6 +1,19 @@
 {
-  "_lastChecked": 1795680928,
+  "_lastChecked": 1797742668,
   "_history": [
+    {
+      "buildId": "27540880",
+      "branch": "public",
+      "timeUpdated": 1797732094,
+      "firstSeen": 1797742668,
+      "manifests": {
+        "1968341": {
+          "gid": "1378372777381815645",
+          "size": 1991079461,
+          "download": 1752969728
+        }
+      }
+    },
     {
       "buildId": "26907171",
       "branch": "public",
@@ -132,12 +145,13 @@
       }
     }
   ],
-  "_change_number": 41489240,
+  "_change_number": 42459898,
   "_missing_token": false,
-  "_sha": "2a4afbfc8e55ea01848921c1572ff6cce473d5b7",
-  "_size": 6273,
+  "_sha": "48af10dac9341bae3cbeb635f9392db413e9a503",
+  "_size": 7390,
   "appid": "1968340",
   "common": {
+    "aicontenttype": "1",
     "associations": {
       "0": {
         "name": "Sklorite Studios LLC",
@@ -247,25 +261,42 @@
       "english": "capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "1",
+      "category": "2",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
         "non_deck_display_glyphs": "1",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-stable",
+        "recommended_runtime": "proton-11.0-3RC",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
-        "requires_manual_keyboard_invoke": "0",
+        "requires_manual_keyboard_invoke": "1",
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
         "small_text": "1",
-        "supported_input": "gamepad"
+        "supported_input": "other"
       },
-      "steam_machine_compatibility": "0",
-      "steam_machine_tests": {},
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
       "steamos_compatibility": "2",
       "steamos_tests": {
         "0": {
@@ -275,14 +306,34 @@
         "1": {
           "display": "1",
           "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         }
       },
-      "test_timestamp": "1755561600",
-      "tested_build_id": "16876303",
+      "test_timestamp": "1795715792",
+      "tested_build_id": "26336507",
       "tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
@@ -355,9 +406,9 @@
           "size": "5123922589"
         },
         "public": {
-          "download": "1349810320",
-          "gid": "4313080341064133259",
-          "size": "1571923808"
+          "download": "1752969728",
+          "gid": "1378372777381815645",
+          "size": "1991079461"
         }
       }
     },
@@ -401,9 +452,9 @@
         "timeupdated": "1743548878"
       },
       "public": {
-        "buildid": "26907171",
-        "timebuildupdated": "1795563217",
-        "timeupdated": "1795563279"
+        "buildid": "27540880",
+        "timebuildupdated": "1797732037",
+        "timeupdated": "1797732094"
       }
     },
     "privatebranches": "1"
