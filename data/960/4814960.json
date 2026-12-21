@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797656974,
-  "_history": [],
-  "_change_number": 42426060,
-  "_missing_token": true,
-  "_sha": "0dff04d455ead50e75b7a7c3d8cadc1a8598717b",
-  "_size": 4306,
+  "_lastChecked": 1797831483,
+  "_history": [
+    {
+      "buildId": "27229498",
+      "branch": "public",
+      "timeUpdated": 1796728506,
+      "firstSeen": 1797831483,
+      "manifests": {
+        "4814961": {
+          "gid": "5119784259362907864",
+          "size": 2000236608,
+          "download": 1941622144
+        }
+      }
+    }
+  ],
+  "_change_number": 42489533,
+  "_missing_token": false,
+  "_sha": "24a77f3a3246cd2a08ef010e74c4140cc4ba1f6f",
+  "_size": 5725,
   "appid": "4814960",
   "common": {
     "aicontenttype": "1",
@@ -36,6 +50,7 @@
     "clienticns": "a7b9cc3bc6f53009d5017acf97fc7f30ea7a4095",
     "clienticon": "52b6da234f60a679737955a6ca71384e4b809b29",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
     "eulas": {
       "0": {
@@ -45,7 +60,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "4814960",
     "genres": {
       "0": "25",
@@ -150,10 +164,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c048a287d74ae2b182dfe29fdfd5c377702566f9/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797809662",
     "store_asset_mtime": "1796705210",
     "store_tags": {
       "0": "597",
@@ -199,5 +214,77 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Seven Stops A Trotillions Story",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "SevenStops.exe"
+      }
+    }
+  },
+  "depots": {
+    "4814961": {
+      "manifests": {
+        "public": {
+          "download": "1941622144",
+          "gid": "5119784259362907864",
+          "size": "2000236608"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27229498",
+        "timebuildupdated": "1796728494",
+        "timeupdated": "1796728506"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "StViga",
+    "homepage": "https://www.trotillions.world/",
+    "publisher": "Yurii Kalashnik"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "134217728",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/SevenStops-v2",
+            "replace": "Library/RenPy/SevenStops-v2"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacHome"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "RenPy/SevenStops-v2",
+            "replace": ".renpy/SevenStops-v2"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "RenPy/SevenStops-v2",
+        "pattern": "*.save",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

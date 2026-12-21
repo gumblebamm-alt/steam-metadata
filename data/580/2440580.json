@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797530180,
-  "_history": [],
-  "_change_number": 42220406,
-  "_missing_token": true,
-  "_sha": "1997fe56b59e5635f14b3c392d5db76055c249f8",
-  "_size": 3227,
+  "_lastChecked": 1797831467,
+  "_history": [
+    {
+      "buildId": "27556132",
+      "branch": "public",
+      "timeUpdated": 1797801661,
+      "firstSeen": 1797831467,
+      "manifests": {
+        "2440581": {
+          "gid": "4698777994998892672",
+          "size": 499797120,
+          "download": 215332896
+        },
+        "5923640": {
+          "gid": "4354123914327637629",
+          "size": 108169211,
+          "download": 96879184
+        },
+        "5924770": {
+          "gid": "4930008759581481645",
+          "size": 489760623,
+          "download": 319896672
+        }
+      }
+    }
+  ],
+  "_change_number": 42490837,
+  "_missing_token": false,
+  "_sha": "71d4d2c231ecdef16a9b95d10214140b507b735d",
+  "_size": 6884,
   "appid": "2440580",
   "common": {
     "associations": {
@@ -34,14 +58,21 @@
       }
     },
     "category": {
+      "category_1": "1",
       "category_2": "1",
-      "category_62": "1"
+      "category_23": "1",
+      "category_30": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_62": "1",
+      "category_9": "1"
     },
     "clienticon": "9b5080faf231319b5dae21cf27a08330e1456fab",
     "clienttga": "a0092f0a3999b3327de245ea8f07f9d34770e164",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2440580",
     "genres": {
       "0": "1",
@@ -114,10 +145,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "78b0e6c1769fa47964123970e08f88c2573da0c3/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797489910",
     "store_asset_mtime": "1795537997",
     "store_tags": {
       "0": "620519",
@@ -146,7 +178,175 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Xero",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "windows/Xero.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "linux/Xero",
+        "type": "default"
+      },
+      "2": {
+        "arguments": "-XeroDLC -d3d11 -NoScreenMessages",
+        "config": {
+          "oslist": "windows",
+          "ownsdlc": "5924770"
+        },
+        "description": "Play XERO: Skyline Relay (3D)",
+        "description_loc": {
+          "english": "Play XERO: Skyline Relay (3D)"
+        },
+        "executable": "Xero3D/Xero.exe",
+        "type": "default"
+      },
+      "3": {
+        "config": {
+          "oslist": "windows",
+          "ownsdlc": "5923640"
+        },
+        "description": "Play XERO Classic",
+        "description_loc": {
+          "english": "Play XERO Classic"
+        },
+        "executable": "DLC/Classic/XERO.exe",
+        "type": "default",
+        "workingdir": "DLC/Classic"
+      }
+    }
+  },
+  "depots": {
+    "2440581": {
+      "manifests": {
+        "public": {
+          "download": "215332896",
+          "gid": "4698777994998892672",
+          "size": "499797120"
+        }
+      }
+    },
+    "5923640": {
+      "config": {
+        "oslist": "windows"
+      },
+      "dlcappid": "5923640",
+      "manifests": {
+        "public": {
+          "download": "96879184",
+          "gid": "4354123914327637629",
+          "size": "108169211"
+        }
+      }
+    },
+    "5924770": {
+      "config": {
+        "oslist": "windows"
+      },
+      "dlcappid": "5924770",
+      "manifests": {
+        "public": {
+          "download": "319896672",
+          "gid": "4930008759581481645",
+          "size": "489760623"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27556132",
+        "timebuildupdated": "1797801661",
+        "timeupdated": "1797801661"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1",
+    "workshopdepot": "2440580"
+  },
+  "extended": {
+    "developer": "3ichael 7ambert",
+    "publisher": "3ichael 7ambert"
+  },
+  "ufs": {
+    "maxnumfiles": "250",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Xero",
+            "replace": "godot/app_userdata/Xero"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      },
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "progress.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "frontier12.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "coop11.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "harbor_shift68.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "4": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "city_siege12.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "5": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "signal_house12.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "6": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "comic13.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "7": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "arcade10.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "8": {
+        "path": "Godot/app_userdata/Xero",
+        "pattern": "arcade13.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

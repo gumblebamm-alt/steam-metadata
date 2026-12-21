@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797742678,
+  "_lastChecked": 1797831480,
   "_history": [
     {
       "buildId": "24234019",
@@ -27,12 +27,40 @@
         }
       },
       "_source": "hubcap"
+    },
+    {
+      "buildId": "27553382",
+      "branch": "public",
+      "timeUpdated": 1797791152,
+      "firstSeen": 1797831480,
+      "manifests": {
+        "4641101": {
+          "gid": "331128620177732620",
+          "size": 342234215,
+          "download": 130037072
+        },
+        "4641102": {
+          "gid": "2660519566919920160",
+          "size": 354757417,
+          "download": 137382304
+        },
+        "4641103": {
+          "gid": "8799079421529751122",
+          "size": 363683060,
+          "download": 137267104
+        },
+        "4641104": {
+          "gid": "3505597635358329627",
+          "size": 1285505647,
+          "download": 1276485664
+        }
+      }
     }
   ],
-  "_change_number": 42456950,
+  "_change_number": 42482436,
   "_missing_token": false,
-  "_sha": "4dc4e22ac010ca48bfb7461a2e488df837ed676b",
-  "_size": 4039,
+  "_sha": "65e856be206941324ddc77a961a76c793997298a",
+  "_size": 5395,
   "appid": "4641100",
   "common": {
     "aicontenttype": "1",
@@ -137,9 +165,10 @@
       }
     },
     "name": "Final Shelter",
-    "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos,linux",
     "primary_genre": "4",
     "releasestate": "released",
     "small_capsule": {
@@ -170,10 +199,19 @@
       "9": "597"
     },
     "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
       "english": {
         "supported": "true"
       },
       "russian": {
+        "supported": "true"
+      },
+      "schinese": {
+        "supported": "true"
+      },
+      "spanish": {
         "supported": "true"
       }
     },
@@ -181,6 +219,12 @@
     "workshop_visible": "1"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      }
+    },
     "installdir": "Final Shelter",
     "launch": {
       "0": {
@@ -189,24 +233,81 @@
         },
         "executable": "Final_Shelter.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Final_Shelter.x86_64",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Final_Shelter.app",
+        "type": "default"
       }
-    }
+    },
+    "steamconfigurator3rdpartynative": "65533",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
   },
   "depots": {
     "4641101": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "1393290288",
-          "gid": "5075748033841038809",
-          "size": "1621136275"
+          "download": "130037072",
+          "gid": "331128620177732620",
+          "size": "342234215"
+        }
+      }
+    },
+    "4641102": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "137382304",
+          "gid": "2660519566919920160",
+          "size": "354757417"
+        }
+      }
+    },
+    "4641103": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "137267104",
+          "gid": "8799079421529751122",
+          "size": "363683060"
+        }
+      }
+    },
+    "4641104": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1276485664",
+          "gid": "3505597635358329627",
+          "size": "1285505647"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27536508",
-        "timebuildupdated": "1797712444",
-        "timeupdated": "1797712523"
+        "buildid": "27553382",
+        "timebuildupdated": "1797791110",
+        "timeupdated": "1797791152"
       }
     },
     "workshopdepot": "4641100"

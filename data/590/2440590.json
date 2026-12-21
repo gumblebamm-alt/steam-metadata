@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796968336,
+  "_lastChecked": 1797831467,
   "_history": [
     {
       "buildId": "26900194",
@@ -46,12 +46,60 @@
           "download": 90168224
         }
       }
+    },
+    {
+      "buildId": "27555798",
+      "branch": "public",
+      "timeUpdated": 1797800369,
+      "firstSeen": 1797831467,
+      "manifests": {
+        "2440591": {
+          "gid": "8965080062036843641",
+          "size": 177577230,
+          "download": 76878000
+        },
+        "2440592": {
+          "gid": "363933021198261020",
+          "size": 370624213,
+          "download": 136215936
+        },
+        "2440593": {
+          "gid": "4939882766905243033",
+          "size": 310103301,
+          "download": 90168224
+        },
+        "5890990": {
+          "gid": "251079489015872821",
+          "size": 117255172,
+          "download": 37780720
+        },
+        "5891000": {
+          "gid": "7156439118918666810",
+          "size": 127158482,
+          "download": 44490656
+        },
+        "5891010": {
+          "gid": "2963013948671502955",
+          "size": 379201592,
+          "download": 151011216
+        },
+        "5891020": {
+          "gid": "7391243732042367387",
+          "size": 378974959,
+          "download": 150956784
+        },
+        "5923800": {
+          "gid": "7081161514664479605",
+          "size": 49850668,
+          "download": 41350704
+        }
+      }
     }
   ],
-  "_change_number": 42087144,
+  "_change_number": 42486060,
   "_missing_token": false,
-  "_sha": "d3659c4a6a516c7fff82354f63807251ac4ce135",
-  "_size": 5055,
+  "_sha": "011e61d2824372c59f24787436ece5e65495b4eb",
+  "_size": 8880,
   "appid": "2440590",
   "common": {
     "associations": {
@@ -86,8 +134,10 @@
       "category_18": "1",
       "category_2": "1",
       "category_22": "1",
+      "category_23": "1",
       "category_24": "1",
       "category_25": "1",
+      "category_30": "1",
       "category_36": "1",
       "category_37": "1",
       "category_38": "1",
@@ -209,7 +259,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "AR3NA",
@@ -219,8 +270,12 @@
           "osarch": "64",
           "oslist": "windows"
         },
+        "description": "AR3NA All-Stars",
+        "description_loc": {
+          "english": "AR3NA All-Stars"
+        },
         "executable": "AR3NA.exe",
-        "type": "default"
+        "type": "option1"
       },
       "1": {
         "config": {
@@ -229,6 +284,31 @@
         "executable": "AR3NA- All-Stars.app",
         "type": "default"
       },
+      "10": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5891000"
+        },
+        "description": "AR3NA - Foosball Circuit: Animal League",
+        "description_loc": {
+          "english": "AR3NA - Foosball Circuit: Animal League"
+        },
+        "executable": "DLC/fb/Paws/Paws.exe",
+        "workingdir": "DLC/fb/Paws"
+      },
+      "11": {
+        "config": {
+          "oslist": "windows",
+          "ownsdlc": "5923800"
+        },
+        "description": "AR3NA Classic",
+        "description_loc": {
+          "english": "AR3NA Classic"
+        },
+        "executable": "DLC/Classic/AR3NA.exe",
+        "workingdir": "DLC/Classic"
+      },
       "2": {
         "config": {
           "osarch": "64",
@@ -236,6 +316,54 @@
         },
         "executable": "AR3NA.x86_64",
         "type": "default"
+      },
+      "3": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5890990"
+        },
+        "description": "AR3NA - Voxel Royale",
+        "description_loc": {
+          "english": "AR3NA - Voxel Royale"
+        },
+        "executable": "DLC/vx/AR3NA Voxel.exe"
+      },
+      "5": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5891000"
+        },
+        "description": "AR3NA - Foosball Circuit",
+        "description_loc": {
+          "english": "AR3NA - Foosball Circuit"
+        },
+        "executable": "DLC/fb/AR3NA Foosball Circuit.exe"
+      },
+      "7": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5891010"
+        },
+        "description": "AR3NA - Circuit (Game Boy)",
+        "description_loc": {
+          "english": "AR3NA - Circuit (Game Boy)"
+        },
+        "executable": "DLC/gb/Arena Circuit GB.exe"
+      },
+      "9": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5891020"
+        },
+        "description": "AR3NA - Circuit (NES)",
+        "description_loc": {
+          "english": "AR3NA - Circuit (NES)"
+        },
+        "executable": "DLC/nes/AR3NA Circuit NES.exe"
       }
     }
   },
@@ -246,9 +374,9 @@
       },
       "manifests": {
         "public": {
-          "download": "76254048",
-          "gid": "7586282801346294034",
-          "size": "176636718"
+          "download": "76878000",
+          "gid": "8965080062036843641",
+          "size": "177577230"
         }
       }
     },
@@ -276,14 +404,84 @@
         }
       }
     },
-    "branches": {
-      "public": {
-        "buildid": "27307119",
-        "timebuildupdated": "1796961500",
-        "timeupdated": "1796961500"
+    "5890990": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "dlcappid": "5890990",
+      "manifests": {
+        "public": {
+          "download": "37780720",
+          "gid": "251079489015872821",
+          "size": "117255172"
+        }
       }
     },
-    "nocommonredists": "1"
+    "5891000": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "dlcappid": "5891000",
+      "manifests": {
+        "public": {
+          "download": "44490656",
+          "gid": "7156439118918666810",
+          "size": "127158482"
+        }
+      }
+    },
+    "5891010": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "dlcappid": "5891010",
+      "manifests": {
+        "public": {
+          "download": "151011216",
+          "gid": "2963013948671502955",
+          "size": "379201592"
+        }
+      }
+    },
+    "5891020": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "dlcappid": "5891020",
+      "manifests": {
+        "public": {
+          "download": "150956784",
+          "gid": "7391243732042367387",
+          "size": "378974959"
+        }
+      }
+    },
+    "5923800": {
+      "config": {
+        "oslist": "windows"
+      },
+      "dlcappid": "5923800",
+      "manifests": {
+        "public": {
+          "download": "41350704",
+          "gid": "7081161514664479605",
+          "size": "49850668"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27555798",
+        "timebuildupdated": "1797800369",
+        "timeupdated": "1797800369"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "2440590"
   },
   "extended": {
     "developer": "3ichael 7ambert",
@@ -291,5 +489,31 @@
     "homepage": "https://drunkyetistudio.com",
     "listofdlc": "2715150",
     "publisher": "3ichael 7ambert"
+  },
+  "ufs": {
+    "maxnumfiles": "250",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/AR3NA- All-Stars/SteamSaves/{64BitSteamID}",
+        "pattern": "profile.json",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/AR3NA- All-Stars/SteamSaves/{64BitSteamID}",
+        "pattern": "progress.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Drunk Yeti/AR3NA/FB/SteamSaves/{64BitSteamID}",
+        "pattern": "circuit.cfg",
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "Drunk Yeti/AR3NA/VX/SteamSaves/{64BitSteamID}",
+        "pattern": "career.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
   }
 }

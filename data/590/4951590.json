@@ -1,6 +1,39 @@
 {
-  "_lastChecked": 1792816677,
+  "_lastChecked": 1797831484,
   "_history": [
+    {
+      "buildId": "27547463",
+      "branch": "public",
+      "timeUpdated": 1797767169,
+      "firstSeen": 1797831484,
+      "manifests": {
+        "4951591": {
+          "gid": "468021571940299091",
+          "size": 7527650228,
+          "download": 3723262640
+        },
+        "5372390": {
+          "gid": "6168195383465498281",
+          "size": 111313660,
+          "download": 106592448
+        },
+        "5372400": {
+          "gid": "7727549404031201148",
+          "size": 126056290,
+          "download": 124261904
+        },
+        "5372410": {
+          "gid": "1002653744475624640",
+          "size": 272136884,
+          "download": 256196080
+        },
+        "5372420": {
+          "gid": "709251933992832727",
+          "size": 153964380,
+          "download": 138241152
+        }
+      }
+    },
     {
       "buildId": "26156262",
       "branch": "public",
@@ -74,23 +107,48 @@
       }
     },
     {
-      "buildId": "25321425",
-      "branch": "public",
-      "timeUpdated": 1789471779,
-      "firstSeen": 1789472461,
+      "buildId": "26644355",
+      "branch": "linux-beta",
+      "timeUpdated": 1794573658,
+      "firstSeen": 1797831484,
       "manifests": {
         "4951591": {
-          "gid": "6770389626843225749",
-          "size": 5510040204,
-          "download": 2517943152
+          "gid": "709240380406072335",
+          "size": 7136283733,
+          "download": 3408029072
+        },
+        "4951592": {
+          "gid": "5497336992103064473",
+          "size": 7173235386,
+          "download": 3441851344
+        },
+        "5372390": {
+          "gid": "6168195383465498281",
+          "size": 111313660,
+          "download": 106592448
+        },
+        "5372400": {
+          "gid": "8449011411813758754",
+          "size": 126046968,
+          "download": 124252048
+        },
+        "5372410": {
+          "gid": "3788840894115232152",
+          "size": 272136884,
+          "download": 256196080
+        },
+        "5372420": {
+          "gid": "3505677787118748851",
+          "size": 153964380,
+          "download": 138241152
         }
       }
     }
   ],
-  "_change_number": 40170789,
+  "_change_number": 42472185,
   "_missing_token": false,
-  "_sha": "f0ebe2b81914399969d4950b96fbdeb62bdba724",
-  "_size": 8295,
+  "_sha": "d8b96f097adee238f4f0ddfb058ad95326116f05",
+  "_size": 9562,
   "appid": "4951590",
   "common": {
     "aicontenttype": "1",
@@ -218,7 +276,7 @@
     "oslist": "windows",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "85",
+    "review_percentage": "87",
     "review_score": "8",
     "small_capsule": {
       "english": "09cf60751a10654d0fd8197b0169831890392632/capsule_231x87.jpg"
@@ -359,16 +417,35 @@
         },
         "executable": "ballscratch.exe",
         "type": "openxr"
+      },
+      "2": {
+        "arguments": "--xr-mode off -- --novr",
+        "config": {
+          "betakey": "beta,linux-beta",
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Play Ball Scratch Simulator (Linux beta)",
+        "description_loc": {
+          "english": "Play Ball Scratch Simulator (Linux beta)"
+        },
+        "executable": "ballscratch.x86_64",
+        "type": "default"
       }
     }
   },
   "depots": {
     "4951591": {
       "manifests": {
-        "public": {
+        "linux-beta": {
           "download": "3408029072",
           "gid": "709240380406072335",
           "size": "7136283733"
+        },
+        "public": {
+          "download": "3723262640",
+          "gid": "468021571940299091",
+          "size": "7527650228"
         }
       }
     },
@@ -376,11 +453,23 @@
       "config": {
         "osarch": "64",
         "oslist": "linux"
+      },
+      "manifests": {
+        "linux-beta": {
+          "download": "3441851344",
+          "gid": "5497336992103064473",
+          "size": "7173235386"
+        }
       }
     },
     "5372390": {
       "dlcappid": "5372390",
       "manifests": {
+        "linux-beta": {
+          "download": "106592448",
+          "gid": "6168195383465498281",
+          "size": "111313660"
+        },
         "public": {
           "download": "106592448",
           "gid": "6168195383465498281",
@@ -391,6 +480,11 @@
     "5372400": {
       "dlcappid": "5372400",
       "manifests": {
+        "linux-beta": {
+          "download": "124252048",
+          "gid": "8449011411813758754",
+          "size": "126046968"
+        },
         "public": {
           "download": "124261904",
           "gid": "7727549404031201148",
@@ -401,6 +495,11 @@
     "5372410": {
       "dlcappid": "5372410",
       "manifests": {
+        "linux-beta": {
+          "download": "256196080",
+          "gid": "3788840894115232152",
+          "size": "272136884"
+        },
         "public": {
           "download": "256196080",
           "gid": "1002653744475624640",
@@ -411,6 +510,11 @@
     "5372420": {
       "dlcappid": "5372420",
       "manifests": {
+        "linux-beta": {
+          "download": "138241152",
+          "gid": "3505677787118748851",
+          "size": "153964380"
+        },
         "public": {
           "download": "138241152",
           "gid": "709251933992832727",
@@ -419,10 +523,16 @@
       }
     },
     "branches": {
+      "linux-beta": {
+        "buildid": "26644355",
+        "description": "Linux Beta Build",
+        "timebuildupdated": "1794573658",
+        "timeupdated": "1794573658"
+      },
       "public": {
-        "buildid": "26156262",
-        "timebuildupdated": "1792747044",
-        "timeupdated": "1792747044"
+        "buildid": "27547463",
+        "timebuildupdated": "1797767169",
+        "timeupdated": "1797767169"
       }
     },
     "privatebranches": "1",

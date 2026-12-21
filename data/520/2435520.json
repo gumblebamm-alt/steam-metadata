@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796502510,
+  "_lastChecked": 1797831467,
   "_history": [
     {
       "buildId": "26899469",
@@ -13,12 +13,25 @@
           "download": 164269024
         }
       }
+    },
+    {
+      "buildId": "27553036",
+      "branch": "public",
+      "timeUpdated": 1797798854,
+      "firstSeen": 1797831467,
+      "manifests": {
+        "2435521": {
+          "gid": "6259351262717565968",
+          "size": 486845536,
+          "download": 165636848
+        }
+      }
     }
   ],
-  "_change_number": 41875842,
+  "_change_number": 42486220,
   "_missing_token": false,
-  "_sha": "78b83421ef9112d4f1807332ef2a3ef610a8da1a",
-  "_size": 4241,
+  "_sha": "a18121ed7a489a37b4eb6a9fbb3a96dece4350a3",
+  "_size": 5811,
   "appid": "2435520",
   "common": {
     "aicontenttype": "1",
@@ -37,8 +50,10 @@
       "category_18": "1",
       "category_2": "1",
       "category_22": "1",
+      "category_23": "1",
       "category_24": "1",
       "category_25": "1",
+      "category_30": "1",
       "category_36": "1",
       "category_37": "1",
       "category_49": "1",
@@ -128,7 +143,7 @@
     "small_capsule": {
       "english": "659143ee06108b0d2eb0a234bbd8851a079ba08d/capsule_231x87.jpg"
     },
-    "steam_release_date": "1798704000",
+    "steam_release_date": "1796502123",
     "store_asset_mtime": "1794930020",
     "store_tags": {
       "0": "701",
@@ -157,7 +172,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "Avalanca",
@@ -184,6 +200,33 @@
         },
         "executable": "macos/Avalanca.app",
         "type": "default"
+      },
+      "3": {
+        "config": {
+          "oslist": "windows",
+          "ownsdlc": "5923680"
+        },
+        "description": "Play Avalanca Classic",
+        "description_loc": {
+          "english": "Play Avalanca Classic"
+        },
+        "executable": "DLC/Classic/Avalanca.exe",
+        "type": "default",
+        "workingdir": "DLC/Classic"
+      },
+      "4": {
+        "arguments": "-FrontiersDLC -WorldID=2 -NotInstalled -d3d11 -windowed -ResX=1280 -ResY=720 -nosplash -NoScreenMessages",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5927930"
+        },
+        "description": "Play Avalanca - Unbound",
+        "description_loc": {
+          "english": "Play Avalanca - Unbound"
+        },
+        "executable": "Frontiers_5927930/Frontiers/Binaries/Win64/Frontiers-Win64-Shipping.exe",
+        "type": "default"
       }
     }
   },
@@ -191,26 +234,59 @@
     "2435521": {
       "manifests": {
         "public": {
-          "download": "164269024",
-          "gid": "1002064870057677758",
-          "size": "486693232"
+          "download": "165636848",
+          "gid": "6259351262717565968",
+          "size": "486845536"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26899469",
-        "timebuildupdated": "1795540226",
-        "timeupdated": "1795540442"
+        "buildid": "27553036",
+        "timebuildupdated": "1797790008",
+        "timeupdated": "1797798854"
       }
     },
     "hasdepotsindlc": "1",
-    "nocommonredists": "1"
+    "nocommonredists": "1",
+    "workshopdepot": "2435520"
   },
   "extended": {
     "developer": "Drunk Yeti Studio",
     "dlcavailableonstore": "1",
     "listofdlc": "2435550,2435551",
     "publisher": "Drunk Yeti Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "250",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Avalanca- Downhill Riot",
+            "replace": "godot/app_userdata/Avalanca- Downhill Riot"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      },
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Avalanca- Downhill Riot",
+        "pattern": "avalanca_v0_9.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
   }
 }

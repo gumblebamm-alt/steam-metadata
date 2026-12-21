@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797656970,
+  "_lastChecked": 1797831479,
   "_history": [
     {
       "buildId": "27522800",
@@ -13,12 +13,30 @@
           "download": 79179360
         }
       }
+    },
+    {
+      "buildId": "27558845",
+      "branch": "public",
+      "timeUpdated": 1797812966,
+      "firstSeen": 1797831479,
+      "manifests": {
+        "4534501": {
+          "gid": "4781014990227377937",
+          "size": 157314664,
+          "download": 79180016
+        },
+        "4534502": {
+          "gid": "1271584836302036086",
+          "size": 240696494,
+          "download": 101510592
+        }
+      }
     }
   ],
-  "_change_number": 42426852,
+  "_change_number": 42495465,
   "_missing_token": false,
-  "_sha": "d34b6fe6b9888c5db5978a3670e42fe1a980d0c3",
-  "_size": 3579,
+  "_sha": "0f6a2bc24203d90acd57d2962d262f85601c12f8",
+  "_size": 4097,
   "appid": "4534500",
   "common": {
     "associations": {
@@ -113,8 +131,8 @@
     "name": "GTFOH",
     "osarch": "",
     "oscpu": "",
-    "osextended": "",
-    "oslist": "windows",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos,linux",
     "primary_genre": "1",
     "releasestate": "released",
     "small_capsule": {
@@ -138,9 +156,9 @@
       "2": "1625",
       "3": "1716",
       "4": "5379",
-      "5": "454187",
-      "6": "3877",
-      "7": "3871",
+      "5": "3877",
+      "6": "3871",
+      "7": "454187",
       "8": "6815",
       "9": "4562"
     },
@@ -155,25 +173,50 @@
     "installdir": "GTFOH",
     "launch": {
       "0": {
-        "executable": "GTFOH Windows Release 1.02.exe"
+        "executable": "GTFOH Windows Release 1.05.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Mac",
+        "description_loc": {
+          "english": "Mac"
+        },
+        "executable": "GTFOH Mac Release/GTFOH Steam.app/Contents/MacOS/GTFOH Steam"
       }
     }
   },
   "depots": {
     "4534501": {
+      "config": {
+        "oslist": "windows,linux"
+      },
       "manifests": {
         "public": {
-          "download": "79179360",
-          "gid": "5091525499173029373",
-          "size": "157314008"
+          "download": "79180016",
+          "gid": "4781014990227377937",
+          "size": "157314664"
+        }
+      }
+    },
+    "4534502": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "101510592",
+          "gid": "1271584836302036086",
+          "size": "240696494"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27522800",
-        "timebuildupdated": "1797651798",
-        "timeupdated": "1797651891"
+        "buildid": "27558845",
+        "timebuildupdated": "1797812921",
+        "timeupdated": "1797812966"
       }
     },
     "nocommonredists": "1"

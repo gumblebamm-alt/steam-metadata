@@ -1,6 +1,50 @@
 {
-  "_lastChecked": 1796208635,
+  "_lastChecked": 1797831476,
   "_history": [
+    {
+      "buildId": "27553092",
+      "branch": "public",
+      "timeUpdated": 1797798857,
+      "firstSeen": 1797831476,
+      "manifests": {
+        "4178641": {
+          "gid": "4220193825468397842",
+          "size": 701604426,
+          "download": 248173200
+        },
+        "4178642": {
+          "gid": "3736934437677924111",
+          "size": 309016976,
+          "download": 123616768
+        }
+      }
+    },
+    {
+      "buildId": "27076518",
+      "branch": "public",
+      "timeUpdated": 1796178159,
+      "firstSeen": 1796208635,
+      "manifests": {
+        "4178641": {
+          "gid": "2331138611739098661",
+          "size": 733519623,
+          "download": 280438496
+        }
+      }
+    },
+    {
+      "buildId": "26851930",
+      "branch": "public",
+      "timeUpdated": 1795369220,
+      "firstSeen": 1795376279,
+      "manifests": {
+        "4178641": {
+          "gid": "6265268411435508186",
+          "size": 422076959,
+          "download": 228289072
+        }
+      }
+    },
     {
       "buildId": "21832786",
       "branch": "public",
@@ -28,15 +72,20 @@
       }
     },
     {
-      "buildId": "26851930",
-      "branch": "public",
-      "timeUpdated": 1795369220,
-      "firstSeen": 1795376279,
+      "buildId": "27307324",
+      "branch": "salmonrun",
+      "timeUpdated": 1796962269,
+      "firstSeen": 1797831476,
       "manifests": {
         "4178641": {
-          "gid": "6265268411435508186",
-          "size": 422076959,
-          "download": 228289072
+          "gid": "2331138611739098661",
+          "size": 733519623,
+          "download": 280438496
+        },
+        "4178642": {
+          "gid": "982306086395368700",
+          "size": 308953712,
+          "download": 123349568
         }
       }
     },
@@ -52,25 +101,12 @@
           "download": 228289072
         }
       }
-    },
-    {
-      "buildId": "27076518",
-      "branch": "public",
-      "timeUpdated": 1796178159,
-      "firstSeen": 1796208635,
-      "manifests": {
-        "4178641": {
-          "gid": "2331138611739098661",
-          "size": 733519623,
-          "download": 280438496
-        }
-      }
     }
   ],
-  "_change_number": 41729249,
+  "_change_number": 42486129,
   "_missing_token": false,
-  "_sha": "3a22be389150b33add51770de31ba4971ac477e0",
-  "_size": 6313,
+  "_sha": "76fd1cbe8bbd3b3eb60a5d54c38f9a4600242cf2",
+  "_size": 7337,
   "appid": "4178640",
   "common": {
     "associations": {
@@ -96,8 +132,13 @@
       }
     },
     "category": {
+      "category_1": "1",
       "category_2": "1",
-      "category_62": "1"
+      "category_23": "1",
+      "category_30": "1",
+      "category_38": "1",
+      "category_62": "1",
+      "category_9": "1"
     },
     "clienticon": "abc5ac9a8d86470c43ac2040db0d1cf1b6407bb2",
     "community_hub_visible": "1",
@@ -206,7 +247,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "Dillingham",
@@ -265,6 +307,20 @@
         },
         "executable": "Outbound/Dillingham-Outbound.x86_64",
         "type": "option2"
+      },
+      "5": {
+        "arguments": "-FrontiersDLC -WorldID=3 -NotInstalled -d3d11 -windowed -ResX=1280 -ResY=720 -nosplash -NoScreenMessages",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows",
+          "ownsdlc": "5927960"
+        },
+        "description": "Play Dillingham - Alaska",
+        "description_loc": {
+          "english": "Play Dillingham - Alaska"
+        },
+        "executable": "Frontiers_5927960/Frontiers/Binaries/Win64/Frontiers-Win64-Shipping.exe",
+        "type": "default"
       }
     }
   },
@@ -277,16 +333,40 @@
           "size": "112357023"
         },
         "public": {
+          "download": "248173200",
+          "gid": "4220193825468397842",
+          "size": "701604426"
+        },
+        "salmonrun": {
           "download": "280438496",
           "gid": "2331138611739098661",
           "size": "733519623"
-        },
-        "salmonrun": {
-          "download": "228289072",
-          "gid": "6265268411435508186",
-          "size": "422076959"
         }
       }
+    },
+    "4178642": {
+      "config": {
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "123616768",
+          "gid": "3736934437677924111",
+          "size": "309016976"
+        },
+        "salmonrun": {
+          "download": "123349568",
+          "gid": "982306086395368700",
+          "size": "308953712"
+        }
+      }
+    },
+    "5927960": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "dlcappid": "5927960"
     },
     "branches": {
       "classic": {
@@ -296,27 +376,26 @@
         "timeupdated": "1770500834"
       },
       "public": {
-        "buildid": "27076518",
-        "timebuildupdated": "1796177917",
-        "timeupdated": "1796178159"
+        "buildid": "27553092",
+        "timebuildupdated": "1797790192",
+        "timeupdated": "1797798857"
       },
       "salmonrun": {
-        "buildid": "26851930",
+        "buildid": "27307324",
         "description": "Salmon Run - Steamworks online co-op preview",
-        "timebuildupdated": "1795368870",
-        "timeupdated": "1795368882"
+        "timebuildupdated": "1796962269",
+        "timeupdated": "1796962269"
       }
-    }
+    },
+    "workshopdepot": "4178640"
   },
   "extended": {
     "developer": "Drunk Yeti",
     "publisher": "Drunk Yeti"
   },
   "ufs": {
-    "hidecloudui": "1",
-    "ignoreexternalfiles": "1",
-    "maxnumfiles": "20",
-    "quota": "10485760",
+    "maxnumfiles": "250",
+    "quota": "100000000",
     "rootoverrides": {
       "0": {
         "os": "Linux",

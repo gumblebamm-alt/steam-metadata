@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793599363,
+  "_lastChecked": 1797831471,
   "_history": [
     {
       "buildId": "26351002",
@@ -13,12 +13,25 @@
           "download": 2973524960
         }
       }
+    },
+    {
+      "buildId": "27534016",
+      "branch": "public",
+      "timeUpdated": 1797702461,
+      "firstSeen": 1797831471,
+      "manifests": {
+        "3445191": {
+          "gid": "8089633460503002804",
+          "size": 7346732843,
+          "download": 3060515600
+        }
+      }
     }
   ],
-  "_change_number": 40492134,
+  "_change_number": 42486004,
   "_missing_token": false,
-  "_sha": "e612019d9bf2c9bc54b2d53fd180e9e27c5796cb",
-  "_size": 6432,
+  "_sha": "901deb5c93a151fa87d5532f8a0d1b1b4a2e5bf5",
+  "_size": 6800,
   "appid": "3445190",
   "common": {
     "associations": {
@@ -124,7 +137,7 @@
     "oslist": "windows",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "88",
+    "review_percentage": "87",
     "review_score": "8",
     "small_capsule": {
       "english": "d05b996589ce4bb67954c7f75a64e0c1e1314067/capsule_231x87.jpg"
@@ -232,29 +245,38 @@
     "installdir": "Breakout Garage",
     "launch": {
       "0": {
+        "arguments": "--melonloader.basedir=PretzelModz --melonloader.disablestartscreen --melonloader.hideconsole",
         "config": {
           "oslist": "windows"
         },
         "executable": "Breakout Garage.exe",
         "type": "default"
+      },
+      "1": {
+        "arguments": "WINEDLLOVERRIDES=\"version=n,b\" %command% --melonloader.disablestartscreen --melonloader.hideconsole",
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Breakout Garage.exe"
       }
-    }
+    },
+    "uselaunchcommandline": "1"
   },
   "depots": {
     "3445191": {
       "manifests": {
         "public": {
-          "download": "2973524960",
-          "gid": "4329794276192461004",
-          "size": "6960661569"
+          "download": "3060515600",
+          "gid": "8089633460503002804",
+          "size": "7346732843"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26351002",
-        "timebuildupdated": "1793477631",
-        "timeupdated": "1793478767"
+        "buildid": "27534016",
+        "timebuildupdated": "1797702383",
+        "timeupdated": "1797702461"
       }
     },
     "privatebranches": "1",
