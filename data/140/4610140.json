@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1795814176,
-  "_history": [],
-  "_change_number": 41576943,
-  "_missing_token": true,
-  "_sha": "559e419a52716a36003523a77ccde15412bb558b",
-  "_size": 3196,
+  "_lastChecked": 1797887056,
+  "_history": [
+    {
+      "buildId": "27557424",
+      "branch": "public",
+      "timeUpdated": 1797806836,
+      "firstSeen": 1797887056,
+      "manifests": {
+        "4610141": {
+          "gid": "8734048886946125940",
+          "size": 3067973172,
+          "download": 1460336672
+        },
+        "4610142": {
+          "gid": "9190858374776722603",
+          "size": 3085434509,
+          "download": 1470032704
+        },
+        "4610143": {
+          "gid": "5673969851305025440",
+          "size": 3070687859,
+          "download": 1463866512
+        }
+      }
+    }
+  ],
+  "_change_number": 42515492,
+  "_missing_token": false,
+  "_sha": "9fdc6d5f0f2932c94c8bdba7bd23163fd27a102a",
+  "_size": 5491,
   "appid": "4610140",
   "common": {
     "associations": {
@@ -36,9 +60,9 @@
     },
     "clienticon": "de95b6ac1cf0be504929315fc9f1131e28f3761c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4610140",
     "genres": {
       "0": "25"
@@ -108,10 +132,11 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "9bcc54cbfbe1757cdb8f7a57e497e29e260ff634/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797868824",
     "store_asset_mtime": "1790051930",
     "store_tags": {
       "0": "21",
@@ -138,5 +163,122 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Birdflop",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Birdflop.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Birdflop.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Birdflop.x86_64",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4610141": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1460336672",
+          "gid": "8734048886946125940",
+          "size": "3067973172"
+        }
+      }
+    },
+    "4610142": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1470032704",
+          "gid": "9190858374776722603",
+          "size": "3085434509"
+        }
+      }
+    },
+    "4610143": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1463866512",
+          "gid": "5673969851305025440",
+          "size": "3070687859"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27557424",
+        "timebuildupdated": "1797806779",
+        "timeupdated": "1797806836"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Bright Corners LLC",
+    "homepage": "https://bright-corners-llc.web.app/birdflop.html",
+    "publisher": "Bright Corners LLC"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "250000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Bright Corners LLC/Birdflop",
+            "replace": "Bright Corners LLC/Birdflop"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Bright Corners LLC/Birdflop",
+            "replace": ".config/unity3d/Bright Corners LLC/Birdflop"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Bright Corners LLC/Birdflop",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

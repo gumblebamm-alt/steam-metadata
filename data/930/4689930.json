@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797615852,
-  "_history": [],
-  "_change_number": 42354978,
-  "_missing_token": true,
-  "_sha": "55dbbf3590c74a572aa50424c68c7534c20d687f",
-  "_size": 3502,
+  "_lastChecked": 1797887057,
+  "_history": [
+    {
+      "buildId": "27481478",
+      "branch": "public",
+      "timeUpdated": 1797530203,
+      "firstSeen": 1797887057,
+      "manifests": {
+        "4689931": {
+          "gid": "4145680897214935741",
+          "size": 729027533,
+          "download": 688846352
+        },
+        "4689932": {
+          "gid": "502006802571716088",
+          "size": 794994371,
+          "download": 706389712
+        }
+      }
+    }
+  ],
+  "_change_number": 42504500,
+  "_missing_token": false,
+  "_sha": "c7c830adc5fe2a33f19ab4b9e31a2f90c71c2c51",
+  "_size": 4895,
   "appid": "4689930",
   "common": {
     "associations": {
@@ -30,8 +49,8 @@
     "clienticns": "2762798709115bbcaa9025a88e6462a048c209ec",
     "clienticon": "2762798709115bbcaa9025a88e6462a048c209ec",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4689930",
     "genres": {
       "0": "2"
@@ -107,10 +126,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1d66717d984e1dd2d3eda41a4e56e60e3adc8fc4/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797848674",
     "store_asset_mtime": "1797438963",
     "store_tags": {
       "0": "6378",
@@ -156,5 +176,84 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Spin Cycle",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SC.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "SC.app"
+      }
+    }
+  },
+  "depots": {
+    "4689931": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "688846352",
+          "gid": "4145680897214935741",
+          "size": "729027533"
+        }
+      }
+    },
+    "4689932": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "706389712",
+          "gid": "502006802571716088",
+          "size": "794994371"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27481478",
+        "timebuildupdated": "1797530203",
+        "timeupdated": "1797530203"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "BadGafiGames",
+    "publisher": "BadGafiGames"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SC",
+            "replace": "com.badgafigames.spincycle"
+          }
+        },
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "SC",
+        "pattern": "spincycle_full_*.json",
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

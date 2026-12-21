@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797455029,
-  "_history": [],
-  "_change_number": 42258602,
-  "_missing_token": true,
-  "_sha": "bfb194333e00c65a03065c439b04a8789c4590a3",
-  "_size": 3342,
+  "_lastChecked": 1797887064,
+  "_history": [
+    {
+      "buildId": "27579297",
+      "branch": "public",
+      "timeUpdated": 1797883145,
+      "firstSeen": 1797887064,
+      "manifests": {
+        "5076311": {
+          "gid": "3195971011795710192",
+          "size": 849334176,
+          "download": 332448192
+        },
+        "5076312": {
+          "gid": "1351879111435037677",
+          "size": 883184444,
+          "download": 329648896
+        },
+        "5076313": {
+          "gid": "6864825250258392355",
+          "size": 883114244,
+          "download": 351220208
+        }
+      }
+    }
+  ],
+  "_change_number": 42523435,
+  "_missing_token": false,
+  "_sha": "f8485f14345648ea949461fd3dcf93c5b08a1a96",
+  "_size": 4775,
   "appid": "5076310",
   "common": {
     "associations": {
@@ -34,8 +58,8 @@
     },
     "clienticon": "3be2aa0ec78b9e262cce8dde0d3b121a463f4574",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5076310",
     "genres": {
       "0": "23",
@@ -104,13 +128,15 @@
     },
     "name": "Cry Wolf",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows,macos",
+    "oscpu": "",
+    "osextended": "macos64",
+    "oslist": "windows,macos,linux",
     "primary_genre": "37",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c315926dbdacdb97fdd3a616eb3594bc5c84d832/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797858437",
     "store_asset_mtime": "1796225050",
     "store_tags": {
       "0": "745697",
@@ -156,5 +182,85 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Cry Wolf",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Cry Wolf.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "LgMac.app"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "CryWolf.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "5076311": {
+      "manifests": {
+        "public": {
+          "download": "332448192",
+          "gid": "3195971011795710192",
+          "size": "849334176"
+        }
+      }
+    },
+    "5076312": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "329648896",
+          "gid": "1351879111435037677",
+          "size": "883184444"
+        }
+      }
+    },
+    "5076313": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "351220208",
+          "gid": "6864825250258392355",
+          "size": "883114244"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27579297",
+        "timebuildupdated": "1797883093",
+        "timeupdated": "1797883145"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "killime",
+    "dlcavailableonstore": "1",
+    "isfreeapp": "1",
+    "listofdlc": "5787370",
+    "publisher": "killime"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000"
+  }
 }

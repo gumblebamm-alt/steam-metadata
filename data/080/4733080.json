@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797486636,
-  "_history": [],
-  "_change_number": 42124579,
-  "_missing_token": true,
-  "_sha": "c7b66927ec8a008a967650761721da37a53d3eae",
-  "_size": 3989,
+  "_lastChecked": 1797887058,
+  "_history": [
+    {
+      "buildId": "27559531",
+      "branch": "public",
+      "timeUpdated": 1797815824,
+      "firstSeen": 1797887058,
+      "manifests": {
+        "4733081": {
+          "gid": "6563962281203761541",
+          "size": 6683952427,
+          "download": 2723469536
+        }
+      }
+    }
+  ],
+  "_change_number": 42497616,
+  "_missing_token": false,
+  "_sha": "0e999a44cfdab22a1df633a76b92a72c6e54f4fd",
+  "_size": 5011,
   "appid": "4733080",
   "common": {
     "aicontenttype": "1",
@@ -37,6 +51,7 @@
     },
     "clienticon": "88a36535e2b994d6a48785a2d348bb3dc982d9b8",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -46,7 +61,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4733080",
     "genres": {
       "0": "25",
@@ -118,10 +132,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "5a3f14a1136f2220fb138a30041cf70ed249e102/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797832504",
     "store_asset_mtime": "1790340404",
     "store_tags": {
       "0": "1721",
@@ -146,6 +161,9 @@
       "9": "1710"
     },
     "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
       "english": {
         "full_audio": "true",
         "supported": "true"
@@ -192,5 +210,56 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Simulacre",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Simulacre.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4733081": {
+      "manifests": {
+        "public": {
+          "download": "2723469536",
+          "gid": "6563962281203761541",
+          "size": "6683952427"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27559531",
+        "timebuildupdated": "1797815804",
+        "timeupdated": "1797815824"
+      }
+    }
+  },
+  "extended": {
+    "developer": "West Corridor Studio",
+    "publisher": "West Corridor Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "1000000000",
+    "savefiles": {
+      "0": {
+        "path": "West Corridor/Simulacre/CampaignSaves/{64BitSteamID}",
+        "pattern": "campaign.sav",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }
