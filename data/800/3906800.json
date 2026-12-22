@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797400630,
+  "_lastChecked": 1797967140,
   "_history": [
     {
       "buildId": "24695507",
@@ -26,12 +26,30 @@
           "download": 155833696
         }
       }
+    },
+    {
+      "buildId": "27604202",
+      "branch": "public",
+      "timeUpdated": 1797961882,
+      "firstSeen": 1797967140,
+      "manifests": {
+        "3906801": {
+          "gid": "2028732472433579481",
+          "size": 281314212,
+          "download": 155022448
+        },
+        "3906802": {
+          "gid": "1428877653796898397",
+          "size": 428932972,
+          "download": 201963872
+        }
+      }
     }
   ],
-  "_change_number": 42237557,
+  "_change_number": 42562720,
   "_missing_token": false,
-  "_sha": "2fabb9292d8de1c0097f1df7a47f4bfae4755a7e",
-  "_size": 4904,
+  "_sha": "73af2a0fc5b8539345bc08382edb1daa4889ca73",
+  "_size": 5465,
   "appid": "3906800",
   "common": {
     "associations": {
@@ -127,8 +145,9 @@
     },
     "name": "Poua! – Your Pomodoro Buddy & Minimal Desktop Timer",
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "4",
     "releasestate": "released",
     "review_percentage": "100",
@@ -210,6 +229,13 @@
         },
         "executable": "Poua.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Poua.app",
+        "type": "default"
       }
     }
   },
@@ -217,17 +243,31 @@
     "3906801": {
       "manifests": {
         "public": {
-          "download": "155833696",
-          "gid": "3286469191883255273",
-          "size": "282043372"
+          "download": "155022448",
+          "gid": "2028732472433579481",
+          "size": "281314212"
+        }
+      }
+    },
+    "3906802": {
+      "config": {
+        "osarch": "64",
+        "oscpu": "arm64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "201963872",
+          "gid": "1428877653796898397",
+          "size": "428932972"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "25677835",
-        "timebuildupdated": "1790947002",
-        "timeupdated": "1790947062"
+        "buildid": "27604202",
+        "timebuildupdated": "1797961567",
+        "timeupdated": "1797961882"
       }
     },
     "privatebranches": "1"
@@ -239,6 +279,15 @@
   "ufs": {
     "maxnumfiles": "5000",
     "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Godot/app_userdata/Poua/release",

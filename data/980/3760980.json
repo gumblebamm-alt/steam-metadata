@@ -1,10 +1,52 @@
 {
-  "_lastChecked": 1797831473,
-  "_history": [],
-  "_change_number": 42125358,
-  "_missing_token": true,
-  "_sha": "e2151db56101113fdd2790332a3732883cdb9d02",
-  "_size": 6052,
+  "_lastChecked": 1797967138,
+  "_history": [
+    {
+      "buildId": "26412563",
+      "branch": "beta",
+      "timeUpdated": 1793730236,
+      "firstSeen": 1797967138,
+      "manifests": {
+        "3760981": {
+          "gid": "4087463896044145351",
+          "size": 3853891393,
+          "download": 772471248
+        },
+        "3760982": {
+          "gid": "9027608159131154305",
+          "size": 3823622295,
+          "download": 749269872
+        }
+      }
+    },
+    {
+      "buildId": "27603618",
+      "branch": "public",
+      "timeUpdated": 1797960066,
+      "firstSeen": 1797967138,
+      "manifests": {
+        "3760981": {
+          "gid": "4046283155671523566",
+          "size": 6332919546,
+          "download": 1593175168
+        },
+        "3760982": {
+          "gid": "5077234306535902942",
+          "size": 6243301737,
+          "download": 1530271088
+        },
+        "3760983": {
+          "gid": "6966896799792893645",
+          "size": 6309764118,
+          "download": 1580434192
+        }
+      }
+    }
+  ],
+  "_change_number": 42561661,
+  "_missing_token": false,
+  "_sha": "193e5e27a20fc02dacf44e902693402f4e64240f",
+  "_size": 8673,
   "appid": "3760980",
   "common": {
     "associations": {
@@ -41,8 +83,8 @@
     "clienticon": "f135b5ad7acc539be50ced072e71230e424512b5",
     "clienttga": "8edb1bd065ff96b53aed538a6372d39734e72edc",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3760980",
     "genres": {
       "0": "4",
@@ -117,11 +159,12 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0faf0ab4bd8a16371f98ddfe2fc06cdf02c9671f/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796850422",
+    "steam_release_date": "1797960105",
+    "store_asset_mtime": "1797925882",
     "store_tags": {
       "0": "599",
       "1": "9",
@@ -283,5 +326,133 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "DeckTerra",
+    "launch": {
+      "0": {
+        "arguments": "-force-d3d11",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Windows Launch Option",
+        "description_loc": {
+          "english": "Windows Launch Option"
+        },
+        "executable": "DeckTerra.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "MacOS Launch Option",
+        "description_loc": {
+          "english": "MacOS Launch Option"
+        },
+        "executable": "DeckTerra.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Linux Launch Option",
+        "description_loc": {
+          "english": "Linux Launch Option"
+        },
+        "executable": "DeckTerra.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3760981": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "772471248",
+          "gid": "4087463896044145351",
+          "size": "3853891393"
+        },
+        "public": {
+          "download": "1593175168",
+          "gid": "4046283155671523566",
+          "size": "6332919546"
+        }
+      }
+    },
+    "3760982": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "beta": {
+          "download": "749269872",
+          "gid": "9027608159131154305",
+          "size": "3823622295"
+        },
+        "public": {
+          "download": "1530271088",
+          "gid": "5077234306535902942",
+          "size": "6243301737"
+        }
+      }
+    },
+    "3760983": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1580434192",
+          "gid": "6966896799792893645",
+          "size": "6309764118"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "beta": {
+        "buildid": "26412563",
+        "description": "Beta branch release override",
+        "timebuildupdated": "1793728917",
+        "timeupdated": "1793730236"
+      },
+      "public": {
+        "buildid": "27603618",
+        "timebuildupdated": "1797960011",
+        "timeupdated": "1797960066"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Murray Smith",
+    "homepage": "https://discord.gg/9AFxdgsEUJ",
+    "publisher": "Murray Smith"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "100000000",
+    "savefiles": {
+      "0": {
+        "path": "Murray Smith\\DeckTerra\\Saves\\",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Murray Smith/DeckTerra/Saves/",
+        "pattern": "*.json",
+        "root": "MacAppSupport"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

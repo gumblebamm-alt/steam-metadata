@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797699756,
+  "_lastChecked": 1797967126,
   "_history": [
     {
       "buildId": "7765779",
@@ -39,12 +39,35 @@
           "download": 625066320
         }
       }
+    },
+    {
+      "buildId": "27598353",
+      "branch": "public",
+      "timeUpdated": 1797946114,
+      "firstSeen": 1797967126,
+      "manifests": {
+        "1474221": {
+          "gid": "2279388548541721408",
+          "size": 793150002,
+          "download": 625066432
+        },
+        "1474222": {
+          "gid": "2142968828201069288",
+          "size": 1432699953,
+          "download": 741166912
+        },
+        "1474223": {
+          "gid": "9105131068523829723",
+          "size": 953715492,
+          "download": 739066288
+        }
+      }
     }
   ],
-  "_change_number": 42442655,
+  "_change_number": 42553368,
   "_missing_token": false,
-  "_sha": "b497d37d854ad4ac501575498dc93e5dc2285137",
-  "_size": 4908,
+  "_sha": "613752b5cb7faf4be901b043d7d1c2c83d3009b8",
+  "_size": 5621,
   "appid": "1474220",
   "common": {
     "associations": {
@@ -156,8 +179,9 @@
     "name": "Wonder Defense: Chapter Earth",
     "original_release_date": "1637136000",
     "osarch": "64",
-    "osextended": "macos64,macosnotarized",
-    "oslist": "windows,macos",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos,linux",
     "primary_genre": "23",
     "releasestate": "released",
     "small_capsule": {
@@ -223,6 +247,12 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "Wonder Defense Chapter Earth",
     "launch": {
       "0": {
@@ -236,7 +266,14 @@
         "config": {
           "oslist": "macos"
         },
-        "executable": "OSX\\WonderDefenseChapterEarth.app",
+        "executable": "Wonder Defense Chapter Earth.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "island.sh",
         "type": "default"
       }
     }
@@ -244,22 +281,48 @@
   "depots": {
     "1474221": {
       "config": {
-        "language": "english"
+        "language": "english",
+        "oslist": "windows"
       },
       "manifests": {
         "public": {
-          "download": "625066320",
-          "gid": "1278039309820093579",
+          "download": "625066432",
+          "gid": "2279388548541721408",
           "size": "793150002"
+        }
+      }
+    },
+    "1474222": {
+      "config": {
+        "language": "english",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "741166912",
+          "gid": "2142968828201069288",
+          "size": "1432699953"
+        }
+      }
+    },
+    "1474223": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "739066288",
+          "gid": "9105131068523829723",
+          "size": "953715492"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "27530766",
-        "timebuildupdated": "1797689387",
-        "timeupdated": "1797689491"
+        "buildid": "27598353",
+        "timebuildupdated": "1797946114",
+        "timeupdated": "1797946114"
       }
     },
     "hasdepotsindlc": "0"

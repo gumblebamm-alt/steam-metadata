@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796090418,
+  "_lastChecked": 1797967149,
   "_history": [
     {
       "buildId": "26462971",
@@ -39,12 +39,35 @@
           "download": 107757568
         }
       }
+    },
+    {
+      "buildId": "27604045",
+      "branch": "public",
+      "timeUpdated": 1797963725,
+      "firstSeen": 1797967149,
+      "manifests": {
+        "4681681": {
+          "gid": "1900866013186338513",
+          "size": 248491247,
+          "download": 107840192
+        },
+        "4681682": {
+          "gid": "7996579261013371951",
+          "size": 318714711,
+          "download": 114979888
+        },
+        "4681683": {
+          "gid": "4015445701641017645",
+          "size": 408974697,
+          "download": 143259344
+        }
+      }
     }
   ],
-  "_change_number": 41666548,
+  "_change_number": 42563940,
   "_missing_token": false,
-  "_sha": "0edf7f2d8d32503dcada2da0281fd06296d28d76",
-  "_size": 5463,
+  "_sha": "b32a82f385f06988cd0527898d15581a7bd12462",
+  "_size": 6229,
   "appid": "4681680",
   "common": {
     "associations": {
@@ -152,8 +175,9 @@
     },
     "name": "Cat Caffeine",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos,linux",
     "primary_genre": "4",
     "releasestate": "released",
     "review_percentage": "100",
@@ -236,11 +260,16 @@
       },
       "1": {
         "config": {
-          "betakey": "linux-test",
           "osarch": "64",
           "oslist": "linux"
         },
         "executable": "Cat Caffeine.sh"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Cat Caffeine.app"
       }
     }
   },
@@ -251,9 +280,9 @@
       },
       "manifests": {
         "public": {
-          "download": "107757568",
-          "gid": "9156006382226523275",
-          "size": "248381379"
+          "download": "107840192",
+          "gid": "1900866013186338513",
+          "size": "248491247"
         }
       }
     },
@@ -261,13 +290,32 @@
       "config": {
         "osarch": "64",
         "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "114979888",
+          "gid": "7996579261013371951",
+          "size": "318714711"
+        }
+      }
+    },
+    "4681683": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "143259344",
+          "gid": "4015445701641017645",
+          "size": "408974697"
+        }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26996994",
-        "timebuildupdated": "1795884301",
-        "timeupdated": "1795884649"
+        "buildid": "27604045",
+        "timebuildupdated": "1797961194",
+        "timeupdated": "1797963725"
       }
     },
     "nocommonredists": "1",
@@ -279,8 +327,8 @@
     "publisher": "Cracked Smile"
   },
   "ufs": {
-    "maxnumfiles": "20",
-    "quota": "10485760",
+    "maxnumfiles": "200",
+    "quota": "104857600",
     "rootoverrides": {
       "0": {
         "addpath": "",
@@ -288,6 +336,13 @@
         "oscompare": "=",
         "root": "WinAppDataLocalLow",
         "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
       }
     },
     "savefiles": {
@@ -305,6 +360,12 @@
       "2": {
         "path": "Cracked Smile/Cat Caffeine",
         "pattern": "SaveSlots.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "3": {
+        "path": "Cracked Smile/Cat Caffeine/Slots",
+        "pattern": "clipping_*",
+        "recursive": "1",
         "root": "WinAppDataLocalLow"
       }
     }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797831484,
+  "_lastChecked": 1797967153,
   "_history": [
     {
       "buildId": "27417447",
@@ -44,12 +44,48 @@
           "download": 324725328
         }
       }
+    },
+    {
+      "buildId": "27595859",
+      "branch": "macos",
+      "timeUpdated": 1797939127,
+      "firstSeen": 1797967153,
+      "manifests": {
+        "4929281": {
+          "gid": "6779865233293239550",
+          "size": 1141534318,
+          "download": 326873424
+        },
+        "4929282": {
+          "gid": "7575557645418785039",
+          "size": 1147893972,
+          "download": 335561424
+        }
+      }
+    },
+    {
+      "buildId": "27595859",
+      "branch": "public",
+      "timeUpdated": 1797939127,
+      "firstSeen": 1797967153,
+      "manifests": {
+        "4929281": {
+          "gid": "6779865233293239550",
+          "size": 1141534318,
+          "download": 326873424
+        },
+        "4929282": {
+          "gid": "7575557645418785039",
+          "size": 1147893972,
+          "download": 335561424
+        }
+      }
     }
   ],
-  "_change_number": 42496143,
+  "_change_number": 42549781,
   "_missing_token": false,
-  "_sha": "0d991fa88f4fc354ce1f37e2dfa55327540350ca",
-  "_size": 5003,
+  "_sha": "ab8baca94b9886921d447ff70216110bb764a961",
+  "_size": 7417,
   "appid": "4929280",
   "common": {
     "associations": {
@@ -139,14 +175,92 @@
     },
     "name": "Act Normal",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "4",
     "releasestate": "released",
     "review_percentage": "79",
     "review_score": "6",
     "small_capsule": {
       "english": "e49e4adb4ca8e3d7e7e11a1ce5a74f54b9fc0b39/capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1797863685",
+      "tested_build_id": "27417447",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
     },
     "steam_release_date": "1797354031",
     "store_asset_mtime": "1795713264",
@@ -251,14 +365,14 @@
       },
       "manifests": {
         "macos": {
-          "download": "324725296",
-          "gid": "6626190968397317835",
-          "size": "1128228535"
+          "download": "326873424",
+          "gid": "6779865233293239550",
+          "size": "1141534318"
         },
         "public": {
-          "download": "324725328",
-          "gid": "1159995669217223847",
-          "size": "1128228535"
+          "download": "326873424",
+          "gid": "6779865233293239550",
+          "size": "1141534318"
         }
       }
     },
@@ -269,23 +383,28 @@
       },
       "manifests": {
         "macos": {
-          "download": "333529392",
-          "gid": "6844754132427731334",
-          "size": "1135881643"
+          "download": "335561424",
+          "gid": "7575557645418785039",
+          "size": "1147893972"
+        },
+        "public": {
+          "download": "335561424",
+          "gid": "7575557645418785039",
+          "size": "1147893972"
         }
       }
     },
     "branches": {
       "macos": {
-        "buildid": "27476002",
+        "buildid": "27595859",
         "description": "mac-test",
-        "timebuildupdated": "1797518538",
-        "timeupdated": "1797518622"
+        "timebuildupdated": "1797938909",
+        "timeupdated": "1797939127"
       },
       "public": {
-        "buildid": "27472772",
-        "timebuildupdated": "1797511154",
-        "timeupdated": "1797511176"
+        "buildid": "27595859",
+        "timebuildupdated": "1797938909",
+        "timeupdated": "1797939127"
       }
     }
   },

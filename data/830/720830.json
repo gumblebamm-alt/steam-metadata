@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797530167,
-  "_history": [],
-  "_change_number": 42349993,
-  "_missing_token": true,
-  "_sha": "77e88e7285e6def9b45d550d584bcb97c44f115c",
-  "_size": 3803,
+  "_lastChecked": 1797967124,
+  "_history": [
+    {
+      "buildId": "27598275",
+      "branch": "public",
+      "timeUpdated": 1797946843,
+      "firstSeen": 1797967124,
+      "manifests": {
+        "720831": {
+          "gid": "7093461118699522396",
+          "size": 480150,
+          "download": 209248
+        },
+        "720833": {
+          "gid": "460778637572899873",
+          "size": 10512180666,
+          "download": 9722243920
+        },
+        "720834": {
+          "gid": "510117346239159325",
+          "size": 11989599557,
+          "download": 9832895120
+        }
+      }
+    }
+  ],
+  "_change_number": 42564597,
+  "_missing_token": false,
+  "_sha": "33d7e10df7104addd55c33b1d08152c3285b2dd6",
+  "_size": 9961,
   "appid": "720830",
   "common": {
     "associations": {
@@ -73,18 +97,18 @@
     "library_assets_full": {
       "library_capsule": {
         "image": {
-          "english": "b3f298cd19b23e174ec372600ebd8e3d5001cb64/library_capsule.jpg"
+          "english": "76618556d854e3aa3e25f03dcb8ef7eaba3c0919/library_capsule.jpg"
         },
         "image2x": {
-          "english": "b3f298cd19b23e174ec372600ebd8e3d5001cb64/library_capsule_2x.jpg"
+          "english": "76618556d854e3aa3e25f03dcb8ef7eaba3c0919/library_capsule_2x.jpg"
         }
       },
       "library_header": {
         "image": {
-          "english": "8f9bb9f40a04df75e442a9f166acc7949edca138/library_header.jpg"
+          "english": "e29c0c30d53cc725f79b4964c215ca083222f53b/library_header.jpg"
         },
         "image2x": {
-          "english": "8f9bb9f40a04df75e442a9f166acc7949edca138/library_header_2x.jpg"
+          "english": "e29c0c30d53cc725f79b4964c215ca083222f53b/library_header_2x.jpg"
         }
       },
       "library_hero": {
@@ -120,11 +144,13 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
+    "review_percentage": "92",
+    "review_score": "7",
     "small_capsule": {
       "english": "b7ab152f00e238d13fea1b78ea54cb30970747cf/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1797449953",
+    "store_asset_mtime": "1797959227",
     "store_tags": {
       "0": "599",
       "1": "3839",
@@ -170,5 +196,226 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "installdir": "Subtransit",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "in shipping (optimized) build",
+        "description_loc": {
+          "english": "in shipping (optimized) build",
+          "russian": "в оптимизированной версии"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Win64\\MetrosimMobileClient-Win64-Shipping.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-game -simmobile -ExecCmds=\"DisableAllScreenMessages,Log LogFMOD Error,Log LogIVSS Error,Log LogTemp Warning\"",
+        "config": {
+          "betakey": "beta,koleso_dev",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "with touch controls simulation",
+        "description_loc": {
+          "english": "with touch controls simulation",
+          "russian": "с симуляцией мобильного управления"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Win64\\MetrosimMobileClient-Win64-Test.exe",
+        "type": "option1"
+      },
+      "3": {
+        "arguments": "-game -ExecCmds=\"DisableAllScreenMessages,Log LogFMOD Error,Log LogIVSS Error,Log LogTemp Warning\" -cefverbose",
+        "config": {
+          "betakey": "beta,koleso_dev",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "in test (almost optimized) build",
+        "description_loc": {
+          "english": "in test (almost optimized) build",
+          "russian": "в тестовой (почти оптимизированной) версии"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Win64\\MetrosimMobileClient-Win64-Test.exe",
+        "type": "option2"
+      },
+      "4": {
+        "arguments": "-game -log -ExecCmds=\"DisableAllScreenMessages,Log LogFMOD Error,Log LogIVSS Error,Log LogTemp Warning\"",
+        "config": {
+          "betakey": "beta,koleso_dev",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "in development (non optimized) build",
+        "description_loc": {
+          "english": "in development (non optimized) build"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Win64\\MetrosimMobileClient.exe",
+        "type": "option3"
+      },
+      "5": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "in shipping (optimized) build",
+        "description_loc": {
+          "english": "in shipping (optimized) build",
+          "russian": "в оптимизированной версии"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Linux\\MetrosimMobileClient-Linux-Shipping",
+        "type": "default"
+      },
+      "6": {
+        "arguments": "-game -log -simmobile -ExecCmds=\"DisableAllScreenMessages,Log LogFMOD Error,Log LogIVSS Error,Log LogTemp Warning\" -ini:Engine:[ConsoleVariables]:r.Vulkan.UseChunkedPSOCache=0",
+        "config": {
+          "betakey": "beta,koleso_dev",
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "with touch controls simulation",
+        "description_loc": {
+          "english": "with touch controls simulation",
+          "russian": "с симуляцией мобильного управления"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Linux\\MetrosimMobileClient-Linux-Test",
+        "type": "option1"
+      },
+      "7": {
+        "arguments": "-game -ExecCmds=\"DisableAllScreenMessages,Log LogFMOD Error,Log LogIVSS Error,Log LogTemp Warning\" -cefverbose",
+        "config": {
+          "betakey": "beta,koleso_dev",
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "in test (almost optimized) build",
+        "description_loc": {
+          "english": "in test (almost optimized) build",
+          "russian": "в тестовой (почти оптимизированной) версии"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Linux\\MetrosimMobileClient-Linux-Test",
+        "type": "option2"
+      },
+      "8": {
+        "arguments": "-game -log -ExecCmds=\"DisableAllScreenMessages,Log LogFMOD Error,Log LogIVSS Error,Log LogTemp Warning\" -ini:Engine:[ConsoleVariables]:r.Vulkan.UseChunkedPSOCache=0",
+        "config": {
+          "betakey": "beta,koleso_dev",
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "in development (non optimized) build",
+        "description_loc": {
+          "english": "in development (non optimized) build"
+        },
+        "executable": "MetrosimMobile\\Binaries\\Linux\\MetrosimMobileClient",
+        "type": "option3"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65524",
+    "steamcontrollertemplateindex": "2",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228983": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228985": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228988": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "720831": {
+      "config": {
+        "osarch": "64"
+      },
+      "manifests": {
+        "public": {
+          "download": "209248",
+          "gid": "7093461118699522396",
+          "size": "480150"
+        }
+      }
+    },
+    "720832": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {}
+    },
+    "720833": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "9722243920",
+          "gid": "460778637572899873",
+          "size": "10512180666"
+        }
+      }
+    },
+    "720834": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "9832895120",
+          "gid": "510117346239159325",
+          "size": "11989599557"
+        }
+      }
+    },
+    "720835": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {}
+    },
+    "branches": {
+      "public": {
+        "buildid": "27598275",
+        "timebuildupdated": "1797945925",
+        "timeupdated": "1797946843"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "WAGON SOFTWARE LLP",
+    "publisher": "WAGON SOFTWARE LLP"
+  }
 }

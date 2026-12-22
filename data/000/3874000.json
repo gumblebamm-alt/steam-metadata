@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793211922,
+  "_lastChecked": 1797967139,
   "_history": [
     {
       "buildId": "22867007",
@@ -13,12 +13,30 @@
           "download": 404842320
         }
       }
+    },
+    {
+      "buildId": "27601518",
+      "branch": "public",
+      "timeUpdated": 1797962033,
+      "firstSeen": 1797967139,
+      "manifests": {
+        "3874001": {
+          "gid": "4280072012772758350",
+          "size": 1209175377,
+          "download": 351111040
+        },
+        "3874002": {
+          "gid": "8924659438055729582",
+          "size": 1462251438,
+          "download": 364356176
+        }
+      }
     }
   ],
-  "_change_number": 38752426,
+  "_change_number": 42562812,
   "_missing_token": false,
-  "_sha": "2769da80c0c858c1c644a9b7acf86abc990df9ec",
-  "_size": 6945,
+  "_sha": "8e4adecd351d5a5c3d7809acf8e17bbb5d1fcf2f",
+  "_size": 7595,
   "appid": "3874000",
   "common": {
     "associations": {
@@ -123,8 +141,9 @@
     },
     "name": "Fortune Seller",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos",
     "primary_genre": "2",
     "releasestate": "released",
     "review_percentage": "85",
@@ -273,6 +292,12 @@
           "oslist": "windows"
         },
         "executable": "FortuneSeller/Binaries/Win64/FortuneSeller-Win64-Shipping.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Fortune Seller.app/Contents/MacOS/Fortune Seller"
       }
     }
   },
@@ -292,19 +317,36 @@
       "sharedinstall": "1"
     },
     "3874001": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
-          "download": "404842320",
-          "gid": "3880591646100599495",
-          "size": "1446648529"
+          "download": "351111040",
+          "gid": "4280072012772758350",
+          "size": "1209175377"
+        }
+      }
+    },
+    "3874002": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "364356176",
+          "gid": "8924659438055729582",
+          "size": "1462251438"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "22867007",
-        "timebuildupdated": "1776687328",
-        "timeupdated": "1776687466"
+        "buildid": "27601518",
+        "timebuildupdated": "1797954483",
+        "timeupdated": "1797962033"
       }
     },
     "privatebranches": "1"
@@ -317,6 +359,15 @@
   "ufs": {
     "maxnumfiles": "10",
     "quota": "20000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "Epic/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "FortuneSeller/Saved/SaveGames",
