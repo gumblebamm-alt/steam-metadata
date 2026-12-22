@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796208598,
+  "_lastChecked": 1797921786,
   "_history": [
     {
       "buildId": "9957317",
@@ -18,12 +18,48 @@
           "download": 31523888
         }
       }
+    },
+    {
+      "buildId": "27570298",
+      "branch": "beta",
+      "timeUpdated": 1797857398,
+      "firstSeen": 1797921786,
+      "manifests": {
+        "1500241": {
+          "gid": "1911561299449900360",
+          "size": 228058630,
+          "download": 55449904
+        },
+        "1500242": {
+          "gid": "9052134092916138088",
+          "size": 230105926,
+          "download": 55156432
+        }
+      }
+    },
+    {
+      "buildId": "27570298",
+      "branch": "public",
+      "timeUpdated": 1797857810,
+      "firstSeen": 1797921786,
+      "manifests": {
+        "1500241": {
+          "gid": "1911561299449900360",
+          "size": 228058630,
+          "download": 55449904
+        },
+        "1500242": {
+          "gid": "9052134092916138088",
+          "size": 230105926,
+          "download": 55156432
+        }
+      }
     }
   ],
-  "_change_number": 41703210,
+  "_change_number": 42527867,
   "_missing_token": false,
-  "_sha": "9973cb96eac0191862a74479d626fe46dc0a6891",
-  "_size": 4692,
+  "_sha": "33aeb19914e91f4121d96d6294c9293f25a49f73",
+  "_size": 6631,
   "appid": "1500240",
   "common": {
     "associations": {
@@ -57,6 +93,7 @@
     "community_hub_visible": "1",
     "community_visible_stats": "1",
     "controller_support": "full",
+    "controllertagwizard": "1",
     "gameid": "1500240",
     "genres": {
       "0": "25"
@@ -148,7 +185,97 @@
       "9": "1664"
     },
     "supported_languages": {
+      "arabic": {
+        "supported": "true"
+      },
+      "brazilian": {
+        "supported": "true"
+      },
+      "bulgarian": {
+        "supported": "true"
+      },
+      "czech": {
+        "supported": "true"
+      },
+      "danish": {
+        "supported": "true"
+      },
+      "dutch": {
+        "supported": "true"
+      },
       "english": {
+        "supported": "true"
+      },
+      "finnish": {
+        "supported": "true"
+      },
+      "french": {
+        "supported": "true"
+      },
+      "german": {
+        "supported": "true"
+      },
+      "greek": {
+        "supported": "true"
+      },
+      "hungarian": {
+        "supported": "true"
+      },
+      "indonesian": {
+        "supported": "true"
+      },
+      "italian": {
+        "supported": "true"
+      },
+      "japanese": {
+        "supported": "true"
+      },
+      "koreana": {
+        "supported": "true"
+      },
+      "latam": {
+        "supported": "true"
+      },
+      "malay": {
+        "supported": "true"
+      },
+      "norwegian": {
+        "supported": "true"
+      },
+      "polish": {
+        "supported": "true"
+      },
+      "portuguese": {
+        "supported": "true"
+      },
+      "romanian": {
+        "supported": "true"
+      },
+      "russian": {
+        "supported": "true"
+      },
+      "schinese": {
+        "supported": "true"
+      },
+      "spanish": {
+        "supported": "true"
+      },
+      "swedish": {
+        "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
+      },
+      "thai": {
+        "supported": "true"
+      },
+      "turkish": {
+        "supported": "true"
+      },
+      "ukrainian": {
+        "supported": "true"
+      },
+      "vietnamese": {
         "supported": "true"
       }
     },
@@ -180,10 +307,15 @@
         "oslist": "windows"
       },
       "manifests": {
+        "beta": {
+          "download": "55449904",
+          "gid": "1911561299449900360",
+          "size": "228058630"
+        },
         "public": {
-          "download": "30002448",
-          "gid": "1175440349643596870",
-          "size": "155166783"
+          "download": "55449904",
+          "gid": "1911561299449900360",
+          "size": "228058630"
         }
       }
     },
@@ -192,18 +324,29 @@
         "oslist": "linux"
       },
       "manifests": {
+        "beta": {
+          "download": "55156432",
+          "gid": "9052134092916138088",
+          "size": "230105926"
+        },
         "public": {
-          "download": "31523888",
-          "gid": "2667061066493935117",
-          "size": "165850175"
+          "download": "55156432",
+          "gid": "9052134092916138088",
+          "size": "230105926"
         }
       }
     },
     "branches": {
+      "beta": {
+        "buildid": "27570298",
+        "description": "beta",
+        "timebuildupdated": "1797857362",
+        "timeupdated": "1797857398"
+      },
       "public": {
-        "buildid": "9957317",
-        "timebuildupdated": "1668675271",
-        "timeupdated": "1668675271"
+        "buildid": "27570298",
+        "timebuildupdated": "1797857362",
+        "timeupdated": "1797857810"
       }
     }
   },
@@ -212,8 +355,8 @@
     "publisher": "NanningsGames"
   },
   "ufs": {
-    "maxnumfiles": "2",
-    "quota": "10000",
+    "maxnumfiles": "10",
+    "quota": "10000000",
     "rootoverrides": {
       "0": {
         "os": "Linux",
@@ -232,6 +375,11 @@
       "0": {
         "path": "NanningsGames/Connected Towers",
         "pattern": "savedata",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "NanningsGames/Connected Towers",
+        "pattern": "savedata.sgpmeta",
         "root": "WinAppDataLocalLow"
       }
     }

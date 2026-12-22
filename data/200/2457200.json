@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794986770,
+  "_lastChecked": 1797921787,
   "_history": [
     {
       "buildId": "23593318",
@@ -31,12 +31,30 @@
           "download": 912906096
         }
       }
+    },
+    {
+      "buildId": "26822859",
+      "branch": "public",
+      "timeUpdated": 1795212378,
+      "firstSeen": 1797921787,
+      "manifests": {
+        "2457201": {
+          "gid": "4777818093461296356",
+          "size": 1259825161,
+          "download": 913159664
+        },
+        "2457202": {
+          "gid": "8579765647012806288",
+          "size": 1260482049,
+          "download": 914001520
+        }
+      }
     }
   ],
-  "_change_number": 41209964,
+  "_change_number": 42533822,
   "_missing_token": false,
-  "_sha": "86a59f01e68be70417cd92c63449dbbf9f9c5465",
-  "_size": 4303,
+  "_sha": "2a03a5e0ab889a1beb5727ffd9ee46badbc6c66b",
+  "_size": 4382,
   "appid": "2457200",
   "common": {
     "associations": {
@@ -130,13 +148,13 @@
     "oslist": "windows,linux",
     "primary_genre": "9",
     "releasestate": "released",
-    "review_percentage": "84",
+    "review_percentage": "85",
     "review_score": "7",
     "small_capsule": {
       "english": "capsule_231x87.jpg"
     },
     "steam_release_date": "1753722172",
-    "store_asset_mtime": "1753988486",
+    "store_asset_mtime": "1797904445",
     "store_tags": {
       "0": "699",
       "1": "1697",
@@ -200,9 +218,9 @@
       },
       "manifests": {
         "public": {
-          "download": "912028640",
-          "gid": "7517958760192539438",
-          "size": "1257351187"
+          "download": "913159664",
+          "gid": "4777818093461296356",
+          "size": "1259825161"
         }
       }
     },
@@ -213,17 +231,17 @@
       },
       "manifests": {
         "public": {
-          "download": "912906096",
-          "gid": "663742580097797018",
-          "size": "1258108731"
+          "download": "914001520",
+          "gid": "8579765647012806288",
+          "size": "1260482049"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "26748787",
-        "timebuildupdated": "1794974691",
-        "timeupdated": "1794974742"
+        "buildid": "26822859",
+        "timebuildupdated": "1795212338",
+        "timeupdated": "1795212378"
       }
     },
     "privatebranches": "1"
@@ -235,24 +253,27 @@
     "publisher": "Impeyron Games"
   },
   "ufs": {
-    "maxnumfiles": "1",
+    "maxnumfiles": "2",
     "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "GradientFlow/Saved/",
         "pattern": "dbV1.db",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocal"
       },
       "1": {
         "path": "GradientFlow/Saved/",
-        "pattern": "dbV1.db",
-        "platforms": {
-          "1": "Linux"
-        },
-        "root": "LinuxXdgDataHome"
+        "pattern": "settings.json",
+        "root": "WinAppDataLocal"
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796871642,
+  "_lastChecked": 1797921797,
   "_history": [
     {
       "buildId": "26571857",
@@ -52,12 +52,30 @@
           "download": 1560828320
         }
       }
+    },
+    {
+      "buildId": "27558859",
+      "branch": "public",
+      "timeUpdated": 1797872746,
+      "firstSeen": 1797921797,
+      "manifests": {
+        "4966731": {
+          "gid": "6996558507977792491",
+          "size": 1723875839,
+          "download": 1535150320
+        },
+        "4966732": {
+          "gid": "7052871196299475699",
+          "size": 2071570142,
+          "download": 1567273040
+        }
+      }
     }
   ],
-  "_change_number": 42034036,
+  "_change_number": 42517773,
   "_missing_token": false,
-  "_sha": "918addc866e8efb64879798840b5008ee068863f",
-  "_size": 8069,
+  "_sha": "b7063b9c79f6f79b41db27a71157ff546b20c9fe",
+  "_size": 10189,
   "appid": "4966730",
   "common": {
     "aicontenttype": "2",
@@ -101,7 +119,7 @@
         "id": "4966730_eula_0",
         "name": "Powder Park EULA",
         "url": "https://store.steampowered.com/eula/4966730_eula_0",
-        "version": "9"
+        "version": "10"
       }
     },
     "gameid": "4966730",
@@ -176,8 +194,8 @@
     "oslist": "windows",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "100",
-    "review_score": "7",
+    "review_percentage": "98",
+    "review_score": "8",
     "small_capsule": {
       "english": "b645360ca5f221f549fc02241578ea639dd6eb19/capsule_231x87.jpg"
     },
@@ -293,6 +311,13 @@
         },
         "executable": "PowderPark.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "PowderPark-Mac-Shipping.app",
+        "type": "default"
       }
     },
     "steamconfigurator3rdpartynative": "65535",
@@ -316,19 +341,35 @@
       "sharedinstall": "1"
     },
     "4966731": {
+      "config": {
+        "oslist": "windows,linux"
+      },
       "manifests": {
         "public": {
-          "download": "1560828320",
-          "gid": "5044209803337610708",
-          "size": "1773549381"
+          "download": "1535150320",
+          "gid": "6996558507977792491",
+          "size": "1723875839"
         }
       }
     },
+    "4966732": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "1567273040",
+          "gid": "7052871196299475699",
+          "size": "2071570142"
+        }
+      }
+    },
+    "baselanguages": "brazilian,bulgarian,czech,danish,dutch,english,finnish,french,german,greek,hungarian,italian,japanese,koreana,latam,norwegian,polish,romanian,russian,schinese,spanish,swedish,tchinese,turkish,ukrainian",
     "branches": {
       "public": {
-        "buildid": "27268738",
-        "timebuildupdated": "1796845008",
-        "timeupdated": "1796858840"
+        "buildid": "27558859",
+        "timebuildupdated": "1797813000",
+        "timeupdated": "1797872746"
       }
     },
     "privatebranches": "1"
@@ -339,7 +380,7 @@
     "publisher": "The Cat's Eye Studio"
   },
   "ufs": {
-    "maxnumfiles": "200",
+    "maxnumfiles": "500",
     "quota": "1000000000",
     "savefiles": {
       "0": {
@@ -373,6 +414,70 @@
           "1": "Windows"
         },
         "root": "WinAppDataLocal"
+      },
+      "12": {
+        "path": "Epic/PowderPark/Saved/Users/{64BitSteamID}/SaveGames",
+        "pattern": "PowderPark_*.sav",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "13": {
+        "path": "Epic/PowderPark/Saved/Users/{64BitSteamID}/TerrainSaves",
+        "pattern": "*.ppterrain",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "14": {
+        "path": "Epic/PowderPark/Saved/Users/{64BitSteamID}/Profile",
+        "pattern": "*.ppprofile",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "15": {
+        "path": "Epic/PowderPark/Saved/Users/{64BitSteamID}/Profile",
+        "pattern": "*.ppprofile.bak",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "16": {
+        "path": "Epic/PowderPark/Saved/Users/{64BitSteamID}/SaveGames/Thumbnails",
+        "pattern": "*.png",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "17": {
+        "path": "Epic/PowderPark/Saved/Users/{64BitSteamID}/Mountains",
+        "pattern": "*.ppterrain",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "18": {
+        "path": "Epic/PowderPark/Saved/Users/{64BitSteamID}/Mountains",
+        "pattern": "*.png",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "19": {
+        "path": "Epic/PowderPark/Saved/SaveGames",
+        "pattern": "PowderParkInputSettings.sav",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
       },
       "2": {
         "path": "PowderPark/Saved/TerrainSaves",

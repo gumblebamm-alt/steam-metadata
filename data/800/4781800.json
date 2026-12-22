@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797742680,
-  "_history": [],
-  "_change_number": 42247960,
-  "_missing_token": true,
-  "_sha": "993108c92e3a2463883c698c6cc82a92bd5ec84e",
-  "_size": 3146,
+  "_lastChecked": 1797921796,
+  "_history": [
+    {
+      "buildId": "27590041",
+      "branch": "public",
+      "timeUpdated": 1797919204,
+      "firstSeen": 1797921796,
+      "manifests": {
+        "4781801": {
+          "gid": "7098489554936647721",
+          "size": 1014445600,
+          "download": 351635936
+        },
+        "4781802": {
+          "gid": "2681665392723979882",
+          "size": 997109856,
+          "download": 348025632
+        },
+        "4781803": {
+          "gid": "8871511689555225095",
+          "size": 1471230421,
+          "download": 765085616
+        }
+      }
+    }
+  ],
+  "_change_number": 42540212,
+  "_missing_token": false,
+  "_sha": "ae009c9b455426fc5c81d329cfbcf8e5b74efad5",
+  "_size": 5021,
   "appid": "4781800",
   "common": {
     "associations": {
@@ -27,10 +51,10 @@
       "category_62": "1",
       "category_9": "1"
     },
+    "clienticns": "b842eee600a396bd0749902c8204075fdc23891c",
     "clienticon": "ccf56007a58f5f55b5003d54ac0c461e96be5932",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4781800",
     "genres": {
       "0": "25",
@@ -41,7 +65,7 @@
     "header_image": {
       "english": "02a1fbff6cfbf4843b4f5b863281c93405cd8bfc/header.jpg"
     },
-    "icon": "b5e14a2c087a66740ee0bbed48de639d37a1a9c0",
+    "icon": "e405e9cf7391b9b4c8459e9bc3fd7148230e1d16",
     "library_assets": {
       "library_capsule": "en",
       "library_header": "en",
@@ -106,10 +130,11 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "29",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e24541cb91fff16721964a239f8b800a8eefc8d3/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797890415",
     "store_asset_mtime": "1796971590",
     "store_tags": {
       "0": "128",
@@ -139,5 +164,99 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Zoocatchers",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Zoocatchers.exe",
+        "type": "default"
+      }
+    },
+    "uselaunchcommandline": "1"
+  },
+  "depots": {
+    "4781801": {
+      "config": {
+        "language": "english",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "351635936",
+          "gid": "7098489554936647721",
+          "size": "1014445600"
+        }
+      }
+    },
+    "4781802": {
+      "config": {
+        "language": "english",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "348025632",
+          "gid": "2681665392723979882",
+          "size": "997109856"
+        }
+      }
+    },
+    "4781803": {
+      "config": {
+        "language": "english",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "765085616",
+          "gid": "8871511689555225095",
+          "size": "1471230421"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27590041",
+        "timebuildupdated": "1797919170",
+        "timeupdated": "1797919204"
+      }
+    },
+    "hasdepotsindlc": "0",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "RyeBreadRyan",
+    "dlcavailableonstore": "1",
+    "listofdlc": "5884560",
+    "publisher": "RyeBreadRyan"
+  },
+  "ufs": {
+    "maxnumfiles": "16",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Zoocatchers/saves/steam_{64BitSteamID}",
+        "pattern": "*.sav",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Zoocatchers/saves/steam_{64BitSteamID}",
+        "pattern": "tutorial_complete",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }
