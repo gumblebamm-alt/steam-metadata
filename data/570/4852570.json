@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797530212,
+  "_lastChecked": 1798005589,
   "_history": [
     {
       "buildId": "26474217",
@@ -92,12 +92,35 @@
           "download": 167530672
         }
       }
+    },
+    {
+      "buildId": "27607269",
+      "branch": "public",
+      "timeUpdated": 1797982729,
+      "firstSeen": 1798005589,
+      "manifests": {
+        "4852571": {
+          "gid": "1670316086673327818",
+          "size": 158051040,
+          "download": 109805616
+        },
+        "4852572": {
+          "gid": "9205615550138923849",
+          "size": 214800913,
+          "download": 125775392
+        },
+        "4852573": {
+          "gid": "8290067849860805378",
+          "size": 174465952,
+          "download": 115741968
+        }
+      }
     }
   ],
-  "_change_number": 42261168,
+  "_change_number": 42574575,
   "_missing_token": false,
-  "_sha": "f7b749e4b52028e98d76448c71187ead8bd472f2",
-  "_size": 8754,
+  "_sha": "f4fa080d90dd4ba565c6dcb7c529bc0b6b1007ca",
+  "_size": 9428,
   "appid": "4852570",
   "common": {
     "associations": {
@@ -125,6 +148,7 @@
       "category_28": "1",
       "category_62": "1",
       "category_64": "1",
+      "category_66": "1",
       "category_68": "1",
       "category_76": "1",
       "category_79": "1"
@@ -266,7 +290,7 @@
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/4852570/announcements/detail/672874751810602973",
     "steam_release_date": "1794239227",
-    "store_asset_mtime": "1794163195",
+    "store_asset_mtime": "1797983629",
     "store_tags": {
       "0": "560542",
       "1": "1773",
@@ -425,9 +449,9 @@
       },
       "manifests": {
         "public": {
-          "download": "177092896",
-          "gid": "1312630614599667407",
-          "size": "363769336"
+          "download": "109805616",
+          "gid": "1670316086673327818",
+          "size": "158051040"
         }
       }
     },
@@ -437,9 +461,9 @@
       },
       "manifests": {
         "public": {
-          "download": "237322720",
-          "gid": "2015359706829614249",
-          "size": "521568426"
+          "download": "125775392",
+          "gid": "9205615550138923849",
+          "size": "214800913"
         }
       }
     },
@@ -449,21 +473,20 @@
       },
       "manifests": {
         "public": {
-          "download": "167530672",
-          "gid": "5426236131497586030",
-          "size": "357214997"
+          "download": "115741968",
+          "gid": "8290067849860805378",
+          "size": "174465952"
         }
       }
     },
     "baselanguages": "arabic,brazilian,bulgarian,czech,danish,dutch,english,finnish,french,german,greek,hungarian,indonesian,italian,japanese,koreana,latam,malay,norwegian,polish,portuguese,romanian,russian,schinese,spanish,swedish,tchinese,thai,turkish,ukrainian,vietnamese",
     "branches": {
       "public": {
-        "buildid": "27374530",
-        "timebuildupdated": "1797234915",
-        "timeupdated": "1797238876"
+        "buildid": "27607269",
+        "timebuildupdated": "1797970610",
+        "timeupdated": "1797982729"
       }
-    },
-    "privatebranches": "1"
+    }
   },
   "extended": {
     "developer": "Lianes8 Studio",
@@ -472,6 +495,35 @@
   },
   "ufs": {
     "maxnumfiles": "100",
-    "quota": "100000000"
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Pidgeon Pocket/saves/{64BitSteamID}",
+            "replace": "godot/app_userdata/Pidgeon Pocket/saves/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Pidgeon Pocket/saves/{64BitSteamID}",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
   }
 }

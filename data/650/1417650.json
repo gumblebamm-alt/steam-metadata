@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797454980,
-  "_history": [],
-  "_change_number": 42269004,
-  "_missing_token": true,
-  "_sha": "7275a4412ede1620a6dc618ffde1033bd4d6da62",
-  "_size": 3288,
+  "_lastChecked": 1798005572,
+  "_history": [
+    {
+      "buildId": "27607549",
+      "branch": "public",
+      "timeUpdated": 1797971476,
+      "firstSeen": 1798005572,
+      "manifests": {
+        "1417651": {
+          "gid": "4477044128076420371",
+          "size": 3320205942,
+          "download": 2345352736
+        }
+      }
+    }
+  ],
+  "_change_number": 42570073,
+  "_missing_token": false,
+  "_sha": "cf9635e8d89e20bc7a6bc56ce4d032d1d7b95907",
+  "_size": 4664,
   "appid": "1417650",
   "common": {
     "associations": {
@@ -35,7 +49,6 @@
     "community_hub_visible": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "1417650",
     "genres": {
       "0": "1",
@@ -110,11 +123,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "f3e36fb567e6f1f7292ef6769606a994c5092f97/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1797272314",
+    "steam_release_date": "1797971713",
+    "store_asset_mtime": "1797975510",
     "store_tags": {
       "0": "29482",
       "1": "3814",
@@ -146,5 +160,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Jaeger",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Jaeger.exe",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "6"
+  },
+  "depots": {
+    "1417651": {
+      "config": {
+        "language": "",
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "2345352736",
+          "gid": "4477044128076420371",
+          "size": "3320205942"
+        }
+      }
+    },
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "branches": {
+      "public": {
+        "buildid": "27607549",
+        "timebuildupdated": "1797971464",
+        "timeupdated": "1797971476"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Rasydan Naim",
+    "publisher": "Rasydan Naim"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "\\Jaeger\\Saved\\SaveGames",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

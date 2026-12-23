@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797887054,
-  "_history": [],
-  "_change_number": 42523874,
-  "_missing_token": true,
-  "_sha": "9423366521b890712766a7b580b593f04b447765",
-  "_size": 2873,
+  "_lastChecked": 1798005584,
+  "_history": [
+    {
+      "buildId": "27608496",
+      "branch": "public",
+      "timeUpdated": 1797975455,
+      "firstSeen": 1798005584,
+      "manifests": {
+        "4425201": {
+          "gid": "7880848733040587700",
+          "size": 187979367,
+          "download": 46104448
+        },
+        "4425202": {
+          "gid": "6709063860257181843",
+          "size": 188102258,
+          "download": 44376352
+        }
+      }
+    }
+  ],
+  "_change_number": 42570035,
+  "_missing_token": false,
+  "_sha": "911dc58fee7cdf973de1d95b156bb87915be947e",
+  "_size": 4374,
   "appid": "4425200",
   "common": {
     "associations": {
@@ -29,8 +48,8 @@
     },
     "clienticon": "a1bab39d22420f7d5adabb482e1d72676164ffb2",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4425200",
     "genres": {
       "0": "4",
@@ -101,11 +120,12 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3bb3cd3b73512f768d789f81b92857b1ccbd1beb/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1794842103",
+    "steam_release_date": "1797970638",
+    "store_asset_mtime": "1797971186",
     "store_tags": {
       "0": "597",
       "1": "599",
@@ -126,5 +146,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "WattWorks",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "WattWorks.x86_64",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "WattWorks.exe",
+        "type": "default"
+      }
+    },
+    "uselaunchcommandline": "1"
+  },
+  "depots": {
+    "4425201": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "46104448",
+          "gid": "7880848733040587700",
+          "size": "187979367"
+        }
+      }
+    },
+    "4425202": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "44376352",
+          "gid": "6709063860257181843",
+          "size": "188102258"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27608496",
+        "timebuildupdated": "1797974394",
+        "timeupdated": "1797975455"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "IceMan",
+    "publisher": "IceMan"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "15000000",
+    "savefiles": {
+      "0": {
+        "path": "IceMan/WattWorks/",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": ".config/unity3d/IceMan/WattWorks/",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "LinuxHome"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

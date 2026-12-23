@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797967140,
-  "_history": [],
-  "_change_number": 42565253,
-  "_missing_token": true,
-  "_sha": "80b63810b9467b16dce5d9ebe245bcd189d47d74",
-  "_size": 3673,
+  "_lastChecked": 1798005580,
+  "_history": [
+    {
+      "buildId": "27607048",
+      "branch": "public",
+      "timeUpdated": 1797969982,
+      "firstSeen": 1798005580,
+      "manifests": {
+        "3928372": {
+          "gid": "2741899803162159677",
+          "size": 252463022,
+          "download": 125092688
+        },
+        "3928373": {
+          "gid": "7101165315579693742",
+          "size": 138028221,
+          "download": 82784064
+        }
+      }
+    }
+  ],
+  "_change_number": 42572709,
+  "_missing_token": false,
+  "_sha": "14d3cc869cc13b48773cec6b4d4e74c1fc1cff08",
+  "_size": 5117,
   "appid": "3928370",
   "common": {
     "associations": {
@@ -26,8 +45,8 @@
     },
     "clienticon": "79a7bfd479f0a23ef98b41668bc68cf71df9ac0c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3928370",
     "genres": {
       "0": "4",
@@ -114,10 +133,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1f01b5322ef5d49be565d95897020514d11f6e0e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1797980414",
     "store_asset_mtime": "1797775614",
     "store_tags": {
       "0": "597",
@@ -180,5 +200,84 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Aquaidle",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "AquaIdle.exe"
+      },
+      "1": {
+        "arguments": "--display-driver x11",
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "AquaIdle.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "3928372": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "125092688",
+          "gid": "2741899803162159677",
+          "size": "252463022"
+        }
+      }
+    },
+    "3928373": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "82784064",
+          "gid": "7101165315579693742",
+          "size": "138028221"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27607048",
+        "timebuildupdated": "1797969970",
+        "timeupdated": "1797969982"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Aquaidle",
+    "publisher": "Aquaidle"
+  },
+  "ufs": {
+    "maxnumfiles": "50",
+    "quota": "52428800",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "AquaIdle/{64BitSteamID}",
+        "pattern": "save.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

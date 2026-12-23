@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797571195,
-  "_history": [],
-  "_change_number": 42370722,
-  "_missing_token": true,
-  "_sha": "3a0c3fbd89dfa58f90b31255c27f7fe0ef45e25a",
-  "_size": 3019,
+  "_lastChecked": 1798005576,
+  "_history": [
+    {
+      "buildId": "27608277",
+      "branch": "public",
+      "timeUpdated": 1797973824,
+      "firstSeen": 1798005576,
+      "manifests": {
+        "2974141": {
+          "gid": "6279295702791596378",
+          "size": 86291597,
+          "download": 36667536
+        }
+      }
+    }
+  ],
+  "_change_number": 42576513,
+  "_missing_token": false,
+  "_sha": "2387e77361c0fa8ab94a6df72d27b2016d259639",
+  "_size": 4663,
   "appid": "2974140",
   "common": {
     "associations": {
@@ -44,9 +58,9 @@
     "clienticon": "6c1b90889683b182e6446a2f2ac89c364a8b198f",
     "clienttga": "ec046dc9608059fd2301d4ab56f427729f56f6dc",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2974140",
     "genres": {
       "0": "1",
@@ -112,7 +126,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "10fb2f4ff5f32c1dffc8c3c59e62dc3105f99a60/capsule_231x87.jpg"
     },
@@ -147,5 +161,82 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Sumo",
+    "launch": {
+      "0": {
+        "executable": "Sumo.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamcontrollertouchtemplateindex": "9",
+    "steamdecktouchscreen": "1",
+    "steaminputmanifestpath": "﻿Sumo/StreamingAssets/controller_config/game_actions_2974140.vdf"
+  },
+  "depots": {
+    "2974141": {
+      "manifests": {
+        "public": {
+          "download": "36667536",
+          "gid": "6279295702791596378",
+          "size": "86291597"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27608277",
+        "timebuildupdated": "1797973758",
+        "timeupdated": "1797973824"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Toblet",
+    "dlcavailableonstore": "1",
+    "isfreeapp": "1",
+    "listofdlc": "5177950",
+    "publisher": "Toblet"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Toblet/Sumo/{64BitSteamID}",
+            "replace": "unity3d/Toblet/Sumo/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Toblet/Sumo/{64BitSteamID}",
+            "replace": "unity.Toblet.Sumo.{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Toblet/Sumo/{64BitSteamID}",
+        "pattern": "*",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }
