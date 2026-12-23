@@ -1,42 +1,34 @@
 {
-  "_lastChecked": 1798005580,
+  "_lastChecked": 1798052395,
   "_history": [
     {
-      "buildId": "24334016",
+      "buildId": "27625171",
       "branch": "public",
-      "timeUpdated": 1784724029,
-      "firstSeen": 1788627833,
+      "timeUpdated": 1798031448,
+      "firstSeen": 1798052395,
       "manifests": {
         "3759611": {
-          "gid": "6952617825132116350",
-          "size": 389739384,
-          "download": 111226336
+          "gid": "8411461155680880896",
+          "size": 195611854,
+          "download": 71644960
+        },
+        "3759612": {
+          "gid": "393658005261620349",
+          "size": 214706255,
+          "download": 80594368
         }
       }
     },
     {
-      "buildId": "25637149",
+      "buildId": "27606804",
       "branch": "public",
-      "timeUpdated": 1790799796,
-      "firstSeen": 1791635751,
+      "timeUpdated": 1797969259,
+      "firstSeen": 1798005580,
       "manifests": {
         "3759611": {
-          "gid": "2055474836169993327",
-          "size": 394686431,
-          "download": 111678064
-        }
-      }
-    },
-    {
-      "buildId": "25995441",
-      "branch": "public",
-      "timeUpdated": 1792176900,
-      "firstSeen": 1792198516,
-      "manifests": {
-        "3759611": {
-          "gid": "5919399438244619469",
-          "size": 333115822,
-          "download": 114884800
+          "gid": "4595080112654727470",
+          "size": 195604802,
+          "download": 71644720
         }
       }
     },
@@ -54,23 +46,36 @@
       }
     },
     {
-      "buildId": "27606804",
+      "buildId": "25995441",
       "branch": "public",
-      "timeUpdated": 1797969259,
-      "firstSeen": 1798005580,
+      "timeUpdated": 1792176900,
+      "firstSeen": 1792198516,
       "manifests": {
         "3759611": {
-          "gid": "4595080112654727470",
-          "size": 195604802,
-          "download": 71644720
+          "gid": "5919399438244619469",
+          "size": 333115822,
+          "download": 114884800
+        }
+      }
+    },
+    {
+      "buildId": "25637149",
+      "branch": "public",
+      "timeUpdated": 1790799796,
+      "firstSeen": 1791635751,
+      "manifests": {
+        "3759611": {
+          "gid": "2055474836169993327",
+          "size": 394686431,
+          "download": 111678064
         }
       }
     }
   ],
-  "_change_number": 42573854,
+  "_change_number": 42597726,
   "_missing_token": false,
-  "_sha": "f8bda3753967d1d90a99d395ad27ecd5a2f1a493",
-  "_size": 3933,
+  "_sha": "39a2a528e338b46b55e88dd991da803c22bce53a",
+  "_size": 4548,
   "appid": "3759610",
   "common": {
     "aicontenttype": "1",
@@ -171,8 +176,9 @@
     "linuxclienticon": "bffbbfc1e0aea9faad1379b539a23bb12440c70d",
     "name": "Weapon Case",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "1",
     "releasestate": "released",
     "small_capsule": {
@@ -209,25 +215,49 @@
     "installdir": "Weapon Case",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Weapon Case.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Weapon Case.app"
       }
     }
   },
   "depots": {
     "3759611": {
+      "config": {
+        "oslist": "windows,linux"
+      },
       "manifests": {
         "public": {
-          "download": "71644720",
-          "gid": "4595080112654727470",
-          "size": "195604802"
+          "download": "71644960",
+          "gid": "8411461155680880896",
+          "size": "195611854"
+        }
+      }
+    },
+    "3759612": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "80594368",
+          "gid": "393658005261620349",
+          "size": "214706255"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27606804",
-        "timebuildupdated": "1797969170",
-        "timeupdated": "1797969259"
+        "buildid": "27625171",
+        "timebuildupdated": "1798031366",
+        "timeupdated": "1798031448"
       }
     }
   },
@@ -239,6 +269,15 @@
   "ufs": {
     "maxnumfiles": "10",
     "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Fork Dev/Weapon Case",

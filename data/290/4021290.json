@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797656966,
-  "_history": [],
-  "_change_number": 42427747,
-  "_missing_token": true,
-  "_sha": "a6f1682dde122c4f8c2b3db2ec5ffd60de877949",
-  "_size": 3409,
+  "_lastChecked": 1798052398,
+  "_history": [
+    {
+      "buildId": "27626492",
+      "branch": "public",
+      "timeUpdated": 1798036643,
+      "firstSeen": 1798052398,
+      "manifests": {
+        "4021291": {
+          "gid": "1987196008588950441",
+          "size": 3447308362,
+          "download": 3247551040
+        }
+      }
+    }
+  ],
+  "_change_number": 42599602,
+  "_missing_token": false,
+  "_sha": "5a763a05e9cf1ad5f6f4d0845f9d28090afb686f",
+  "_size": 4664,
   "appid": "4021290",
   "common": {
     "aicontenttype": "1",
@@ -35,9 +49,9 @@
     },
     "clienticon": "c51dec89fbda4ff80c5e50c6a1b294954bab7a81",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4021290",
     "genres": {
       "0": "1",
@@ -52,7 +66,8 @@
     "icon": "c51dec89fbda4ff80c5e50c6a1b294954bab7a81",
     "languages": {
       "english": "1",
-      "japanese": "1"
+      "japanese": "1",
+      "koreana": "1"
     },
     "library_assets": {
       "library_capsule": "en",
@@ -115,10 +130,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "fa17078fc58de0555961a8c3e9f34070c7bf51fa/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798038014",
     "store_asset_mtime": "1793015727",
     "store_tags": {
       "0": "5395",
@@ -158,5 +174,67 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Shake",
+    "launch": {
+      "0": {
+        "arguments": "-EOSArtifactNameOverride=Live -saveddirsuffix=Live",
+        "executable": "Shake.exe"
+      }
+    },
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4021291": {
+      "manifests": {
+        "public": {
+          "download": "3247551040",
+          "gid": "1987196008588950441",
+          "size": "3447308362"
+        }
+      }
+    },
+    "baselanguages": "english,japanese",
+    "branches": {
+      "public": {
+        "buildid": "27626492",
+        "timebuildupdated": "1798035373",
+        "timeupdated": "1798036643"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Team Shake",
+    "publisher": "Team Shake"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Shake/Saved_Live/SaveGames/",
+        "pattern": "SaveTagsSaveGame.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "Shake/Saved_Live/SaveGames/",
+        "pattern": "HighScoreSaveGame.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      }
+    }
+  }
 }

@@ -1,34 +1,52 @@
 {
-  "_lastChecked": 1797135841,
+  "_lastChecked": 1798052399,
   "_history": [
     {
-      "buildId": "27196495",
+      "buildId": "27564793",
       "branch": "public",
-      "timeUpdated": 1796623169,
-      "firstSeen": 1796630702,
+      "timeUpdated": 1797838701,
+      "firstSeen": 1798052399,
       "manifests": {
         "4168191": {
-          "gid": "8979771388514637443",
-          "size": 9422325820,
-          "download": 7889715568
+          "gid": "6550726640355146163",
+          "size": 9741908543,
+          "download": 8174834192
         },
         "4168192": {
-          "gid": "1498776648929076647",
-          "size": 8659523644,
-          "download": 8251241168
+          "gid": "1753814024965696088",
+          "size": 9694625462,
+          "download": 8153523104
         }
       }
     },
     {
-      "buildId": "27266522",
+      "buildId": "27347087",
       "branch": "public",
-      "timeUpdated": 1796838847,
-      "firstSeen": 1796871620,
+      "timeUpdated": 1797108266,
+      "firstSeen": 1797135841,
       "manifests": {
         "4168191": {
-          "gid": "651529787281368326",
-          "size": 9451965028,
-          "download": 7915585008
+          "gid": "2892198699076420817",
+          "size": 9446942598,
+          "download": 7915639440
+        },
+        "4168192": {
+          "gid": "7274124549378872150",
+          "size": 9397285613,
+          "download": 7893733360
+        }
+      }
+    },
+    {
+      "buildId": "27310416",
+      "branch": "public",
+      "timeUpdated": 1796974883,
+      "firstSeen": 1797054790,
+      "manifests": {
+        "4168191": {
+          "gid": "8431051005148129228",
+          "size": 9486147380,
+          "download": 7937788272
         },
         "4168192": {
           "gid": "3747050085665755834",
@@ -56,15 +74,15 @@
       }
     },
     {
-      "buildId": "27310416",
+      "buildId": "27266522",
       "branch": "public",
-      "timeUpdated": 1796974883,
-      "firstSeen": 1797054790,
+      "timeUpdated": 1796838847,
+      "firstSeen": 1796871620,
       "manifests": {
         "4168191": {
-          "gid": "8431051005148129228",
-          "size": 9486147380,
-          "download": 7937788272
+          "gid": "651529787281368326",
+          "size": 9451965028,
+          "download": 7915585008
         },
         "4168192": {
           "gid": "3747050085665755834",
@@ -72,30 +90,12 @@
           "download": 7894184432
         }
       }
-    },
-    {
-      "buildId": "27347087",
-      "branch": "public",
-      "timeUpdated": 1797108266,
-      "firstSeen": 1797135841,
-      "manifests": {
-        "4168191": {
-          "gid": "2892198699076420817",
-          "size": 9446942598,
-          "download": 7915639440
-        },
-        "4168192": {
-          "gid": "7274124549378872150",
-          "size": 9397285613,
-          "download": 7893733360
-        }
-      }
     }
   ],
-  "_change_number": 42149349,
+  "_change_number": 42599808,
   "_missing_token": false,
-  "_sha": "1b13d6d13fc6577f67b9930a88d679bd59c622ce",
-  "_size": 26746,
+  "_sha": "c680949afaf523a389c6c3b97c66eddbfb651152",
+  "_size": 28874,
   "appid": "4168190",
   "common": {
     "aicontenttype": "1",
@@ -420,7 +420,7 @@
     "oslist": "windows,macos",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "92",
+    "review_percentage": "93",
     "review_score": "8",
     "small_capsule": {
       "brazilian": "1bf878bd384159e7e7091ad2f3003a20cf73e65b/capsule_231x87_brazilian.jpg",
@@ -444,6 +444,67 @@
       "turkish": "04397e11a41b4b1685b68c2c22c3f7679029be64/capsule_231x87_turkish.jpg",
       "ukrainian": "fefb8d86deea0ed70bfccf0c562de24c07ff4535/capsule_231x87_ukrainian.jpg",
       "vietnamese": "48b9092e05bc2886eb5fda07506e2a061f4cf019/capsule_231x87_vietnamese.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        }
+      },
+      "test_timestamp": "1796853972",
+      "tested_build_id": "27266522",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
     },
     "steam_release_date": "1796608767",
     "store_asset_mtime": "1797073594",
@@ -630,9 +691,9 @@
       },
       "manifests": {
         "public": {
-          "download": "7915639440",
-          "gid": "2892198699076420817",
-          "size": "9446942598"
+          "download": "8174834192",
+          "gid": "6550726640355146163",
+          "size": "9741908543"
         }
       }
     },
@@ -642,18 +703,18 @@
       },
       "manifests": {
         "public": {
-          "download": "7893733360",
-          "gid": "7274124549378872150",
-          "size": "9397285613"
+          "download": "8153523104",
+          "gid": "1753814024965696088",
+          "size": "9694625462"
         }
       }
     },
     "baselanguages": "brazilian,czech,english,french,german,greek,hungarian,italian,japanese,koreana,latam,polish,portuguese,russian,schinese,spanish,tchinese,thai,turkish,ukrainian,vietnamese",
     "branches": {
       "public": {
-        "buildid": "27347087",
-        "timebuildupdated": "1797108266",
-        "timeupdated": "1797108266"
+        "buildid": "27564793",
+        "timebuildupdated": "1797838701",
+        "timeupdated": "1797838701"
       }
     },
     "hasdepotsindlc": "0",
@@ -666,6 +727,20 @@
   "ufs": {
     "maxnumfiles": "10",
     "quota": "536870912",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "crimson-banner-war-of-liberation/CrimsonBanner/steam-cloud/v1/{64BitSteamID}",
+            "replace": "crimson-banner/CrimsonBanner/steam-cloud/v1/{64BitSteamID}"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "crimson-banner-war-of-liberation/CrimsonBanner/steam-cloud/v1/{64BitSteamID}",

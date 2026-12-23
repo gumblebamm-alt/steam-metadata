@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1795595459,
+  "_lastChecked": 1798052416,
   "_history": [
     {
       "buildId": "24918913",
@@ -13,12 +13,30 @@
           "download": 94429504
         }
       }
+    },
+    {
+      "buildId": "27628826",
+      "branch": "public",
+      "timeUpdated": 1798042046,
+      "firstSeen": 1798052416,
+      "manifests": {
+        "5101001": {
+          "gid": "5573514038745970418",
+          "size": 196413911,
+          "download": 115271088
+        },
+        "5101002": {
+          "gid": "5893526775362954144",
+          "size": 262275563,
+          "download": 135845504
+        }
+      }
     }
   ],
-  "_change_number": 41458360,
+  "_change_number": 42603182,
   "_missing_token": false,
-  "_sha": "5940e11314d05c0a29ece975943630d0e5403e2b",
-  "_size": 5774,
+  "_sha": "140ecc6d2a79f6de47c71549dbcc75b678ea2bc5",
+  "_size": 5916,
   "appid": "5101000",
   "common": {
     "aicontenttype": "1",
@@ -136,15 +154,16 @@
       "schinese": "三国幸存者"
     },
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "1",
     "releasestate": "released",
     "small_capsule": {
       "english": "92b2a0fad00c6182666688084ff94385197b1557/capsule_231x87.jpg"
     },
     "steam_release_date": "1788790445",
-    "store_asset_mtime": "1787157135",
+    "store_asset_mtime": "1798043210",
     "store_tags": {
       "0": "42804",
       "1": "723991",
@@ -245,23 +264,30 @@
       },
       "manifests": {
         "public": {
-          "download": "94429504",
-          "gid": "2835056905398001255",
-          "size": "174856162"
+          "download": "115271088",
+          "gid": "5573514038745970418",
+          "size": "196413911"
         }
       }
     },
     "5101002": {
       "config": {
         "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "135845504",
+          "gid": "5893526775362954144",
+          "size": "262275563"
+        }
       }
     },
     "baselanguages": "brazilian,english,french,german,japanese,koreana,latam,polish,russian,schinese,tchinese,turkish",
     "branches": {
       "public": {
-        "buildid": "24918913",
-        "timebuildupdated": "1787622613",
-        "timeupdated": "1788751666"
+        "buildid": "27628826",
+        "timebuildupdated": "1798041750",
+        "timeupdated": "1798042046"
       }
     }
   },
@@ -272,30 +298,27 @@
   "ufs": {
     "maxnumfiles": "20",
     "quota": "10000000",
-    "savefiles": {
+    "rootoverrides": {
       "0": {
-        "path": "SanguoSurvivors/save",
-        "pattern": "*.json",
-        "platforms": {
-          "1": "MacOS"
-        },
-        "root": "MacAppSupport"
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
       },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
       "1": {
         "path": "SanguoSurvivors/save",
         "pattern": "*.json",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataRoaming"
-      },
-      "2": {
-        "path": "SanguoSurvivors/save",
-        "pattern": "*.json",
-        "platforms": {
-          "1": "Linux"
-        },
-        "root": "LinuxXdgDataHome"
       }
     }
   }

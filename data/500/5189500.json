@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793425432,
+  "_lastChecked": 1798052417,
   "_history": [
     {
       "buildId": "26252470",
@@ -20,24 +20,47 @@
       }
     },
     {
-      "buildId": "",
+      "buildId": "26882898",
       "branch": "public",
-      "timeUpdated": 1793222442,
+      "timeUpdated": 1795522339,
       "firstSeen": 1793252870,
       "manifests": {
         "5189502": {
           "gid": "4855747717983114091",
           "size": null,
           "download": null
+        },
+        "5189501": {
+          "gid": "3872575772767508947",
+          "size": 589472745,
+          "download": 432065312
         }
       },
       "_source": "hubcap"
+    },
+    {
+      "buildId": "26882898",
+      "branch": "beta",
+      "timeUpdated": 1795489876,
+      "firstSeen": 1798052417,
+      "manifests": {
+        "5189501": {
+          "gid": "3872575772767508947",
+          "size": 589472745,
+          "download": 432065312
+        },
+        "5189502": {
+          "gid": "6610438146379420672",
+          "size": 583089510,
+          "download": 433670896
+        }
+      }
     }
   ],
-  "_change_number": 40448051,
+  "_change_number": 42542101,
   "_missing_token": false,
-  "_sha": "9b08f5ea7c996a1fdf7162b436a966428a60509c",
-  "_size": 6203,
+  "_sha": "67f949a4be90055aaa37fb246f9b8175a06b9d0b",
+  "_size": 9172,
   "appid": "5189500",
   "common": {
     "aicontenttype": "1",
@@ -159,10 +182,79 @@
     "oslist": "windows,macos",
     "primary_genre": "4",
     "releasestate": "released",
-    "review_percentage": "94",
-    "review_score": "8",
+    "review_percentage": "96",
+    "review_score": "9",
     "small_capsule": {
       "english": "ee17cb7e54e8227784b7a935ae944a4f6454c2ea/capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "1",
+        "recommended_runtime": "proton-11.0-3RC",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      },
+      "test_timestamp": "1793287489",
+      "tested_build_id": "26252470",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "4": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      }
     },
     "steam_release_date": "1793203206",
     "store_asset_mtime": "1793004521",
@@ -173,20 +265,20 @@
       "11": "3839",
       "12": "492",
       "13": "4305",
-      "14": "4252",
-      "15": "1684",
+      "14": "1684",
+      "15": "4252",
       "16": "6129",
-      "17": "5154",
-      "18": "7926",
+      "17": "7926",
+      "18": "5154",
       "19": "4166",
       "2": "1664",
       "3": "1654",
       "4": "5652",
-      "5": "3952",
-      "6": "4057",
-      "7": "597",
-      "8": "599",
-      "9": "1738"
+      "5": "597",
+      "6": "3952",
+      "7": "4057",
+      "8": "1738",
+      "9": "599"
     },
     "supported_languages": {
       "brazilian": {
@@ -261,10 +353,15 @@
         "oslist": "macos"
       },
       "manifests": {
+        "beta": {
+          "download": "432065312",
+          "gid": "3872575772767508947",
+          "size": "589472745"
+        },
         "public": {
-          "download": "475458656",
-          "gid": "7167066424447716801",
-          "size": "632054791"
+          "download": "432065312",
+          "gid": "3872575772767508947",
+          "size": "589472745"
         }
       }
     },
@@ -273,22 +370,32 @@
         "oslist": "windows"
       },
       "manifests": {
+        "beta": {
+          "download": "433670896",
+          "gid": "6610438146379420672",
+          "size": "583089510"
+        },
         "public": {
-          "download": "477878272",
-          "gid": "4855747717983114091",
-          "size": "627121755"
+          "download": "433670896",
+          "gid": "6610438146379420672",
+          "size": "583089510"
         }
       }
     },
     "branches": {
+      "beta": {
+        "buildid": "26882898",
+        "description": "For beta testing before going full live",
+        "timebuildupdated": "1795486749",
+        "timeupdated": "1795489876"
+      },
       "public": {
-        "buildid": "26252470",
-        "timebuildupdated": "1793129347",
-        "timeupdated": "1793129443"
+        "buildid": "26882898",
+        "timebuildupdated": "1795486749",
+        "timeupdated": "1795522339"
       }
     },
-    "nocommonredists": "1",
-    "privatebranches": "1"
+    "nocommonredists": "1"
   },
   "extended": {
     "developer": "CubeQuad Games",
@@ -325,6 +432,26 @@
       },
       "3": {
         "path": "CubeQuad/A Place for Every Potion",
+        "pattern": "PotionsPersistentData_*",
+        "root": "WinAppDataLocalLow"
+      },
+      "4": {
+        "path": "CubeQuad/A Place for Every Potion/{64BitSteamID}",
+        "pattern": "PlayerProgress",
+        "root": "WinAppDataLocalLow"
+      },
+      "5": {
+        "path": "CubeQuad/A Place for Every Potion/{64BitSteamID}",
+        "pattern": "PlayerSettings",
+        "root": "WinAppDataLocalLow"
+      },
+      "6": {
+        "path": "CubeQuad/A Place for Every Potion/{64BitSteamID}",
+        "pattern": "GlobalProgress",
+        "root": "WinAppDataLocalLow"
+      },
+      "7": {
+        "path": "CubeQuad/A Place for Every Potion/{64BitSteamID}",
         "pattern": "PotionsPersistentData_*",
         "root": "WinAppDataLocalLow"
       }

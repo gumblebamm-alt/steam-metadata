@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797699755,
-  "_history": [],
-  "_change_number": 42437770,
-  "_missing_token": true,
-  "_sha": "948f07ff70a00a5e14c6e3666f5c58f1235f97ce",
-  "_size": 3493,
+  "_lastChecked": 1798052380,
+  "_history": [
+    {
+      "buildId": "27561520",
+      "branch": "public",
+      "timeUpdated": 1798041561,
+      "firstSeen": 1798052380,
+      "manifests": {
+        "521181": {
+          "gid": "8180148001272930834",
+          "size": 8147445259,
+          "download": 3866262400
+        },
+        "521182": {
+          "gid": "8245494946922391680",
+          "size": 8919431702,
+          "download": 3757882304
+        }
+      }
+    }
+  ],
+  "_change_number": 42602219,
+  "_missing_token": false,
+  "_sha": "115e11982345422451c3f869fadae599a986a499",
+  "_size": 5888,
   "appid": "521180",
   "common": {
     "associations": {
@@ -43,7 +62,6 @@
       "steamvr": "1",
       "xinput": "1"
     },
-    "exfgls": "8",
     "gameid": "521180",
     "genres": {
       "0": "1",
@@ -124,10 +142,11 @@
       "standing": "1"
     },
     "primary_genre": "9",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d0af3ac36af742eedac44faa2444b602b8f7b887/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798704000",
     "store_asset_mtime": "1797353655",
     "store_tags": {
       "0": "699",
@@ -160,5 +179,134 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      },
+      "1": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
+    "contenttype": "3",
+    "installdir": "SlipAngle",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SlipAngle.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "SlipAngle.x86_64",
+        "type": "default"
+      }
+    },
+    "steamcontrollertemplateindex": "4",
+    "steamcontrollertouchtemplateindex": "8",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "521181": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "3866262400",
+          "gid": "8180148001272930834",
+          "size": "8147445259"
+        }
+      }
+    },
+    "521182": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "3757882304",
+          "gid": "8245494946922391680",
+          "size": "8919431702"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27561520",
+        "timebuildupdated": "1797824123",
+        "timeupdated": "1798041561"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "absolutemousecoordinates": "1",
+    "developer": "Playing With Matches",
+    "homepage": "https://pwmgames.com",
+    "publisher": "Playing With Matches"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "600000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "",
+            "replace": "PWM/SlipAngle"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "WinAppDataLocalLow"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "profile",
+            "replace": "unity3d/PWM/SlipAngle"
+          }
+        },
+        "root": "gameinstall",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "profile",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "indexes",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "gameinstall"
+      },
+      "2": {
+        "path": "results",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "gameinstall"
+      },
+      "3": {
+        "path": "replays",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1796090380,
-  "_history": [],
-  "_change_number": 41654455,
-  "_missing_token": true,
-  "_sha": "56a233107132357e22db7bc170eef51f09a8c9e6",
-  "_size": 3295,
+  "_lastChecked": 1798052387,
+  "_history": [
+    {
+      "buildId": "27574389",
+      "branch": "public",
+      "timeUpdated": 1797869214,
+      "firstSeen": 1798052387,
+      "manifests": {
+        "2413371": {
+          "gid": "422432937797016558",
+          "size": 2461854229,
+          "download": 150049248
+        },
+        "2413372": {
+          "gid": "7205038664532451564",
+          "size": 2479581280,
+          "download": 157945808
+        }
+      }
+    }
+  ],
+  "_change_number": 42591428,
+  "_missing_token": false,
+  "_sha": "5c288969c0fd5ff4767f02ddb204b90f9f908d8d",
+  "_size": 5164,
   "appid": "2413370",
   "common": {
     "associations": {
@@ -32,9 +51,9 @@
     "clienticon": "97719000164a303ae1a46c2f3c38524f96a0f370",
     "clienttga": "d4b9c1abf6d72435ed4a0d2cfec4cc8f9fdcde85",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2413370",
     "genres": {
       "0": "23",
@@ -105,11 +124,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "36446501320c5d2c40e2886131927995018a49c2/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1796044138",
+    "steam_release_date": "1797242431",
+    "store_asset_mtime": "1798022570",
     "store_tags": {
       "0": "220585",
       "1": "4328",
@@ -141,5 +161,97 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Tribes of the Ridge",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "TribesOfTheRidge.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "TribesOfTheRidge.app"
+      }
+    }
+  },
+  "depots": {
+    "2413371": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "150049248",
+          "gid": "422432937797016558",
+          "size": "2461854229"
+        }
+      }
+    },
+    "2413372": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "157945808",
+          "gid": "7205038664532451564",
+          "size": "2479581280"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27574389",
+        "timebuildupdated": "1797868918",
+        "timeupdated": "1797869214"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Lukáš Anděl",
+    "homepage": "https://lukasandeldev.com/",
+    "publisher": "Lukáš Anděl"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "50000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "LukasAndelDev/TribesOfTheRidge/Saves",
+            "replace": ".config/unity3d/LukasAndelDev/TribesOfTheRidge/Saves"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "LukasAndelDev/TribesOfTheRidge/Saves",
+            "replace": "Library/Application Support/LukasAndelDev/TribesOfTheRidge/Saves"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "LukasAndelDev/TribesOfTheRidge/Saves",
+        "pattern": "*.sav",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

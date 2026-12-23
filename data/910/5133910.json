@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797400653,
-  "_history": [],
-  "_change_number": 42245217,
-  "_missing_token": true,
-  "_sha": "7561140f3ef3878180d1f238d1fde426e2a87247",
-  "_size": 2996,
+  "_lastChecked": 1798052416,
+  "_history": [
+    {
+      "buildId": "27625988",
+      "branch": "public",
+      "timeUpdated": 1798033879,
+      "firstSeen": 1798052416,
+      "manifests": {
+        "5133911": {
+          "gid": "5630218113628674116",
+          "size": 250640952,
+          "download": 162352736
+        },
+        "5133912": {
+          "gid": "7570651253592118663",
+          "size": 217490016,
+          "download": 154358480
+        }
+      }
+    }
+  ],
+  "_change_number": 42597142,
+  "_missing_token": false,
+  "_sha": "cb962a8799f3ed1b6ef4d8c44861497ee386008a",
+  "_size": 4321,
   "appid": "5133910",
   "common": {
     "associations": {
@@ -23,8 +42,8 @@
     },
     "clienticon": "8af954d39508f846b6989ab4c2d34ad906687f4b",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5133910",
     "genres": {
       "0": "1",
@@ -97,10 +116,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "05cc134e1b115805806e5b88d08d306c2fd9bc2d/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798027224",
     "store_asset_mtime": "1787088681",
     "store_tags": {
       "0": "5652",
@@ -132,5 +152,78 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "DwarVein",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "DwarVein.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "DwarVein.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "5133911": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "162352736",
+          "gid": "5630218113628674116",
+          "size": "250640952"
+        }
+      }
+    },
+    "5133912": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "154358480",
+          "gid": "7570651253592118663",
+          "size": "217490016"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27625988",
+        "timebuildupdated": "1798033841",
+        "timeupdated": "1798033879"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "AueSip",
+    "publisher": "Vivariums Connected"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "12",
+    "quota": "40000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/DwarVein",
+        "pattern": "*.save",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

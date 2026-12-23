@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1794679231,
-  "_history": [],
-  "_change_number": 40947282,
-  "_missing_token": true,
-  "_sha": "3d1fb13249a7780fe91d6dcc4a76e42ecad5c449",
-  "_size": 3111,
+  "_lastChecked": 1798052403,
+  "_history": [
+    {
+      "buildId": "27629774",
+      "branch": "public",
+      "timeUpdated": 1798044657,
+      "firstSeen": 1798052403,
+      "manifests": {
+        "4430401": {
+          "gid": "8467138968897178196",
+          "size": 5537640,
+          "download": 3739472
+        },
+        "4430402": {
+          "gid": "7502951594058263117",
+          "size": 6269403,
+          "download": 3964720
+        },
+        "4430403": {
+          "gid": "1289042892602742248",
+          "size": 6335160,
+          "download": 3963888
+        }
+      }
+    }
+  ],
+  "_change_number": 42606449,
+  "_missing_token": false,
+  "_sha": "64a6e6710a96e569811a4e92b064a3219862dbdf",
+  "_size": 5039,
   "appid": "4430400",
   "common": {
     "associations": {
@@ -33,9 +57,9 @@
     },
     "clienticon": "0a5e288901baf59b15719692e7335c7b89ef5a97",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4430400",
     "genres": {
       "0": "4",
@@ -106,11 +130,12 @@
     "osextended": "macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "ce8b2aa914dbafeb889ab39abfc4eb8d82a274be/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1781350922",
+    "steam_release_date": "1798704000",
+    "store_asset_mtime": "1794647569",
     "store_tags": {
       "0": "1664",
       "1": "4726",
@@ -136,5 +161,113 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Little Backpack",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "Little Backpack.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Little Backpack.app"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "LittleBackpack"
+      }
+    }
+  },
+  "depots": {
+    "4430401": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "3739472",
+          "gid": "8467138968897178196",
+          "size": "5537640"
+        }
+      }
+    },
+    "4430402": {
+      "config": {
+        "language": "english",
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "3964720",
+          "gid": "7502951594058263117",
+          "size": "6269403"
+        }
+      }
+    },
+    "4430403": {
+      "config": {
+        "language": "english",
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "3963888",
+          "gid": "1289042892602742248",
+          "size": "6335160"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27629774",
+        "timebuildupdated": "1798044657",
+        "timeupdated": "1798044657"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Praveen",
+    "publisher": "Praveen"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "LittleBackpack",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "LittleBackpack",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
+      },
+      "2": {
+        "path": "LittleBackpack",
+        "pattern": "*.json",
+        "root": "LinuxXdgDataHome"
+      }
+    }
+  }
 }
