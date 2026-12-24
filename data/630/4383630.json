@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1794262871,
+  "_lastChecked": 1798092089,
   "_history": [
     {
       "buildId": "25125368",
@@ -39,12 +39,30 @@
           "download": 133642816
         }
       }
+    },
+    {
+      "buildId": "27639857",
+      "branch": "public",
+      "timeUpdated": 1798078420,
+      "firstSeen": 1798092089,
+      "manifests": {
+        "4383631": {
+          "gid": "289372920107878805",
+          "size": 1356882509,
+          "download": 133831248
+        },
+        "4383632": {
+          "gid": "4320932828151889777",
+          "size": 1548060058,
+          "download": 162358720
+        }
+      }
     }
   ],
-  "_change_number": 40755247,
+  "_change_number": 42620619,
   "_missing_token": false,
-  "_sha": "919d27f61e7d96b34715b2c746f28db6e1b75f0f",
-  "_size": 5576,
+  "_sha": "1a458861dd522da2b3eb34f67f343c1fa8cf22f4",
+  "_size": 6276,
   "appid": "4383630",
   "common": {
     "associations": {
@@ -153,8 +171,9 @@
     },
     "name": "Tales of Bloomrise",
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "3",
     "releasestate": "released",
     "review_percentage": "68",
@@ -240,6 +259,12 @@
           "oslist": "linux"
         },
         "executable": "Tales Of Bloomrise.exe"
+      },
+      "2": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "TalesOfBloomrise.app"
       }
     }
   },
@@ -254,18 +279,30 @@
     "4383631": {
       "manifests": {
         "public": {
-          "download": "133642816",
-          "gid": "6764036946646387916",
-          "size": "1356649917"
+          "download": "133831248",
+          "gid": "289372920107878805",
+          "size": "1356882509"
+        }
+      }
+    },
+    "4383632": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "162358720",
+          "gid": "4320932828151889777",
+          "size": "1548060058"
         }
       }
     },
     "baselanguages": "english,french,german,indonesian,italian,schinese,spanish",
     "branches": {
       "public": {
-        "buildid": "26529692",
-        "timebuildupdated": "1794187274",
-        "timeupdated": "1794187332"
+        "buildid": "27639857",
+        "timebuildupdated": "1798076663",
+        "timeupdated": "1798078420"
       }
     },
     "privatebranches": "1"
@@ -280,6 +317,15 @@
   "ufs": {
     "maxnumfiles": "20",
     "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "WhisklineStudio/Tales Of Bloomrise",
@@ -298,6 +344,15 @@
         },
         "recursive": "1",
         "root": "LinuxXdgConfigHome"
+      },
+      "2": {
+        "path": "WhisklineStudio/Tales Of Bloomrise",
+        "pattern": "*",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "recursive": "1",
+        "root": "MacAppSupport"
       }
     }
   }

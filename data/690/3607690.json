@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797787242,
+  "_lastChecked": 1798092082,
   "_history": [
     {
       "buildId": "25555080",
@@ -67,6 +67,19 @@
       }
     },
     {
+      "buildId": "27633885",
+      "branch": "public",
+      "timeUpdated": 1798059479,
+      "firstSeen": 1798092082,
+      "manifests": {
+        "3607691": {
+          "gid": "6506648507064187210",
+          "size": 65558564,
+          "download": 41956976
+        }
+      }
+    },
+    {
       "buildId": "27542496",
       "branch": "public",
       "timeUpdated": 1797742606,
@@ -117,25 +130,12 @@
           "download": 66672080
         }
       }
-    },
-    {
-      "buildId": "25171908",
-      "branch": "public",
-      "timeUpdated": 1788802171,
-      "firstSeen": 1788807377,
-      "manifests": {
-        "3607691": {
-          "gid": "4612032877106242305",
-          "size": 143089395,
-          "download": 61265632
-        }
-      }
     }
   ],
-  "_change_number": 42462908,
+  "_change_number": 42611613,
   "_missing_token": false,
-  "_sha": "acd84333dd498a0f650e816bfb851047901bfa62",
-  "_size": 5038,
+  "_sha": "7c876571750f0d7f82f335eb73652ec2e3f917ff",
+  "_size": 5135,
   "appid": "3607690",
   "common": {
     "associations": {
@@ -158,6 +158,7 @@
       "category_22": "1",
       "category_23": "1",
       "category_25": "1",
+      "category_30": "1",
       "category_62": "1",
       "category_63": "1"
     },
@@ -273,7 +274,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "Depth Dwellers",
@@ -286,8 +288,9 @@
         "type": "default"
       },
       "1": {
-        "config": {
-          "betakey": " privatebeta, privatebeta2"
+        "description": "Map Editor",
+        "description_loc": {
+          "english": "Map Editor"
         },
         "executable": "dd_editor.exe",
         "type": "editor"
@@ -310,9 +313,9 @@
           "size": "76215855"
         },
         "public": {
-          "download": "38889168",
-          "gid": "4183482023686487425",
-          "size": "60842652"
+          "download": "41956976",
+          "gid": "6506648507064187210",
+          "size": "65558564"
         }
       }
     },
@@ -324,9 +327,9 @@
         "timeupdated": "1790478041"
       },
       "public": {
-        "buildid": "27542496",
-        "timebuildupdated": "1797740492",
-        "timeupdated": "1797742606"
+        "buildid": "27633885",
+        "timebuildupdated": "1798057346",
+        "timeupdated": "1798059479"
       }
     },
     "privatebranches": "1",
@@ -338,12 +341,13 @@
     "publisher": "TriSoft Legacy"
   },
   "ufs": {
-    "maxnumfiles": "40",
-    "quota": "10000000",
+    "maxnumfiles": "1000",
+    "quota": "100000000",
     "savefiles": {
       "0": {
         "path": "saves",
         "pattern": "*.sav",
+        "recursive": "1",
         "root": "gameinstall"
       },
       "1": {

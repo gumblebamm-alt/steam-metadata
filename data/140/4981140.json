@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1797530214,
+  "_lastChecked": 1798092096,
   "_history": [
+    {
+      "buildId": "27632045",
+      "branch": "public",
+      "timeUpdated": 1798051469,
+      "firstSeen": 1798092096,
+      "manifests": {
+        "4981141": {
+          "gid": "2193240332819841952",
+          "size": 419039167,
+          "download": 257493520
+        },
+        "4981143": {
+          "gid": "6422409301456737591",
+          "size": 482329396,
+          "download": 275175200
+        }
+      }
+    },
     {
       "buildId": "27455514",
       "branch": "public",
@@ -54,19 +72,6 @@
       }
     },
     {
-      "buildId": "26853617",
-      "branch": "public",
-      "timeUpdated": 1795376245,
-      "firstSeen": 1795376287,
-      "manifests": {
-        "4981141": {
-          "gid": "1172869456444686154",
-          "size": 725283148,
-          "download": 343656256
-        }
-      }
-    },
-    {
       "buildId": "25163254",
       "branch": "mac-test",
       "timeUpdated": 1788769156,
@@ -81,6 +86,24 @@
           "gid": "2503646891829788724",
           "size": 539781516,
           "download": 207863984
+        }
+      }
+    },
+    {
+      "buildId": "27632045",
+      "branch": "linux",
+      "timeUpdated": 1798051303,
+      "firstSeen": 1798092096,
+      "manifests": {
+        "4981141": {
+          "gid": "2193240332819841952",
+          "size": 419039167,
+          "download": 257493520
+        },
+        "4981143": {
+          "gid": "6422409301456737591",
+          "size": 482329396,
+          "download": 275175200
         }
       }
     },
@@ -103,10 +126,10 @@
       }
     }
   ],
-  "_change_number": 42341751,
+  "_change_number": 42607502,
   "_missing_token": false,
-  "_sha": "26d82a45c924020f7e8c371ebcbedbfb5960fe19",
-  "_size": 5628,
+  "_sha": "16d0fc9df55800a294b8476fdde749e544e06da3",
+  "_size": 5415,
   "appid": "4981140",
   "common": {
     "aicontenttype": "1",
@@ -211,7 +234,7 @@
     "osarch": "",
     "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "23",
     "releasestate": "released",
     "review_percentage": "100",
@@ -222,26 +245,26 @@
     "steam_release_date": "1790493646",
     "store_asset_mtime": "1797377353",
     "store_tags": {
-      "0": "1320952",
-      "1": "615955",
-      "10": "4136",
-      "11": "21",
-      "12": "492",
-      "13": "4085",
-      "14": "4166",
-      "15": "84",
-      "16": "6815",
-      "17": "1775",
-      "18": "3859",
-      "19": "4182",
-      "2": "597",
-      "3": "872",
-      "4": "599",
-      "5": "1773",
-      "6": "7208",
-      "7": "4747",
-      "8": "3871",
-      "9": "4726"
+      "0": "615955",
+      "1": "597",
+      "10": "21",
+      "11": "492",
+      "12": "4085",
+      "13": "4166",
+      "14": "84",
+      "15": "6815",
+      "16": "1775",
+      "17": "3859",
+      "18": "4182",
+      "19": "1320952",
+      "2": "872",
+      "3": "599",
+      "4": "1773",
+      "5": "7208",
+      "6": "4747",
+      "7": "3871",
+      "8": "4726",
+      "9": "4136"
     },
     "supported_languages": {
       "english": {
@@ -280,38 +303,30 @@
           "oslist": "windows"
         },
         "executable": "Desktop Gremlins\\Desktop Gremlins.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "DesktopGremlins"
       }
     }
   },
   "depots": {
     "4981141": {
-      "manifests": {
-        "linux": {
-          "download": "153106272",
-          "gid": "4304473870009058625",
-          "size": "395669722"
-        },
-        "mac-test": {
-          "download": "147024928",
-          "gid": "6664988315094970953",
-          "size": "383739366"
-        },
-        "public": {
-          "download": "186706576",
-          "gid": "7544401888728058786",
-          "size": "248417901"
-        }
-      }
-    },
-    "4981142": {
       "config": {
-        "oslist": "macos"
+        "oslist": "windows"
       },
       "manifests": {
-        "mac-test": {
-          "download": "207863984",
-          "gid": "2503646891829788724",
-          "size": "539781516"
+        "linux": {
+          "download": "257493520",
+          "gid": "2193240332819841952",
+          "size": "419039167"
+        },
+        "public": {
+          "download": "257493520",
+          "gid": "2193240332819841952",
+          "size": "419039167"
         }
       }
     },
@@ -321,30 +336,29 @@
       },
       "manifests": {
         "linux": {
-          "download": "170968320",
-          "gid": "31003037008231911",
-          "size": "465536016"
+          "download": "275175200",
+          "gid": "6422409301456737591",
+          "size": "482329396"
+        },
+        "public": {
+          "download": "275175200",
+          "gid": "6422409301456737591",
+          "size": "482329396"
         }
       }
     },
     "baselanguages": "english,japanese,russian,ukrainian",
     "branches": {
       "linux": {
-        "buildid": "25610143",
+        "buildid": "27632045",
         "description": "\tPublic default branch",
-        "timebuildupdated": "1790707030",
-        "timeupdated": "1790707030"
-      },
-      "mac-test": {
-        "buildid": "25163254",
-        "description": "Public default branch",
-        "timebuildupdated": "1788769156",
-        "timeupdated": "1788769156"
+        "timebuildupdated": "1798051303",
+        "timeupdated": "1798051303"
       },
       "public": {
-        "buildid": "27455514",
-        "timebuildupdated": "1797459242",
-        "timeupdated": "1797459396"
+        "buildid": "27632045",
+        "timebuildupdated": "1798051303",
+        "timeupdated": "1798051469"
       }
     },
     "hasdepotsindlc": "1",

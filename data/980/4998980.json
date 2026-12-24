@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1798052415,
-  "_history": [],
-  "_change_number": 42607113,
-  "_missing_token": true,
-  "_sha": "b93452a838c9c4d6c01784f913dfae25ac92db39",
-  "_size": 3914,
+  "_lastChecked": 1798092096,
+  "_history": [
+    {
+      "buildId": "27634094",
+      "branch": "public",
+      "timeUpdated": 1798058134,
+      "firstSeen": 1798092096,
+      "manifests": {
+        "4998981": {
+          "gid": "5857712552053367309",
+          "size": 1063736320,
+          "download": 530906112
+        },
+        "4998982": {
+          "gid": "2996428665462909322",
+          "size": 1147063928,
+          "download": 552902032
+        },
+        "4998983": {
+          "gid": "7085970663994757322",
+          "size": 1032031040,
+          "download": 523211248
+        }
+      }
+    }
+  ],
+  "_change_number": 42610736,
+  "_missing_token": false,
+  "_sha": "a0ca56982f326ba823e62bb34cc12699a3b3f5bc",
+  "_size": 5989,
   "appid": "4998980",
   "common": {
     "aicontenttype": "1",
@@ -40,9 +64,9 @@
     "clienticns": "3731504518db5b05fab66727cc12c9ba284f9df8",
     "clienticon": "192183394a362687f98659f002dd988cca1b863e",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4998980",
     "genres": {
       "0": "1"
@@ -114,7 +138,7 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "6eb13661ef160279697c81ccdd4658f0ea47c930/capsule_231x87.jpg"
     },
@@ -175,5 +199,115 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Stellar Orbit",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "stellar_orbit.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Stellar Orbit.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "stellar_orbit.x86_64",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65532",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "4998981": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "530906112",
+          "gid": "5857712552053367309",
+          "size": "1063736320"
+        }
+      }
+    },
+    "4998982": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "552902032",
+          "gid": "2996428665462909322",
+          "size": "1147063928"
+        }
+      }
+    },
+    "4998983": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "523211248",
+          "gid": "7085970663994757322",
+          "size": "1032031040"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27634094",
+        "timebuildupdated": "1798058109",
+        "timeupdated": "1798058134"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Juha Ylitalo",
+    "publisher": "Juha Ylitalo"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Godot/app_userdata/Stellar Orbit",
+            "replace": "godot/app_userdata/Stellar Orbit"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      },
+      "1": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Stellar Orbit",
+        "pattern": "unlocks.cfg",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

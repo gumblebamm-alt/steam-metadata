@@ -1,6 +1,29 @@
 {
-  "_lastChecked": 1797921793,
+  "_lastChecked": 1798092088,
   "_history": [
+    {
+      "buildId": "27639140",
+      "branch": "public",
+      "timeUpdated": 1798074219,
+      "firstSeen": 1798092088,
+      "manifests": {
+        "4316341": {
+          "gid": "1400533180878664939",
+          "size": 3790833065,
+          "download": 2746254352
+        },
+        "4316342": {
+          "gid": "8743862519509228602",
+          "size": 2172922522,
+          "download": 2069312144
+        },
+        "4316343": {
+          "gid": "8472302252439723752",
+          "size": 2094973617,
+          "download": 2041591168
+        }
+      }
+    },
     {
       "buildId": "27367204",
       "branch": "public",
@@ -92,41 +115,12 @@
           "download": 2125066432
         }
       }
-    },
-    {
-      "buildId": "25736104",
-      "branch": "public",
-      "timeUpdated": 1791557541,
-      "firstSeen": 1793688441,
-      "manifests": {
-        "228989": {
-          "gid": "5753583882400741046",
-          "size": null,
-          "download": null
-        },
-        "4316341": {
-          "gid": "8597537567438986574",
-          "size": null,
-          "download": null
-        },
-        "4316342": {
-          "gid": "4566930550975807889",
-          "size": null,
-          "download": null
-        },
-        "4316343": {
-          "gid": "7220644407503443711",
-          "size": null,
-          "download": null
-        }
-      },
-      "_source": "hubcap"
     }
   ],
-  "_change_number": 42189304,
+  "_change_number": 42618589,
   "_missing_token": false,
-  "_sha": "f4004655db3ed24f42557d9d214eda31c6380c83",
-  "_size": 12790,
+  "_sha": "9f815cd30beb298b8383fd554b958bb607e56c7a",
+  "_size": 12748,
   "appid": "4316340",
   "common": {
     "aicontenttype": "1",
@@ -321,7 +315,7 @@
     },
     "steam_deck_blog_url": "https://steamcommunity.com/games/4316340/announcements/detail/683008485012538116",
     "steam_release_date": "1791557580",
-    "store_asset_mtime": "1795037088",
+    "store_asset_mtime": "1798029653",
     "store_tags": {
       "0": "1752",
       "1": "4885",
@@ -512,9 +506,9 @@
       },
       "manifests": {
         "public": {
-          "download": "2838152816",
-          "gid": "2649557099269665928",
-          "size": "4076146352"
+          "download": "2746254352",
+          "gid": "1400533180878664939",
+          "size": "3790833065"
         }
       }
     },
@@ -524,9 +518,9 @@
       },
       "manifests": {
         "public": {
-          "download": "1109872688",
-          "gid": "918330977619464722",
-          "size": "1449360822"
+          "download": "2069312144",
+          "gid": "8743862519509228602",
+          "size": "2172922522"
         }
       }
     },
@@ -536,18 +530,18 @@
       },
       "manifests": {
         "public": {
-          "download": "2125069216",
-          "gid": "2680033587694976382",
-          "size": "2376969572"
+          "download": "2041591168",
+          "gid": "8472302252439723752",
+          "size": "2094973617"
         }
       }
     },
     "baselanguages": "english,german,french,italian,koreana,spanish,schinese,tchinese,russian,thai,japanese,portuguese,polish,danish,dutch,finnish,norwegian,swedish,hungarian,czech,romanian,turkish,arabic,brazilian,bulgarian,greek,ukrainian,latam,vietnamese,indonesian",
     "branches": {
       "public": {
-        "buildid": "27367204",
-        "timebuildupdated": "1797204268",
-        "timeupdated": "1797232356"
+        "buildid": "27639140",
+        "timebuildupdated": "1798074200",
+        "timeupdated": "1798074219"
       }
     },
     "workshopdepot": "4316340"
@@ -558,7 +552,7 @@
     "publisher": "Lianes8 Studio"
   },
   "ufs": {
-    "maxnumfiles": "10",
+    "maxnumfiles": "100",
     "quota": "500000000",
     "rootoverrides": {
       "0": {
@@ -567,6 +561,13 @@
         "oscompare": "=",
         "root": "WinAppDataRoaming",
         "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "addpath": "",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
       }
     },
     "savefiles": {
@@ -591,9 +592,8 @@
         "root": "WinAppDataRoaming"
       },
       "4": {
-        "path": "Tied to the Beat/custom-songs",
-        "pattern": "*",
-        "recursive": "1",
+        "path": "Tied to the Beat/{64BitSteamID}",
+        "pattern": "partida.json",
         "root": "WinAppDataRoaming"
       },
       "5": {
@@ -626,15 +626,6 @@
         "platforms": {
           "1": "Linux"
         },
-        "root": "LinuxHome"
-      },
-      "9": {
-        "path": ".config/Tied to the Beat/custom-songs",
-        "pattern": "*",
-        "platforms": {
-          "1": "Linux"
-        },
-        "recursive": "1",
         "root": "LinuxHome"
       }
     },
