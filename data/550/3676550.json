@@ -1,10 +1,65 @@
 {
-  "_lastChecked": 1797967138,
-  "_history": [],
-  "_change_number": 42557821,
-  "_missing_token": true,
-  "_sha": "29c3b74d9f3e6c8242a4fd2323661228a18352d0",
-  "_size": 3014,
+  "_lastChecked": 1798137873,
+  "_history": [
+    {
+      "buildId": "27601224",
+      "branch": "linux",
+      "timeUpdated": 1797953726,
+      "firstSeen": 1798137873,
+      "manifests": {
+        "3676552": {
+          "gid": "2916315799665269258",
+          "size": 178417584,
+          "download": 108752400
+        },
+        "3676553": {
+          "gid": "1283079179410313909",
+          "size": 213388796,
+          "download": 117210032
+        }
+      }
+    },
+    {
+      "buildId": "27601275",
+      "branch": "public",
+      "timeUpdated": 1797953856,
+      "firstSeen": 1798137873,
+      "manifests": {
+        "3676552": {
+          "gid": "2916315799665269258",
+          "size": 178417584,
+          "download": 108752400
+        },
+        "3676553": {
+          "gid": "7446899784543986956",
+          "size": 213387240,
+          "download": 117238048
+        }
+      }
+    },
+    {
+      "buildId": "27601233",
+      "branch": "windows",
+      "timeUpdated": 1797953741,
+      "firstSeen": 1798137873,
+      "manifests": {
+        "3676552": {
+          "gid": "1235689570831890217",
+          "size": 178419140,
+          "download": 108724384
+        },
+        "3676553": {
+          "gid": "7446899784543986956",
+          "size": 213387240,
+          "download": 117238048
+        }
+      }
+    }
+  ],
+  "_change_number": 42632158,
+  "_missing_token": false,
+  "_sha": "7178eee15cb00aa8ac2e50ff613e23a7b27276ba",
+  "_size": 4846,
   "appid": "3676550",
   "common": {
     "associations": {
@@ -25,8 +80,8 @@
     "clienticon": "4d83205da09445459372a9627295057ebc55a142",
     "clienttga": "1f941007d3c5df266417c13db0ba3cfb731837e1",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3676550",
     "genres": {
       "0": "25",
@@ -101,10 +156,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "98df59fa510825e6e4a71bdd92f2570969103628/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798106254",
     "store_asset_mtime": "1795819989",
     "store_tags": {
       "0": "21",
@@ -135,5 +191,96 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Isles of Rain",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "islesofrain.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "islesofrain",
+        "type": "default"
+      }
+    },
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "3676552": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "linux": {
+          "download": "108752400",
+          "gid": "2916315799665269258",
+          "size": "178417584"
+        },
+        "public": {
+          "download": "108752400",
+          "gid": "2916315799665269258",
+          "size": "178417584"
+        },
+        "windows": {
+          "download": "108724384",
+          "gid": "1235689570831890217",
+          "size": "178419140"
+        }
+      }
+    },
+    "3676553": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "linux": {
+          "download": "117210032",
+          "gid": "1283079179410313909",
+          "size": "213388796"
+        },
+        "public": {
+          "download": "117238048",
+          "gid": "7446899784543986956",
+          "size": "213387240"
+        },
+        "windows": {
+          "download": "117238048",
+          "gid": "7446899784543986956",
+          "size": "213387240"
+        }
+      }
+    },
+    "branches": {
+      "linux": {
+        "buildid": "27601224",
+        "description": "linux",
+        "timebuildupdated": "1797953726",
+        "timeupdated": "1797953726"
+      },
+      "public": {
+        "buildid": "27601275",
+        "timebuildupdated": "1797953856",
+        "timeupdated": "1797953856"
+      },
+      "windows": {
+        "buildid": "27601233",
+        "description": "windows",
+        "timebuildupdated": "1797953741",
+        "timeupdated": "1797953741"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Default Interactive",
+    "publisher": "Default Interactive"
+  }
 }

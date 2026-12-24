@@ -1,42 +1,34 @@
 {
-  "_lastChecked": 1797455010,
+  "_lastChecked": 1798137878,
   "_history": [
     {
-      "buildId": "27058314",
+      "buildId": "27638715",
       "branch": "public",
-      "timeUpdated": 1796126233,
-      "firstSeen": 1796208637,
+      "timeUpdated": 1798072689,
+      "firstSeen": 1798137878,
       "manifests": {
         "4256601": {
-          "gid": "8169413132359788043",
-          "size": 269289327,
-          "download": 71929296
+          "gid": "6749593177050418718",
+          "size": 377501228,
+          "download": 90630416
+        },
+        "4256602": {
+          "gid": "6571661846856481749",
+          "size": 393781578,
+          "download": 98678896
         }
       }
     },
     {
-      "buildId": "27128217",
+      "buildId": "27418631",
       "branch": "public",
-      "timeUpdated": 1796335760,
-      "firstSeen": 1796456632,
+      "timeUpdated": 1797369205,
+      "firstSeen": 1797455010,
       "manifests": {
         "4256601": {
-          "gid": "8793737661416212394",
-          "size": 279199257,
-          "download": 72573264
-        }
-      }
-    },
-    {
-      "buildId": "27189078",
-      "branch": "public",
-      "timeUpdated": 1796589682,
-      "firstSeen": 1796630703,
-      "manifests": {
-        "4256601": {
-          "gid": "5786823096938115538",
-          "size": 300566602,
-          "download": 76401328
+          "gid": "8285474791514092632",
+          "size": 309143306,
+          "download": 78505120
         }
       }
     },
@@ -54,23 +46,36 @@
       }
     },
     {
-      "buildId": "27418631",
+      "buildId": "27189078",
       "branch": "public",
-      "timeUpdated": 1797369205,
-      "firstSeen": 1797455010,
+      "timeUpdated": 1796589682,
+      "firstSeen": 1796630703,
       "manifests": {
         "4256601": {
-          "gid": "8285474791514092632",
-          "size": 309143306,
-          "download": 78505120
+          "gid": "5786823096938115538",
+          "size": 300566602,
+          "download": 76401328
+        }
+      }
+    },
+    {
+      "buildId": "27128217",
+      "branch": "public",
+      "timeUpdated": 1796335760,
+      "firstSeen": 1796456632,
+      "manifests": {
+        "4256601": {
+          "gid": "8793737661416212394",
+          "size": 279199257,
+          "download": 72573264
         }
       }
     }
   ],
-  "_change_number": 42265639,
+  "_change_number": 42634837,
   "_missing_token": false,
-  "_sha": "8aad36f2948f0906390e75c342a5cc08695a8b49",
-  "_size": 4649,
+  "_sha": "2c2def14ce41de8ee90d6b5d81aa052d3861ad57",
+  "_size": 5138,
   "appid": "4256600",
   "common": {
     "associations": {
@@ -167,8 +172,9 @@
     "linuxclienticon": "601c69405cae7e48f80fee5456a77551eed4a133",
     "name": "That's Not My Cat!",
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "23",
     "releasestate": "released",
     "review_percentage": "100",
@@ -177,7 +183,7 @@
       "english": "7388cd6eec4c71ec18aea22560565d8e9b1ef372/capsule_231x87.jpg"
     },
     "steam_release_date": "1796148121",
-    "store_asset_mtime": "1796450669",
+    "store_asset_mtime": "1798111343",
     "store_tags": {
       "0": "17894",
       "1": "4726",
@@ -221,6 +227,9 @@
       },
       "spanish": {
         "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
       }
     },
     "type": "Game"
@@ -234,6 +243,13 @@
         },
         "executable": "ThatsNotMyCat!.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "ThatsNotMyCat.app",
+        "type": "default"
       }
     }
   },
@@ -244,18 +260,30 @@
       },
       "manifests": {
         "public": {
-          "download": "78505120",
-          "gid": "8285474791514092632",
-          "size": "309143306"
+          "download": "90630416",
+          "gid": "6749593177050418718",
+          "size": "377501228"
+        }
+      }
+    },
+    "4256602": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "98678896",
+          "gid": "6571661846856481749",
+          "size": "393781578"
         }
       }
     },
     "baselanguages": "brazilian,english,french,german,japanese,koreana,schinese,spanish,tchinese",
     "branches": {
       "public": {
-        "buildid": "27418631",
-        "timebuildupdated": "1797355832",
-        "timeupdated": "1797369205"
+        "buildid": "27638715",
+        "timebuildupdated": "1798072630",
+        "timeupdated": "1798072689"
       }
     },
     "nocommonredists": "1"
@@ -267,21 +295,24 @@
   "ufs": {
     "maxnumfiles": "100",
     "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Tito/ThatsNotMyCat!/Saved",
         "pattern": "SaveGame.json",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
       },
       "1": {
-        "path": "Tito/ThatsNotMyCat!/Config ",
+        "path": "Tito/ThatsNotMyCat!/Config",
         "pattern": "config.ini",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
       }
     }

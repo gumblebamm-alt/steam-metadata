@@ -1,6 +1,29 @@
 {
-  "_lastChecked": 1791940035,
+  "_lastChecked": 1798137877,
   "_history": [
+    {
+      "buildId": "27648223",
+      "branch": "internal",
+      "timeUpdated": 1798109182,
+      "firstSeen": 1798137877,
+      "manifests": {
+        "4200541": {
+          "gid": "1824830828141391062",
+          "size": 184467697,
+          "download": 107886176
+        },
+        "4200542": {
+          "gid": "575800787477129541",
+          "size": 167265367,
+          "download": 101547744
+        },
+        "4200543": {
+          "gid": "874882801317100397",
+          "size": 182120081,
+          "download": 105373984
+        }
+      }
+    },
     {
       "buildId": "20896984",
       "branch": "internal",
@@ -11,6 +34,43 @@
           "gid": "7037005743491087722",
           "size": 134786207,
           "download": 68174448
+        }
+      }
+    },
+    {
+      "buildId": "",
+      "branch": "public",
+      "timeUpdated": 1791903780,
+      "firstSeen": 1791939261,
+      "manifests": {
+        "4200541": {
+          "gid": "8944042453215272052",
+          "size": null,
+          "download": null
+        }
+      },
+      "_source": "hubcap"
+    },
+    {
+      "buildId": "25283936",
+      "branch": "public",
+      "timeUpdated": 1789309866,
+      "firstSeen": 1789316612,
+      "manifests": {
+        "4200541": {
+          "gid": "8944042453215272052",
+          "size": 162753187,
+          "download": 100347968
+        },
+        "4200542": {
+          "gid": "7843764645320981651",
+          "size": 155350060,
+          "download": 97103616
+        },
+        "4200543": {
+          "gid": "2628743850027182618",
+          "size": 161864463,
+          "download": 98800176
         }
       }
     },
@@ -38,47 +98,33 @@
       }
     },
     {
-      "buildId": "25283936",
-      "branch": "public",
-      "timeUpdated": 1789309866,
-      "firstSeen": 1789316612,
+      "buildId": "27650204",
+      "branch": "beta",
+      "timeUpdated": 1798116234,
+      "firstSeen": 1798137877,
       "manifests": {
         "4200541": {
-          "gid": "8944042453215272052",
-          "size": 162753187,
-          "download": 100347968
+          "gid": "4366376955782760867",
+          "size": 184467921,
+          "download": 107886288
         },
         "4200542": {
-          "gid": "7843764645320981651",
-          "size": 155350060,
-          "download": 97103616
+          "gid": "1767710397748690439",
+          "size": 167265589,
+          "download": 101547904
         },
         "4200543": {
-          "gid": "2628743850027182618",
-          "size": 161864463,
-          "download": 98800176
+          "gid": "6050316434593849329",
+          "size": 182120305,
+          "download": 105374112
         }
       }
-    },
-    {
-      "buildId": "",
-      "branch": "public",
-      "timeUpdated": 1791903780,
-      "firstSeen": 1791939261,
-      "manifests": {
-        "4200541": {
-          "gid": "8944042453215272052",
-          "size": null,
-          "download": null
-        }
-      },
-      "_source": "hubcap"
     }
   ],
-  "_change_number": 38837422,
+  "_change_number": 42637029,
   "_missing_token": false,
-  "_sha": "f0020097bfc26a87b843942753e28b7c45fbe675",
-  "_size": 4452,
+  "_sha": "91e4269343c01afbb1d188f52345c4d13d7422e4",
+  "_size": 6058,
   "appid": "4200540",
   "common": {
     "associations": {
@@ -99,6 +145,7 @@
     },
     "clienticon": "4479052365d7246e6cd829188f0df6ec133ffb48",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
     "gameid": "4200540",
@@ -232,10 +279,15 @@
         "oslist": "windows"
       },
       "manifests": {
+        "beta": {
+          "download": "107886288",
+          "gid": "4366376955782760867",
+          "size": "184467921"
+        },
         "internal": {
-          "download": "68174448",
-          "gid": "7037005743491087722",
-          "size": "134786207"
+          "download": "107886176",
+          "gid": "1824830828141391062",
+          "size": "184467697"
         },
         "public": {
           "download": "100347968",
@@ -249,6 +301,16 @@
         "oslist": "macos"
       },
       "manifests": {
+        "beta": {
+          "download": "101547904",
+          "gid": "1767710397748690439",
+          "size": "167265589"
+        },
+        "internal": {
+          "download": "101547744",
+          "gid": "575800787477129541",
+          "size": "167265367"
+        },
         "public": {
           "download": "97103616",
           "gid": "7843764645320981651",
@@ -261,6 +323,16 @@
         "oslist": "linux"
       },
       "manifests": {
+        "beta": {
+          "download": "105374112",
+          "gid": "6050316434593849329",
+          "size": "182120305"
+        },
+        "internal": {
+          "download": "105373984",
+          "gid": "874882801317100397",
+          "size": "182120081"
+        },
         "public": {
           "download": "98800176",
           "gid": "2628743850027182618",
@@ -269,11 +341,17 @@
       }
     },
     "branches": {
+      "beta": {
+        "buildid": "27650204",
+        "description": "Public beta",
+        "timebuildupdated": "1798116103",
+        "timeupdated": "1798116234"
+      },
       "internal": {
-        "buildid": "20896984",
+        "buildid": "27648223",
         "description": "testing",
-        "timebuildupdated": "1763757708",
-        "timeupdated": "1763758251"
+        "timebuildupdated": "1798109152",
+        "timeupdated": "1798109182"
       },
       "public": {
         "buildid": "25283936",
@@ -286,5 +364,44 @@
   "extended": {
     "developer": "Ramoenneke Games",
     "publisher": "Ramoenneke Games"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Ramoenneke Games/SerJorryn/Profiles",
+            "replace": "Ramoenneke Games/SerJorryn/Profiles"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Ramoenneke Games/SerJorryn/Profiles",
+            "replace": ".config/unity3d/Ramoenneke Games/SerJorryn/Profiles"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Ramoenneke Games/SerJorryn/Profiles",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

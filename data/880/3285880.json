@@ -1,42 +1,34 @@
 {
-  "_lastChecked": 1797329111,
+  "_lastChecked": 1798137870,
   "_history": [
     {
-      "buildId": "26595324",
+      "buildId": "27648117",
       "branch": "public",
-      "timeUpdated": 1794412246,
-      "firstSeen": 1794425747,
+      "timeUpdated": 1798111476,
+      "firstSeen": 1798137870,
       "manifests": {
+        "3285881": {
+          "gid": "2772036678167078369",
+          "size": 487532696,
+          "download": 330181936
+        },
         "3285882": {
-          "gid": "790849694348307346",
-          "size": 331631760,
-          "download": 283810832
+          "gid": "7861393620084525287",
+          "size": 332358696,
+          "download": 284100032
         }
       }
     },
     {
-      "buildId": "26603815",
+      "buildId": "27098399",
       "branch": "public",
-      "timeUpdated": 1794458897,
-      "firstSeen": 1794467355,
+      "timeUpdated": 1796245974,
+      "firstSeen": 1797329111,
       "manifests": {
         "3285882": {
-          "gid": "9060247995104960605",
-          "size": 331636656,
-          "download": 283816304
-        }
-      }
-    },
-    {
-      "buildId": "26620495",
-      "branch": "public",
-      "timeUpdated": 1794498551,
-      "firstSeen": 1794513267,
-      "manifests": {
-        "3285882": {
-          "gid": "2019519843666831432",
-          "size": 331810000,
-          "download": 283778656
+          "gid": "6308624288209652266",
+          "size": 332175544,
+          "download": 283946336
         }
       }
     },
@@ -54,23 +46,36 @@
       }
     },
     {
-      "buildId": "27098399",
+      "buildId": "26620495",
       "branch": "public",
-      "timeUpdated": 1796245974,
-      "firstSeen": 1797329111,
+      "timeUpdated": 1794498551,
+      "firstSeen": 1794513267,
       "manifests": {
         "3285882": {
-          "gid": "6308624288209652266",
-          "size": 332175544,
-          "download": 283946336
+          "gid": "2019519843666831432",
+          "size": 331810000,
+          "download": 283778656
+        }
+      }
+    },
+    {
+      "buildId": "26603815",
+      "branch": "public",
+      "timeUpdated": 1794458897,
+      "firstSeen": 1794467355,
+      "manifests": {
+        "3285882": {
+          "gid": "9060247995104960605",
+          "size": 331636656,
+          "download": 283816304
         }
       }
     }
   ],
-  "_change_number": 42064426,
+  "_change_number": 42634719,
   "_missing_token": false,
-  "_sha": "78889575b5b4dc2dc138c30ac9b7df0a69f11833",
-  "_size": 9245,
+  "_sha": "3552fb7eee3a9eecffe1ac7948d945a1ad44cb3b",
+  "_size": 9708,
   "appid": "3285880",
   "common": {
     "associations": {
@@ -192,8 +197,9 @@
       "tchinese": "MONOMOON: 幻月迷蹤"
     },
     "osarch": "",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos",
     "primary_genre": "25",
     "releasestate": "released",
     "review_percentage": "98",
@@ -310,8 +316,8 @@
       "0": "1628",
       "1": "1664",
       "10": "21",
-      "11": "1698",
-      "12": "4726",
+      "11": "4726",
+      "12": "1698",
       "13": "5716",
       "14": "4305",
       "15": "1695",
@@ -400,7 +406,17 @@
     "installdir": "MONOMOON",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "MONOMOON.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "MONOMOON.app",
         "type": "default"
       }
     },
@@ -409,21 +425,36 @@
     "steamdecktouchscreen": "1"
   },
   "depots": {
-    "3285882": {
+    "3285881": {
+      "config": {
+        "oslist": "macos"
+      },
       "manifests": {
         "public": {
-          "download": "283946336",
-          "gid": "6308624288209652266",
-          "size": "332175544"
+          "download": "330181936",
+          "gid": "2772036678167078369",
+          "size": "487532696"
+        }
+      }
+    },
+    "3285882": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "284100032",
+          "gid": "7861393620084525287",
+          "size": "332358696"
         }
       }
     },
     "baselanguages": "arabic,brazilian,english,french,german,italian,japanese,koreana,latam,polish,russian,schinese,spanish,tchinese,turkish,ukrainian",
     "branches": {
       "public": {
-        "buildid": "27098399",
-        "timebuildupdated": "1796244611",
-        "timeupdated": "1796245974"
+        "buildid": "27648117",
+        "timebuildupdated": "1798108720",
+        "timeupdated": "1798111476"
       }
     },
     "nocommonredists": "1",

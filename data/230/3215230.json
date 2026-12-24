@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796968344,
+  "_lastChecked": 1798137870,
   "_history": [
     {
       "buildId": "24042206",
@@ -20,10 +20,10 @@
       }
     }
   ],
-  "_change_number": 41695979,
+  "_change_number": 42631706,
   "_missing_token": false,
-  "_sha": "d85ef3dacdffce7d0f6fe1bc3479334e6fdd3c1a",
-  "_size": 11874,
+  "_sha": "8962b11fde06f460ce4dd80ce8c9b9ca7422af6f",
+  "_size": 12553,
   "appid": "3215230",
   "common": {
     "associations": {
@@ -241,26 +241,26 @@
     "steam_release_date": "1765324930",
     "store_asset_mtime": "1796127019",
     "store_tags": {
-      "0": "5379",
-      "1": "1734",
-      "10": "3871",
-      "11": "4305",
-      "12": "4026",
-      "13": "4004",
-      "14": "6691",
-      "15": "21",
-      "16": "1678",
-      "17": "7250",
-      "18": "4726",
-      "19": "5350",
-      "2": "492",
-      "3": "4195",
-      "4": "4136",
-      "5": "1625",
-      "6": "3964",
-      "7": "4182",
-      "8": "1719",
-      "9": "19"
+      "0": "3877",
+      "1": "5379",
+      "10": "3798",
+      "11": "4195",
+      "12": "19",
+      "13": "1773",
+      "14": "5350",
+      "15": "5390",
+      "16": "4711",
+      "17": "3871",
+      "18": "4182",
+      "19": "7250",
+      "2": "1625",
+      "3": "3964",
+      "4": "1734",
+      "5": "4726",
+      "6": "4305",
+      "7": "4026",
+      "8": "3834",
+      "9": "4004"
     },
     "supported_languages": {
       "afrikaans": {
@@ -588,7 +588,13 @@
         "config": {
           "oslist": "macos"
         },
-        "executable": "SlimeyMacFull.app/Contents/MacOS/GoSlimeyGo"
+        "executable": "GoSlimeyGo.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "GoSlimeyGo.x86_64"
       }
     },
     "steamdecktouchscreen": "1"
@@ -618,6 +624,12 @@
         }
       }
     },
+    "3215233": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {}
+    },
     "branches": {
       "public": {
         "buildid": "24042206",
@@ -635,13 +647,36 @@
   "ufs": {
     "maxnumfiles": "6",
     "quota": "1000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Tembachab/GoSlimeyGo/",
+            "replace": "unity3d/Tembachab/GoSlimeyGo/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Tembachab/GoSlimeyGo/",
+            "replace": "unity.Tembachab.GoSlimeyGo/"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "Tembachab/GoSlimeyGo/",
         "pattern": "*.goo",
-        "platforms": {
-          "1": "Windows"
-        },
         "root": "WinAppDataLocalLow"
       }
     }
