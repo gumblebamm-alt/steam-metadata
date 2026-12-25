@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797220019,
+  "_lastChecked": 1798224207,
   "_history": [
     {
       "buildId": "20384267",
@@ -52,12 +52,30 @@
           "download": 2969898640
         }
       }
+    },
+    {
+      "buildId": "27671342",
+      "branch": "public",
+      "timeUpdated": 1798203098,
+      "firstSeen": 1798224207,
+      "manifests": {
+        "3011261": {
+          "gid": "7437559098446764288",
+          "size": 1782866382,
+          "download": 1204349328
+        },
+        "3011262": {
+          "gid": "7119756955059204533",
+          "size": 1778465719,
+          "download": 1220848976
+        }
+      }
     }
   ],
-  "_change_number": 42157818,
+  "_change_number": 42671192,
   "_missing_token": false,
-  "_sha": "abfb7b64aab829954ae1a776f4058d7fd5cd65c3",
-  "_size": 4693,
+  "_sha": "96f361df8289faa0654b2f404657357a4ac03cda",
+  "_size": 5766,
   "appid": "3011260",
   "common": {
     "aicontenttype": "1",
@@ -79,7 +97,6 @@
     "clienticon": "0c9ba0ac5fef1124bc1ea889438eda5a2e8de69e",
     "clienttga": "64dcf22a4a46379d4ddbfd407a000e599debb059",
     "community_hub_visible": "1",
-    "community_visible_stats": "1",
     "controllertagwizard": "1",
     "gameid": "3011260",
     "genres": {
@@ -150,8 +167,9 @@
     },
     "name": "beyond.frontiers",
     "osarch": "",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "28",
     "releasestate": "released",
     "review_percentage": "55",
@@ -195,15 +213,21 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "beyond.frontiers",
     "launch": {
       "0": {
         "config": {
           "oslist": "windows"
         },
-        "description": "beyond.frontiers",
+        "description": "Play beyond.frontiers",
         "description_loc": {
-          "english": "beyond.frontiers"
+          "english": "Play beyond.frontiers"
         },
         "executable": "BeyondFrontiers.exe",
         "type": "option1"
@@ -217,7 +241,29 @@
           "english": "Start Game Benchmark"
         },
         "executable": "benchmark.exe",
-        "type": "editor"
+        "type": "benchmark"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Play beyond.frontiers",
+        "description_loc": {
+          "english": "Play beyond.frontiers"
+        },
+        "executable": "beyondfrontiers",
+        "type": "default"
+      },
+      "3": {
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Start Game Benchmark",
+        "description_loc": {
+          "english": "Start Game Benchmark"
+        },
+        "executable": "benchmark",
+        "type": "benchmark"
       }
     }
   },
@@ -230,6 +276,9 @@
       "sharedinstall": "1"
     },
     "3011261": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "legacy": {
           "download": "647546080",
@@ -237,9 +286,21 @@
           "size": "1330964350"
         },
         "public": {
-          "download": "2969898640",
-          "gid": "7018260566001273864",
-          "size": "3538679524"
+          "download": "1204349328",
+          "gid": "7437559098446764288",
+          "size": "1782866382"
+        }
+      }
+    },
+    "3011262": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1220848976",
+          "gid": "7119756955059204533",
+          "size": "1778465719"
         }
       }
     },
@@ -251,9 +312,9 @@
         "timeupdated": "1760439457"
       },
       "public": {
-        "buildid": "27155307",
-        "timebuildupdated": "1796421202",
-        "timeupdated": "1796421238"
+        "buildid": "27671342",
+        "timebuildupdated": "1798203003",
+        "timeupdated": "1798203098"
       }
     },
     "privatebranches": "1"
@@ -264,8 +325,22 @@
     "publisher": "Duality Beyond Studios"
   },
   "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
     "maxnumfiles": "50",
     "quota": "512000",
+    "savefiles": {
+      "0": {
+        "path": "saves",
+        "pattern": "*.sav",
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "saves",
+        "pattern": "*.cfg",
+        "root": "gameinstall"
+      }
+    },
     "sync_while_suspended": "1"
   }
 }

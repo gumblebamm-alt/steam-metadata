@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793655963,
+  "_lastChecked": 1798224196,
   "_history": [
     {
       "buildId": "378087",
@@ -13,12 +13,43 @@
           "download": 5783143865
         }
       }
+    },
+    {
+      "buildId": "378087",
+      "branch": "classic",
+      "timeUpdated": 1410352777,
+      "firstSeen": 1798224196,
+      "manifests": {
+        "248971": {
+          "gid": "1916351825528910593",
+          "size": 130047833,
+          "download": 5783143865
+        }
+      }
+    },
+    {
+      "buildId": "27671945",
+      "branch": "public",
+      "timeUpdated": 1798210346,
+      "firstSeen": 1798224196,
+      "manifests": {
+        "248971": {
+          "gid": "1916351825528910593",
+          "size": 130047833,
+          "download": 5783143865
+        },
+        "248972": {
+          "gid": "8240208678074965874",
+          "size": 551439374,
+          "download": 294330496
+        }
+      }
     }
   ],
-  "_change_number": 40499867,
+  "_change_number": 42674187,
   "_missing_token": false,
-  "_sha": "e5c955dbe1c6ffa1e49d81546f93126cec3e82d5",
-  "_size": 5047,
+  "_sha": "4daae9f6d5b9fcaef3037035a7f0b834159f1ded",
+  "_size": 5983,
   "appid": "248970",
   "common": {
     "associations": {
@@ -112,8 +143,8 @@
       }
     },
     "steam_release_date": "1386106020",
-    "store_asset_mtime": "1478254347",
-    "store_screenshot": "ss_bc8452cbdfc3ccebc070423b97d6feffd8b055a6.jpg",
+    "store_asset_mtime": "1797954457",
+    "store_screenshot": "a892c51ea826b7d38bb1f9a600396703a1ea0716/ss_a892c51ea826b7d38bb1f9a600396703a1ea0716.jpg",
     "store_tags": {
       "0": "4036",
       "1": "19",
@@ -158,6 +189,12 @@
       "greek": {
         "supported": "true"
       },
+      "hebrew": {
+        "supported": "true"
+      },
+      "hindi": {
+        "supported": "true"
+      },
       "italian": {
         "supported": "true"
       },
@@ -167,13 +204,13 @@
       "koreana": {
         "supported": "true"
       },
+      "latvian": {
+        "supported": "true"
+      },
       "norwegian": {
         "supported": "true"
       },
       "polish": {
-        "supported": "true"
-      },
-      "portuguese": {
         "supported": "true"
       },
       "russian": {
@@ -196,6 +233,12 @@
       },
       "turkish": {
         "supported": "true"
+      },
+      "ukrainian": {
+        "supported": "true"
+      },
+      "vietnamese": {
+        "supported": "true"
       }
     },
     "type": "Game"
@@ -207,18 +250,32 @@
       "0": {
         "arguments": "fullscreen 1",
         "config": {
+          "betakey": "classic",
           "oslist": "windows"
         },
         "description": "Launch in Full-screen",
+        "description_loc": {
+          "english": "Launch in Full-screen"
+        },
         "executable": "launch.exe"
       },
       "1": {
         "arguments": "fullscreen 0",
         "config": {
+          "betakey": "classic",
           "oslist": "windows"
         },
         "description": "Launch in Window",
+        "description_loc": {
+          "english": "Launch in Window"
+        },
         "executable": "launch.exe"
+      },
+      "2": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "vector.exe"
       }
     }
   },
@@ -228,6 +285,11 @@
         "oslist": "windows"
       },
       "manifests": {
+        "classic": {
+          "download": "5783143865",
+          "gid": "1916351825528910593",
+          "size": "130047833"
+        },
         "public": {
           "download": "5783143865",
           "gid": "1916351825528910593",
@@ -240,13 +302,26 @@
       "config": {
         "oslist": "windows"
       },
-      "manifests": {}
+      "manifests": {
+        "public": {
+          "download": "294330496",
+          "gid": "8240208678074965874",
+          "size": "551439374"
+        }
+      }
     },
     "baselanguages": "english,german,french,italian,spanish,russian,portuguese,turkish",
     "branches": {
-      "public": {
+      "classic": {
         "buildid": "378087",
-        "timebuildupdated": "1410351890"
+        "description": "Classic version",
+        "timebuildupdated": "1410351890",
+        "timeupdated": "1410352777"
+      },
+      "public": {
+        "buildid": "27671945",
+        "timebuildupdated": "1798205721",
+        "timeupdated": "1798210346"
       }
     },
     "markdlcdepots": "1",

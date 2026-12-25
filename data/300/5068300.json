@@ -1,10 +1,34 @@
 {
-  "_lastChecked": 1797329153,
-  "_history": [],
-  "_change_number": 42231232,
-  "_missing_token": true,
-  "_sha": "9c3731a37d00948c5c6608058ee82af72392ac9a",
-  "_size": 3169,
+  "_lastChecked": 1798224223,
+  "_history": [
+    {
+      "buildId": "27673274",
+      "branch": "public",
+      "timeUpdated": 1798213915,
+      "firstSeen": 1798224223,
+      "manifests": {
+        "5068301": {
+          "gid": "3736499713980036869",
+          "size": 730670266,
+          "download": 355559568
+        },
+        "5068302": {
+          "gid": "8758018421527172875",
+          "size": 878372425,
+          "download": 419609040
+        },
+        "5068303": {
+          "gid": "7257457391827886327",
+          "size": 641636979,
+          "download": 321072896
+        }
+      }
+    }
+  ],
+  "_change_number": 42675406,
+  "_missing_token": false,
+  "_sha": "992dc30d58c77e2e5a04eacb69752063a112dd34",
+  "_size": 4588,
   "appid": "5068300",
   "common": {
     "aicontenttype": "1",
@@ -32,7 +56,6 @@
     "community_hub_visible": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5068300",
     "genres": {
       "0": "23",
@@ -104,10 +127,11 @@
     "name": "Quarter Mile",
     "noeulas": "1",
     "osarch": "64",
-    "osextended": "macosapplesilicon",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos,linux",
     "primary_genre": "9",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "e46af89caede5d4070742c21026693ca484b5e8e/capsule_231x87.jpg"
     },
@@ -139,5 +163,87 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Quarter Mile",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "quarter-mile.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Quarter Mile.app"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "quarter-mile"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5068301": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "355559568",
+          "gid": "3736499713980036869",
+          "size": "730670266"
+        }
+      }
+    },
+    "5068302": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "419609040",
+          "gid": "8758018421527172875",
+          "size": "878372425"
+        }
+      }
+    },
+    "5068303": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "321072896",
+          "gid": "7257457391827886327",
+          "size": "641636979"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27673274",
+        "timebuildupdated": "1798211950",
+        "timeupdated": "1798213915"
+      }
+    }
+  },
+  "extended": {
+    "developer": "nitzan.games LLC",
+    "homepage": "https://nitzan.games/steam",
+    "publisher": "nitzan.games LLC"
+  }
 }

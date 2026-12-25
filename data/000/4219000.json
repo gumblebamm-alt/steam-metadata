@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1798178303,
-  "_history": [],
-  "_change_number": 42654942,
-  "_missing_token": true,
-  "_sha": "50c04b5ce275681e7890e324aec401bfd3e86773",
-  "_size": 4589,
+  "_lastChecked": 1798224214,
+  "_history": [
+    {
+      "buildId": "27674413",
+      "branch": "public",
+      "timeUpdated": 1798217441,
+      "firstSeen": 1798224214,
+      "manifests": {
+        "4219001": {
+          "gid": "82557849881575407",
+          "size": 8064974271,
+          "download": 3790577840
+        }
+      }
+    }
+  ],
+  "_change_number": 42676854,
+  "_missing_token": false,
+  "_sha": "e46713dbb3945fd0c3ea3cc2407647934f6c5960",
+  "_size": 6460,
   "appid": "4219000",
   "common": {
     "aicontenttype": "1",
@@ -40,6 +54,7 @@
     },
     "clienticon": "ac22a56c8fd311ccf5487d4d2aafa15940c26463",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -50,7 +65,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4219000",
     "genres": {
       "0": "1",
@@ -138,10 +152,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "da217a69b85c27c84ebd5b83ee1d4c02f84b2ac6/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798206055",
     "store_asset_mtime": "1795761644",
     "store_tags": {
       "0": "3835",
@@ -223,5 +238,96 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "World without Time",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "World without Time.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65532",
+    "steamcontrollertemplateindex": "4",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4219001": {
+      "manifests": {
+        "public": {
+          "download": "3790577840",
+          "gid": "82557849881575407",
+          "size": "8064974271"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27674413",
+        "timebuildupdated": "1798217278",
+        "timeupdated": "1798217441"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Psyche Games",
+    "publisher": "Psyche Games"
+  },
+  "ufs": {
+    "maxnumfiles": "2000",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Psyche Games/World without Time",
+            "replace": ".config/unity3d/Psyche Games/World without Time"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      },
+      "1": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "Psyche Games/World without Time",
+            "replace": "unity.Psyche Games.World without Time"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Psyche Games/World without Time",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797220020,
+  "_lastChecked": 1798224208,
   "_history": [
     {
       "buildId": "27236886",
@@ -72,12 +72,30 @@
           "download": 1538438352
         }
       }
+    },
+    {
+      "buildId": "27667249",
+      "branch": "public",
+      "timeUpdated": 1798184752,
+      "firstSeen": 1798224208,
+      "manifests": {
+        "3123421": {
+          "gid": "2588400570995815453",
+          "size": 4439870559,
+          "download": 4138458832
+        },
+        "5654610": {
+          "gid": "5486362847742214022",
+          "size": 1827974791,
+          "download": 1538439584
+        }
+      }
     }
   ],
-  "_change_number": 42143623,
+  "_change_number": 42663883,
   "_missing_token": false,
-  "_sha": "1de9b2d738915c5f2534df5ecb07256584ea2837",
-  "_size": 6888,
+  "_sha": "3124d008ca0d6d2055f812a528e269757f70af6b",
+  "_size": 14560,
   "appid": "3123420",
   "common": {
     "aicontenttype": "1",
@@ -89,6 +107,10 @@
       "1": {
         "name": "KATOR Game Studio",
         "type": "publisher"
+      },
+      "2": {
+        "name": "Spacewander",
+        "type": "franchise"
       }
     },
     "category": {
@@ -214,11 +236,80 @@
     "oslist": "windows",
     "primary_genre": "23",
     "releasestate": "released",
-    "review_percentage": "93",
+    "review_percentage": "91",
     "review_score": "8",
     "small_capsule": {
       "english": "8ab5fac4b6574c20221bae3c442d356ca3af4d7e/capsule_231x87.jpg",
       "schinese": "5a80cb818be4d00cbc6ae14f3168b5af9f8f09b5/capsule_231x87_schinese.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "1",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      },
+      "test_timestamp": "1797253689",
+      "tested_build_id": "27320566",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "4": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      }
     },
     "steam_release_date": "1796729580",
     "store_asset_mtime": "1797047603",
@@ -272,22 +363,78 @@
     "installdir": "Spacewander-NavigatorProject",
     "launch": {
       "0": {
+        "arguments": "-dx11 -sm5",
         "config": {
           "oslist": "windows"
         },
-        "description": "Normal startup",
+        "description": "DX11 (Default, recommended)",
         "description_loc": {
-          "english": "Normal startup",
-          "schinese": "正常启动"
+          "brazilian": "DX11 (Padrão, recomendado)",
+          "bulgarian": "DX11 (По подразбиране, препоръчително)",
+          "czech": "DX11 (Výchozí, doporučeno)",
+          "danish": "DX11 (Standard, anbefalet)",
+          "dutch": "DX11 (Standaard, aanbevolen)",
+          "english": "DX11 (Default, recommended)",
+          "finnish": "DX11 (Oletus, suositeltu)",
+          "french": "DX11 (Par défaut, recommandé)",
+          "german": "DX11 (Standard, empfohlen)",
+          "greek": "DX11 (Προεπιλογή, συνιστάται)",
+          "hungarian": "DX11 (Alapértelmezett, ajánlott)",
+          "indonesian": "DX11 (Bawaan, disarankan)",
+          "italian": "DX11 (Predefinito, consigliato)",
+          "japanese": "DX11（デフォルト・推奨）",
+          "koreana": "DX11 (기본값, 권장)",
+          "latam": "DX11 (Predeterminado, recomendado)",
+          "malay": "DX11 (Lalai, disyorkan)",
+          "norwegian": "DX11 (Standard, anbefalt)",
+          "polish": "DX11 (Domyślny, zalecany)",
+          "portuguese": "DX11 (Predefinido, recomendado)",
+          "romanian": "DX11 (Implicit, recomandat)",
+          "russian": "DX11 (По умолчанию, рекомендуется)",
+          "schinese": "DX11（默认，推荐）",
+          "spanish": "DX11 (Predeterminado, recomendado)",
+          "swedish": "DX11 (Standard, rekommenderas)",
+          "tchinese": "DX11（預設，建議使用）",
+          "thai": "DX11 (ค่าเริ่มต้น แนะนำ)",
+          "turkish": "DX11 (Varsayılan, önerilen)",
+          "ukrainian": "DX11 (За замовчуванням, рекомендовано)",
+          "vietnamese": "DX11 (Mặc định, khuyên dùng)"
         },
         "executable": "NavigatorProject.exe"
       },
       "1": {
-        "arguments": "-dx11",
-        "description": "DX11 Compatible Launch",
+        "description": "DX12 — New experimental features. This version is less stable and may crash.",
         "description_loc": {
-          "english": "DX11 Compatible Launch",
-          "schinese": "DX11 兼容性启动"
+          "brazilian": "DX12 — Novos recursos experimentais. Esta versão é menos estável e o jogo pode fechar inesperadamente.",
+          "bulgarian": "DX12 — Нови експериментални функции. Тази версия е по-нестабилна и играта може да се срине.",
+          "czech": "DX12 — Nové experimentální funkce. Tato verze je méně stabilní a hra může spadnout.",
+          "danish": "DX12 — Nye eksperimentelle funktioner. Denne version er mindre stabil og kan gå ned.",
+          "dutch": "DX12 — Nieuwe experimentele functies. Deze versie is minder stabiel en kan crashen.",
+          "english": "DX12 — New experimental features. This version is less stable and may crash.",
+          "finnish": "DX12 — Uusia kokeellisia ominaisuuksia. Tämä versio on epävakaampi ja peli saattaa kaatua.",
+          "french": "DX12 — Nouvelles fonctionnalités expérimentales. Cette version est moins stable et risque de planter.",
+          "german": "DX12 — Neue experimentelle Funktionen. Diese Version ist weniger stabil und kann abstürzen.",
+          "greek": "DX12 — Νέες πειραματικές λειτουργίες. Η τρέχουσα έκδοση είναι λιγότερο σταθερή και το παιχνίδι μπορεί να κλείσει απρόσμενα.",
+          "hungarian": "DX12 — Új kísérleti funkciók. Ez a verzió kevésbé stabil, a játék összeomolhat.",
+          "indonesian": "DX12 — Fitur eksperimental baru. Versi ini kurang stabil dan game bisa tertutup tiba-tiba.",
+          "italian": "DX12 — Nuove funzioni sperimentali. Questa versione è meno stabile e può chiudersi improvvisamente.",
+          "japanese": "DX12（実験的な新機能を搭載。現バージョンでは動作が不安定で、ゲームが強制終了する場合があります。）",
+          "koreana": "DX12 — 새로운 실험적 기능이 포함되어 있습니다. 현재 버전은 안정성이 낮아 게임이 갑자기 종료될 수 있습니다.",
+          "latam": "DX12 — Nuevas funciones experimentales. Esta versión es menos estable y el juego puede cerrarse de forma inesperada.",
+          "malay": "DX12 — Ciri percubaan baharu. Versi ini kurang stabil dan permainan mungkin tertutup secara tiba-tiba.",
+          "norwegian": "DX12 — Nye eksperimentelle funksjoner. Denne versjonen er mindre stabil og kan krasje.",
+          "polish": "DX12 — Nowe funkcje eksperymentalne. Ta wersja jest mniej stabilna i gra może się niespodziewanie zamknąć.",
+          "portuguese": "DX12 — Novas funcionalidades experimentais. Esta versão é menos estável e o jogo pode encerrar inesperadamente.",
+          "romanian": "DX12 — Funcții experimentale noi. Versiunea actuală este mai puțin stabilă și jocul se poate închide brusc.",
+          "russian": "DX12 — Новые экспериментальные функции. Текущая версия менее стабильна, возможны вылеты.",
+          "schinese": "DX12（实验性功能，有一些新的特性，但是当前版本稳定性较差，可能导致闪退）",
+          "spanish": "DX12 — Nuevas funciones experimentales. Esta versión es menos estable y puede cerrarse inesperadamente.",
+          "swedish": "DX12 — Nya experimentella funktioner. Den här versionen är mindre stabil och kan krascha.",
+          "tchinese": "DX12（包含多項實驗性新功能，目前版本穩定性較差，可能導致遊戲閃退）",
+          "thai": "DX12 — ฟีเจอร์ใหม่ขั้นทดลอง เวอร์ชันนี้ยังไม่เสถียรและเกมอาจปิดตัวลงกะทันหัน",
+          "turkish": "DX12 — Yeni deneysel özellikler. Bu sürüm daha az kararlı ve oyun çökebilir.",
+          "ukrainian": "DX12 — Нові експериментальні функції. Ця версія менш стабільна, можливі вильоти.",
+          "vietnamese": "DX12 — Các tính năng thử nghiệm mới. Phiên bản hiện tại kém ổn định và trò chơi có thể thoát đột ngột."
         },
         "executable": "NavigatorProject.exe"
       },
@@ -324,9 +471,9 @@
     "3123421": {
       "manifests": {
         "public": {
-          "download": "5275288576",
-          "gid": "3102841660689799685",
-          "size": "5578941052"
+          "download": "4138458832",
+          "gid": "2588400570995815453",
+          "size": "4439870559"
         }
       }
     },
@@ -334,18 +481,18 @@
       "dlcappid": "5654610",
       "manifests": {
         "public": {
-          "download": "1538438352",
-          "gid": "584669034655849386",
-          "size": "1827970664"
+          "download": "1538439584",
+          "gid": "5486362847742214022",
+          "size": "1827974791"
         }
       }
     },
     "baselanguages": "english,schinese",
     "branches": {
       "public": {
-        "buildid": "27342615",
-        "timebuildupdated": "1797089172",
-        "timeupdated": "1797089172"
+        "buildid": "27667249",
+        "timebuildupdated": "1798184752",
+        "timeupdated": "1798184752"
       }
     }
   },

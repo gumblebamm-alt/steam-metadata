@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797571218,
-  "_history": [],
-  "_change_number": 42378310,
-  "_missing_token": true,
-  "_sha": "820af0531fb0868541ea60108a9c221f5ee3eb45",
-  "_size": 3536,
+  "_lastChecked": 1798224219,
+  "_history": [
+    {
+      "buildId": "27559838",
+      "branch": "public",
+      "timeUpdated": 1797822171,
+      "firstSeen": 1798224219,
+      "manifests": {
+        "4832891": {
+          "gid": "5699881540447544929",
+          "size": 387210936,
+          "download": 287250096
+        },
+        "4832892": {
+          "gid": "8395658556899188785",
+          "size": 450778382,
+          "download": 306423168
+        }
+      }
+    }
+  ],
+  "_change_number": 42675189,
+  "_missing_token": false,
+  "_sha": "3f81f70f6ce95bdb32052cc2ff7cf2e9b56a4fa2",
+  "_size": 5045,
   "appid": "4832890",
   "common": {
     "aicontenttype": "1",
@@ -25,6 +44,7 @@
     },
     "clienticon": "772f82028b34adcfd05592907698988c1e0b4734",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "5"
     },
@@ -41,7 +61,6 @@
         "version": "1"
       }
     },
-    "exfgls": "8",
     "gameid": "4832890",
     "genres": {
       "0": "4",
@@ -122,11 +141,12 @@
     "osextended": "macos64,macosapplesilicon,macosnotarized",
     "oslist": "windows,macos",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "10f7eef7323bf39020d91775ea50a26c473f10b7/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1797181559",
+    "steam_release_date": "1798209031",
+    "store_asset_mtime": "1798213339",
     "store_tags": {
       "0": "1100688",
       "1": "10235",
@@ -161,5 +181,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "A Healer's Almanac",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "HealersAlmanac.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "HealersAlmanac.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4832891": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "287250096",
+          "gid": "5699881540447544929",
+          "size": "387210936"
+        }
+      }
+    },
+    "4832892": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "306423168",
+          "gid": "8395658556899188785",
+          "size": "450778382"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27559838",
+        "timebuildupdated": "1797817234",
+        "timeupdated": "1797822171"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "PINEROOST STUDIO LLC",
+    "homepage": "https://healersalmanac.pineroost.com/",
+    "publisher": "PINEROOST STUDIO LLC"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "1073741824",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/A Healer's Almanac/profiles/{64BitSteamID}",
+        "pattern": "*",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }
