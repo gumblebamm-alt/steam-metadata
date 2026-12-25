@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797787248,
-  "_history": [],
-  "_change_number": 42455303,
-  "_missing_token": true,
-  "_sha": "94da62c46442f43f5afc4d036120c8fb44726316",
-  "_size": 8117,
+  "_lastChecked": 1798178306,
+  "_history": [
+    {
+      "buildId": "27662190",
+      "branch": "public",
+      "timeUpdated": 1798160384,
+      "firstSeen": 1798178306,
+      "manifests": {
+        "4644551": {
+          "gid": "6264578784416887598",
+          "size": 141025228,
+          "download": 57579360
+        },
+        "4644552": {
+          "gid": "1272366977837196805",
+          "size": 194649091,
+          "download": 78664528
+        }
+      }
+    }
+  ],
+  "_change_number": 42656311,
+  "_missing_token": false,
+  "_sha": "b726e91f6cf5cb17742acebd4ca33890598a015f",
+  "_size": 9751,
   "appid": "4644550",
   "common": {
     "associations": {
@@ -29,8 +48,8 @@
     "clienticns": "00cece4146cd42ee63d8588f08d1ce6e7e7aad7f",
     "clienticon": "00cece4146cd42ee63d8588f08d1ce6e7e7aad7f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4644550",
     "genres": {
       "0": "23",
@@ -116,14 +135,15 @@
     "osextended": "",
     "oslist": "windows,macos",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "7dbde99b6b5178d83ca75a9108e84d77e6eb1432/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798160809",
     "store_asset_mtime": "1796971136",
     "store_tags": {
-      "0": "1770",
-      "1": "1664",
+      "0": "1664",
+      "1": "1770",
       "10": "9",
       "11": "1654",
       "12": "32322",
@@ -456,5 +476,89 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Treug Dispute Tabletop Interpretation",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "treug.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "treug.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4644551": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "57579360",
+          "gid": "6264578784416887598",
+          "size": "141025228"
+        }
+      }
+    },
+    "4644552": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "78664528",
+          "gid": "1272366977837196805",
+          "size": "194649091"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27662190",
+        "timebuildupdated": "1798160365",
+        "timeupdated": "1798160384"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "RW-332",
+    "publisher": "RW-332"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "godot/app_userdata/Treug Dispute- Tabletop Interpretation",
+        "pattern": "*.json",
+        "root": "LinuxXdgDataHome"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Treug Dispute- Tabletop Interpretation",
+        "pattern": "*.json",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Treug Dispute- Tabletop Interpretation",
+        "pattern": "*.json",
+        "root": "MacAppSupport"
+      }
+    }
+  }
 }

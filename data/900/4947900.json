@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793556016,
+  "_lastChecked": 1798178309,
   "_history": [
     {
       "buildId": "25295627",
@@ -53,12 +53,25 @@
         }
       },
       "_source": "hubcap"
+    },
+    {
+      "buildId": "27497046",
+      "branch": "public",
+      "timeUpdated": 1797578272,
+      "firstSeen": 1798178309,
+      "manifests": {
+        "4947902": {
+          "gid": "3801167625063897752",
+          "size": 123768756,
+          "download": 49208400
+        }
+      }
     }
   ],
-  "_change_number": 40483423,
+  "_change_number": 42661683,
   "_missing_token": false,
-  "_sha": "1a5cb60d6ac3b084761c8e04ac52b8275548da02",
-  "_size": 4498,
+  "_sha": "9eff7e21bd785d28d714c9499f28c2f4776133c0",
+  "_size": 7118,
   "appid": "4947900",
   "common": {
     "aicontenttype": "1",
@@ -86,7 +99,7 @@
         "id": "4947900_eula_0",
         "name": "Augmented Yut EULA",
         "url": "https://store.steampowered.com//eula/4947900_eula_0",
-        "version": "2"
+        "version": "3"
       }
     },
     "gameid": "4947900",
@@ -172,14 +185,99 @@
     "oslist": "windows",
     "primary_genre": "4",
     "releasestate": "released",
-    "review_percentage": "94",
+    "review_percentage": "92",
     "review_score": "8",
     "small_capsule": {
       "english": "65f1e05a247f83d0791b3899f13812985dd33497/capsule_231x87.jpg",
       "koreana": "90ec9c65a0caa3d4eba2cdd578172b5a5fe48f7a/capsule_231x87_koreana.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-3RC",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DisplayOutputHasNonblockingIssues"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DisplayOutputHasNonblockingIssues"
+        }
+      },
+      "test_timestamp": "1795206150",
+      "tested_build_id": "26756363",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "3": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DisplayOutputHasNonblockingIssues"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "5": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
     "steam_release_date": "1789796396",
-    "store_asset_mtime": "1789350961",
+    "store_asset_mtime": "1798177349",
     "store_tags": {
       "0": "597",
       "1": "1770",
@@ -212,6 +310,13 @@
     }
   },
   "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
     "4947902": {
       "config": {
         "osarch": "64",
@@ -219,20 +324,21 @@
       },
       "manifests": {
         "public": {
-          "download": "44652560",
-          "gid": "6238133032207854288",
-          "size": "125226760"
+          "download": "49208400",
+          "gid": "3801167625063897752",
+          "size": "123768756"
         }
       }
     },
     "baselanguages": "english,koreana",
     "branches": {
       "public": {
-        "buildid": "26321343",
-        "timebuildupdated": "1793357954",
-        "timeupdated": "1793357979"
+        "buildid": "27497046",
+        "timebuildupdated": "1797577521",
+        "timeupdated": "1797578272"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "Ausuruk Games",

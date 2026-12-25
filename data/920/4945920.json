@@ -1,10 +1,67 @@
 {
-  "_lastChecked": 1797921797,
-  "_history": [],
-  "_change_number": 42531267,
-  "_missing_token": true,
-  "_sha": "c36e0bcfd9929f2296ce5fe726c939a74c7bf91f",
-  "_size": 4335,
+  "_lastChecked": 1798178309,
+  "_history": [
+    {
+      "buildId": "27661809",
+      "branch": "beta",
+      "timeUpdated": 1798158711,
+      "firstSeen": 1798178309,
+      "manifests": {
+        "4945921": {
+          "gid": "7121379627632212144",
+          "size": 25782185,
+          "download": 25483072
+        },
+        "4945922": {
+          "gid": "8235550176820955089",
+          "size": 161672654,
+          "download": 74101344
+        },
+        "4945923": {
+          "gid": "1872935952540669688",
+          "size": 114636555,
+          "download": 46094624
+        },
+        "4945924": {
+          "gid": "8071357440882125151",
+          "size": 107479489,
+          "download": 42676608
+        }
+      }
+    },
+    {
+      "buildId": "27661809",
+      "branch": "public",
+      "timeUpdated": 1798160394,
+      "firstSeen": 1798178309,
+      "manifests": {
+        "4945921": {
+          "gid": "7121379627632212144",
+          "size": 25782185,
+          "download": 25483072
+        },
+        "4945922": {
+          "gid": "8235550176820955089",
+          "size": 161672654,
+          "download": 74101344
+        },
+        "4945923": {
+          "gid": "1872935952540669688",
+          "size": 114636555,
+          "download": 46094624
+        },
+        "4945924": {
+          "gid": "8071357440882125151",
+          "size": 107479489,
+          "download": 42676608
+        }
+      }
+    }
+  ],
+  "_change_number": 42659681,
+  "_missing_token": false,
+  "_sha": "48a3399f6e3ad9cb0f7be9464ae8b6d9b0b1ca62",
+  "_size": 7311,
   "appid": "4945920",
   "common": {
     "associations": {
@@ -51,9 +108,9 @@
     },
     "clienticon": "7d7849cba38358626bcd9173ed86e4e1b0fcd30f",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4945920",
     "genres": {
       "0": "4",
@@ -126,10 +183,11 @@
     "osextended": "macosapplesilicon,macosnotarized",
     "oslist": "windows,macos,linux",
     "primary_genre": "28",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "0d9765e49e9b817006ab2470e7c49db56c02144d/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798170881",
     "store_asset_mtime": "1796324934",
     "store_tags": {
       "0": "3810",
@@ -201,5 +259,154 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "VIZZA",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "vizza.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "vizza.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "vizza.bin.sh",
+        "type": "default"
+      },
+      "3": {
+        "arguments": "-rendering-backend=vulkan",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Play VIZZA (Vulkan)",
+        "description_loc": {
+          "english": "Play VIZZA (Vulkan)"
+        },
+        "executable": "vizza.exe"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "13",
+    "steamdecktouchscreen": "4",
+    "steaminputmanifestpath": "resources/steam_input_manifest.vdf"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4945921": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows,linux"
+      },
+      "manifests": {
+        "beta": {
+          "download": "25483072",
+          "gid": "7121379627632212144",
+          "size": "25782185"
+        },
+        "public": {
+          "download": "25483072",
+          "gid": "7121379627632212144",
+          "size": "25782185"
+        }
+      }
+    },
+    "4945922": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "beta": {
+          "download": "74101344",
+          "gid": "8235550176820955089",
+          "size": "161672654"
+        },
+        "public": {
+          "download": "74101344",
+          "gid": "8235550176820955089",
+          "size": "161672654"
+        }
+      }
+    },
+    "4945923": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "beta": {
+          "download": "46094624",
+          "gid": "1872935952540669688",
+          "size": "114636555"
+        },
+        "public": {
+          "download": "46094624",
+          "gid": "1872935952540669688",
+          "size": "114636555"
+        }
+      }
+    },
+    "4945924": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "beta": {
+          "download": "42676608",
+          "gid": "8071357440882125151",
+          "size": "107479489"
+        },
+        "public": {
+          "download": "42676608",
+          "gid": "8071357440882125151",
+          "size": "107479489"
+        }
+      }
+    },
+    "baselanguages": "brazilian,english",
+    "branches": {
+      "beta": {
+        "buildid": "27661809",
+        "description": "A branch for beta builds",
+        "timebuildupdated": "1798158711",
+        "timeupdated": "1798158711"
+      },
+      "public": {
+        "buildid": "27661809",
+        "timebuildupdated": "1798158711",
+        "timeupdated": "1798160394"
+      }
+    },
+    "workshopdepot": "4945920"
+  },
+  "extended": {
+    "developer": "Isabella Basso",
+    "homepage": "https://vizza.page",
+    "publisher": "Zelda Hessler"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "268435456",
+    "sync_while_suspended": "1"
+  }
 }
