@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797455007,
-  "_history": [],
-  "_change_number": 41951955,
-  "_missing_token": true,
-  "_sha": "075db5305f220f59d10fa9169c162c89431b3b72",
-  "_size": 3151,
+  "_lastChecked": 1798264297,
+  "_history": [
+    {
+      "buildId": "27468049",
+      "branch": "public",
+      "timeUpdated": 1798259769,
+      "firstSeen": 1798264297,
+      "manifests": {
+        "4074241": {
+          "gid": "388722433935957420",
+          "size": 2114315238,
+          "download": 482187120
+        }
+      }
+    }
+  ],
+  "_change_number": 42691705,
+  "_missing_token": false,
+  "_sha": "2706b3994c3febfc565732a17124d57d10d7f9a8",
+  "_size": 5547,
   "appid": "4074240",
   "common": {
     "associations": {
@@ -33,9 +47,9 @@
     },
     "clienticon": "0cb083009c851609891598d88e8000e6bca906ca",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "partial",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4074240",
     "genres": {
       "0": "1",
@@ -108,10 +122,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "8502ca48618133e89d763fc693ddcc926e56e3e4/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798257599",
     "store_asset_mtime": "1796655248",
     "store_tags": {
       "0": "19",
@@ -140,5 +155,109 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Combosmith",
+    "launch": {
+      "0": {
+        "arguments": "--rendering-driver vulkan",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Vulkan Rendering Api",
+        "description_loc": {
+          "english": "Vulkan Rendering Api"
+        },
+        "executable": "ComboSmith.exe",
+        "type": "option1"
+      },
+      "1": {
+        "arguments": "--rendering-driver vulkan",
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Vulkan Rendering Api",
+        "description_loc": {
+          "english": "Vulkan Rendering Api"
+        },
+        "executable": "ComboSmith.x86_64",
+        "type": "option1"
+      },
+      "2": {
+        "arguments": "--rendering-driver d3d12",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Direct3D 12 Rendering api",
+        "description_loc": {
+          "english": "Direct3D 12 Rendering api"
+        },
+        "executable": "ComboSmith.exe",
+        "type": "option2"
+      },
+      "3": {
+        "arguments": "--rendering-driver opengl3",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "OpenGL Rendering api",
+        "description_loc": {
+          "english": "OpenGL Rendering api"
+        },
+        "executable": "ComboSmith.exe",
+        "type": "option3"
+      },
+      "4": {
+        "arguments": "--rendering-driver d3d12",
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Direct3D 12 Rendering api",
+        "description_loc": {
+          "english": "Direct3D 12 Rendering api"
+        },
+        "executable": "ComboSmith.x86_64",
+        "type": "option2"
+      },
+      "5": {
+        "arguments": "--rendering-driver opengl3",
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "OpenGL Rendering api",
+        "description_loc": {
+          "english": "OpenGL Rendering api"
+        },
+        "executable": "ComboSmith.x86_64",
+        "type": "option3"
+      }
+    },
+    "uselaunchcommandline": "1"
+  },
+  "depots": {
+    "4074241": {
+      "manifests": {
+        "public": {
+          "download": "482187120",
+          "gid": "388722433935957420",
+          "size": "2114315238"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27468049",
+        "timebuildupdated": "1797498944",
+        "timeupdated": "1798259769"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1",
+    "workshopdepot": "4074240"
+  },
+  "extended": {
+    "deckresolutionoverride": "1920x1080",
+    "developer": "Ryat in the Hood",
+    "publisher": "ReplayStudios"
+  }
 }

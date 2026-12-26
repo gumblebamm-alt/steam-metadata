@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1797220026,
-  "_history": [],
-  "_change_number": 42183500,
-  "_missing_token": true,
-  "_sha": "749faed3ca4657acd8be2921e9173dd4f28d6f42",
-  "_size": 3195,
+  "_lastChecked": 1798264295,
+  "_history": [
+    {
+      "buildId": "27540387",
+      "branch": "public",
+      "timeUpdated": 1797729835,
+      "firstSeen": 1798264295,
+      "manifests": {
+        "3754311": {
+          "gid": "8020020053828515681",
+          "size": 2076621156,
+          "download": 1417151632
+        },
+        "3754312": {
+          "gid": "2679381348109192384",
+          "size": 2038876044,
+          "download": 1373810480
+        }
+      }
+    }
+  ],
+  "_change_number": 42680948,
+  "_missing_token": false,
+  "_sha": "0035d9a78d4ac7c4f8f4346a0b0732b7b5031d69",
+  "_size": 4794,
   "appid": "3754310",
   "common": {
     "associations": {
@@ -27,6 +46,7 @@
     },
     "clienticon": "b012445c5953395ade780da37b292df240e1cefe",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -37,7 +57,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3754310",
     "genres": {
       "0": "25"
@@ -107,10 +126,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "1b06d8ab7dbe182b8dc7a6e755a100707216c24a/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798227813",
     "store_asset_mtime": "1797215491",
     "store_tags": {
       "0": "1667",
@@ -143,5 +163,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Cave Crawler 2",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Vulkan",
+        "description_loc": {
+          "english": "Vulkan"
+        },
+        "executable": "cave_crawler_2.exe",
+        "type": "option1"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Cave Crawler 2",
+        "description_loc": {
+          "english": "Cave Crawler 2"
+        },
+        "executable": "Cave_Crawler_2.x86_64",
+        "type": "default"
+      },
+      "3": {
+        "arguments": "--rendering-driver d3d12",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "DirectX 12",
+        "description_loc": {
+          "english": "DirectX 12"
+        },
+        "executable": "cave_crawler_2.exe",
+        "type": "option2"
+      }
+    }
+  },
+  "depots": {
+    "3754311": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "1417151632",
+          "gid": "8020020053828515681",
+          "size": "2076621156"
+        }
+      }
+    },
+    "3754312": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "1373810480",
+          "gid": "2679381348109192384",
+          "size": "2038876044"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27540387",
+        "timebuildupdated": "1797729638",
+        "timeupdated": "1797729835"
+      }
+    },
+    "nocommonredists": "1",
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "Technomancy Studios",
+    "publisher": "Technomancy Studios"
+  }
 }
