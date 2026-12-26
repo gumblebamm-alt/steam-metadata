@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1798264300,
-  "_history": [],
-  "_change_number": 42692790,
-  "_missing_token": true,
-  "_sha": "7b8066633d2b3e5fba20e35be85c12d331340bc5",
-  "_size": 3640,
+  "_lastChecked": 1798306863,
+  "_history": [
+    {
+      "buildId": "27681230",
+      "branch": "public",
+      "timeUpdated": 1798246704,
+      "firstSeen": 1798306863,
+      "manifests": {
+        "4775511": {
+          "gid": "5656261759380932554",
+          "size": 407030063,
+          "download": 177730336
+        },
+        "4775512": {
+          "gid": "4063119733138268443",
+          "size": 319709802,
+          "download": 143898144
+        }
+      }
+    }
+  ],
+  "_change_number": 42705376,
+  "_missing_token": false,
+  "_sha": "5f0853b5946187d68734b510e7077fa9507ab405",
+  "_size": 4547,
   "appid": "4775510",
   "common": {
     "associations": {
@@ -30,9 +49,9 @@
     },
     "clienticon": "eca2cb185b3e9de50f8ed1c202f584ebefd575e2",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4775510",
     "genres": {
       "0": "4",
@@ -99,13 +118,14 @@
         }
       }
     },
+    "market_presence": "1",
     "name": "Phemx",
     "osarch": "",
     "oscpu": "",
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b6f310ebf9adc502a86a631cb76fd6e318e146d5/capsule_231x87.jpg"
     },
@@ -175,5 +195,58 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Phemx",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Phemx.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "Phemx"
+      }
+    }
+  },
+  "depots": {
+    "4775511": {
+      "manifests": {
+        "public": {
+          "download": "177730336",
+          "gid": "5656261759380932554",
+          "size": "407030063"
+        }
+      }
+    },
+    "4775512": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "143898144",
+          "gid": "4063119733138268443",
+          "size": "319709802"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27681230",
+        "timebuildupdated": "1798246703",
+        "timeupdated": "1798246704"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "LGV",
+    "isfreeapp": "1",
+    "publisher": "LGV"
+  }
 }

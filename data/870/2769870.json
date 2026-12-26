@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1797220017,
-  "_history": [],
-  "_change_number": 42183576,
-  "_missing_token": true,
-  "_sha": "60da57b8a2873b825b7befffd266682c093f8c36",
-  "_size": 4759,
+  "_lastChecked": 1798306854,
+  "_history": [
+    {
+      "buildId": "26617625",
+      "branch": "development",
+      "timeUpdated": 1794488025,
+      "firstSeen": 1798306854,
+      "manifests": {
+        "2769871": {
+          "gid": "2453018328214491723",
+          "size": 936502979,
+          "download": 659503424
+        }
+      }
+    },
+    {
+      "buildId": "26617625",
+      "branch": "public",
+      "timeUpdated": 1797379816,
+      "firstSeen": 1798306854,
+      "manifests": {
+        "2769871": {
+          "gid": "2453018328214491723",
+          "size": 936502979,
+          "download": 659503424
+        }
+      }
+    }
+  ],
+  "_change_number": 42702817,
+  "_missing_token": false,
+  "_sha": "55625b6be2552f5d8e3232207f1ac13e6b6424f3",
+  "_size": 6540,
   "appid": "2769870",
   "common": {
     "associations": {
@@ -50,6 +77,7 @@
     "clienticon": "7ded2f7f20c5abc53b52e234f3e3df2abf225574",
     "clienttga": "a9f7b86cb85b5f895762e2c12f59389e6bd63ec2",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "5"
@@ -60,7 +88,6 @@
     },
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "2769870",
     "genres": {
       "0": "1",
@@ -134,11 +161,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "d71b6715c2817664b270e77b1a612269f58f8fcd/capsule_231x87.jpg"
     },
     "steam_deck_blog_url": "https://steamcommunity.com/app/2769870?snr=2_9_100000_",
+    "steam_release_date": "1798274201",
     "store_asset_mtime": "1793940458",
     "store_tags": {
       "0": "19",
@@ -228,5 +256,93 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "PinchNRoll",
+    "launch": {
+      "0": {
+        "executable": "PinchNRoll.exe"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamcontrollertemplateindex": "4",
+    "steamcontrollertouchtemplateindex": "9",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "2769871": {
+      "manifests": {
+        "development": {
+          "download": "659503424",
+          "gid": "2453018328214491723",
+          "size": "936502979"
+        },
+        "public": {
+          "download": "659503424",
+          "gid": "2453018328214491723",
+          "size": "936502979"
+        }
+      }
+    },
+    "branches": {
+      "development": {
+        "buildid": "26617625",
+        "description": "Dev Brunch",
+        "timebuildupdated": "1794488025",
+        "timeupdated": "1794488025"
+      },
+      "public": {
+        "buildid": "26617625",
+        "timebuildupdated": "1794488025",
+        "timeupdated": "1797379816"
+      }
+    }
+  },
+  "extended": {
+    "developer": "Flucky Antics",
+    "publisher": "Flucky Antics"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "Windows",
+        "oscompare": "=",
+        "root": "gameinstall",
+        "useinstead": "gameinstall"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "PinchNRoll/Saved/SaveGames",
+        "pattern": "Slot_1.sav",
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "PinchNRoll/Saved/SaveGames",
+        "pattern": "SteamStats.sav",
+        "root": "gameinstall"
+      },
+      "2": {
+        "path": "PinchNRoll/Saved/SaveGames",
+        "pattern": "Prefs.sav",
+        "root": "gameinstall"
+      }
+    }
+  }
 }

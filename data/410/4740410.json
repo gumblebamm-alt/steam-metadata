@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1798264300,
-  "_history": [],
-  "_change_number": 42408220,
-  "_missing_token": true,
-  "_sha": "89ace1aac6ba34092c33cc8c1ac10ac6900d6105",
-  "_size": 3336,
+  "_lastChecked": 1798306863,
+  "_history": [
+    {
+      "buildId": "27512087",
+      "branch": "public",
+      "timeUpdated": 1797617047,
+      "firstSeen": 1798306863,
+      "manifests": {
+        "4740411": {
+          "gid": "4982704348595133236",
+          "size": 1068044094,
+          "download": 272744688
+        },
+        "4740412": {
+          "gid": "8401806231730879977",
+          "size": 1082653166,
+          "download": 282019744
+        }
+      }
+    }
+  ],
+  "_change_number": 42703818,
+  "_missing_token": false,
+  "_sha": "5463aa53dda733f3592db3663cac0f1a20548fcb",
+  "_size": 4577,
   "appid": "4740410",
   "common": {
     "associations": {
@@ -24,8 +43,8 @@
     },
     "clienticon": "e4aedbb42c64be9fc93bbf2448e3c997fd9a2185",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4740410",
     "genres": {
       "0": "4",
@@ -100,7 +119,7 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "130588cb30598207d99852e317e73119dd66ee72/capsule_231x87.jpg"
     },
@@ -155,5 +174,75 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      }
+    },
+    "installdir": "A Game About Clicking A Rock",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "YoinkIdleGame.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "YoinkIdleGame.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4740411": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "272744688",
+          "gid": "4982704348595133236",
+          "size": "1068044094"
+        }
+      }
+    },
+    "4740412": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "282019744",
+          "gid": "8401806231730879977",
+          "size": "1082653166"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27512087",
+        "timebuildupdated": "1797616978",
+        "timeupdated": "1797617047"
+      }
+    }
+  },
+  "extended": {
+    "developer": "SleeplessDogStudio",
+    "publisher": "SleeplessDogStudio"
+  }
 }
