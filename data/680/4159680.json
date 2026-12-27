@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1797220031,
+  "_lastChecked": 1798394683,
   "_history": [
+    {
+      "buildId": "27550718",
+      "branch": "public",
+      "timeUpdated": 1797844033,
+      "firstSeen": 1798394683,
+      "manifests": {
+        "4159681": {
+          "gid": "2731316357688370046",
+          "size": 876064574,
+          "download": 665747472
+        },
+        "4159682": {
+          "gid": "3565849629876962538",
+          "size": 1063066574,
+          "download": 708652128
+        }
+      }
+    },
     {
       "buildId": "27098076",
       "branch": "public",
@@ -72,30 +90,12 @@
           "download": 1111046816
         }
       }
-    },
-    {
-      "buildId": "26089096",
-      "branch": "public",
-      "timeUpdated": 1792529283,
-      "firstSeen": 1792558078,
-      "manifests": {
-        "4159681": {
-          "gid": "7659096551708523732",
-          "size": 1292931341,
-          "download": 1022299296
-        },
-        "4159682": {
-          "gid": "5221278207101640897",
-          "size": 1486796237,
-          "download": 1065287600
-        }
-      }
     }
   ],
-  "_change_number": 42072836,
+  "_change_number": 42687058,
   "_missing_token": false,
-  "_sha": "41331c112317edd0c030c437938b0e3ce6c49611",
-  "_size": 9544,
+  "_sha": "2a68403a4d008621919789a39354d4ab2f80f218",
+  "_size": 10142,
   "appid": "4159680",
   "common": {
     "aicontenttype": "1",
@@ -261,13 +261,13 @@
       "english": "1ac267c94cb8e7ad153e48979277100dbc76c436/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "1",
+      "category": "3",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "1",
-        "primary_player_is_controller_slot_0": "1",
-        "recommended_runtime": "proton-11.0-3RC",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
@@ -275,29 +275,49 @@
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "1",
+        "small_text": "0",
         "supported_input": "other"
       },
-      "steam_machine_compatibility": "1",
+      "steam_machine_compatibility": "3",
       "steam_machine_tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
         }
       },
-      "steamos_compatibility": "1",
+      "steamos_compatibility": "2",
       "steamos_tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
         }
       },
-      "test_timestamp": "1795461894",
-      "tested_build_id": "26651748",
+      "test_timestamp": "1796922473",
+      "tested_build_id": "27146118",
       "tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
@@ -466,9 +486,9 @@
       },
       "manifests": {
         "public": {
-          "download": "1328813904",
-          "gid": "8617825831949268669",
-          "size": "1639955547"
+          "download": "665747472",
+          "gid": "2731316357688370046",
+          "size": "876064574"
         }
       }
     },
@@ -479,18 +499,18 @@
       },
       "manifests": {
         "public": {
-          "download": "1370346304",
-          "gid": "8756863753346062876",
-          "size": "1824276832"
+          "download": "708652128",
+          "gid": "3565849629876962538",
+          "size": "1063066574"
         }
       }
     },
     "baselanguages": "brazilian,english,french,german,japanese,russian,schinese,tchinese,turkish",
     "branches": {
       "public": {
-        "buildid": "27098076",
-        "timebuildupdated": "1796243610",
-        "timeupdated": "1796244937"
+        "buildid": "27550718",
+        "timebuildupdated": "1797781012",
+        "timeupdated": "1797844033"
       }
     },
     "privatebranches": "1"

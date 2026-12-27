@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796310284,
+  "_lastChecked": 1798394689,
   "_history": [
     {
       "buildId": "26300991",
@@ -26,12 +26,25 @@
           "download": 1536575952
         }
       }
+    },
+    {
+      "buildId": "27620574",
+      "branch": "public",
+      "timeUpdated": 1798024729,
+      "firstSeen": 1798394689,
+      "manifests": {
+        "4891551": {
+          "gid": "5437862247312409974",
+          "size": 1811662765,
+          "download": 1538390192
+        }
+      }
     }
   ],
-  "_change_number": 41755938,
+  "_change_number": 42741429,
   "_missing_token": false,
-  "_sha": "8b2af047da67c4d20abeaed2e10578557b2c0e0c",
-  "_size": 6448,
+  "_sha": "eba28ea48d33de6822b116095564f78e515f9ccc",
+  "_size": 9156,
   "appid": "4891550",
   "common": {
     "aicontenttype": "1",
@@ -169,10 +182,87 @@
     "oslist": "windows",
     "primary_genre": "1",
     "releasestate": "released",
-    "review_percentage": "95",
+    "review_percentage": "93",
     "review_score": "8",
     "small_capsule": {
       "english": "e99d36e57947aff05ec47152ea29858723d9c3d6/capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1796415578",
+      "tested_build_id": "27095299",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
     },
     "steam_release_date": "1793289029",
     "store_asset_mtime": "1787989935",
@@ -184,11 +274,11 @@
       "12": "3834",
       "13": "4136",
       "14": "1664",
-      "15": "492",
-      "16": "3859",
+      "15": "3859",
+      "16": "492",
       "17": "4345",
       "18": "4667",
-      "19": "6730",
+      "19": "7926",
       "2": "1685",
       "3": "3978",
       "4": "3839",
@@ -252,8 +342,25 @@
           "osarch": "64",
           "oslist": "windows"
         },
+        "description": "Compatibility mode (DirectX 12)",
+        "description_loc": {
+          "english": "Compatibility mode (DirectX 12)"
+        },
         "executable": "FatChance.exe",
         "type": "default"
+      },
+      "1": {
+        "arguments": "-d3d11",
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Compatibility mode (DirectX 11)",
+        "description_loc": {
+          "english": "Compatibility mode (DirectX 11)",
+          "schinese": "兼容模式 (DirectX 11)"
+        },
+        "executable": "FatChance.exe"
       }
     },
     "steamconfigurator3rdpartynative": "65533",
@@ -278,17 +385,17 @@
     "4891551": {
       "manifests": {
         "public": {
-          "download": "1536575952",
-          "gid": "3823439942707172070",
-          "size": "1809632603"
+          "download": "1538390192",
+          "gid": "5437862247312409974",
+          "size": "1811662765"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27095299",
-        "timebuildupdated": "1796235481",
-        "timeupdated": "1796236874"
+        "buildid": "27620574",
+        "timebuildupdated": "1798015830",
+        "timeupdated": "1798024729"
       }
     },
     "privatebranches": "1"
