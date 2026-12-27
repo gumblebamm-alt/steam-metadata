@@ -1,10 +1,37 @@
 {
-  "_lastChecked": 1795559159,
-  "_history": [],
-  "_change_number": 41422415,
-  "_missing_token": true,
-  "_sha": "e0d981d9399b0f475e4d66f4f42449eb9d7fd39e",
-  "_size": 4160,
+  "_lastChecked": 1798350167,
+  "_history": [
+    {
+      "buildId": "27183556",
+      "branch": "internal",
+      "timeUpdated": 1796565036,
+      "firstSeen": 1798350167,
+      "manifests": {
+        "5040391": {
+          "gid": "693287191277045344",
+          "size": 1417138258,
+          "download": 1098570080
+        }
+      }
+    },
+    {
+      "buildId": "27183556",
+      "branch": "public",
+      "timeUpdated": 1796566273,
+      "firstSeen": 1798350167,
+      "manifests": {
+        "5040391": {
+          "gid": "693287191277045344",
+          "size": 1417138258,
+          "download": 1098570080
+        }
+      }
+    }
+  ],
+  "_change_number": 42723619,
+  "_missing_token": false,
+  "_sha": "2b235ccba296b02e3381f97e31365274f843c899",
+  "_size": 5595,
   "appid": "5040390",
   "common": {
     "aicontenttype": "1",
@@ -31,8 +58,8 @@
     },
     "clienticon": "31d02da5039df2219f814c0770b71a1bbb45ff4c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "5040390",
     "genres": {
       "0": "1",
@@ -124,11 +151,12 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "5bfede3cbe15e805ecfc47431ea7c405b7196221/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1795519808",
+    "steam_release_date": "1796223613",
+    "store_asset_mtime": "1798343675",
     "store_tags": {
       "0": "1646",
       "1": "42804",
@@ -205,5 +233,74 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "GemSlasher",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "GemSlasher.exe",
+        "type": "default"
+      }
+    },
+    "steamconfigurator3rdpartynative": "65535",
+    "steamdecktouchscreen": "1"
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "5040391": {
+      "manifests": {
+        "internal": {
+          "download": "1098570080",
+          "gid": "693287191277045344",
+          "size": "1417138258"
+        },
+        "public": {
+          "download": "1098570080",
+          "gid": "693287191277045344",
+          "size": "1417138258"
+        }
+      }
+    },
+    "branches": {
+      "internal": {
+        "buildid": "27183556",
+        "description": "Internal testing build",
+        "timebuildupdated": "1796564518",
+        "timeupdated": "1796565036"
+      },
+      "public": {
+        "buildid": "27183556",
+        "timebuildupdated": "1796564518",
+        "timeupdated": "1796566273"
+      }
+    }
+  },
+  "extended": {
+    "developer": "UneGames",
+    "publisher": "UneGames"
+  },
+  "ufs": {
+    "maxnumfiles": "16",
+    "quota": "67108864",
+    "savefiles": {
+      "0": {
+        "path": "GemSlasher/cloud-saves/steam/{64BitSteamID}",
+        "pattern": "profile.demo.sav",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "GemSlasher/cloud-saves/steam/{64BitSteamID}",
+        "pattern": "profile.full.sav",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }
