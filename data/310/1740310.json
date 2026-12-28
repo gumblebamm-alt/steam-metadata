@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1790728732,
+  "_lastChecked": 1798439137,
   "_history": [
     {
       "buildId": "19516669",
@@ -39,12 +39,30 @@
           "download": 60654368
         }
       }
+    },
+    {
+      "buildId": "27715301",
+      "branch": "public",
+      "timeUpdated": 1798406934,
+      "firstSeen": 1798439137,
+      "manifests": {
+        "1740311": {
+          "gid": "7534211087702389619",
+          "size": 63784362,
+          "download": 39234320
+        },
+        "1740312": {
+          "gid": "3787706662151884176",
+          "size": 98454068,
+          "download": 49984640
+        }
+      }
     }
   ],
-  "_change_number": 39290262,
+  "_change_number": 42748825,
   "_missing_token": false,
-  "_sha": "fe328fc7c9f215445763b995f5ee9f3d6321b57c",
-  "_size": 7133,
+  "_sha": "267dc3dc7255bc30dff5204e876f5ff2192e5b6c",
+  "_size": 7677,
   "appid": "1740310",
   "common": {
     "associations": {
@@ -72,6 +90,7 @@
       "category_75": "1",
       "category_78": "1"
     },
+    "clienticns": "d918292d70a39e17e8fcf95893d6e9f6398160fd",
     "clienticon": "7b48c04b442fbf2f2cd20d2a724d32db910e6882",
     "clienttga": "597a7bc3ac287405794c28cfd05effb986e9197b",
     "community_hub_visible": "1",
@@ -150,7 +169,7 @@
     "oslist": "windows",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "78",
+    "review_percentage": "72",
     "review_score": "6",
     "small_capsule": {
       "english": "1c60d7aa35e37323ed38efe5c18b5185108ab1d1/capsule_231x87.jpg"
@@ -293,6 +312,13 @@
         },
         "executable": "Tiny Witch.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "tiny_witch.app",
+        "type": "default"
       }
     }
   },
@@ -303,9 +329,9 @@
       },
       "manifests": {
         "public": {
-          "download": "60654368",
-          "gid": "7274105005656341565",
-          "size": "95205569"
+          "download": "39234320",
+          "gid": "7534211087702389619",
+          "size": "63784362"
         },
         "v1.0.3.1": {
           "download": "56187696",
@@ -314,12 +340,24 @@
         }
       }
     },
+    "1740312": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "49984640",
+          "gid": "3787706662151884176",
+          "size": "98454068"
+        }
+      }
+    },
     "baselanguages": "english,german,french,spanish,schinese,russian,japanese,polish,turkish,brazilian",
     "branches": {
       "public": {
-        "buildid": "25588796",
-        "timebuildupdated": "1790632157",
-        "timeupdated": "1790643713"
+        "buildid": "27715301",
+        "timebuildupdated": "1798398877",
+        "timeupdated": "1798406934"
       },
       "v1.0.3.1": {
         "buildid": "14376854",
@@ -339,8 +377,8 @@
     "publisher": "Creative Hand"
   },
   "ufs": {
-    "maxnumfiles": "10",
-    "quota": "2000000",
+    "maxnumfiles": "40",
+    "quota": "10000000",
     "savefiles": {
       "0": {
         "path": "tiny_witch/save",
@@ -349,6 +387,14 @@
           "1": "Windows"
         },
         "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "com.creativehand.tinywitch/save",
+        "pattern": "*.ssave",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacAppSupport"
       }
     },
     "sync_while_suspended": "1"

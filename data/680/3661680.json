@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1798224210,
-  "_history": [],
-  "_change_number": 42668864,
-  "_missing_token": true,
-  "_sha": "fb92602afdff51192d2f1400dcd49b67c7a8f2eb",
-  "_size": 2938,
+  "_lastChecked": 1798439144,
+  "_history": [
+    {
+      "buildId": "27724845",
+      "branch": "public",
+      "timeUpdated": 1798433939,
+      "firstSeen": 1798439144,
+      "manifests": {
+        "3661681": {
+          "gid": "6970439405903797398",
+          "size": 91643944,
+          "download": 53420272
+        },
+        "3661682": {
+          "gid": "7489552442303760645",
+          "size": 96741720,
+          "download": 55225008
+        }
+      }
+    }
+  ],
+  "_change_number": 42761273,
+  "_missing_token": false,
+  "_sha": "8a2e972377741201eb368ebf947e787883fd6d75",
+  "_size": 4245,
   "appid": "3661680",
   "common": {
     "associations": {
@@ -29,8 +48,8 @@
     "clienticon": "13624a8e83391a9b5fe1258f2a816dc67b5d1e4c",
     "clienttga": "afa1d699bbe9036f28ea0b6f86e9b582dd442d10",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3661680",
     "genres": {
       "0": "23",
@@ -102,10 +121,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "3",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "8b067dbcddad2d352561ca325bf34850b214cd69/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798434011",
     "store_asset_mtime": "1781502226",
     "store_tags": {
       "0": "122",
@@ -128,5 +148,75 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Brink of Broken",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "BrinkOfBroken.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "BrinkOfBroken.x86_64"
+      }
+    }
+  },
+  "depots": {
+    "3661681": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "53420272",
+          "gid": "6970439405903797398",
+          "size": "91643944"
+        }
+      }
+    },
+    "3661682": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "55225008",
+          "gid": "7489552442303760645",
+          "size": "96741720"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27724845",
+        "timebuildupdated": "1798433936",
+        "timeupdated": "1798433939"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Hairy Skull Games LLC",
+    "publisher": "Hairy Skull Games LLC"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Brink of Broken",
+        "pattern": "*",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": ".local/share/godot/app_userdata/Brink of Broken",
+        "pattern": "*",
+        "root": "LinuxHome"
+      }
+    }
+  }
 }

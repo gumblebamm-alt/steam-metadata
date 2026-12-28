@@ -1,6 +1,29 @@
 {
-  "_lastChecked": 1796815058,
+  "_lastChecked": 1798439144,
   "_history": [
+    {
+      "buildId": "27721137",
+      "branch": "public",
+      "timeUpdated": 1798419767,
+      "firstSeen": 1798439144,
+      "manifests": {
+        "3601601": {
+          "gid": "6748461433454098842",
+          "size": 182738837,
+          "download": 98150464
+        },
+        "3601602": {
+          "gid": "8717954914009245274",
+          "size": 89018,
+          "download": 44608
+        },
+        "3601603": {
+          "gid": "3908679648442205053",
+          "size": 124397722,
+          "download": 69338928
+        }
+      }
+    },
     {
       "buildId": "26146209",
       "branch": "public",
@@ -74,24 +97,6 @@
       }
     },
     {
-      "buildId": "23852237",
-      "branch": "public",
-      "timeUpdated": 1782116364,
-      "firstSeen": 1788627330,
-      "manifests": {
-        "3601601": {
-          "gid": "4929805759519954512",
-          "size": 157666160,
-          "download": 72899648
-        },
-        "3601602": {
-          "gid": "501850553826001732",
-          "size": 57925,
-          "download": 43040
-        }
-      }
-    },
-    {
       "buildId": "25606432",
       "branch": "v1.7-rc3",
       "timeUpdated": 1790695825,
@@ -110,10 +115,10 @@
       }
     }
   ],
-  "_change_number": 40150674,
+  "_change_number": 42755035,
   "_missing_token": false,
-  "_sha": "9903b03a97fec6bec8a89f10ba4782909c1a4350",
-  "_size": 6096,
+  "_sha": "dcc308883f62b5bc3092b67b741762ebd857b90a",
+  "_size": 6062,
   "appid": "3601600",
   "common": {
     "aicontenttype": "1",
@@ -145,7 +150,7 @@
       "category_78": "1",
       "category_80": "1"
     },
-    "clienticon": "4e50c5fdac45d111b19d0b6f908033d504d81e76",
+    "clienticon": "ac2a3daff0426d87aa2d7288bdc8526e5c327c1f",
     "community_hub_visible": "1",
     "community_visible_stats": "1",
     "controllertagwizard": "1",
@@ -159,7 +164,7 @@
       "english": "259c091ec39ddbe33dd860cdcee2577bddb66793/header.jpg",
       "schinese": "f085824ab4a9dabdf435bd45bafd2e55252a5c35/header_schinese.jpg"
     },
-    "icon": "4e50c5fdac45d111b19d0b6f908033d504d81e76",
+    "icon": "ac2a3daff0426d87aa2d7288bdc8526e5c327c1f",
     "languages": {
       "english": "1",
       "japanese": "1",
@@ -240,8 +245,9 @@
       "tchinese": "百創數獨 Bactron"
     },
     "osarch": "64",
+    "oscpu": "",
     "osextended": "",
-    "oslist": "windows",
+    "oslist": "windows,linux",
     "primary_genre": "4",
     "releasestate": "released",
     "small_capsule": {
@@ -251,25 +257,25 @@
     "store_asset_mtime": "1791758205",
     "store_tags": {
       "0": "5379",
-      "1": "1770",
-      "10": "5125",
-      "11": "7481",
-      "12": "597",
-      "13": "3964",
-      "14": "4252",
-      "15": "4305",
-      "16": "6129",
-      "17": "1702",
-      "18": "21",
-      "19": "4182",
-      "2": "1664",
+      "1": "1664",
+      "10": "597",
+      "11": "3964",
+      "12": "9",
+      "13": "4305",
+      "14": "6129",
+      "15": "1702",
+      "16": "21",
+      "17": "4252",
+      "18": "1770",
+      "19": "492",
+      "2": "5613",
       "3": "560542",
       "4": "1036",
-      "5": "5613",
-      "6": "9",
-      "7": "3871",
-      "8": "4791",
-      "9": "1654"
+      "5": "1654",
+      "6": "3871",
+      "7": "4791",
+      "8": "5125",
+      "9": "7481"
     },
     "supported_languages": {
       "english": {
@@ -289,6 +295,12 @@
     "workshop_visible": "1"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "Sudoku Bactron",
     "launch": {
       "0": {
@@ -297,25 +309,33 @@
         },
         "executable": "sudokubactron.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "sudokubactron.x86_64",
+        "type": "default"
       }
     }
   },
   "depots": {
     "3601601": {
       "config": {
+        "osarch": "64",
         "oslist": "windows"
       },
       "manifests": {
         "public": {
-          "download": "97534800",
-          "gid": "3747239801294514745",
-          "size": "182189533"
+          "download": "98150464",
+          "gid": "6748461433454098842",
+          "size": "182738837"
         }
       }
     },
     "3601602": {
       "config": {
-        "oslist": "windows"
+        "oslist": "windows,linux"
       },
       "manifests": {
         "public": {
@@ -325,15 +345,35 @@
         }
       }
     },
+    "3601603": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "69338928",
+          "gid": "3908679648442205053",
+          "size": "124397722"
+        }
+      }
+    },
+    "3601604": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      }
+    },
     "baselanguages": "english,japanese,schinese,tchinese",
     "branches": {
       "public": {
-        "buildid": "26146209",
-        "timebuildupdated": "1792709199",
-        "timeupdated": "1792709219"
+        "buildid": "27721137",
+        "timebuildupdated": "1798419618",
+        "timeupdated": "1798419767"
       }
     },
     "hasdepotsindlc": "0",
+    "privatebranches": "1",
     "workshopdepot": "3601600"
   },
   "extended": {
@@ -344,46 +384,9 @@
     "maxnumfiles": "100",
     "quota": "1000000000",
     "savefiles": {
-      "0": {
-        "path": "gamedata",
-        "pattern": "*.dat",
-        "platforms": {
-          "1": "Windows"
-        },
-        "root": "gameinstall"
-      },
-      "1": {
-        "path": "gamedata",
-        "pattern": "*.json",
-        "platforms": {
-          "1": "Windows"
-        },
-        "root": "gameinstall"
-      },
-      "2": {
-        "path": "gamedata",
-        "pattern": "*.lvl",
-        "platforms": {
-          "1": "Windows"
-        },
-        "recursive": "1",
-        "root": "gameinstall"
-      },
       "3": {
         "path": "customlevels",
         "pattern": "*.lvl",
-        "platforms": {
-          "1": "Windows"
-        },
-        "recursive": "1",
-        "root": "gameinstall"
-      },
-      "4": {
-        "path": "gamedata",
-        "pattern": "*.dem",
-        "platforms": {
-          "1": "Windows"
-        },
         "recursive": "1",
         "root": "gameinstall"
       }

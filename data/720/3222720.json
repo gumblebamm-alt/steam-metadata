@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797831470,
-  "_history": [],
-  "_change_number": 42493978,
-  "_missing_token": true,
-  "_sha": "40281011aef06b4d174217f981144e14448d161f",
-  "_size": 8045,
+  "_lastChecked": 1798439142,
+  "_history": [
+    {
+      "buildId": "27714407",
+      "branch": "public",
+      "timeUpdated": 1798395627,
+      "firstSeen": 1798439142,
+      "manifests": {
+        "3222721": {
+          "gid": "8819702806932716210",
+          "size": 4573722635,
+          "download": 3602757936
+        }
+      }
+    }
+  ],
+  "_change_number": 42758260,
+  "_missing_token": false,
+  "_sha": "d9ee7687908cd86555be634dd5aa957d27726267",
+  "_size": 9716,
   "appid": "3222720",
   "common": {
     "associations": {
@@ -36,9 +50,9 @@
     "clienticon": "de5a65a6f6670af3e45d710e7bb4a31050d7aaeb",
     "clienttga": "b6f8da26e57b0cc398cffae0c8e8b65a84e57b0c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controller_support": "full",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3222720",
     "genres": {
       "0": "1",
@@ -151,7 +165,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "3b8e261f187cbffd7427209a2f7857e6594f102b/capsule_231x87.jpg",
       "japanese": "792c4a2275494f0928d33c8fa01b40d1a56f2453/capsule_231x87_japanese.jpg",
@@ -159,6 +173,7 @@
       "schinese": "792c4a2275494f0928d33c8fa01b40d1a56f2453/capsule_231x87_schinese.jpg",
       "tchinese": "792c4a2275494f0928d33c8fa01b40d1a56f2453/capsule_231x87_tchinese.jpg"
     },
+    "steam_release_date": "1798426749",
     "store_asset_mtime": "1797773892",
     "store_tags": {
       "0": "19",
@@ -307,5 +322,83 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Dawn of the Abyss",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Dawn of the Abyss laucher",
+        "description_loc": {
+          "english": "Dawn of the Abyss laucher",
+          "schinese": "蜃海启动程序"
+        },
+        "executable": "dawn of the abyss.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "3222721": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "3602757936",
+          "gid": "8819702806932716210",
+          "size": "4573722635"
+        }
+      }
+    },
+    "baselanguages": "english,german,french,schinese,tchinese,japanese",
+    "branches": {
+      "public": {
+        "buildid": "27714407",
+        "timebuildupdated": "1798395573",
+        "timeupdated": "1798395627"
+      }
+    },
+    "hasdepotsindlc": "1"
+  },
+  "extended": {
+    "developer": "Hornbill Studio",
+    "dlcavailableonstore": "1",
+    "listofdlc": "3573950",
+    "publisher": "Hornbill Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "40",
+    "quota": "200000000",
+    "savefiles": {
+      "0": {
+        "path": "Hornbill Studio/dawn of the abyss/Save",
+        "pattern": "*.gamedata",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Hornbill Studio/dawn of the abyss/Save",
+        "pattern": "*.fog",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Hornbill Studio/dawn of the abyss/Save",
+        "pattern": "*.bin",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      }
+    }
+  }
 }

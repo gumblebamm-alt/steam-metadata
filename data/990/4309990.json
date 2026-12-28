@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1798394684,
-  "_history": [],
-  "_change_number": 42742164,
-  "_missing_token": true,
-  "_sha": "2949273a8e1c344af2bdcbfdd50ae5a97053c1c8",
-  "_size": 3956,
+  "_lastChecked": 1798439149,
+  "_history": [
+    {
+      "buildId": "27715471",
+      "branch": "public",
+      "timeUpdated": 1798399485,
+      "firstSeen": 1798439149,
+      "manifests": {
+        "4309991": {
+          "gid": "8830550597400274992",
+          "size": 1471330766,
+          "download": 657020896
+        }
+      }
+    }
+  ],
+  "_change_number": 42749224,
+  "_missing_token": false,
+  "_sha": "625c0431c01d9d6b9196d88651a6a33e524dd1f7",
+  "_size": 6093,
   "appid": "4309990",
   "common": {
     "aicontenttype": "1",
@@ -28,6 +42,7 @@
     },
     "clienticon": "69a82c8b3aacc4f538689d9451e415a10e877684",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
     "eulas": {
       "0": {
@@ -37,7 +52,6 @@
         "version": "2"
       }
     },
-    "exfgls": "8",
     "gameid": "4309990",
     "genres": {
       "0": "1",
@@ -114,32 +128,77 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "25",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "c290abd86399651f103d705f3cb3f5191f81977e/capsule_231x87.jpg"
     },
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-11.0-beta",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "other"
+      },
+      "steam_machine_compatibility": "0",
+      "steam_machine_tests": {},
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1782864000",
+      "tested_build_id": "23278559",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+        }
+      }
+    },
+    "steam_release_date": "1798401920",
     "store_asset_mtime": "1779047183",
     "store_tags": {
       "0": "1721",
       "1": "3978",
-      "10": "3839",
-      "11": "1667",
-      "12": "5716",
-      "13": "1664",
-      "14": "6052",
-      "15": "1687",
-      "16": "5613",
-      "17": "4342",
-      "18": "21",
-      "19": "1738",
-      "2": "769306",
-      "3": "1710",
-      "4": "8369",
-      "5": "4166",
-      "6": "5186",
-      "7": "10808",
-      "8": "4064",
-      "9": "5372"
+      "10": "5716",
+      "11": "4342",
+      "12": "21",
+      "13": "1738",
+      "14": "597",
+      "15": "1698",
+      "16": "4191",
+      "17": "1662",
+      "18": "3968",
+      "19": "4182",
+      "2": "1667",
+      "3": "3839",
+      "4": "4166",
+      "5": "1687",
+      "6": "1664",
+      "7": "1710",
+      "8": "5186",
+      "9": "4064"
     },
     "supported_languages": {
       "english": {
@@ -186,5 +245,48 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Grinnel",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Main game executable (Windows)",
+        "description_loc": {
+          "english": "Main game executable (Windows)"
+        },
+        "executable": "Grinnel.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4309991": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "657020896",
+          "gid": "8830550597400274992",
+          "size": "1471330766"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27715471",
+        "timebuildupdated": "1798399470",
+        "timeupdated": "1798399485"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "ReaskGames",
+    "publisher": "ReaskGames"
+  }
 }
