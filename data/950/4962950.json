@@ -1,23 +1,38 @@
 {
-  "_lastChecked": 1796026697,
-  "_history": [],
-  "_change_number": 40893482,
-  "_missing_token": true,
-  "_sha": "6a821d9ebc299d324941cdf1d65df2d996b54ed3",
-  "_size": 3498,
+  "_lastChecked": 1798496818,
+  "_history": [
+    {
+      "buildId": "27737373",
+      "branch": "public",
+      "timeUpdated": 1798478088,
+      "firstSeen": 1798496818,
+      "manifests": {
+        "4962952": {
+          "gid": "9056475875857328332",
+          "size": 257735828,
+          "download": 207650800
+        },
+        "4962953": {
+          "gid": "2664322687647674294",
+          "size": 279103866,
+          "download": 214998704
+        }
+      }
+    }
+  ],
+  "_change_number": 42784274,
+  "_missing_token": false,
+  "_sha": "958cca9b0d82e2052392347c97f638911cbd03d9",
+  "_size": 5406,
   "appid": "4962950",
   "common": {
     "associations": {
       "0": {
-        "name": "Sayorii Nakamura",
+        "name": "Lunorya Studios",
         "type": "developer"
       },
       "1": {
-        "name": "Sweet Spice Studios",
-        "type": "publisher"
-      },
-      "2": {
-        "name": "Exoland",
+        "name": "Lunorya ",
         "type": "publisher"
       }
     },
@@ -38,6 +53,7 @@
     "clienticns": "53258e19d8ff93049c38a33d3f4cc68ea4b2cc5e",
     "clienticon": "36e66ad44b73cfd2c68983727b72d0e4f34ddd0c",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "2",
       "1": "5"
@@ -47,7 +63,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4962950",
     "genres": {
       "0": "4",
@@ -120,11 +135,12 @@
     "osextended": "macos64,macosapplesilicon",
     "oslist": "windows,macos",
     "primary_genre": "2",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "88ec3fe4f52b4b77bf8c102d10c4c6e50c40d233/capsule_231x87.jpg"
     },
-    "store_asset_mtime": "1794356598",
+    "steam_release_date": "1798478507",
+    "store_asset_mtime": "1798479957",
     "store_tags": {
       "0": "1721",
       "1": "3978",
@@ -155,5 +171,110 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Lab Rats",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "executable": "LabRats_win/LabRats.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Universal Mac build",
+        "description_loc": {
+          "english": "Universal Mac build"
+        },
+        "executable": "Lab Rats.app",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4962951": {},
+    "4962952": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "207650800",
+          "gid": "9056475875857328332",
+          "size": "257735828"
+        }
+      }
+    },
+    "4962953": {
+      "config": {
+        "osarch": "64",
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "214998704",
+          "gid": "2664322687647674294",
+          "size": "279103866"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27737373",
+        "timebuildupdated": "1798477726",
+        "timeupdated": "1798478088"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Lunorya Studios",
+    "homepage": "https://sayoriinakamura.wixsite.com/sayorii",
+    "publisher": "Lunorya "
+  },
+  "ufs": {
+    "maxnumfiles": "200",
+    "quota": "10000000000",
+    "savefiles": {
+      "0": {
+        "path": "/RenPy/LabRats",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "/Library/RenPy/LabRats",
+        "pattern": "*.sav",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "recursive": "1",
+        "root": "MacHome"
+      },
+      "2": {
+        "path": "/RenPy/LabRats",
+        "pattern": "persistent",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "WinAppDataRoaming"
+      },
+      "3": {
+        "path": "/Library/RenPy/LabRats",
+        "pattern": "persistent",
+        "platforms": {
+          "1": "MacOS"
+        },
+        "root": "MacHome"
+      }
+    }
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1792602999,
+  "_lastChecked": 1798496791,
   "_history": [
     {
       "buildId": "25598327",
@@ -27,12 +27,25 @@
           "download": 4527662016
         }
       }
+    },
+    {
+      "buildId": "26481332",
+      "branch": "public",
+      "timeUpdated": 1794207329,
+      "firstSeen": 1798496791,
+      "manifests": {
+        "3133011": {
+          "gid": "1107698039394193910",
+          "size": 10468083483,
+          "download": 4516321136
+        }
+      }
     }
   ],
-  "_change_number": 40089211,
+  "_change_number": 42347753,
   "_missing_token": false,
-  "_sha": "8bea78ca89967074b5ff1b7e21d7699a91c878f8",
-  "_size": 7142,
+  "_sha": "3d76f06defc52d437eac7cba66ca75198957858d",
+  "_size": 7686,
   "appid": "3133010",
   "common": {
     "associations": {
@@ -159,12 +172,13 @@
     "onlyvrsupport": "1",
     "openvr_action_manifest_path": "Sheep_Data\\StreamingAssets\\SteamVR\\actions.json",
     "openvrsupport": "1",
+    "openxrsupport": "1",
     "osarch": "64",
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
     "releasestate": "released",
-    "review_percentage": "100",
+    "review_percentage": "99",
     "review_score": "8",
     "small_capsule": {
       "english": "9cf528edb1901d6a9b3dcb50ca4a84a80d51d353/capsule_231x87.jpg",
@@ -263,6 +277,13 @@
         },
         "executable": "Sheep.exe",
         "type": "vr"
+      },
+      "1": {
+        "config": {
+          "oslist": "android"
+        },
+        "executable": "Sheep.apk",
+        "type": "openxr"
       }
     }
   },
@@ -274,17 +295,23 @@
       },
       "manifests": {
         "public": {
-          "download": "4527662016",
-          "gid": "4989012424316887987",
-          "size": "10501813979"
+          "download": "4516321136",
+          "gid": "1107698039394193910",
+          "size": "10468083483"
         }
       }
     },
+    "3133012": {
+      "config": {
+        "oslist": "android"
+      },
+      "manifests": {}
+    },
     "branches": {
       "public": {
-        "buildid": "26107657",
-        "timebuildupdated": "1792589375",
-        "timeupdated": "1792590658"
+        "buildid": "26481332",
+        "timebuildupdated": "1793959666",
+        "timeupdated": "1794207329"
       }
     },
     "privatebranches": "1"
@@ -298,6 +325,20 @@
   "ufs": {
     "maxnumfiles": "10",
     "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Android",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "No Brakes Games/Sheep",
+            "replace": "Android/data/com.NoBrakesGames.Sheep/files"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "AndroidExternalData"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "No Brakes Games/Sheep",

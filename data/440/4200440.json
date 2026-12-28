@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1795595449,
+  "_lastChecked": 1798496803,
   "_history": [
+    {
+      "buildId": "27728950",
+      "branch": "public",
+      "timeUpdated": 1798450561,
+      "firstSeen": 1798496803,
+      "manifests": {
+        "4200441": {
+          "gid": "5186862646327997729",
+          "size": 10364872529,
+          "download": 9753951712
+        },
+        "4200445": {
+          "gid": "6765940823089855276",
+          "size": 4136698933,
+          "download": 3954817760
+        }
+      }
+    },
     {
       "buildId": "26884707",
       "branch": "public",
@@ -74,15 +92,15 @@
       }
     },
     {
-      "buildId": "25180236",
-      "branch": "public",
-      "timeUpdated": 1788849159,
-      "firstSeen": 1788850338,
+      "buildId": "27728950",
+      "branch": "testbuild",
+      "timeUpdated": 1798450543,
+      "firstSeen": 1798496803,
       "manifests": {
         "4200441": {
-          "gid": "906501967784323908",
-          "size": 7285151246,
-          "download": 6696384304
+          "gid": "5186862646327997729",
+          "size": 10364872529,
+          "download": 9753951712
         },
         "4200445": {
           "gid": "6765940823089855276",
@@ -162,30 +180,12 @@
           "download": 3954817760
         }
       }
-    },
-    {
-      "buildId": "25277416",
-      "branch": "testbuild",
-      "timeUpdated": 1789258833,
-      "firstSeen": 1789264589,
-      "manifests": {
-        "4200441": {
-          "gid": "3970383716256760826",
-          "size": 7251731553,
-          "download": 6662491248
-        },
-        "4200445": {
-          "gid": "6765940823089855276",
-          "size": 4136698933,
-          "download": 3954817760
-        }
-      }
     }
   ],
-  "_change_number": 41447471,
+  "_change_number": 42787096,
   "_missing_token": false,
-  "_sha": "4a05f60d2c180849cbab834a2000cda89e1465db",
-  "_size": 8444,
+  "_sha": "e0c61f0ba48c1b042963297fc22985eaf6b28e8f",
+  "_size": 8925,
   "appid": "4200440",
   "common": {
     "associations": {
@@ -314,28 +314,24 @@
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "1",
+        "small_text": "0",
         "supported_input": "other"
       },
       "steam_machine_compatibility": "2",
       "steam_machine_tests": {
         "0": {
           "display": "3",
-          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
         },
         "1": {
           "display": "3",
-          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
-        },
-        "2": {
-          "display": "3",
           "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         },
-        "3": {
+        "2": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
         },
-        "4": {
+        "3": {
           "display": "4",
           "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
         }
@@ -348,48 +344,40 @@
         },
         "1": {
           "display": "1",
-          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
-        },
-        "2": {
-          "display": "1",
           "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         }
       },
-      "test_timestamp": "1792783390",
-      "tested_build_id": "25705127",
+      "test_timestamp": "1795551919",
+      "tested_build_id": "26856999",
       "tests": {
         "0": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
         },
         "1": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
         },
         "2": {
           "display": "3",
-          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
-        },
-        "3": {
-          "display": "3",
-          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
-        },
-        "4": {
-          "display": "3",
           "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsNotPerformant"
         },
-        "5": {
+        "3": {
           "display": "4",
           "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
         }
       }
     },
     "steam_release_date": "1777532585",
-    "store_asset_mtime": "1795335284",
+    "store_asset_mtime": "1798446946",
     "store_tags": {
       "0": "1659",
       "1": "1644",
-      "10": "3859",
+      "10": "8945",
       "11": "3810",
       "12": "1667",
       "13": "1685",
@@ -402,14 +390,29 @@
       "2": "1662",
       "3": "3843",
       "4": "1100687",
-      "5": "11104",
-      "6": "1695",
+      "5": "1695",
+      "6": "11104",
       "7": "3978",
       "8": "3835",
-      "9": "8945"
+      "9": "3859"
     },
     "supported_languages": {
+      "arabic": {
+        "supported": "true"
+      },
       "brazilian": {
+        "supported": "true"
+      },
+      "bulgarian": {
+        "supported": "true"
+      },
+      "czech": {
+        "supported": "true"
+      },
+      "danish": {
+        "supported": "true"
+      },
+      "dutch": {
         "supported": "true"
       },
       "english": {
@@ -417,10 +420,25 @@
         "subtitles": "true",
         "supported": "true"
       },
+      "finnish": {
+        "supported": "true"
+      },
       "french": {
         "supported": "true"
       },
       "german": {
+        "supported": "true"
+      },
+      "greek": {
+        "supported": "true"
+      },
+      "hungarian": {
+        "supported": "true"
+      },
+      "indonesian": {
+        "supported": "true"
+      },
+      "italian": {
         "supported": "true"
       },
       "japanese": {
@@ -432,7 +450,19 @@
       "latam": {
         "supported": "true"
       },
+      "malay": {
+        "supported": "true"
+      },
+      "norwegian": {
+        "supported": "true"
+      },
       "polish": {
+        "supported": "true"
+      },
+      "portuguese": {
+        "supported": "true"
+      },
+      "romanian": {
         "supported": "true"
       },
       "russian": {
@@ -444,10 +474,22 @@
       "spanish": {
         "supported": "true"
       },
+      "swedish": {
+        "supported": "true"
+      },
       "tchinese": {
         "supported": "true"
       },
+      "thai": {
+        "supported": "true"
+      },
       "turkish": {
+        "supported": "true"
+      },
+      "ukrainian": {
+        "supported": "true"
+      },
+      "vietnamese": {
         "supported": "true"
       }
     },
@@ -496,14 +538,14 @@
       },
       "manifests": {
         "public": {
-          "download": "9149427824",
-          "gid": "1555447377522186654",
-          "size": "9764006968"
+          "download": "9753951712",
+          "gid": "5186862646327997729",
+          "size": "10364872529"
         },
         "testbuild": {
-          "download": "9149427824",
-          "gid": "1555447377522186654",
-          "size": "9764006968"
+          "download": "9753951712",
+          "gid": "5186862646327997729",
+          "size": "10364872529"
         }
       }
     },
@@ -529,15 +571,15 @@
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "26884707",
-        "timebuildupdated": "1795493816",
-        "timeupdated": "1795567559"
+        "buildid": "27728950",
+        "timebuildupdated": "1798450543",
+        "timeupdated": "1798450561"
       },
       "testbuild": {
-        "buildid": "26884707",
+        "buildid": "27728950",
         "description": "Preview Build",
-        "timebuildupdated": "1795493816",
-        "timeupdated": "1795493816"
+        "timebuildupdated": "1798450543",
+        "timeupdated": "1798450543"
       }
     }
   },

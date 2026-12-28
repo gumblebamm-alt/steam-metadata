@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797455008,
-  "_history": [],
-  "_change_number": 42249635,
-  "_missing_token": true,
-  "_sha": "ed13ed2350a7528a9f8914b3773fd342d4e74091",
-  "_size": 3704,
+  "_lastChecked": 1798496803,
+  "_history": [
+    {
+      "buildId": "27671955",
+      "branch": "public",
+      "timeUpdated": 1798206276,
+      "firstSeen": 1798496803,
+      "manifests": {
+        "4154292": {
+          "gid": "6728714805614159657",
+          "size": 2484765305,
+          "download": 841788992
+        }
+      }
+    }
+  ],
+  "_change_number": 42778022,
+  "_missing_token": false,
+  "_sha": "33779ab79b532412f8192fe4bd0f20913b743186",
+  "_size": 5324,
   "appid": "4154290",
   "common": {
     "associations": {
@@ -32,8 +46,8 @@
     },
     "clienticon": "71ef8925579aa40b56f3c25a6349ac7cd0832349",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4154290",
     "genres": {
       "0": "4",
@@ -110,10 +124,11 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "4",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "2190e0d9dea43cc4f2ec20d36fe1a97f385090cf/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798464761",
     "store_asset_mtime": "1765523351",
     "store_tags": {
       "0": "3843",
@@ -175,5 +190,93 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "REC in Peace",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "REC in Peace.exe"
+      }
+    }
+  },
+  "depots": {
+    "228989": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1"
+    },
+    "4154291": {},
+    "4154292": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "841788992",
+          "gid": "6728714805614159657",
+          "size": "2484765305"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27671955",
+        "timebuildupdated": "1798205848",
+        "timeupdated": "1798206276"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "QorSoft",
+    "publisher": "QorSoft"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "1000000000",
+    "rootoverrides": {
+      "0": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "qorsoft/REC IN PEACE",
+            "replace": ""
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "gameinstall"
+      },
+      "1": {
+        "os": "Windows",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "SavesDir",
+            "replace": "qorsoft/REC in Peace"
+          }
+        },
+        "root": "LinuxHome",
+        "useinstead": "WinAppDataLocalLow"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "qorsoft/REC in Peace",
+        "pattern": "*.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "SavesDir",
+        "pattern": "*.sav",
+        "root": "LinuxHome"
+      }
+    },
+    "sync_while_suspended": "1"
+  }
 }

@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1798394683,
-  "_history": [],
-  "_change_number": 42679784,
-  "_missing_token": true,
-  "_sha": "c82b3dab10175df7b5ca351ba9f3738a13d63ce2",
-  "_size": 3977,
+  "_lastChecked": 1798496802,
+  "_history": [
+    {
+      "buildId": "27676130",
+      "branch": "public",
+      "timeUpdated": 1798224911,
+      "firstSeen": 1798496802,
+      "manifests": {
+        "4085281": {
+          "gid": "8741470007603292949",
+          "size": 267088432,
+          "download": 200256784
+        },
+        "4085282": {
+          "gid": "6158740188395066938",
+          "size": 340697572,
+          "download": 220261680
+        }
+      }
+    }
+  ],
+  "_change_number": 42775052,
+  "_missing_token": false,
+  "_sha": "d28cb5ab347296c1206ab884c374a80797918669",
+  "_size": 5375,
   "appid": "4085280",
   "common": {
     "associations": {
@@ -27,8 +46,8 @@
     },
     "clienticon": "49a4c55ff7ffb4e651f755eb4484f714bddda1f0",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4085280",
     "genres": {
       "0": "1",
@@ -116,11 +135,12 @@
     "osextended": "macos64",
     "oslist": "windows,macos",
     "primary_genre": "1",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "2eb2e559ba560654f9031c1ed3176299554470e9/capsule_231x87.jpg",
       "schinese": "963aef50704f10ce345a0a0648b4a20488f1e5d0/capsule_231x87_schinese.jpg"
     },
+    "steam_release_date": "1798464512",
     "store_asset_mtime": "1793378134",
     "store_tags": {
       "0": "42804",
@@ -156,5 +176,80 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Paw Pop Breakout",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "PawPopBreakout_windows.exe"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Paw Pop Breakout.app"
+      }
+    }
+  },
+  "depots": {
+    "4085281": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "200256784",
+          "gid": "8741470007603292949",
+          "size": "267088432"
+        }
+      }
+    },
+    "4085282": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "220261680",
+          "gid": "6158740188395066938",
+          "size": "340697572"
+        }
+      }
+    },
+    "baselanguages": "english,schinese",
+    "branches": {
+      "public": {
+        "buildid": "27676130",
+        "timebuildupdated": "1798224878",
+        "timeupdated": "1798224911"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Jet Lag Studio",
+    "publisher": "Jet Lag Studio"
+  },
+  "ufs": {
+    "maxnumfiles": "10",
+    "quota": "10000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "Godot/app_userdata/Paw Pop Breakout",
+        "pattern": "save.json",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

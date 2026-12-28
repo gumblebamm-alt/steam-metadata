@@ -1,10 +1,29 @@
 {
-  "_lastChecked": 1798439143,
-  "_history": [],
-  "_change_number": 42748045,
-  "_missing_token": true,
-  "_sha": "703d564f4cc91e55d0e5895841e544839870f150",
-  "_size": 3054,
+  "_lastChecked": 1798496794,
+  "_history": [
+    {
+      "buildId": "27717052",
+      "branch": "public",
+      "timeUpdated": 1798405154,
+      "firstSeen": 1798496794,
+      "manifests": {
+        "3471781": {
+          "gid": "9190553233368799313",
+          "size": 243207180,
+          "download": 99661872
+        },
+        "3471783": {
+          "gid": "9030959363602477490",
+          "size": 269686652,
+          "download": 106067504
+        }
+      }
+    }
+  ],
+  "_change_number": 42784073,
+  "_missing_token": false,
+  "_sha": "606ea0dfb763d1b939089e07bc41a78ad782f311",
+  "_size": 4479,
   "appid": "3471780",
   "common": {
     "associations": {
@@ -26,13 +45,11 @@
     "clienttga": "e9653190b725adb23fdcb4551b78c6770dde4bfd",
     "community_hub_visible": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "3471780",
     "genres": {
       "0": "23",
       "1": "2",
-      "2": "37",
-      "3": "70"
+      "2": "37"
     },
     "header_image": {
       "english": "fa7c1d17d1e5ba3aea4f762504ad36eeb338a935/header.jpg"
@@ -100,10 +117,11 @@
     "osextended": "",
     "oslist": "windows,linux",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "b6462659f8ada430718b68731e0263f2dcc3496e/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798472473",
     "store_asset_mtime": "1796027776",
     "store_tags": {
       "0": "14139",
@@ -115,9 +133,9 @@
       "14": "3993",
       "15": "8945",
       "16": "4182",
-      "17": "493",
-      "18": "492",
-      "19": "4684",
+      "17": "492",
+      "18": "4684",
+      "19": "4975",
       "2": "6730",
       "3": "1741",
       "4": "9",
@@ -137,5 +155,82 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "SpaceOpera",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "SpaceOpera.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "SpaceOpera.x86_64",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "3471781": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "99661872",
+          "gid": "9190553233368799313",
+          "size": "243207180"
+        }
+      }
+    },
+    "3471783": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "106067504",
+          "gid": "9030959363602477490",
+          "size": "269686652"
+        }
+      }
+    },
+    "baselanguages": "english",
+    "branches": {
+      "public": {
+        "buildid": "27717052",
+        "timebuildupdated": "1798405114",
+        "timeupdated": "1798405154"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "Bradley Labs",
+    "homepage": "https://bradley-labs.com/",
+    "isfreeapp": "1",
+    "publisher": "Bradley Labs"
+  },
+  "ufs": {
+    "maxnumfiles": "1000",
+    "quota": "10000000000",
+    "savefiles": {
+      "0": {
+        "path": "godot/app_userdata/Space Opera/saves",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "LinuxXdgDataHome"
+      },
+      "1": {
+        "path": "godot/app_userdata/Space Opera/saves",
+        "pattern": "*.json",
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      }
+    }
+  }
 }

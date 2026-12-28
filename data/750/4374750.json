@@ -1,10 +1,31 @@
 {
-  "_lastChecked": 1798178304,
-  "_history": [],
-  "_change_number": 42651398,
-  "_missing_token": true,
-  "_sha": "4448850f1af7ec0cd3cd87ec90a85eafab555384",
-  "_size": 3169,
+  "_lastChecked": 1798496806,
+  "_history": [
+    {
+      "buildId": "27728679",
+      "branch": "public",
+      "timeUpdated": 1798449641,
+      "firstSeen": 1798496806,
+      "manifests": {
+        "4374752": {
+          "gid": "3809412241675368376",
+          "size": 389390460,
+          "download": 243517872
+        }
+      }
+    },
+    {
+      "buildId": "26747273",
+      "branch": "testing",
+      "timeUpdated": 1794969497,
+      "firstSeen": 1798496806,
+      "manifests": {}
+    }
+  ],
+  "_change_number": 42768133,
+  "_missing_token": false,
+  "_sha": "5164fda9b4198ba36a80d4c3b9d6f2c158f16d38",
+  "_size": 4782,
   "appid": "4374750",
   "common": {
     "associations": {
@@ -27,6 +48,7 @@
     },
     "clienticon": "d9c34c1aab5afe2ff0e7fb840eff1c46a337c260",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "content_descriptors": {
       "0": "1",
       "1": "5"
@@ -36,7 +58,6 @@
       "1": "5"
     },
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4374750",
     "genres": {
       "0": "23",
@@ -107,10 +128,11 @@
     "osextended": "macos64",
     "oslist": "windows,macos,linux",
     "primary_genre": "37",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "415223779f57ee3fc2d8df5e4ff40af660324cb8/capsule_231x87.jpg"
     },
+    "steam_release_date": "1798450468",
     "store_asset_mtime": "1798148038",
     "store_tags": {
       "0": "4486",
@@ -141,5 +163,86 @@
     },
     "type": "Game"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Bound By Fate - Cursed Soulmates",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Launch",
+        "description_loc": {
+          "english": "Launch"
+        },
+        "executable": "BoundByFateCursedSoulmates.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Launch",
+        "description_loc": {
+          "english": "Launch"
+        },
+        "executable": "BoundByFateCursedSoulmates.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Launch",
+        "description_loc": {
+          "english": "Launch"
+        },
+        "executable": "BoundByFateCursedSoulmates.sh",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4374752": {
+      "config": {
+        "language": "english"
+      },
+      "manifests": {
+        "public": {
+          "download": "243517872",
+          "gid": "3809412241675368376",
+          "size": "389390460"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27728679",
+        "timebuildupdated": "1798449639",
+        "timeupdated": "1798449641"
+      },
+      "testing": {
+        "buildid": "26747273",
+        "description": "testbranch",
+        "timebuildupdated": "1794969495",
+        "timeupdated": "1794969497"
+      }
+    },
+    "nocommonredists": "1"
+  },
+  "extended": {
+    "developer": "VeryFatCat and Friends",
+    "isfreeapp": "1",
+    "publisher": "VeryFatCat and Friends"
+  },
+  "ufs": {
+    "maxnumfiles": "500",
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "game/saves",
+        "pattern": "*",
+        "root": "gameinstall"
+      }
+    }
+  }
 }
