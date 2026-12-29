@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1798439144,
+  "_lastChecked": 1798527800,
   "_history": [
+    {
+      "buildId": "27744344",
+      "branch": "public",
+      "timeUpdated": 1798504085,
+      "firstSeen": 1798527800,
+      "manifests": {
+        "3601811": {
+          "gid": "4312661560099474810",
+          "size": 9966308124,
+          "download": 9583010480
+        },
+        "3601812": {
+          "gid": "6879836246723673249",
+          "size": 5681272476,
+          "download": 5384546992
+        }
+      }
+    },
     {
       "buildId": "27708879",
       "branch": "public",
@@ -54,19 +72,6 @@
       }
     },
     {
-      "buildId": "27188233",
-      "branch": "public",
-      "timeUpdated": 1796594126,
-      "firstSeen": 1796696797,
-      "manifests": {
-        "3601811": {
-          "gid": "8364558105764227357",
-          "size": 14932001919,
-          "download": 12815915056
-        }
-      }
-    },
-    {
       "buildId": "27447661",
       "branch": "previous_version",
       "timeUpdated": 1797447555,
@@ -80,10 +85,10 @@
       }
     }
   ],
-  "_change_number": 42750719,
+  "_change_number": 42797509,
   "_missing_token": false,
-  "_sha": "7e8bf025b9ef5be12af938b9cac81de6fc1f213a",
-  "_size": 12569,
+  "_sha": "397bd8971d3bb214744dcb1f23bfdebf06505088",
+  "_size": 12905,
   "appid": "3601810",
   "common": {
     "associations": {
@@ -528,6 +533,9 @@
       "sharedinstall": "1"
     },
     "3601811": {
+      "config": {
+        "oslist": "windows,linux"
+      },
       "manifests": {
         "previous_version": {
           "download": "15182628992",
@@ -545,7 +553,13 @@
       "config": {
         "oslist": "macos"
       },
-      "manifests": {}
+      "manifests": {
+        "public": {
+          "download": "5384546992",
+          "gid": "6879836246723673249",
+          "size": "5681272476"
+        }
+      }
     },
     "baselanguages": "arabic,brazilian,bulgarian,czech,danish,dutch,english,finnish,french,german,greek,hungarian,indonesian,italian,japanese,koreana,latam,malay,norwegian,polish,portuguese,romanian,russian,schinese,spanish,swedish,tchinese,thai,turkish,ukrainian,vietnamese",
     "branches": {
@@ -556,9 +570,9 @@
         "timeupdated": "1797447555"
       },
       "public": {
-        "buildid": "27708879",
-        "timebuildupdated": "1798374332",
-        "timeupdated": "1798376695"
+        "buildid": "27744344",
+        "timebuildupdated": "1798498553",
+        "timeupdated": "1798504085"
       }
     },
     "privatebranches": "1"
@@ -572,6 +586,15 @@
   "ufs": {
     "maxnumfiles": "256",
     "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "addpath": "Epic/",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataLocal",
+        "useinstead": "MacAppSupport"
+      }
+    },
     "savefiles": {
       "0": {
         "path": "ClearTheSnow/Saved/SaveGames/{64BitSteamID}",
