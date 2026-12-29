@@ -1,6 +1,34 @@
 {
-  "_lastChecked": 1798306861,
+  "_lastChecked": 1798574241,
   "_history": [
+    {
+      "buildId": "27750613",
+      "branch": "public",
+      "timeUpdated": 1798532484,
+      "firstSeen": 1798574241,
+      "manifests": {
+        "4489311": {
+          "gid": "9083258774682682427",
+          "size": 1283315922,
+          "download": 620001696
+        },
+        "4489312": {
+          "gid": "4756131841680682593",
+          "size": 1405774171,
+          "download": 673508800
+        },
+        "4489313": {
+          "gid": "6893090193880884638",
+          "size": 1190776912,
+          "download": 582304800
+        },
+        "4489314": {
+          "gid": "5146089392388572616",
+          "size": 357458149,
+          "download": 281013248
+        }
+      }
+    },
     {
       "buildId": "27661805",
       "branch": "public",
@@ -121,6 +149,24 @@
       }
     },
     {
+      "buildId": "27717666",
+      "branch": "fixed-0.8",
+      "timeUpdated": 1798411006,
+      "firstSeen": 1798574241,
+      "manifests": {
+        "4489311": {
+          "gid": "7780730499795213006",
+          "size": 1271318283,
+          "download": 599682736
+        },
+        "4489314": {
+          "gid": "3773214373781826997",
+          "size": 357544392,
+          "download": 281298416
+        }
+      }
+    },
+    {
       "buildId": "27680907",
       "branch": "fixed-0.8",
       "timeUpdated": 1798282687,
@@ -157,10 +203,10 @@
       }
     }
   ],
-  "_change_number": 42698147,
+  "_change_number": 42826123,
   "_missing_token": false,
-  "_sha": "decb77c7b9b9119d30dddb5d2ee1b975663bed6b",
-  "_size": 7100,
+  "_sha": "221c645f9750a43314968a3381377fff2c72da60",
+  "_size": 7878,
   "appid": "4489310",
   "common": {
     "associations": {
@@ -180,6 +226,7 @@
     "category": {
       "category_17": "1",
       "category_2": "1",
+      "category_22": "1",
       "category_30": "1",
       "category_62": "1",
       "category_64": "1",
@@ -188,7 +235,8 @@
       "category_79": "1",
       "category_80": "1"
     },
-    "clienticon": "b0c573696d6970762e22d9b0fc4a66e249b96063",
+    "clienticns": "4173a2d8aa62675be566502cc75689197a61a033",
+    "clienticon": "f7b27b8bad37d4859ae6a05da145c8390001a564",
     "community_hub_visible": "1",
     "community_visible_stats": "1",
     "controllertagwizard": "1",
@@ -208,7 +256,7 @@
     "header_image": {
       "english": "2a7c484c56dd11bb32c5f9d8dfa078cf299f03da/header.jpg"
     },
-    "icon": "b0c573696d6970762e22d9b0fc4a66e249b96063",
+    "icon": "45661e2289f7761a9188ceb1fca85685ee4898f5",
     "library_assets": {
       "library_capsule": "en",
       "library_header": "en",
@@ -267,8 +315,9 @@
     },
     "name": "Governance",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos,linux",
     "primary_genre": "28",
     "releasestate": "released",
     "review_percentage": "70",
@@ -312,7 +361,24 @@
     "installdir": "Governance",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "Governance.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "oslist": "macos"
+        },
+        "executable": "Governance.app",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "governance.sh",
         "type": "default"
       }
     }
@@ -333,6 +399,9 @@
       "sharedinstall": "1"
     },
     "4489311": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "fixed-0.7.10": {
           "download": "418388944",
@@ -360,25 +429,39 @@
           "size": "995952647"
         },
         "fixed-0.8": {
-          "download": "595555232",
-          "gid": "4295622721668464342",
-          "size": "1265017595"
+          "download": "599682736",
+          "gid": "7780730499795213006",
+          "size": "1271318283"
         },
         "public": {
-          "download": "595565792",
-          "gid": "5256588198579481055",
-          "size": "1265042556"
+          "download": "620001696",
+          "gid": "9083258774682682427",
+          "size": "1283315922"
         }
       }
     },
     "4489312": {
       "config": {
         "oslist": "macos"
+      },
+      "manifests": {
+        "public": {
+          "download": "673508800",
+          "gid": "4756131841680682593",
+          "size": "1405774171"
+        }
       }
     },
     "4489313": {
       "config": {
         "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "582304800",
+          "gid": "6893090193880884638",
+          "size": "1190776912"
+        }
       }
     },
     "4489314": {
@@ -393,17 +476,18 @@
           "size": "316423595"
         },
         "fixed-0.8": {
-          "download": "277307696",
-          "gid": "7215327971139941955",
-          "size": "353568809"
+          "download": "281298416",
+          "gid": "3773214373781826997",
+          "size": "357544392"
         },
         "public": {
-          "download": "277325952",
-          "gid": "2384423574740286525",
-          "size": "353572764"
+          "download": "281013248",
+          "gid": "5146089392388572616",
+          "size": "357458149"
         }
       }
     },
+    "baselanguages": "english",
     "branches": {
       "fixed-0.7.10": {
         "buildid": "25946700",
@@ -436,15 +520,15 @@
         "timeupdated": "1791880662"
       },
       "fixed-0.8": {
-        "buildid": "27680907",
-        "description": "v0.8.0.462",
-        "timebuildupdated": "1798245146",
-        "timeupdated": "1798282687"
+        "buildid": "27717666",
+        "description": "v0.8.0.463",
+        "timebuildupdated": "1798407045",
+        "timeupdated": "1798411006"
       },
       "public": {
-        "buildid": "27661805",
-        "timebuildupdated": "1798158699",
-        "timeupdated": "1798193835"
+        "buildid": "27750613",
+        "timebuildupdated": "1798518950",
+        "timeupdated": "1798532484"
       }
     },
     "hasdepotsindlc": "1",

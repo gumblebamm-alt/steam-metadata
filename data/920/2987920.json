@@ -1,6 +1,19 @@
 {
-  "_lastChecked": 1798306854,
+  "_lastChecked": 1798574230,
   "_history": [
+    {
+      "buildId": "27765735",
+      "branch": "public",
+      "timeUpdated": 1798570000,
+      "firstSeen": 1798574230,
+      "manifests": {
+        "2987921": {
+          "gid": "7105878111017562901",
+          "size": 5312346285,
+          "download": 5107263632
+        }
+      }
+    },
     {
       "buildId": "27684217",
       "branch": "public",
@@ -52,25 +65,12 @@
           "download": 4565845712
         }
       }
-    },
-    {
-      "buildId": "27285077",
-      "branch": "public",
-      "timeUpdated": 1796911114,
-      "firstSeen": 1796968342,
-      "manifests": {
-        "2987921": {
-          "gid": "760128880804345818",
-          "size": 4766786510,
-          "download": 4565832032
-        }
-      }
     }
   ],
-  "_change_number": 42706784,
+  "_change_number": 42829032,
   "_missing_token": false,
-  "_sha": "9ac1b3bed1c2b3e850ff92ca1621389c832ef43d",
-  "_size": 7156,
+  "_sha": "cbc3ae242398329ec2ede0aa13cc748a89e953d1",
+  "_size": 7346,
   "appid": "2987920",
   "common": {
     "associations": {
@@ -87,6 +87,7 @@
       "category_2": "1",
       "category_22": "1",
       "category_23": "1",
+      "category_25": "1",
       "category_28": "1",
       "category_53": "1",
       "category_60": "1",
@@ -183,7 +184,7 @@
     "oslist": "windows",
     "primary_genre": "28",
     "releasestate": "released",
-    "review_percentage": "86",
+    "review_percentage": "87",
     "review_score": "8",
     "small_capsule": {
       "english": "capsule_231x87.jpg"
@@ -258,7 +259,7 @@
       }
     },
     "steam_release_date": "1796839696",
-    "store_asset_mtime": "1795278434",
+    "store_asset_mtime": "1798534572",
     "store_tags": {
       "0": "599",
       "1": "11104",
@@ -340,7 +341,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "FPV Military Kamikaze Drone Simulator",
@@ -382,32 +384,38 @@
     "2987921": {
       "manifests": {
         "public": {
-          "download": "4757923744",
-          "gid": "5399040742464564340",
-          "size": "4961434130"
+          "download": "5107263632",
+          "gid": "7105878111017562901",
+          "size": "5312346285"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27684217",
-        "timebuildupdated": "1798262458",
-        "timeupdated": "1798263217"
+        "buildid": "27765735",
+        "timebuildupdated": "1798569773",
+        "timeupdated": "1798570000"
       }
     },
-    "privatebranches": "1"
+    "privatebranches": "1",
+    "workshopdepot": "2987920"
   },
   "extended": {
     "developer": "Nova Fortuna Games",
     "publisher": "Nova Fortuna Games"
   },
   "ufs": {
-    "maxnumfiles": "50",
-    "quota": "10000000",
+    "maxnumfiles": "1000",
+    "quota": "100000000",
     "savefiles": {
       "0": {
         "path": "FpvDroneSim/Saved/SaveGames",
         "pattern": "*.sav",
+        "root": "WinAppDataLocal"
+      },
+      "1": {
+        "path": "FpvDroneSim/Saved/Tracks",
+        "pattern": "*.json",
         "root": "WinAppDataLocal"
       }
     }
