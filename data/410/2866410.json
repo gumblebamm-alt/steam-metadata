@@ -1,6 +1,29 @@
 {
-  "_lastChecked": 1797615836,
+  "_lastChecked": 1798659031,
   "_history": [
+    {
+      "buildId": "27658281",
+      "branch": "public",
+      "timeUpdated": 1798150932,
+      "firstSeen": 1798659031,
+      "manifests": {
+        "2866411": {
+          "gid": "6689315863819521924",
+          "size": 325933560,
+          "download": 184663088
+        },
+        "2866412": {
+          "gid": "3170188729405729761",
+          "size": 318961894,
+          "download": 180720224
+        },
+        "2866413": {
+          "gid": "3034466339059122527",
+          "size": 486010295,
+          "download": 237111968
+        }
+      }
+    },
     {
       "buildId": "27143542",
       "branch": "public",
@@ -92,35 +115,12 @@
           "download": 203646560
         }
       }
-    },
-    {
-      "buildId": "25271864",
-      "branch": "public",
-      "timeUpdated": 1789229728,
-      "firstSeen": 1789235372,
-      "manifests": {
-        "2866411": {
-          "gid": "8243773394752426363",
-          "size": 226911514,
-          "download": 151628912
-        },
-        "2866412": {
-          "gid": "6568854001144542798",
-          "size": 264668378,
-          "download": 161359904
-        },
-        "2866413": {
-          "gid": "5446886509829644052",
-          "size": 261867569,
-          "download": 159856400
-        }
-      }
     }
   ],
-  "_change_number": 42406675,
+  "_change_number": 42748304,
   "_missing_token": false,
-  "_sha": "cb919f41f4cb295d93a40da44ceb72fe056acc8d",
-  "_size": 7985,
+  "_sha": "38c6b851c9296440756613fc4e7f245e35cc1776",
+  "_size": 8210,
   "appid": "2866410",
   "common": {
     "aicontenttype": "1",
@@ -398,9 +398,9 @@
       },
       "manifests": {
         "public": {
-          "download": "158508880",
-          "gid": "2720891431979528004",
-          "size": "289316162"
+          "download": "184663088",
+          "gid": "6689315863819521924",
+          "size": "325933560"
         }
       }
     },
@@ -411,9 +411,9 @@
       },
       "manifests": {
         "public": {
-          "download": "154549472",
-          "gid": "6797324316784142300",
-          "size": "281619504"
+          "download": "180720224",
+          "gid": "3170188729405729761",
+          "size": "318961894"
         }
       }
     },
@@ -424,17 +424,17 @@
       },
       "manifests": {
         "public": {
-          "download": "208508256",
-          "gid": "6858362532523183922",
-          "size": "440519164"
+          "download": "237111968",
+          "gid": "3034466339059122527",
+          "size": "486010295"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "27143542",
-        "timebuildupdated": "1796388157",
-        "timeupdated": "1796388579"
+        "buildid": "27658281",
+        "timebuildupdated": "1798144522",
+        "timeupdated": "1798150932"
       }
     },
     "privatebranches": "1",
@@ -450,7 +450,7 @@
   },
   "ufs": {
     "maxnumfiles": "10000",
-    "quota": "1000000",
+    "quota": "1073741824",
     "rootoverrides": {
       "0": {
         "addpath": "",
@@ -471,6 +471,17 @@
       "0": {
         "path": ".oxrox",
         "pattern": "*.dat",
+        "recursive": "1",
+        "root": "WindowsHome"
+      },
+      "1": {
+        "path": ".oxrox/replays",
+        "pattern": "*.oxr",
+        "root": "WindowsHome"
+      },
+      "2": {
+        "path": ".oxrox/levels/user_levels",
+        "pattern": "*.xlv",
         "recursive": "1",
         "root": "WindowsHome"
       }
