@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796968341,
+  "_lastChecked": 1798611643,
   "_history": [
     {
       "buildId": "25119992",
@@ -46,12 +46,35 @@
           "download": 2041691456
         }
       }
+    },
+    {
+      "buildId": "27754708",
+      "branch": "public",
+      "timeUpdated": 1798545695,
+      "firstSeen": 1798611643,
+      "manifests": {
+        "2945201": {
+          "gid": "1610432774136360680",
+          "size": 4028089666,
+          "download": 2310650800
+        },
+        "2945202": {
+          "gid": "627535109732486507",
+          "size": 4021016486,
+          "download": 2425461504
+        },
+        "2945203": {
+          "gid": "386796037997227006",
+          "size": 4026261773,
+          "download": 2311040992
+        }
+      }
     }
   ],
-  "_change_number": 41999751,
+  "_change_number": 42815601,
   "_missing_token": false,
-  "_sha": "0aae91f0a59cf58ca658a9c16386eb29e2166307",
-  "_size": 7131,
+  "_sha": "8dce44b0b5f4eaf99358b55a471af45889ee2f17",
+  "_size": 8204,
   "appid": "2945200",
   "common": {
     "associations": {
@@ -108,7 +131,13 @@
       "english": "1",
       "french": "1",
       "german": "1",
-      "schinese": "1"
+      "japanese": "1",
+      "koreana": "1",
+      "latam": "1",
+      "russian": "1",
+      "schinese": "1",
+      "spanish": "1",
+      "turkish": "1"
     },
     "library_assets": {
       "library_capsule": "en",
@@ -165,7 +194,7 @@
     "primary_genre": "25",
     "releasestate": "released",
     "restricted_countries": "CN,DE,SA",
-    "review_percentage": "68",
+    "review_percentage": "69",
     "review_score": "5",
     "small_capsule": {
       "english": "9dc683a9211572c12494542f780668b4ab7317c2/capsule_231x87.jpg"
@@ -334,9 +363,9 @@
     "2945201": {
       "manifests": {
         "public": {
-          "download": "2041316640",
-          "gid": "129046000307993354",
-          "size": "3647483038"
+          "download": "2310650800",
+          "gid": "1610432774136360680",
+          "size": "4028089666"
         }
       }
     },
@@ -346,9 +375,9 @@
       },
       "manifests": {
         "public": {
-          "download": "2254577984",
-          "gid": "1955583685929079513",
-          "size": "3640407262"
+          "download": "2425461504",
+          "gid": "627535109732486507",
+          "size": "4021016486"
         }
       }
     },
@@ -358,23 +387,69 @@
       },
       "manifests": {
         "public": {
-          "download": "2041691456",
-          "gid": "6331120758471800627",
-          "size": "3645659049"
+          "download": "2311040992",
+          "gid": "386796037997227006",
+          "size": "4026261773"
         }
       }
     },
     "baselanguages": "english,french,german,japanese,koreana,russian,schinese,spanish,turkish",
     "branches": {
       "public": {
-        "buildid": "26364608",
-        "timebuildupdated": "1793558519",
-        "timeupdated": "1793561940"
+        "buildid": "27754708",
+        "timebuildupdated": "1798535204",
+        "timeupdated": "1798545695"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "MetalB",
     "publisher": "MetalB"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "500",
+    "quota": "104857600",
+    "rootoverrides": {
+      "0": {
+        "os": "MacOS",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "MetalB/Cabin Corpse VN",
+            "replace": "unity.MetalB.Cabin Corpse VN"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "MetalB/Cabin Corpse VN",
+            "replace": ".config/unity3d/MetalB/Cabin Corpse VN"
+          }
+        },
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxHome"
+      }
+    },
+    "savefiles": {
+      "0": {
+        "path": "MetalB/Cabin Corpse VN",
+        "pattern": "*.sav",
+        "recursive": "1",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "MetalB/Cabin Corpse VN",
+        "pattern": "gallery.dat",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

@@ -1,10 +1,24 @@
 {
-  "_lastChecked": 1797615854,
-  "_history": [],
-  "_change_number": 42403532,
-  "_missing_token": true,
-  "_sha": "056a9eb62f5884e978facfaff43445e4c919cd81",
-  "_size": 2981,
+  "_lastChecked": 1798611657,
+  "_history": [
+    {
+      "buildId": "27509279",
+      "branch": "public",
+      "timeUpdated": 1797610042,
+      "firstSeen": 1798611657,
+      "manifests": {
+        "4885411": {
+          "gid": "2226684991525734511",
+          "size": 406073381,
+          "download": 160624224
+        }
+      }
+    }
+  ],
+  "_change_number": 42845202,
+  "_missing_token": false,
+  "_sha": "2be7de9b5d62f8fc914aa806d64372c378feef28",
+  "_size": 4316,
   "appid": "4885410",
   "common": {
     "aicontenttype": "1",
@@ -27,8 +41,8 @@
     },
     "clienticon": "6953f6e3248dfc1e8cb63a89265df2a103bf414e",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
-    "exfgls": "8",
     "gameid": "4885410",
     "genres": {
       "0": "23",
@@ -100,7 +114,7 @@
     "osextended": "",
     "oslist": "windows",
     "primary_genre": "23",
-    "releasestate": "prerelease",
+    "releasestate": "released",
     "small_capsule": {
       "english": "312a4f32632d491b715739f864ade8bd56d4e40c/capsule_231x87.jpg"
     },
@@ -131,5 +145,73 @@
     "type": "Game",
     "workshop_visible": "1"
   },
-  "public_only": "1"
+  "config": {
+    "installdir": "Garaged Crypto Miner",
+    "launch": {
+      "0": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Play Garaged Crypto Miner",
+        "description_loc": {
+          "english": "Play Garaged Crypto Miner"
+        },
+        "executable": "Garaged Crypto Miner.exe",
+        "type": "default"
+      }
+    }
+  },
+  "depots": {
+    "4885411": {
+      "config": {
+        "language": "english",
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "160624224",
+          "gid": "2226684991525734511",
+          "size": "406073381"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "27509279",
+        "timebuildupdated": "1797610025",
+        "timeupdated": "1797610042"
+      }
+    },
+    "nocommonredists": "1",
+    "workshopdepot": "4885410"
+  },
+  "extended": {
+    "developer": "Overscan Studios",
+    "homepage": "https://overscanstudios.com/",
+    "publisher": "Overscan Studios"
+  },
+  "ufs": {
+    "maxnumfiles": "20",
+    "quota": "1000000000",
+    "savefiles": {
+      "0": {
+        "path": "GaragedCryptoMiner_Data/saves",
+        "pattern": "*.json",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "GaragedCryptoMiner_Data",
+        "pattern": "settings.txt",
+        "platforms": {
+          "1": "Windows"
+        },
+        "root": "gameinstall"
+      }
+    }
+  }
 }
