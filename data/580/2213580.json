@@ -1,30 +1,21 @@
 {
-  "_lastChecked": 1797329100,
+  "_lastChecked": 1798746591,
   "_history": [
     {
-      "buildId": "26121418",
+      "buildId": "27740926",
       "branch": "public",
-      "timeUpdated": 1792653162,
-      "firstSeen": 1793211802,
+      "timeUpdated": 1798489878,
+      "firstSeen": 1798746591,
       "manifests": {
         "2213581": {
-          "gid": "7521750130977704694",
-          "size": null,
-          "download": null
-        }
-      },
-      "_source": "hubcap"
-    },
-    {
-      "buildId": "26121418",
-      "branch": "staging",
-      "timeUpdated": 1792630072,
-      "firstSeen": 1793211898,
-      "manifests": {
-        "2213581": {
-          "gid": "7521750130977704694",
-          "size": 235869988,
-          "download": 152659712
+          "gid": "7218115927514797591",
+          "size": 558583520,
+          "download": 429896208
+        },
+        "2213582": {
+          "gid": "2336750829649425629",
+          "size": 561527334,
+          "download": 429743344
         }
       }
     },
@@ -42,6 +33,38 @@
       }
     },
     {
+      "buildId": "26121418",
+      "branch": "public",
+      "timeUpdated": 1792653162,
+      "firstSeen": 1793211802,
+      "manifests": {
+        "2213581": {
+          "gid": "7521750130977704694",
+          "size": null,
+          "download": null
+        }
+      },
+      "_source": "hubcap"
+    },
+    {
+      "buildId": "27740926",
+      "branch": "staging",
+      "timeUpdated": 1798488353,
+      "firstSeen": 1798746591,
+      "manifests": {
+        "2213581": {
+          "gid": "7218115927514797591",
+          "size": 558583520,
+          "download": 429896208
+        },
+        "2213582": {
+          "gid": "2336750829649425629",
+          "size": 561527334,
+          "download": 429743344
+        }
+      }
+    },
+    {
       "buildId": "27335987",
       "branch": "staging",
       "timeUpdated": 1797055540,
@@ -53,12 +76,25 @@
           "download": 198835600
         }
       }
+    },
+    {
+      "buildId": "26121418",
+      "branch": "staging",
+      "timeUpdated": 1792630072,
+      "firstSeen": 1793211898,
+      "manifests": {
+        "2213581": {
+          "gid": "7521750130977704694",
+          "size": 235869988,
+          "download": 152659712
+        }
+      }
     }
   ],
-  "_change_number": 42216814,
+  "_change_number": 42789874,
   "_missing_token": false,
-  "_sha": "10872ef5c175ac7b90ba4eac94ede78e4b34ea5c",
-  "_size": 4938,
+  "_sha": "527b31b194b4d55d5867d935c6275e0c9a8c5d96",
+  "_size": 5842,
   "appid": "2213580",
   "common": {
     "aicontenttype": "1",
@@ -178,12 +214,13 @@
     },
     "name": "SpaceCorps",
     "osarch": "64",
-    "osextended": "",
-    "oslist": "windows",
+    "oscpu": "x86,arm64",
+    "osextended": "macos64,macosapplesilicon",
+    "oslist": "windows,macos,linux",
     "primary_genre": "29",
     "releasestate": "released",
-    "review_percentage": "87",
-    "review_score": "7",
+    "review_percentage": "86",
+    "review_score": "8",
     "small_capsule": {
       "english": "4401a0cc1909a5110a4d32af0add9b72fbbfcbe9/capsule_231x87.jpg"
     },
@@ -246,6 +283,13 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "branch": "staging",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      }
+    },
     "installdir": "SpaceCorps",
     "launch": {
       "0": {
@@ -255,6 +299,23 @@
         },
         "executable": "spacecorps2027.exe",
         "type": "default"
+      },
+      "1": {
+        "config": {
+          "betakey": "staging",
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "executable": "spacecorps2027",
+        "type": "default"
+      },
+      "2": {
+        "config": {
+          "betakey": "staging",
+          "oslist": "macos"
+        },
+        "executable": "SpaceCorps 2027.app",
+        "type": "default"
       }
     }
   },
@@ -262,28 +323,51 @@
     "2213581": {
       "manifests": {
         "public": {
-          "download": "198835600",
-          "gid": "7134364123171782851",
-          "size": "309930523"
+          "download": "429896208",
+          "gid": "7218115927514797591",
+          "size": "558583520"
         },
         "staging": {
-          "download": "198835600",
-          "gid": "7134364123171782851",
-          "size": "309930523"
+          "download": "429896208",
+          "gid": "7218115927514797591",
+          "size": "558583520"
         }
+      }
+    },
+    "2213582": {
+      "config": {
+        "osarch": "64",
+        "oslist": "linux"
+      },
+      "manifests": {
+        "public": {
+          "download": "429743344",
+          "gid": "2336750829649425629",
+          "size": "561527334"
+        },
+        "staging": {
+          "download": "429743344",
+          "gid": "2336750829649425629",
+          "size": "561527334"
+        }
+      }
+    },
+    "2213583": {
+      "config": {
+        "oslist": "macos"
       }
     },
     "branches": {
       "public": {
-        "buildid": "27335987",
-        "timebuildupdated": "1797055540",
-        "timeupdated": "1797055673"
+        "buildid": "27740926",
+        "timebuildupdated": "1798488353",
+        "timeupdated": "1798489878"
       },
       "staging": {
-        "buildid": "27335987",
+        "buildid": "27740926",
         "description": "Windows testing branch (owner)",
-        "timebuildupdated": "1797055540",
-        "timeupdated": "1797055540"
+        "timebuildupdated": "1798488353",
+        "timeupdated": "1798488353"
       }
     },
     "nocommonredists": "1"

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1797571186,
+  "_lastChecked": 1798746588,
   "_history": [
     {
       "buildId": "21365589",
@@ -72,12 +72,30 @@
           "download": 786782576
         }
       }
+    },
+    {
+      "buildId": "27721635",
+      "branch": "public",
+      "timeUpdated": 1798441293,
+      "firstSeen": 1798746588,
+      "manifests": {
+        "1412311": {
+          "gid": "3878373524353441519",
+          "size": 1388993060,
+          "download": 783612640
+        },
+        "1412312": {
+          "gid": "3850523497353291609",
+          "size": 1410682010,
+          "download": 784150112
+        }
+      }
     }
   ],
-  "_change_number": 42355068,
+  "_change_number": 42786206,
   "_missing_token": false,
-  "_sha": "bfff37f281aeeeee3dbcf6a1a31b98c12fd1f083",
-  "_size": 7380,
+  "_sha": "b44323c71f649a571288d4a902bea6d4b34040d1",
+  "_size": 7583,
   "appid": "1412310",
   "common": {
     "associations": {
@@ -347,9 +365,9 @@
       },
       "manifests": {
         "public": {
-          "download": "788722576",
-          "gid": "4992532624492622841",
-          "size": "1388895289"
+          "download": "783612640",
+          "gid": "3878373524353441519",
+          "size": "1388993060"
         }
       }
     },
@@ -360,18 +378,18 @@
       },
       "manifests": {
         "public": {
-          "download": "786782576",
-          "gid": "1959330510769716828",
-          "size": "1410536143"
+          "download": "784150112",
+          "gid": "3850523497353291609",
+          "size": "1410682010"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "27474615",
-        "timebuildupdated": "1797515379",
-        "timeupdated": "1797529884"
+        "buildid": "27721635",
+        "timebuildupdated": "1798421527",
+        "timeupdated": "1798441293"
       }
     },
     "hasdepotsindlc": "1",
@@ -385,13 +403,22 @@
     "publisher": "Myosuki"
   },
   "ufs": {
-    "maxnumfiles": "20",
-    "quota": "1000000",
+    "maxnumfiles": "500",
+    "quota": "100000000",
+    "rootoverrides": {
+      "0": {
+        "addpath": "unity3d/",
+        "os": "Linux",
+        "oscompare": "=",
+        "root": "WinAppDataLocalLow",
+        "useinstead": "LinuxXdgConfigHome"
+      }
+    },
     "savefiles": {
       "0": {
-        "path": "GirlsGirlsGirls_Data/NaninovelData/Saves",
-        "pattern": "*",
-        "root": "gameinstall"
+        "path": "Myosuki/Girls! Girls! Girls!/NaninovelData/Saves",
+        "pattern": "*.nson",
+        "root": "WinAppDataLocalLow"
       }
     }
   }

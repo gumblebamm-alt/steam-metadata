@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793252948,
+  "_lastChecked": 1798746591,
   "_history": [
     {
       "buildId": "20894973",
@@ -11,6 +11,19 @@
           "gid": "977774245819266363",
           "size": 7909402869,
           "download": 6414202320
+        }
+      }
+    },
+    {
+      "buildId": "27630133",
+      "branch": "preview",
+      "timeUpdated": 1798046436,
+      "firstSeen": 1798746591,
+      "manifests": {
+        "2509202": {
+          "gid": "7448528347398639583",
+          "size": 8382062167,
+          "download": 7632877152
         }
       }
     },
@@ -67,15 +80,15 @@
       }
     },
     {
-      "buildId": "25082189",
-      "branch": "preview",
-      "timeUpdated": 1788437112,
-      "firstSeen": 1788624710,
+      "buildId": "27630133",
+      "branch": "public",
+      "timeUpdated": 1798046478,
+      "firstSeen": 1798746591,
       "manifests": {
         "2509202": {
-          "gid": "7634292241141280155",
-          "size": 9075823416,
-          "download": 7385149072
+          "gid": "7448528347398639583",
+          "size": 8382062167,
+          "download": 7632877152
         }
       }
     },
@@ -132,19 +145,6 @@
       }
     },
     {
-      "buildId": "25082189",
-      "branch": "public",
-      "timeUpdated": 1788437148,
-      "firstSeen": 1788624710,
-      "manifests": {
-        "2509202": {
-          "gid": "7634292241141280155",
-          "size": 9075823416,
-          "download": 7385149072
-        }
-      }
-    },
-    {
       "buildId": "25271017",
       "branch": "0.11.17.2",
       "timeUpdated": 1789217420,
@@ -169,12 +169,25 @@
           "download": 6276340144
         }
       }
+    },
+    {
+      "buildId": "25963971",
+      "branch": "0.12.14",
+      "timeUpdated": 1792081681,
+      "firstSeen": 1798746591,
+      "manifests": {
+        "2509202": {
+          "gid": "4538765032000730521",
+          "size": 6749456859,
+          "download": 6124752576
+        }
+      }
     }
   ],
-  "_change_number": 40353880,
+  "_change_number": 42604441,
   "_missing_token": false,
-  "_sha": "9155f49f765d59db32e26f6eae9a28417069a13c",
-  "_size": 8951,
+  "_sha": "73546cff5d039741debd91a79035b1b0d1b55e43",
+  "_size": 9984,
   "appid": "2509200",
   "common": {
     "associations": {
@@ -433,7 +446,8 @@
         "supported": "true"
       }
     },
-    "type": "Game"
+    "type": "Game",
+    "workshop_visible": "1"
   },
   "config": {
     "installdir": "Era One",
@@ -442,6 +456,23 @@
         "config": {
           "osarch": "64",
           "oslist": "windows"
+        },
+        "description": "Using DirectX 11 (default)",
+        "description_loc": {
+          "english": "Using DirectX 11 (default)"
+        },
+        "executable": "Era One.exe"
+      },
+      "1": {
+        "arguments": "-force-d3d12",
+        "config": {
+          "betakey": "development,multiplayer_test,preview",
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Play ERA ONE using DirectX 12. May result in higher FPS but some users may experience crashes",
+        "description_loc": {
+          "english": "Play ERA ONE using DirectX 12. May result in higher FPS but some users may experience crashes"
         },
         "executable": "Era One.exe"
       }
@@ -465,20 +496,25 @@
           "gid": "3634286645567546739",
           "size": "8637500193"
         },
+        "0.12.14": {
+          "download": "6124752576",
+          "gid": "4538765032000730521",
+          "size": "6749456859"
+        },
         "0.9.6.8": {
           "download": "6276340144",
           "gid": "5092647063240738515",
           "size": "7743518573"
         },
         "preview": {
-          "download": "6124752576",
-          "gid": "4538765032000730521",
-          "size": "6749456859"
+          "download": "7632877152",
+          "gid": "7448528347398639583",
+          "size": "8382062167"
         },
         "public": {
-          "download": "6124752576",
-          "gid": "4538765032000730521",
-          "size": "6749456859"
+          "download": "7632877152",
+          "gid": "7448528347398639583",
+          "size": "8382062167"
         }
       }
     },
@@ -495,6 +531,12 @@
         "timebuildupdated": "1789217420",
         "timeupdated": "1789217420"
       },
+      "0.12.14": {
+        "buildid": "25963971",
+        "description": "Dev Build 12",
+        "timebuildupdated": "1792078569",
+        "timeupdated": "1792081681"
+      },
       "0.9.6.8": {
         "buildid": "25275215",
         "description": "Dev Build 9",
@@ -502,15 +544,15 @@
         "timeupdated": "1789243776"
       },
       "preview": {
-        "buildid": "25963971",
+        "buildid": "27630133",
         "description": "Early preview of upcoming features (may contain bugs)",
-        "timebuildupdated": "1792078569",
-        "timeupdated": "1792081624"
+        "timebuildupdated": "1798045705",
+        "timeupdated": "1798046436"
       },
       "public": {
-        "buildid": "25963971",
-        "timebuildupdated": "1792078569",
-        "timeupdated": "1792081680"
+        "buildid": "27630133",
+        "timebuildupdated": "1798045705",
+        "timeupdated": "1798046478"
       }
     },
     "hasdepotsindlc": "0",
@@ -554,6 +596,11 @@
       "5": {
         "path": "Team Complex Ltd/Era One/Blueprints",
         "pattern": "*.station",
+        "root": "WinAppDataLocalLow"
+      },
+      "6": {
+        "path": "Team Complex Ltd/Era One/Career/PS01/{64BitSteamID}",
+        "pattern": "journal.dat",
         "root": "WinAppDataLocalLow"
       }
     }

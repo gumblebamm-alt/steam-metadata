@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1798394688,
+  "_lastChecked": 1798746607,
   "_history": [
     {
       "buildId": "27711403",
@@ -67,10 +67,10 @@
       }
     }
   ],
-  "_change_number": 42738284,
+  "_change_number": 42772887,
   "_missing_token": false,
-  "_sha": "ed7b9da7dd4a53aac485180c7f66298109116e13",
-  "_size": 4059,
+  "_sha": "652720c736997180d5f49eb08a93efda396dd99a",
+  "_size": 4519,
   "appid": "4742970",
   "common": {
     "associations": {
@@ -206,10 +206,26 @@
     "type": "Game"
   },
   "config": {
+    "app_mappings": {
+      "0": {
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_sniper"
+      }
+    },
     "installdir": "Cell31",
     "launch": {
       "0": {
+        "config": {
+          "oslist": "windows"
+        },
         "executable": "cell31.exe"
+      },
+      "1": {
+        "arguments": "--no-sandbox --ozone-platform=x11",
+        "config": {
+          "oslist": "linux"
+        },
+        "executable": "cell31"
       }
     },
     "steamconfigurator3rdpartynative": "65533",
@@ -218,6 +234,9 @@
   },
   "depots": {
     "4742971": {
+      "config": {
+        "oslist": "windows"
+      },
       "manifests": {
         "public": {
           "download": "284896640",
@@ -226,13 +245,20 @@
         }
       }
     },
+    "4742972": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {}
+    },
     "branches": {
       "public": {
         "buildid": "27711403",
         "timebuildupdated": "1798385054",
         "timeupdated": "1798385079"
       }
-    }
+    },
+    "privatebranches": "1"
   },
   "extended": {
     "developer": "Lasse Malmberg",
