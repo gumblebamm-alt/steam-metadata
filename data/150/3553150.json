@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1793339310,
+  "_lastChecked": 1798833073,
   "_history": [
     {
       "buildId": "23593320",
@@ -39,12 +39,25 @@
           "download": 725277664
         }
       }
+    },
+    {
+      "buildId": "26979748",
+      "branch": "public",
+      "timeUpdated": 1795803471,
+      "firstSeen": 1798833073,
+      "manifests": {
+        "3553151": {
+          "gid": "6330463651978676021",
+          "size": 3702125310,
+          "download": 692640256
+        }
+      }
     }
   ],
-  "_change_number": 40331770,
+  "_change_number": 42399219,
   "_missing_token": false,
-  "_sha": "91b4ded867c0d882cb76330400f2e33616a5a005",
-  "_size": 5151,
+  "_sha": "428b38c6d5c87772b67edc721d0f8a7115e825c1",
+  "_size": 6228,
   "appid": "3553150",
   "common": {
     "associations": {
@@ -150,13 +163,13 @@
       "english": "af01fb34d3b769e478a3e7031506d16f9bca0d89/capsule_231x87.jpg"
     },
     "steam_deck_compatibility": {
-      "category": "1",
+      "category": "3",
       "configuration": {
         "gamescope_frame_limiter_not_supported": "0",
         "hdr_support": "0",
-        "non_deck_display_glyphs": "1",
+        "non_deck_display_glyphs": "0",
         "primary_player_is_controller_slot_0": "0",
-        "recommended_runtime": "proton-11.0-beta",
+        "recommended_runtime": "proton-11.0-3RC",
         "requires_h264": "0",
         "requires_internet_for_setup": "0",
         "requires_internet_for_singleplayer": "0",
@@ -164,28 +177,49 @@
         "requires_non_controller_launcher_nav": "0",
         "requires_proton_soundfonts": "0",
         "requires_voice_files": "0",
-        "small_text": "1",
-        "supported_input": "gamepad"
+        "small_text": "0",
+        "supported_input": "other"
       },
-      "steam_machine_compatibility": "0",
-      "steam_machine_tests": {},
+      "steam_machine_compatibility": "3",
+      "steam_machine_tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
       "steamos_compatibility": "2",
       "steamos_tests": {
         "0": {
           "display": "3",
           "token": "#SteamOS_TestResult_GameStartupFunctional"
-        },
-        "1": {
-          "display": "1",
-          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
         }
       },
-      "test_timestamp": "1781308800",
-      "tested_build_id": "23593320",
+      "test_timestamp": "1795108015",
+      "tested_build_id": "26621741",
       "tests": {
         "0": {
-          "display": "2",
-          "token": "#SteamDeckVerified_TestResult_UnsupportedGraphicsPerformance"
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
         }
       }
     },
@@ -238,17 +272,17 @@
     "3553151": {
       "manifests": {
         "public": {
-          "download": "725277664",
-          "gid": "744082408056847273",
-          "size": "3708556428"
+          "download": "692640256",
+          "gid": "6330463651978676021",
+          "size": "3702125310"
         }
       }
     },
     "branches": {
       "public": {
-        "buildid": "25993965",
-        "timebuildupdated": "1792172898",
-        "timeupdated": "1792174625"
+        "buildid": "26979748",
+        "timebuildupdated": "1795802020",
+        "timeupdated": "1795803471"
       }
     },
     "privatebranches": "1"
@@ -257,5 +291,28 @@
     "developer": "Enchanted Arcade",
     "homepage": "https://www.enchantedarcade.com/the-cascadier",
     "publisher": "Enchanted Arcade"
+  },
+  "ufs": {
+    "hidecloudui": "1",
+    "ignoreexternalfiles": "1",
+    "maxnumfiles": "20",
+    "quota": "2000000",
+    "savefiles": {
+      "0": {
+        "path": "Enchanted Arcade/The Cascadier",
+        "pattern": "RunSave.json",
+        "root": "WinAppDataLocalLow"
+      },
+      "1": {
+        "path": "Enchanted Arcade/The Cascadier",
+        "pattern": "MetaSave",
+        "root": "WinAppDataLocalLow"
+      },
+      "2": {
+        "path": "Enchanted Arcade/The Cascadier",
+        "pattern": "FirstCoinSave",
+        "root": "WinAppDataLocalLow"
+      }
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796871583,
+  "_lastChecked": 1798833065,
   "_history": [
     {
       "buildId": "11911521",
@@ -13,12 +13,25 @@
           "download": 329868848
         }
       }
+    },
+    {
+      "buildId": "27754064",
+      "branch": "preview",
+      "timeUpdated": 1798532628,
+      "firstSeen": 1798833065,
+      "manifests": {
+        "1280091": {
+          "gid": "4591805215546698611",
+          "size": 2334585909,
+          "download": 2157871952
+        }
+      }
     }
   ],
-  "_change_number": 42027489,
+  "_change_number": 42841049,
   "_missing_token": false,
-  "_sha": "b221234a29f47920dd12d4b082de58b319288fab",
-  "_size": 4291,
+  "_sha": "667c9d6f9bc669291d8980c984fcffffa058a7a1",
+  "_size": 5006,
   "appid": "1280090",
   "common": {
     "associations": {
@@ -39,9 +52,10 @@
       "category_62": "1",
       "category_9": "1"
     },
-    "clienticon": "aa430f9a5a92a2b32ed50bb8c66d0b687e2718a9",
+    "clienticon": "51996c88f361c0ec529231c75d31c30176e1fca6",
     "clienttga": "416266e9b1c71801b8f5bc4951ac6d3217687007",
     "community_hub_visible": "1",
+    "community_visible_stats": "1",
     "controllertagwizard": "1",
     "eulas": {
       "0": {
@@ -59,10 +73,13 @@
     "header_image": {
       "english": "13e616dcc609facfc4dfb4301b9f7aef3669b407/header.jpg"
     },
-    "icon": "aa430f9a5a92a2b32ed50bb8c66d0b687e2718a9",
+    "icon": "3fcf28fdb22d641323354e7d32e243337b200f15",
     "languages": {
       "english": "1",
-      "french": "1"
+      "french": "1",
+      "italian": "1",
+      "spanish": "1",
+      "ukrainian": "1"
     },
     "library_assets": {
       "library_capsule": "en",
@@ -149,13 +166,22 @@
     "type": "Game"
   },
   "config": {
-    "installdir": "Delta Entertainment",
+    "installdir": "Basalt Ember",
     "launch": {
       "0": {
         "config": {
+          "betakey": "public",
           "oslist": "windows"
         },
         "executable": "Discreet.exe",
+        "type": "default"
+      },
+      "1": {
+        "config": {
+          "betakey": "preview",
+          "oslist": "windows"
+        },
+        "executable": "Discreet_V2.exe",
         "type": "default"
       }
     }
@@ -168,6 +194,11 @@
         "oslist": "windows"
       },
       "manifests": {
+        "preview": {
+          "download": "2157871952",
+          "gid": "4591805215546698611",
+          "size": "2334585909"
+        },
         "public": {
           "download": "329868848",
           "gid": "3122022865990894146",
@@ -191,14 +222,19 @@
     },
     "baselanguages": "",
     "branches": {
+      "preview": {
+        "buildid": "27754064",
+        "description": "Test all the new features. (Attention is focused on the features, not the visuals)",
+        "timebuildupdated": "1798532628",
+        "timeupdated": "1798532628"
+      },
       "public": {
         "buildid": "11911521",
         "timebuildupdated": "1691670124",
         "timeupdated": "1691670142"
       }
     },
-    "hasdepotsindlc": "0",
-    "privatebranches": "1"
+    "hasdepotsindlc": "0"
   },
   "extended": {
     "anti_cheat_support_url": "https://www.easy.ac/r/steam/gamebans/?steamAppId=1280090",
@@ -209,6 +245,13 @@
     "hidecloudui": "1",
     "ignoreexternalfiles": "1",
     "maxnumfiles": "50",
-    "quota": "20000"
+    "quota": "10000000",
+    "savefiles": {
+      "0": {
+        "path": "Discreet_V2/Saved/SaveGames",
+        "pattern": "Settings.sav",
+        "root": "WinAppDataLocal"
+      }
+    }
   }
 }
