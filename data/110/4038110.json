@@ -1,5 +1,5 @@
 {
-  "_lastChecked": 1796090402,
+  "_lastChecked": 1798786284,
   "_history": [
     {
       "buildId": "23487921",
@@ -57,12 +57,25 @@
           "download": 314920464
         }
       }
+    },
+    {
+      "buildId": "27662657",
+      "branch": "public",
+      "timeUpdated": 1798162468,
+      "firstSeen": 1798786284,
+      "manifests": {
+        "4038111": {
+          "gid": "4846034592746504307",
+          "size": 341639576,
+          "download": 119609440
+        }
+      }
     }
   ],
-  "_change_number": 41674064,
+  "_change_number": 42671137,
   "_missing_token": false,
-  "_sha": "cb770891e58e32bcb970bfd4bb443e1c9060108f",
-  "_size": 4773,
+  "_sha": "a1fc2142359825acf982414d316dc609b25c7dda",
+  "_size": 5230,
   "appid": "4038110",
   "common": {
     "aicontenttype": "1",
@@ -83,6 +96,7 @@
     "category": {
       "category_2": "1",
       "category_23": "1",
+      "category_61": "1",
       "category_62": "1"
     },
     "clienticon": "38b35e9596075096c761bba20de93b546c6e3ec4",
@@ -98,9 +112,8 @@
     },
     "gameid": "4038110",
     "genres": {
-      "0": "1",
-      "1": "23",
-      "2": "70"
+      "0": "23",
+      "1": "70"
     },
     "header_image": {
       "english": "127d4d63a39b9a1981781c2e9a827d59efeb87bf/header.jpg"
@@ -169,7 +182,7 @@
     "osarch": "",
     "osextended": "",
     "oslist": "windows,linux",
-    "primary_genre": "1",
+    "primary_genre": "23",
     "releasestate": "released",
     "small_capsule": {
       "english": "00b2120c0545d7be6b02b0f896c0f6bf027be06b/capsule_231x87.jpg"
@@ -206,10 +219,10 @@
         "tool": "SteamLinuxRuntime_4"
       }
     },
-    "installdir": "The Last Night Zombie Attack",
+    "installdir": "The Unseen Silence",
     "launch": {
       "1": {
-        "executable": "TheLastNight-ZombieAttack.exe",
+        "executable": "THE UNSEEN SILENCE.exe",
         "type": "default"
       }
     }
@@ -246,18 +259,18 @@
     "4038111": {
       "manifests": {
         "public": {
-          "download": "314920464",
-          "gid": "5790957652539896970",
-          "size": "704216332"
+          "download": "119609440",
+          "gid": "4846034592746504307",
+          "size": "341639576"
         }
       }
     },
     "baselanguages": "english",
     "branches": {
       "public": {
-        "buildid": "26631650",
-        "timebuildupdated": "1794529528",
-        "timeupdated": "1794593207"
+        "buildid": "27662657",
+        "timebuildupdated": "1798162290",
+        "timeupdated": "1798162468"
       }
     },
     "hasdepotsindlc": "1",
@@ -274,10 +287,31 @@
   "ufs": {
     "maxnumfiles": "10000",
     "quota": "10000000000",
-    "savefiles": {
+    "rootoverrides": {
       "0": {
-        "path": "SavesDir",
-        "pattern": "*.sav",
+        "addpath": "",
+        "os": "MacOS",
+        "oscompare": "=",
+        "root": "WinAppDataRoaming",
+        "useinstead": "MacAppSupport"
+      },
+      "1": {
+        "os": "Linux",
+        "oscompare": "=",
+        "pathtransforms": {
+          "0": {
+            "find": "",
+            "replace": "godot/app_userdata/THE UNSEEN SILENCE/cloud"
+          }
+        },
+        "root": "WinAppDataRoaming",
+        "useinstead": "LinuxXdgDataHome"
+      }
+    },
+    "savefiles": {
+      "1": {
+        "path": "Godot/app_userdata/THE UNSEEN SILENCE/cloud",
+        "pattern": "*.json",
         "root": "gameinstall"
       }
     },
