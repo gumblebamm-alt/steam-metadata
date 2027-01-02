@@ -1,6 +1,19 @@
 {
-  "_lastChecked": 1796390861,
+  "_lastChecked": 1798914190,
   "_history": [
+    {
+      "buildId": "27166088",
+      "branch": "public",
+      "timeUpdated": 1796473136,
+      "firstSeen": 1798914190,
+      "manifests": {
+        "3845451": {
+          "gid": "4797990362598032431",
+          "size": 1787053548,
+          "download": 1380912336
+        }
+      }
+    },
     {
       "buildId": "27132309",
       "branch": "public",
@@ -54,19 +67,6 @@
       }
     },
     {
-      "buildId": "25012139",
-      "branch": "public",
-      "timeUpdated": 1788022972,
-      "firstSeen": 1788628027,
-      "manifests": {
-        "3845451": {
-          "gid": "2420597114864723741",
-          "size": 277327464,
-          "download": 178067184
-        }
-      }
-    },
-    {
       "buildId": "25189269",
       "branch": "legacy-2d",
       "timeUpdated": 1788877909,
@@ -80,10 +80,10 @@
       }
     }
   ],
-  "_change_number": 41816822,
+  "_change_number": 42712900,
   "_missing_token": false,
-  "_sha": "d9cfdb46d449137a0d6dd73609d996b1cd47e1fc",
-  "_size": 7176,
+  "_sha": "fed9b0a86057ee66f301b63450ab4ef7f5d4a5f0",
+  "_size": 7570,
   "appid": "3845450",
   "common": {
     "associations": {
@@ -188,7 +188,7 @@
     "oslist": "windows",
     "primary_genre": "2",
     "releasestate": "released",
-    "review_percentage": "96",
+    "review_percentage": "94",
     "review_score": "8",
     "small_capsule": {
       "english": "d53fc86a26ef0f7cba680285f2da851c034f7664/capsule_231x87.jpg"
@@ -357,9 +357,9 @@
           "size": "381085048"
         },
         "public": {
-          "download": "1380901568",
-          "gid": "286321117665445845",
-          "size": "1787052316"
+          "download": "1380912336",
+          "gid": "4797990362598032431",
+          "size": "1787053548"
         }
       }
     },
@@ -371,9 +371,9 @@
         "timeupdated": "1788877909"
       },
       "public": {
-        "buildid": "27132309",
-        "timebuildupdated": "1796348952",
-        "timeupdated": "1796349582"
+        "buildid": "27166088",
+        "timebuildupdated": "1796472678",
+        "timeupdated": "1796473136"
       }
     },
     "privatebranches": "1"
@@ -384,16 +384,33 @@
     "publisher": "Marius Spikas"
   },
   "ufs": {
-    "maxnumfiles": "100",
-    "quota": "10000000",
+    "maxnumfiles": "500",
+    "quota": "200000000",
     "savefiles": {
       "0": {
-        "path": "Godot/app_userdata/Gladiator Command",
+        "path": "Godot/app_userdata/Gladiator Command/saves",
         "pattern": "*",
         "platforms": {
           "1": "Windows"
         },
         "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "1": {
+        "path": "Godot/app_userdata/Gladiator Command/finishers",
+        "pattern": "*",
+        "platforms": {
+          "1": "Windows"
+        },
+        "recursive": "1",
+        "root": "WinAppDataRoaming"
+      },
+      "2": {
+        "path": "Godot/app_userdata/Gladiator Command",
+        "pattern": "gladiator_hotkeys.json",
+        "platforms": {
+          "1": "Windows"
+        },
         "root": "WinAppDataRoaming"
       }
     }
