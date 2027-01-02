@@ -1,6 +1,24 @@
 {
-  "_lastChecked": 1794552236,
+  "_lastChecked": 1798870076,
   "_history": [
+    {
+      "buildId": "27369987",
+      "branch": "public",
+      "timeUpdated": 1797215500,
+      "firstSeen": 1798870076,
+      "manifests": {
+        "4898791": {
+          "gid": "6838511795224484383",
+          "size": 397281638,
+          "download": 108981152
+        },
+        "4898792": {
+          "gid": "1847457330129735694",
+          "size": 752272928,
+          "download": 156542992
+        }
+      }
+    },
     {
       "buildId": "26540563",
       "branch": "public",
@@ -74,25 +92,6 @@
       }
     },
     {
-      "buildId": "25528217",
-      "branch": "public",
-      "timeUpdated": 1792394430,
-      "firstSeen": 1792602894,
-      "manifests": {
-        "4898791": {
-          "gid": "2038949096230320032",
-          "size": null,
-          "download": null
-        },
-        "4898792": {
-          "gid": "7947070576852344896",
-          "size": null,
-          "download": null
-        }
-      },
-      "_source": "hubcap"
-    },
-    {
       "buildId": "26191676",
       "branch": "0.1-rc2",
       "timeUpdated": 1792895142,
@@ -147,10 +146,10 @@
       }
     }
   ],
-  "_change_number": 40893001,
+  "_change_number": 42766612,
   "_missing_token": false,
-  "_sha": "1dc46c32bd400ba2c7a03e6524a7fa3143bafe0e",
-  "_size": 6017,
+  "_sha": "7f53d8fdf1c86004852a371c2f9499b24d32a7f0",
+  "_size": 6713,
   "appid": "4898790",
   "common": {
     "associations": {},
@@ -303,18 +302,32 @@
     "installdir": "crosstalk",
     "launch": {
       "2": {
+        "arguments": "--launch-now",
         "config": {
           "osarch": "64",
           "oslist": "windows"
         },
-        "description": "Open the DANGLING Ecosystem Manager",
+        "description": "Launch Crosstalk via the DANGLING Ecosystem Manager",
         "description_loc": {
-          "english": "Open the DANGLING Ecosystem Manager"
+          "english": "Launch Crosstalk via the DANGLING Ecosystem Manager"
         },
-        "executable": "dangem.exe",
+        "executable": "dangem.cmd",
         "type": "default"
       },
       "3": {
+        "arguments": "--launch-now",
+        "config": {
+          "osarch": "64",
+          "oslist": "linux"
+        },
+        "description": "Launch Crosstalk via the DANGLING Ecosystem Manager",
+        "description_loc": {
+          "english": "Launch Crosstalk via the DANGLING Ecosystem Manager"
+        },
+        "executable": "dangem.sh",
+        "type": "default"
+      },
+      "4": {
         "config": {
           "osarch": "64",
           "oslist": "linux"
@@ -323,8 +336,20 @@
         "description_loc": {
           "english": "Open the DANGLING Ecosystem Manager"
         },
-        "executable": "dangem",
-        "type": "default"
+        "executable": "dangem.sh",
+        "type": "config"
+      },
+      "5": {
+        "config": {
+          "osarch": "64",
+          "oslist": "windows"
+        },
+        "description": "Open the DANGLING Ecosystem Manager",
+        "description_loc": {
+          "english": "Open the DANGLING Ecosystem Manager"
+        },
+        "executable": "dangem.cmd",
+        "type": "config"
       }
     },
     "uselaunchcommandline": "1"
@@ -342,9 +367,9 @@
           "size": "1065479963"
         },
         "public": {
-          "download": "132392688",
-          "gid": "3912362128641473261",
-          "size": "431630224"
+          "download": "108981152",
+          "gid": "6838511795224484383",
+          "size": "397281638"
         }
       }
     },
@@ -360,9 +385,9 @@
           "size": "1437902569"
         },
         "public": {
-          "download": "189895648",
-          "gid": "9215599392893870501",
-          "size": "804608304"
+          "download": "156542992",
+          "gid": "1847457330129735694",
+          "size": "752272928"
         }
       }
     },
@@ -374,9 +399,9 @@
         "timeupdated": "1793164613"
       },
       "public": {
-        "buildid": "26540563",
-        "timebuildupdated": "1794231268",
-        "timeupdated": "1794231354"
+        "buildid": "27369987",
+        "timebuildupdated": "1797215476",
+        "timeupdated": "1797215500"
       }
     },
     "hasdepotsindlc": "1",
